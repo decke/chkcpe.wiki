@@ -7,15 +7,3 @@ This is an attempt to populate all ports with CPE data. The lists are automatica
 ### More information:
 * [https://wiki.freebsd.org/Ports/CPE](https://wiki.freebsd.org/Ports/CPE)
 * [CPE Dictionary Search](http://web.nvd.nist.gov/view/cpe/search)
-
-
-## Are we there yet?
-
-| Status    | # Ports | Links                                       |
-| --------- | ------- | ------------------------------------------- |
-| `VALID`   |         | [valid ports](/decke/chkcpe/wiki/valid)     |
-| `INVALID` |         | [invalid ports](/decke/chkcpe/wiki/invalid) |
-| `MISSING` |         | [missing ports](/decke/chkcpe/wiki/missing) |
-| `UNKNOWN` |         | [unknown ports](/decke/chkcpe/wiki/unknown) |
-
-Last updated: August 17, 2021
