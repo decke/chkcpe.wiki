@@ -1,149 +1,190 @@
 # CPE Status INVALID
 
-Date: Wednesday, 18-Aug-21 05:22:56 UTC
+Date: Wednesday, 18-Aug-21 08:46:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/dzip](https://freshports.org/archivers/dzip) | danfe@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product evan_wagner:dzip not found in DB |
-| [archivers/jzlib](https://freshports.org/archivers/jzlib) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product jcraft:jzlib not found in DB |
-| [archivers/lha](https://freshports.org/archivers/lha) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product tsugio_okamoto:lha not found in DB |
-| [archivers/lha-ac](https://freshports.org/archivers/lha-ac) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product tsugio_okamoto:lha not found in DB |
-| [audio/alsa-lib](https://freshports.org/audio/alsa-lib) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product alsa:alsa-lib not found in DB |
-| [audio/plasma5-plasma-pa](https://freshports.org/audio/plasma5-plasma-pa) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product plasma-pa:plasma-pa not found in DB |
-| [audio/pulseaudio-qt](https://freshports.org/audio/pulseaudio-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product pulseaudio-qt:pulseaudio-qt not found in DB |
-| [chinese/bitchx](https://freshports.org/chinese/bitchx) | freebsd@bitchx.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product bitchx:bitchx not found in DB |
-| [databases/couchdb3](https://freshports.org/databases/couchdb3) | dch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product apache:couchdb3 not found in DB |
-| [databases/percona57-client](https://freshports.org/databases/percona57-client) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product percona:percona not found in DB |
-| [databases/percona57-pam-for-mysql](https://freshports.org/databases/percona57-pam-for-mysql) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product percona:percona57 not found in DB |
-| [databases/percona57-server](https://freshports.org/databases/percona57-server) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product percona:percona not found in DB |
-| [databases/proftpd-mod_sql_mysql](https://freshports.org/databases/proftpd-mod_sql_mysql) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_sql_mysql:mod_sql_mysql not found in DB |
-| [databases/proftpd-mod_sql_odbc](https://freshports.org/databases/proftpd-mod_sql_odbc) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_sql_odbc:mod_sql_odbc not found in DB |
-| [databases/proftpd-mod_sql_postgres](https://freshports.org/databases/proftpd-mod_sql_postgres) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_sql_postgres:mod_sql_postgres not found in DB |
-| [databases/proftpd-mod_sql_sqlite](https://freshports.org/databases/proftpd-mod_sql_sqlite) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_sql_sqlite:mod_sql_sqlite not found in DB |
-| [databases/proftpd-mod_sql_tds](https://freshports.org/databases/proftpd-mod_sql_tds) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_sql_tds:mod_sql_tds not found in DB |
-| [deskutils/horde-kronolith](https://freshports.org/deskutils/horde-kronolith) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kronolith:kronolith not found in DB |
-| [deskutils/horde-mnemo](https://freshports.org/deskutils/horde-mnemo) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mnemo:mnemo not found in DB |
-| [deskutils/horde-nag](https://freshports.org/deskutils/horde-nag) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product nag:nag not found in DB |
-| [deskutils/plasma5-milou](https://freshports.org/deskutils/plasma5-milou) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product milou:milou not found in DB |
-| [deskutils/plasma5-sddm-kcm](https://freshports.org/deskutils/plasma5-sddm-kcm) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kde:sddm-kcm not found in DB |
-| [devel/gmake](https://freshports.org/devel/gmake) | tijl@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:gmake not found in DB |
-| [devel/gnome-builder](https://freshports.org/devel/gnome-builder) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnome:gnome-builder not found in DB |
-| [devel/horde-content](https://freshports.org/devel/horde-content) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product content:content not found in DB |
-| [devel/horde-whups](https://freshports.org/devel/horde-whups) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product whups:whups not found in DB |
-| [devel/libspice-server](https://freshports.org/devel/libspice-server) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product redhat:libspice-server not found in DB |
-| [devel/nexus2-oss](https://freshports.org/devel/nexus2-oss) | michael.osipov@siemens.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product sonatype:nexus2 not found in DB |
-| [devel/plasma5-khotkeys](https://freshports.org/devel/plasma5-khotkeys) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product khotkeys:khotkeys not found in DB |
-| [devel/plasma5-kwrited](https://freshports.org/devel/plasma5-kwrited) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kwrited:kwrited not found in DB |
-| [devel/plasma5-plasma-sdk](https://freshports.org/devel/plasma5-plasma-sdk) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product plasma-sdk:plasma-sdk not found in DB |
-| [devel/sonar-scanner-cli](https://freshports.org/devel/sonar-scanner-cli) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product sonarsource:sonar-scanner-cli not found in DB |
-| [devel/sonarqube-ant-task](https://freshports.org/devel/sonarqube-ant-task) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product sonarsource:sonarqube-ant-task not found in DB |
-| [dns/dnsdist](https://freshports.org/dns/dnsdist) | tremere@cainites.net | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product dnsdist:dnsdist not found in DB |
-| [dns/libasr](https://freshports.org/dns/libasr) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product openbsd:libasr not found in DB |
-| [dns/libasr-devel](https://freshports.org/dns/libasr-devel) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product openbsd:libasr not found in DB |
-| [dns/powerdns](https://freshports.org/dns/powerdns) | tremere@cainites.net | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product powerdns:powerdns not found in DB |
-| [dns/samba-nsupdate](https://freshports.org/dns/samba-nsupdate) | timur@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product isc:nsupdate not found in DB |
-| [editors/calligraplan](https://freshports.org/editors/calligraplan) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product calligraplan:calligraplan not found in DB |
-| [ftp/horde-gollem](https://freshports.org/ftp/horde-gollem) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gollem:gollem not found in DB |
-| [ftp/proftpd-mod_vroot](https://freshports.org/ftp/proftpd-mod_vroot) | joe@thrallingpenguin.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_vroot:mod_vroot not found in DB |
-| [graphics/potrace](https://freshports.org/graphics/potrace) | ps.ports@smyrak.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product potrace:potrace not found in DB |
-| [graphics/py-pillow](https://freshports.org/graphics/py-pillow) | koobs@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product pillow:pillow not found in DB |
-| [graphics/py-scikit-image](https://freshports.org/graphics/py-scikit-image) | makc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product scikit-image:scikit-image not found in DB |
-| [graphics/qgis](https://freshports.org/graphics/qgis) | rhurlin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product qgis:qgis not found in DB |
-| [graphics/qgis-ltr](https://freshports.org/graphics/qgis-ltr) | rhurlin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product qgis:qgis not found in DB |
-| [irc/bitchx](https://freshports.org/irc/bitchx) | freebsd@bitchx.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product bitchx:bitchx not found in DB |
-| [lang/cling](https://freshports.org/lang/cling) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product cling:cling not found in DB |
-| [mail/horde-ingo](https://freshports.org/mail/horde-ingo) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product ingo:ingo not found in DB |
-| [mail/horde-turba](https://freshports.org/mail/horde-turba) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product turba:turba not found in DB |
-| [mail/mpop](https://freshports.org/mail/mpop) | nc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product martin_lambers:mpop not found in DB |
-| [mail/spfmilter](https://freshports.org/mail/spfmilter) | leres@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product acme:spfmilter not found in DB |
-| [math/py-PyWavelets](https://freshports.org/math/py-PyWavelets) | makc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product pywavelets:pywavelets not found in DB |
-| [multimedia/kaffeine](https://freshports.org/multimedia/kaffeine) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kaffeine:kaffeine_player not found in DB |
-| [multimedia/libxine](https://freshports.org/multimedia/libxine) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product xine:xine-lib not found in DB |
-| [multimedia/vcdgear](https://freshports.org/multimedia/vcdgear) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product vcdgear:vcdgear not found in DB |
-| [multimedia/xine](https://freshports.org/multimedia/xine) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product xine:xine not found in DB |
-| [multimedia/xvid](https://freshports.org/multimedia/xvid) | riggs@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product xvid:xvid not found in DB |
-| [net/c3270](https://freshports.org/net/c3270) | kbowling@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product paul_mattes:c3270 not found in DB |
-| [net/l2tpd](https://freshports.org/net/l2tpd) | sobomax@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product l2tpd:l2tpd not found in DB |
-| [net/ldapdiff](https://freshports.org/net/ldapdiff) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product ldapdiff:ldapdiff not found in DB |
-| [net/miredo](https://freshports.org/net/miredo) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product miredo:miredo not found in DB |
-| [net/nuster](https://freshports.org/net/nuster) | felix@userspace.com.au | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product nuster:nuster not found in DB |
-| [net/ocserv](https://freshports.org/net/ocserv) | otis@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product infradead:ocserv not found in DB |
-| [net/ooni-mini](https://freshports.org/net/ooni-mini) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product torproject:ooni-mini not found in DB |
-| [net/ooni-probe-cli](https://freshports.org/net/ooni-probe-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product torproject:ooni-probe-cli not found in DB |
-| [net/openradius](https://freshports.org/net/openradius) | portmaster@bsdforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product openradius:openradius not found in DB |
-| [net/proftpd-mod_ldap](https://freshports.org/net/proftpd-mod_ldap) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_ldap:mod_ldap not found in DB |
-| [net/py-sbws](https://freshports.org/net/py-sbws) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product torproject:sbws not found in DB |
-| [net/radiusclient](https://freshports.org/net/radiusclient) | sobomax@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product radiusclient:radiusclient not found in DB |
-| [net/rinetd](https://freshports.org/net/rinetd) | garga@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product rinetd:rinetd not found in DB |
-| [net/tshark](https://freshports.org/net/tshark) | marcus@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product tshark:tshark not found in DB |
-| [net/tshark-lite](https://freshports.org/net/tshark-lite) | marcus@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product tshark:tshark not found in DB |
-| [net-im/finch](https://freshports.org/net-im/finch) | marcus@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product pidgin:finch not found in DB |
-| [net-mgmt/net-snmp](https://freshports.org/net-mgmt/net-snmp) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product net-snmp:snmp not found in DB |
-| [net-mgmt/virt-viewer](https://freshports.org/net-mgmt/virt-viewer) | novel@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product redhat:virt-viewer not found in DB |
-| [news/inn-current](https://freshports.org/news/inn-current) | kbowling@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product isc:inn-current not found in DB |
-| [security/cryptopp](https://freshports.org/security/cryptopp) | jhale@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product cryptopp:crypto++ not found in DB |
-| [security/denyhosts](https://freshports.org/security/denyhosts) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product denyhosts:denyhosts not found in DB |
-| [security/obfs4proxy-tor](https://freshports.org/security/obfs4proxy-tor) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product torproject:obfs4proxy not found in DB |
-| [security/plasma5-kscreenlocker](https://freshports.org/security/plasma5-kscreenlocker) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kscreenlocker:kscreenlocker not found in DB |
-| [security/plasma5-ksshaskpass](https://freshports.org/security/plasma5-ksshaskpass) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product ksshaskpass:ksshaskpass not found in DB |
-| [security/plasma5-kwallet-pam](https://freshports.org/security/plasma5-kwallet-pam) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kwallet-pam:kwallet-pam not found in DB |
-| [security/proftpd-mod_clamav](https://freshports.org/security/proftpd-mod_clamav) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product mod_clamav:mod_clamav not found in DB |
-| [security/wpa_supplicant](https://freshports.org/security/wpa_supplicant) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product wpa_supplicant:wpa_supplicant not found in DB |
-| [security/wpa_supplicant-devel](https://freshports.org/security/wpa_supplicant-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product wpa_supplicant:wpa_supplicant not found in DB |
-| [shells/bashc](https://freshports.org/shells/bashc) | ip@unixway.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:bashc not found in DB |
-| [sysutils/cfengine-masterfiles](https://freshports.org/sysutils/cfengine-masterfiles) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/cfengine-masterfiles-devel](https://freshports.org/sysutils/cfengine-masterfiles-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/cfengine-masterfiles310](https://freshports.org/sysutils/cfengine-masterfiles310) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/cfengine-masterfiles311](https://freshports.org/sysutils/cfengine-masterfiles311) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/cfengine-masterfiles315](https://freshports.org/sysutils/cfengine-masterfiles315) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/cfengine-masterfiles316](https://freshports.org/sysutils/cfengine-masterfiles316) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/cfengine-masterfiles317](https://freshports.org/sysutils/cfengine-masterfiles317) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/cfengine-masterfiles318](https://freshports.org/sysutils/cfengine-masterfiles318) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product gnu:cfengine-masterfiles not found in DB |
-| [sysutils/k4dirstat](https://freshports.org/sysutils/k4dirstat) | danilo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kdirstat_project:k4dirstat not found in DB |
-| [sysutils/khelpcenter](https://freshports.org/sysutils/khelpcenter) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product khelpcenter:khelpcenter not found in DB |
-| [sysutils/plasma5-discover](https://freshports.org/sysutils/plasma5-discover) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product discover:discover not found in DB |
-| [sysutils/plasma5-kde-cli-tools](https://freshports.org/sysutils/plasma5-kde-cli-tools) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kde-cli-tools:kde-cli-tools not found in DB |
-| [sysutils/plasma5-kinfocenter](https://freshports.org/sysutils/plasma5-kinfocenter) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kinfocenter:kinfocenter not found in DB |
-| [sysutils/plasma5-kmenuedit](https://freshports.org/sysutils/plasma5-kmenuedit) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kmenuedit:kmenuedit not found in DB |
-| [sysutils/plasma5-ksysguard](https://freshports.org/sysutils/plasma5-ksysguard) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product ksysguard:ksysguard not found in DB |
-| [sysutils/plasma5-libksysguard](https://freshports.org/sysutils/plasma5-libksysguard) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product libksysguard:libksysguard not found in DB |
-| [sysutils/plasma5-plasma-systemmonitor](https://freshports.org/sysutils/plasma5-plasma-systemmonitor) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product plasma-systemmonitor:plasma-systemmonitor not found in DB |
-| [sysutils/plasma5-polkit-kde-agent-1](https://freshports.org/sysutils/plasma5-polkit-kde-agent-1) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product polkit-kde-agent-1:polkit-kde-agent-1 not found in DB |
-| [sysutils/plasma5-powerdevil](https://freshports.org/sysutils/plasma5-powerdevil) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product powerdevil:powerdevil not found in DB |
-| [sysutils/plasma5-systemsettings](https://freshports.org/sysutils/plasma5-systemsettings) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product systemsettings:systemsettings not found in DB |
-| [sysutils/py-ansible-base](https://freshports.org/sysutils/py-ansible-base) | 0mp@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product redhat:ansible-base not found in DB |
-| [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | 0mp@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product redhat:ansible-core not found in DB |
-| [sysutils/py-ansible-runner](https://freshports.org/sysutils/py-ansible-runner) | dch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product redhat:ansible-runner not found in DB |
-| [sysutils/virt-what](https://freshports.org/sysutils/virt-what) | otis@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product virt-what:virt-what not found in DB |
-| [textproc/xerces-c3](https://freshports.org/textproc/xerces-c3) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product apache:xerces-c++ not found in DB |
-| [www/horde-base](https://freshports.org/www/horde-base) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product horde:horde not found in DB |
-| [www/horde-passwd](https://freshports.org/www/horde-passwd) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product horde:passwd not found in DB |
-| [www/mod_auth_mellon](https://freshports.org/www/mod_auth_mellon) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product latchset:mod_auth_mellon not found in DB |
-| [www/npm](https://freshports.org/www/npm) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product npmjs:node_packaged_modules not found in DB |
-| [www/npm-node14](https://freshports.org/www/npm-node14) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product npmjs:node_packaged_modules not found in DB |
-| [www/serf](https://freshports.org/www/serf) | lev@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product serf:serf not found in DB |
-| [www/transmission-web](https://freshports.org/www/transmission-web) | rigoletto@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product transmission:transmission not found in DB |
-| [x11/plasma5-kgamma5](https://freshports.org/x11/plasma5-kgamma5) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kgamma5:kgamma5 not found in DB |
-| [x11/plasma5-kscreen](https://freshports.org/x11/plasma5-kscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kscreen:kscreen not found in DB |
-| [x11/plasma5-kwayland-integration](https://freshports.org/x11/plasma5-kwayland-integration) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kwayland-integration:kwayland-integration not found in DB |
-| [x11/plasma5-layer-shell-qt](https://freshports.org/x11/plasma5-layer-shell-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product layer-shell-qt:layer-shell-qt not found in DB |
-| [x11/plasma5-libkscreen](https://freshports.org/x11/plasma5-libkscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product libkscreen:libkscreen not found in DB |
-| [x11/plasma5-plasma-desktop](https://freshports.org/x11/plasma5-plasma-desktop) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product plasma-desktop:plasma-desktop not found in DB |
-| [x11/plasma5-plasma-integration](https://freshports.org/x11/plasma5-plasma-integration) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product plasma-integration:plasma-integration not found in DB |
-| [x11/plasma5-plasma-workspace](https://freshports.org/x11/plasma5-plasma-workspace) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product plasma-workspace:plasma-workspace not found in DB |
-| [x11/py-i3-quickterm](https://freshports.org/x11/py-i3-quickterm) | dch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product i3-quickterm:i3-quickterm not found in DB |
-| [x11-fonts/oxygen-fonts](https://freshports.org/x11-fonts/oxygen-fonts) | vishwin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product oxygen-fonts:oxygen-fonts not found in DB |
-| [x11-fonts/xfs](https://freshports.org/x11-fonts/xfs) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product x:x_font_server not found in DB |
-| [x11-servers/xephyr](https://freshports.org/x11-servers/xephyr) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product x.org:xephyr not found in DB |
-| [x11-servers/xorg-dmx](https://freshports.org/x11-servers/xorg-dmx) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product x.org:xorg-dmx not found in DB |
-| [x11-servers/xorg-nestserver](https://freshports.org/x11-servers/xorg-nestserver) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product x.org:xorg-nestserver not found in DB |
-| [x11-servers/xorg-vfbserver](https://freshports.org/x11-servers/xorg-vfbserver) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product x.org:xorg-vfbserver not found in DB |
-| [x11-servers/xwayland](https://freshports.org/x11-servers/xwayland) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product x.org:xwayland not found in DB |
-| [x11-themes/plasma5-breeze](https://freshports.org/x11-themes/plasma5-breeze) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product breeze:breeze not found in DB |
-| [x11-themes/plasma5-breeze-gtk](https://freshports.org/x11-themes/plasma5-breeze-gtk) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product breeze-gtk:breeze-gtk not found in DB |
-| [x11-themes/plasma5-kde-gtk-config](https://freshports.org/x11-themes/plasma5-kde-gtk-config) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kde-gtk-config:kde-gtk-config not found in DB |
-| [x11-themes/plasma5-oxygen](https://freshports.org/x11-themes/plasma5-oxygen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product oxygen:oxygen not found in DB |
-| [x11-themes/plasma5-plasma-workspace-wallpapers](https://freshports.org/x11-themes/plasma5-plasma-workspace-wallpapers) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product plasma-workspace-wallpapers:plasma-workspace-wallpapers not found in DB |
-| [x11-toolkits/plasma5-kdeplasma-addons](https://freshports.org/x11-toolkits/plasma5-kdeplasma-addons) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kdeplasma-addons:kdeplasma-addons not found in DB |
-| [x11-wm/plasma5-kdecoration](https://freshports.org/x11-wm/plasma5-kdecoration) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kdecoration:kdecoration not found in DB |
-| [x11-wm/plasma5-kwin](https://freshports.org/x11-wm/plasma5-kwin) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor:Product kwin:kwin not found in DB |
+| [accessibility/at-spi2-atk](https://freshports.org/accessibility/at-spi2-atk) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product at-spi2-atk not found in DB |
+| [accessibility/linux-c7-at-spi2-atk](https://freshports.org/accessibility/linux-c7-at-spi2-atk) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product at-spi2-atk not found in DB |
+| [archivers/file-roller](https://freshports.org/archivers/file-roller) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product file-roller not found in DB |
+| [archivers/gnome-autoar](https://freshports.org/archivers/gnome-autoar) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product gnome-autoar not found in DB |
+| [archivers/p7zip](https://freshports.org/archivers/p7zip) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor 7-zip Product p7zip not found in DB |
+| [archivers/p7zip-codec-rar](https://freshports.org/archivers/p7zip-codec-rar) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor 7-zip Product p7zip not found in DB |
+| [archivers/unzip](https://freshports.org/archivers/unzip) | ehaupt@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor info-zip Product unzip not found in DB |
+| [audio/alsa-lib](https://freshports.org/audio/alsa-lib) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor alsa Product alsa-lib not found in DB |
+| [audio/opus](https://freshports.org/audio/opus) | naddy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor opus-codec Product opus not found in DB |
+| [audio/plasma5-plasma-pa](https://freshports.org/audio/plasma5-plasma-pa) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-pa Product plasma-pa not found in DB |
+| [audio/pulseaudio-qt](https://freshports.org/audio/pulseaudio-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pulseaudio-qt Product pulseaudio-qt not found in DB |
+| [audio/vorbis-tools](https://freshports.org/audio/vorbis-tools) | naddy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor xiph Product vorbis-tools not found in DB |
+| [databases/proftpd-mod_sql_mysql](https://freshports.org/databases/proftpd-mod_sql_mysql) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_mysql Product mod_sql_mysql not found in DB |
+| [databases/proftpd-mod_sql_odbc](https://freshports.org/databases/proftpd-mod_sql_odbc) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_odbc Product mod_sql_odbc not found in DB |
+| [databases/proftpd-mod_sql_postgres](https://freshports.org/databases/proftpd-mod_sql_postgres) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_postgres Product mod_sql_postgres not found in DB |
+| [databases/proftpd-mod_sql_sqlite](https://freshports.org/databases/proftpd-mod_sql_sqlite) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_sqlite Product mod_sql_sqlite not found in DB |
+| [databases/proftpd-mod_sql_tds](https://freshports.org/databases/proftpd-mod_sql_tds) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_tds Product mod_sql_tds not found in DB |
+| [deskutils/horde-kronolith](https://freshports.org/deskutils/horde-kronolith) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kronolith Product kronolith not found in DB |
+| [deskutils/horde-mnemo](https://freshports.org/deskutils/horde-mnemo) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mnemo Product mnemo not found in DB |
+| [deskutils/horde-nag](https://freshports.org/deskutils/horde-nag) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor nag Product nag not found in DB |
+| [deskutils/plasma5-milou](https://freshports.org/deskutils/plasma5-milou) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor milou Product milou not found in DB |
+| [deskutils/plasma5-sddm-kcm](https://freshports.org/deskutils/plasma5-sddm-kcm) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kde Product sddm-kcm not found in DB |
+| [deskutils/spice-gtk](https://freshports.org/deskutils/spice-gtk) | xxjack12xx@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product spice-gtk not found in DB |
+| [devel/apr1](https://freshports.org/devel/apr1) | apache@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor apache Product apr-util not found in DB |
+| [devel/boehm-gc](https://freshports.org/devel/boehm-gc) | yasu@utahime.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor boehm-demers-weiser Product garbage_collector not found in DB |
+| [devel/boehm-gc-redirect](https://freshports.org/devel/boehm-gc-redirect) | yasu@utahime.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor boehm-demers-weiser Product garbage_collector not found in DB |
+| [devel/boehm-gc-threaded](https://freshports.org/devel/boehm-gc-threaded) | yasu@utahime.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor boehm-demers-weiser Product garbage_collector not found in DB |
+| [devel/dbus](https://freshports.org/devel/dbus) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor d-bus_project Product d-bus not found in DB |
+| [devel/dbus-glib](https://freshports.org/devel/dbus-glib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor freedesktop Product dbus-glib not found in DB |
+| [devel/erlang-exmpp](https://freshports.org/devel/erlang-exmpp) | erlang@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor process-one Product exmpp not found in DB |
+| [devel/gmake](https://freshports.org/devel/gmake) | tijl@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product gmake not found in DB |
+| [devel/gnome-builder](https://freshports.org/devel/gnome-builder) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product gnome-builder not found in DB |
+| [devel/horde-content](https://freshports.org/devel/horde-content) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor content Product content not found in DB |
+| [devel/horde-whups](https://freshports.org/devel/horde-whups) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor whups Product whups not found in DB |
+| [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor json-c_project Product json-c not found in DB |
+| [devel/libspice-server](https://freshports.org/devel/libspice-server) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product libspice-server not found in DB |
+| [devel/nexus2-oss](https://freshports.org/devel/nexus2-oss) | michael.osipov@siemens.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonatype Product nexus2 not found in DB |
+| [devel/plasma5-khotkeys](https://freshports.org/devel/plasma5-khotkeys) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor khotkeys Product khotkeys not found in DB |
+| [devel/plasma5-kwrited](https://freshports.org/devel/plasma5-kwrited) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kwrited Product kwrited not found in DB |
+| [devel/plasma5-plasma-sdk](https://freshports.org/devel/plasma5-plasma-sdk) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-sdk Product plasma-sdk not found in DB |
+| [devel/rubygem-rake](https://freshports.org/devel/rubygem-rake) | ruby@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ruby-lang Product rake not found in DB |
+| [devel/sonar-scanner-cli](https://freshports.org/devel/sonar-scanner-cli) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonar-scanner-cli not found in DB |
+| [devel/sonarqube-ant-task](https://freshports.org/devel/sonarqube-ant-task) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonarqube-ant-task not found in DB |
+| [dns/dnsdist](https://freshports.org/dns/dnsdist) | tremere@cainites.net | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor dnsdist Product dnsdist not found in DB |
+| [dns/libasr](https://freshports.org/dns/libasr) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor openbsd Product libasr not found in DB |
+| [dns/libasr-devel](https://freshports.org/dns/libasr-devel) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor openbsd Product libasr not found in DB |
+| [dns/samba-nsupdate](https://freshports.org/dns/samba-nsupdate) | timur@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor isc Product nsupdate not found in DB |
+| [editors/calligraplan](https://freshports.org/editors/calligraplan) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor calligraplan Product calligraplan not found in DB |
+| [ftp/horde-gollem](https://freshports.org/ftp/horde-gollem) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gollem Product gollem not found in DB |
+| [ftp/proftpd-mod_vroot](https://freshports.org/ftp/proftpd-mod_vroot) | joe@thrallingpenguin.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_vroot Product mod_vroot not found in DB |
+| [ftp/pure-ftpd](https://freshports.org/ftp/pure-ftpd) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pureftpd Product pure-ftpd not found in DB |
+| [games/slashem-tty](https://freshports.org/games/slashem-tty) | glewis@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor freebsd Product slashem-tty not found in DB |
+| [graphics/gdk-pixbuf2](https://freshports.org/graphics/gdk-pixbuf2) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product gdk-pixbuf not found in DB |
+| [graphics/jpeg-turbo](https://freshports.org/graphics/jpeg-turbo) | portmgr@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor libjpeg-turbo Product libjpeg-turbo not found in DB |
+| [graphics/libjpeg-turbo](https://freshports.org/graphics/libjpeg-turbo) | portmgr@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor libjpeg-turbo Product libjpeg-turbo not found in DB |
+| [graphics/potrace](https://freshports.org/graphics/potrace) | ps.ports@smyrak.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor potrace Product potrace not found in DB |
+| [graphics/py-pillow](https://freshports.org/graphics/py-pillow) | koobs@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pillow Product pillow not found in DB |
+| [graphics/py-scikit-image](https://freshports.org/graphics/py-scikit-image) | makc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor scikit-image Product scikit-image not found in DB |
+| [graphics/qgis](https://freshports.org/graphics/qgis) | rhurlin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor qgis Product qgis not found in DB |
+| [graphics/qgis-ltr](https://freshports.org/graphics/qgis-ltr) | rhurlin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor qgis Product qgis not found in DB |
+| [irc/ircd-hybrid](https://freshports.org/irc/ircd-hybrid) | fox@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ircd-hybrid Product ircd-hybrid not found in DB |
+| [irc/ircd-ratbox](https://freshports.org/irc/ircd-ratbox) | moggie@elasticmind.net | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ratbox Product ircd-ratbox not found in DB |
+| [irc/quassel](https://freshports.org/irc/quassel) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor quassel-irc Product quassel_irc not found in DB |
+| [irc/quassel-core](https://freshports.org/irc/quassel-core) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor quassel-irc Product quassel_irc not found in DB |
+| [java/apache-commons-httpclient](https://freshports.org/java/apache-commons-httpclient) | ale@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor apache Product commons-httpclient not found in DB |
+| [java/bouncycastle](https://freshports.org/java/bouncycastle) | ale@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor bouncycastle Product legion-of-the-bouncy-castle-java-crytography-api not found in DB |
+| [java/bouncycastle15](https://freshports.org/java/bouncycastle15) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor bouncycastle Product legion-of-the-bouncy-castle-java-crytography-api not found in DB |
+| [lang/chicken5](https://freshports.org/lang/chicken5) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor call-cc Product chicken not found in DB |
+| [lang/cling](https://freshports.org/lang/cling) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor cling Product cling not found in DB |
+| [lang/ruby26](https://freshports.org/lang/ruby26) | ruby@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ruby-lang Product ruby not found in DB |
+| [lang/ruby27](https://freshports.org/lang/ruby27) | ruby@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ruby-lang Product ruby not found in DB |
+| [lang/ruby30](https://freshports.org/lang/ruby30) | ruby@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ruby-lang Product ruby not found in DB |
+| [mail/claws-mail](https://freshports.org/mail/claws-mail) | portmaster@bsdforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor claws-mail Product claws-mail not found in DB |
+| [mail/horde-ingo](https://freshports.org/mail/horde-ingo) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ingo Product ingo not found in DB |
+| [mail/horde-turba](https://freshports.org/mail/horde-turba) | horde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor turba Product turba not found in DB |
+| [mail/spfmilter](https://freshports.org/mail/spfmilter) | leres@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor acme Product spfmilter not found in DB |
+| [math/py-PyWavelets](https://freshports.org/math/py-PyWavelets) | makc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pywavelets Product pywavelets not found in DB |
+| [misc/mime-support](https://freshports.org/misc/mime-support) | oliver@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor debian Product mime-support not found in DB |
+| [multimedia/libxine](https://freshports.org/multimedia/libxine) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor xine Product xine-lib not found in DB |
+| [net/c3270](https://freshports.org/net/c3270) | kbowling@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor paul_mattes Product c3270 not found in DB |
+| [net/hostapd](https://freshports.org/net/hostapd) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor w1.f1 Product hostapd not found in DB |
+| [net/hostapd-devel](https://freshports.org/net/hostapd-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor w1.f1 Product hostapd not found in DB |
+| [net/nss-pam-ldapd](https://freshports.org/net/nss-pam-ldapd) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor arthurdejong Product nss-pam-ldapd not found in DB |
+| [net/nss-pam-ldapd-sasl](https://freshports.org/net/nss-pam-ldapd-sasl) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor arthurdejong Product nss-pam-ldapd not found in DB |
+| [net/nuster](https://freshports.org/net/nuster) | felix@userspace.com.au | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor nuster Product nuster not found in DB |
+| [net/ocserv](https://freshports.org/net/ocserv) | otis@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor infradead Product ocserv not found in DB |
+| [net/ooni-mini](https://freshports.org/net/ooni-mini) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor torproject Product ooni-mini not found in DB |
+| [net/ooni-probe-cli](https://freshports.org/net/ooni-probe-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor torproject Product ooni-probe-cli not found in DB |
+| [net/proftpd-mod_ldap](https://freshports.org/net/proftpd-mod_ldap) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_ldap Product mod_ldap not found in DB |
+| [net/py-sbws](https://freshports.org/net/py-sbws) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor torproject Product sbws not found in DB |
+| [net/socat](https://freshports.org/net/socat) | ehaupt@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor dest-unreach Product socat not found in DB |
+| [net/tshark](https://freshports.org/net/tshark) | marcus@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor tshark Product tshark not found in DB |
+| [net/tshark-lite](https://freshports.org/net/tshark-lite) | marcus@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor tshark Product tshark not found in DB |
+| [net-im/ejabberd](https://freshports.org/net-im/ejabberd) | ashish@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor process-one Product ejabberd not found in DB |
+| [net-im/finch](https://freshports.org/net-im/finch) | marcus@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pidgin Product finch not found in DB |
+| [net-mgmt/aircrack-ng](https://freshports.org/net-mgmt/aircrack-ng) | danfe@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor aircrack-ng Product aircrack-ng not found in DB |
+| [net-mgmt/net-snmp](https://freshports.org/net-mgmt/net-snmp) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor net-snmp Product snmp not found in DB |
+| [net-mgmt/virt-viewer](https://freshports.org/net-mgmt/virt-viewer) | novel@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product virt-viewer not found in DB |
+| [news/inn-current](https://freshports.org/news/inn-current) | kbowling@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor isc Product inn-current not found in DB |
+| [print/cups-filters](https://freshports.org/print/cups-filters) | tijl@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor linuxfoundation Product cups-filters not found in DB |
+| [print/cups-pk-helper](https://freshports.org/print/cups-pk-helper) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor cups-pk-helper_project Product cups-pk-helper not found in DB |
+| [security/cryptopp](https://freshports.org/security/cryptopp) | jhale@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor cryptopp Product crypto++ not found in DB |
+| [security/cyrus-sasl2](https://freshports.org/security/cyrus-sasl2) | ume@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor cmu Product cyrus-sasl not found in DB |
+| [security/gnome-keyring](https://freshports.org/security/gnome-keyring) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product gnome-keyring not found in DB |
+| [security/obfs4proxy-tor](https://freshports.org/security/obfs4proxy-tor) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor torproject Product obfs4proxy not found in DB |
+| [security/pidgin-otr](https://freshports.org/security/pidgin-otr) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor cypherpunks Product pidgin-otr not found in DB |
+| [security/plasma5-kscreenlocker](https://freshports.org/security/plasma5-kscreenlocker) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kscreenlocker Product kscreenlocker not found in DB |
+| [security/plasma5-ksshaskpass](https://freshports.org/security/plasma5-ksshaskpass) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ksshaskpass Product ksshaskpass not found in DB |
+| [security/plasma5-kwallet-pam](https://freshports.org/security/plasma5-kwallet-pam) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kwallet-pam Product kwallet-pam not found in DB |
+| [security/proftpd-mod_clamav](https://freshports.org/security/proftpd-mod_clamav) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_clamav Product mod_clamav not found in DB |
+| [security/py-openssl](https://freshports.org/security/py-openssl) | sbz@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor jean-paul_calderone Product pyopenssl not found in DB |
+| [security/shibboleth-sp](https://freshports.org/security/shibboleth-sp) | girgen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor shibboleth Product shibboleth-sp not found in DB |
+| [security/tinc](https://freshports.org/security/tinc) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor tinc-vpn Product tinc not found in DB |
+| [security/tinc-devel](https://freshports.org/security/tinc-devel) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor tinc-vpn Product tinc not found in DB |
+| [shells/bashc](https://freshports.org/shells/bashc) | ip@unixway.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product bashc not found in DB |
+| [sysutils/cfengine-masterfiles](https://freshports.org/sysutils/cfengine-masterfiles) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/cfengine-masterfiles-devel](https://freshports.org/sysutils/cfengine-masterfiles-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/cfengine-masterfiles310](https://freshports.org/sysutils/cfengine-masterfiles310) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/cfengine-masterfiles311](https://freshports.org/sysutils/cfengine-masterfiles311) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/cfengine-masterfiles315](https://freshports.org/sysutils/cfengine-masterfiles315) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/cfengine-masterfiles316](https://freshports.org/sysutils/cfengine-masterfiles316) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/cfengine-masterfiles317](https://freshports.org/sysutils/cfengine-masterfiles317) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/cfengine-masterfiles318](https://freshports.org/sysutils/cfengine-masterfiles318) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product cfengine-masterfiles not found in DB |
+| [sysutils/k4dirstat](https://freshports.org/sysutils/k4dirstat) | danilo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kdirstat_project Product k4dirstat not found in DB |
+| [sysutils/khelpcenter](https://freshports.org/sysutils/khelpcenter) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor khelpcenter Product khelpcenter not found in DB |
+| [sysutils/munin-common](https://freshports.org/sysutils/munin-common) | mat@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor munin-monitoring Product munin not found in DB |
+| [sysutils/munin-master](https://freshports.org/sysutils/munin-master) | mat@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor munin-monitoring Product munin not found in DB |
+| [sysutils/munin-node](https://freshports.org/sysutils/munin-node) | mat@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor munin-monitoring Product munin not found in DB |
+| [sysutils/plasma5-discover](https://freshports.org/sysutils/plasma5-discover) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor discover Product discover not found in DB |
+| [sysutils/plasma5-kde-cli-tools](https://freshports.org/sysutils/plasma5-kde-cli-tools) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kde-cli-tools Product kde-cli-tools not found in DB |
+| [sysutils/plasma5-kinfocenter](https://freshports.org/sysutils/plasma5-kinfocenter) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kinfocenter Product kinfocenter not found in DB |
+| [sysutils/plasma5-kmenuedit](https://freshports.org/sysutils/plasma5-kmenuedit) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kmenuedit Product kmenuedit not found in DB |
+| [sysutils/plasma5-ksysguard](https://freshports.org/sysutils/plasma5-ksysguard) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ksysguard Product ksysguard not found in DB |
+| [sysutils/plasma5-libksysguard](https://freshports.org/sysutils/plasma5-libksysguard) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor libksysguard Product libksysguard not found in DB |
+| [sysutils/plasma5-plasma-systemmonitor](https://freshports.org/sysutils/plasma5-plasma-systemmonitor) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-systemmonitor Product plasma-systemmonitor not found in DB |
+| [sysutils/plasma5-polkit-kde-agent-1](https://freshports.org/sysutils/plasma5-polkit-kde-agent-1) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor polkit-kde-agent-1 Product polkit-kde-agent-1 not found in DB |
+| [sysutils/plasma5-powerdevil](https://freshports.org/sysutils/plasma5-powerdevil) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor powerdevil Product powerdevil not found in DB |
+| [sysutils/plasma5-systemsettings](https://freshports.org/sysutils/plasma5-systemsettings) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor systemsettings Product systemsettings not found in DB |
+| [sysutils/py-ansible-base](https://freshports.org/sysutils/py-ansible-base) | 0mp@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product ansible-base not found in DB |
+| [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | 0mp@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product ansible-core not found in DB |
+| [sysutils/py-ansible-runner](https://freshports.org/sysutils/py-ansible-runner) | dch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product ansible-runner not found in DB |
+| [sysutils/synergy](https://freshports.org/sysutils/synergy) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor synergy-foss Product synergy not found in DB |
+| [sysutils/virt-what](https://freshports.org/sysutils/virt-what) | otis@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor virt-what Product virt-what not found in DB |
+| [textproc/xalan-j](https://freshports.org/textproc/xalan-j) | ale@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor apache Product xalan-java not found in DB |
+| [textproc/xerces-c3](https://freshports.org/textproc/xerces-c3) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor apache Product xerces-c++ not found in DB |
+| [www/c-icap](https://freshports.org/www/c-icap) | rodrigo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor c-icap_project Product c-icap not found in DB |
+| [www/glpi](https://freshports.org/www/glpi) | mathias@monnerville.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor glpi-project Product glpi not found in DB |
+| [www/httpclient](https://freshports.org/www/httpclient) | ale@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor apache Product commons-httpclient not found in DB |
+| [www/mod_auth_mellon](https://freshports.org/www/mod_auth_mellon) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor latchset Product mod_auth_mellon not found in DB |
+| [www/npm](https://freshports.org/www/npm) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor npmjs Product node_packaged_modules not found in DB |
+| [www/npm-node14](https://freshports.org/www/npm-node14) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor npmjs Product node_packaged_modules not found in DB |
+| [www/serf](https://freshports.org/www/serf) | lev@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor serf Product serf not found in DB |
+| [www/squid](https://freshports.org/www/squid) | timp87@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor squid-cache Product squid not found in DB |
+| [www/squid-devel](https://freshports.org/www/squid-devel) | timp87@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor squid-cache Product squid not found in DB |
+| [www/squid3](https://freshports.org/www/squid3) | timp87@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor squid-cache Product squid not found in DB |
+| [www/transmission-web](https://freshports.org/www/transmission-web) | rigoletto@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor transmission Product transmission not found in DB |
+| [www/varnish4](https://freshports.org/www/varnish4) | feld@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor varnish-cache Product varnish not found in DB |
+| [www/varnish6](https://freshports.org/www/varnish6) | feld@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor varnish-cache Product varnish not found in DB |
+| [x11/gnome-shell](https://freshports.org/x11/gnome-shell) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product gnome-shell not found in DB |
+| [x11/gnome-terminal](https://freshports.org/x11/gnome-terminal) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product gnome-terminal not found in DB |
+| [x11/plasma5-kgamma5](https://freshports.org/x11/plasma5-kgamma5) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kgamma5 Product kgamma5 not found in DB |
+| [x11/plasma5-kscreen](https://freshports.org/x11/plasma5-kscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kscreen Product kscreen not found in DB |
+| [x11/plasma5-kwayland-integration](https://freshports.org/x11/plasma5-kwayland-integration) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kwayland-integration Product kwayland-integration not found in DB |
+| [x11/plasma5-layer-shell-qt](https://freshports.org/x11/plasma5-layer-shell-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor layer-shell-qt Product layer-shell-qt not found in DB |
+| [x11/plasma5-libkscreen](https://freshports.org/x11/plasma5-libkscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor libkscreen Product libkscreen not found in DB |
+| [x11/plasma5-plasma-desktop](https://freshports.org/x11/plasma5-plasma-desktop) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-desktop Product plasma-desktop not found in DB |
+| [x11/plasma5-plasma-integration](https://freshports.org/x11/plasma5-plasma-integration) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-integration Product plasma-integration not found in DB |
+| [x11/plasma5-plasma-workspace](https://freshports.org/x11/plasma5-plasma-workspace) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-workspace Product plasma-workspace not found in DB |
+| [x11/py-i3-quickterm](https://freshports.org/x11/py-i3-quickterm) | dch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor i3-quickterm Product i3-quickterm not found in DB |
+| [x11/rxvt-unicode](https://freshports.org/x11/rxvt-unicode) | thierry@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor marc_lehmann Product rxvt-unicode not found in DB |
+| [x11/xterm](https://freshports.org/x11/xterm) | ehaupt@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor invisible-island Product xterm not found in DB |
+| [x11-drivers/xf86-video-intel](https://freshports.org/x11-drivers/xf86-video-intel) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x Product xf86-video-intel not found in DB |
+| [x11-fonts/oxygen-fonts](https://freshports.org/x11-fonts/oxygen-fonts) | vishwin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor oxygen-fonts Product oxygen-fonts not found in DB |
+| [x11-fonts/xfs](https://freshports.org/x11-fonts/xfs) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product x_font_server not found in DB |
+| [x11-servers/xephyr](https://freshports.org/x11-servers/xephyr) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xephyr not found in DB |
+| [x11-servers/xorg-dmx](https://freshports.org/x11-servers/xorg-dmx) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xorg-dmx not found in DB |
+| [x11-servers/xorg-nestserver](https://freshports.org/x11-servers/xorg-nestserver) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xorg-nestserver not found in DB |
+| [x11-servers/xorg-server](https://freshports.org/x11-servers/xorg-server) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xorg-server not found in DB |
+| [x11-servers/xorg-vfbserver](https://freshports.org/x11-servers/xorg-vfbserver) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xorg-vfbserver not found in DB |
+| [x11-servers/xwayland](https://freshports.org/x11-servers/xwayland) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xwayland not found in DB |
+| [x11-toolkits/libgdiplus](https://freshports.org/x11-toolkits/libgdiplus) | prj@rootwyrm.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mono-project Product libgdiplus not found in DB |
+| [x11-toolkits/plasma5-kdeplasma-addons](https://freshports.org/x11-toolkits/plasma5-kdeplasma-addons) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kdeplasma-addons Product kdeplasma-addons not found in DB |
+| [x11-wm/plasma5-kdecoration](https://freshports.org/x11-wm/plasma5-kdecoration) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kdecoration Product kdecoration not found in DB |
+| [x11-wm/plasma5-kwin](https://freshports.org/x11-wm/plasma5-kwin) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kwin Product kwin not found in DB |
