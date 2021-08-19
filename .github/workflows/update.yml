@@ -1,6 +1,6 @@
 name: Regenerate README.md
 on:
-  push:
+  gollum:
   workflow_dispatch:
 
 jobs:
