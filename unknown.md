@@ -1,6 +1,6 @@
 # CPE Status UNKNOWN
 
-Date: Thursday, 19-Aug-21 09:28:29 UTC
+Date: Friday, 20-Aug-21 03:46:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1377,6 +1377,7 @@ Date: Thursday, 19-Aug-21 09:28:29 UTC
 | [cad/admesh](https://freshports.org/cad/admesh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/adms](https://freshports.org/cad/adms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/alliance](https://freshports.org/cad/alliance) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/appcsxcad](https://freshports.org/cad/appcsxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/archimedes](https://freshports.org/cad/archimedes) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/astk-client](https://freshports.org/cad/astk-client) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/astk-serveur](https://freshports.org/cad/astk-serveur) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1463,6 +1464,7 @@ Date: Thursday, 19-Aug-21 09:28:29 UTC
 | [cad/py-pyfda](https://freshports.org/cad/py-pyfda) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/python-gdsii](https://freshports.org/cad/python-gdsii) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qcad](https://freshports.org/cad/qcad) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/qcsxcad](https://freshports.org/cad/qcsxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qelectrotech](https://freshports.org/cad/qelectrotech) | arrowd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qflow](https://freshports.org/cad/qflow) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qmls](https://freshports.org/cad/qmls) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
