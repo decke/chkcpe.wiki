@@ -1,6 +1,6 @@
 # CPE Status MISSING
 
-Date: Friday, 20-Aug-21 03:46:17 UTC
+Date: Friday, 20-Aug-21 10:28:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1690,7 +1690,7 @@ Date: Friday, 20-Aug-21 03:46:17 UTC
 | [mail/libetpan](https://freshports.org/mail/libetpan) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libetpan_project:libetpan |
 | [mail/libsieve](https://freshports.org/mail/libsieve) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cyrus:libsieve |
 | [mail/libspf](https://freshports.org/mail/libspf) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libspf:libspf |
-| [mail/libspf2](https://freshports.org/mail/libspf2) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libspf:libspf2 |
+| [mail/libspf2](https://freshports.org/mail/libspf2) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libspf:libspf2,libspf2:libspf2 |
 | [mail/lookout](https://freshports.org/mail/lookout) | jmohacsi@bsd.hu | ![missing](https://img.shields.io/badge/missing-orange) | lookout:lookout,lookoutsoftware:lookout,ni:lookout |
 | [mail/lurker](https://freshports.org/mail/lurker) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lurker:lurker |
 | [mail/maildrop](https://freshports.org/mail/maildrop) | madpilot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | maildrop:maildrop |
@@ -1897,6 +1897,7 @@ Date: Friday, 20-Aug-21 03:46:17 UTC
 | [multimedia/snappy](https://freshports.org/multimedia/snappy) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | google:snappy |
 | [multimedia/spigot](https://freshports.org/multimedia/spigot) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | getbukkit:spigot |
 | [multimedia/tautulli](https://freshports.org/multimedia/tautulli) | christer.edwards@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | tautulli:tautulli |
+| [multimedia/tinyobjloader](https://freshports.org/multimedia/tinyobjloader) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tinyobjloader_project:tinyobjloader |
 | [multimedia/vlc](https://freshports.org/multimedia/vlc) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | videolan:vlc |
 | [multimedia/x264](https://freshports.org/multimedia/x264) | koobs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lexmark:x264 |
 | [multimedia/x265](https://freshports.org/multimedia/x265) | mi@aldan.algebra.com | ![missing](https://img.shields.io/badge/missing-orange) | multicorewareinc:x265 |

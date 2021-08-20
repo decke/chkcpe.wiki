@@ -1,6 +1,6 @@
 # CPE Status UNKNOWN
 
-Date: Friday, 20-Aug-21 03:46:17 UTC
+Date: Friday, 20-Aug-21 10:28:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -15149,7 +15149,6 @@ Date: Friday, 20-Aug-21 03:46:17 UTC
 | [multimedia/szap-s2](https://freshports.org/multimedia/szap-s2) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/tcmplex-panteltje](https://freshports.org/multimedia/tcmplex-panteltje) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/termplay](https://freshports.org/multimedia/termplay) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [multimedia/tinyobjloader](https://freshports.org/multimedia/tinyobjloader) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/tivodecode](https://freshports.org/multimedia/tivodecode) | mhsin@mhsin.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/totem](https://freshports.org/multimedia/totem) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/totem-pl-parser](https://freshports.org/multimedia/totem-pl-parser) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -18435,6 +18434,8 @@ Date: Friday, 20-Aug-21 03:46:17 UTC
 | [security/pkesh](https://freshports.org/security/pkesh) | cperciva@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [security/pks](https://freshports.org/security/pks) | tphilipp@potion-studios.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [security/pktsuckers](https://freshports.org/security/pktsuckers) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [security/plasma5-ksshaskpass](https://freshports.org/security/plasma5-ksshaskpass) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [security/plasma5-kwallet-pam](https://freshports.org/security/plasma5-kwallet-pam) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [security/poly1305aes](https://freshports.org/security/poly1305aes) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [security/portsentry](https://freshports.org/security/portsentry) | gjb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [security/ppars](https://freshports.org/security/ppars) | ppars1@a1poweruser.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -18863,6 +18864,7 @@ Date: Friday, 20-Aug-21 03:46:17 UTC
 | [shells/antibody](https://freshports.org/shells/antibody) | adamw@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [shells/ast-ksh](https://freshports.org/shells/ast-ksh) | saper@saper.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [shells/bash-completion](https://freshports.org/shells/bash-completion) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [shells/bashc](https://freshports.org/shells/bashc) | ip@unixway.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [shells/bicon](https://freshports.org/shells/bicon) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [shells/ch](https://freshports.org/shells/ch) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [shells/elvish](https://freshports.org/shells/elvish) | vendion@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -19378,6 +19380,7 @@ Date: Friday, 20-Aug-21 03:46:17 UTC
 | [sysutils/kf5-baloo](https://freshports.org/sysutils/kf5-baloo) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/kf5-kwallet](https://freshports.org/sysutils/kf5-kwallet) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/kfloppy](https://freshports.org/sysutils/kfloppy) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [sysutils/khelpcenter](https://freshports.org/sysutils/khelpcenter) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/kiconvtool](https://freshports.org/sysutils/kiconvtool) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/kio-fuse](https://freshports.org/sysutils/kio-fuse) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/kldfind](https://freshports.org/sysutils/kldfind) | ricardo.areis@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -19700,6 +19703,8 @@ Date: Friday, 20-Aug-21 03:46:17 UTC
 | [sysutils/pipemeter](https://freshports.org/sysutils/pipemeter) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/plasma-pass](https://freshports.org/sysutils/plasma-pass) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/plasma5-drkonqi](https://freshports.org/sysutils/plasma5-drkonqi) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [sysutils/plasma5-kinfocenter](https://freshports.org/sysutils/plasma5-kinfocenter) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [sysutils/plasma5-kmenuedit](https://freshports.org/sysutils/plasma5-kmenuedit) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/plasma5-plasma-disks](https://freshports.org/sysutils/plasma5-plasma-disks) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/plconfig](https://freshports.org/sysutils/plconfig) | matt@peterson.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/pmt](https://freshports.org/sysutils/pmt) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
