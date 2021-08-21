@@ -1,6 +1,6 @@
 # CPE Status UNKNOWN
 
-Date: Saturday, 21-Aug-21 07:51:59 UTC
+Date: Saturday, 21-Aug-21 12:12:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -7534,6 +7534,7 @@ Date: Saturday, 21-Aug-21 07:51:59 UTC
 | [devel/py-qtconsole](https://freshports.org/devel/py-qtconsole) | swills@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/py-qutip](https://freshports.org/devel/py-qutip) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/py-ramlfications](https://freshports.org/devel/py-ramlfications) | grembo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [devel/py-rapidfuzz](https://freshports.org/devel/py-rapidfuzz) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/py-ratelimiter](https://freshports.org/devel/py-ratelimiter) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/py-rauth](https://freshports.org/devel/py-rauth) | koobs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/py-raven](https://freshports.org/devel/py-raven) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -7896,6 +7897,7 @@ Date: Saturday, 21-Aug-21 07:51:59 UTC
 | [devel/rang](https://freshports.org/devel/rang) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/range-v3](https://freshports.org/devel/range-v3) | henry.hu.sh@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rapidcheck](https://freshports.org/devel/rapidcheck) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [devel/rapidfuzz-cpp](https://freshports.org/devel/rapidfuzz-cpp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/raylib](https://freshports.org/devel/raylib) | freebsd@sysctl.cz | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rbtools](https://freshports.org/devel/rbtools) | rakuco@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rclint](https://freshports.org/devel/rclint) | crees@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -11990,7 +11992,7 @@ Date: Saturday, 21-Aug-21 07:51:59 UTC
 | [graphics/tslib](https://freshports.org/graphics/tslib) | adridg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [graphics/ttygif](https://freshports.org/graphics/ttygif) | olivier@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [graphics/ttyplot](https://freshports.org/graphics/ttyplot) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [graphics/tumble](https://freshports.org/graphics/tumble) | fuz@fuz.su | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [graphics/tumble](https://freshports.org/graphics/tumble) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [graphics/tweeny](https://freshports.org/graphics/tweeny) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [graphics/ufraw](https://freshports.org/graphics/ufraw) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [graphics/unpaper](https://freshports.org/graphics/unpaper) | kai@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -23424,7 +23426,6 @@ Date: Saturday, 21-Aug-21 07:51:59 UTC
 | [www/py-rfc3986](https://freshports.org/www/py-rfc3986) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/py-rfc3987](https://freshports.org/www/py-rfc3987) | koobs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/py-rollbar](https://freshports.org/www/py-rollbar) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [www/py-routes](https://freshports.org/www/py-routes) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/py-rules](https://freshports.org/www/py-rules) | alex@xanderio.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/py-scgi](https://freshports.org/www/py-scgi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/py-seafdav](https://freshports.org/www/py-seafdav) | ultima@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
