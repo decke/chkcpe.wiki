@@ -1,6 +1,6 @@
 # CPE Status UNKNOWN
 
-Date: Saturday, 21-Aug-21 03:40:28 UTC
+Date: Saturday, 21-Aug-21 07:51:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -15248,7 +15248,6 @@ Date: Saturday, 21-Aug-21 03:40:28 UTC
 | [net/babeld](https://freshports.org/net/babeld) | gaod@hychen.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/balance](https://freshports.org/net/balance) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/bctoolbox](https://freshports.org/net/bctoolbox) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [net/belle-sip](https://freshports.org/net/belle-sip) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/bindtest](https://freshports.org/net/bindtest) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/binkd](https://freshports.org/net/binkd) | fjoe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/bittwist](https://freshports.org/net/bittwist) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |

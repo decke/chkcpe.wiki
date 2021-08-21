@@ -1,6 +1,6 @@
 # CPE Status MISSING
 
-Date: Saturday, 21-Aug-21 03:40:28 UTC
+Date: Saturday, 21-Aug-21 07:51:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1916,6 +1916,7 @@ Date: Saturday, 21-Aug-21 03:40:28 UTC
 | [net/avahi-sharp](https://freshports.org/net/avahi-sharp) | mono@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/beacon](https://freshports.org/net/beacon) | portmaster@bsdforge.com | ![missing](https://img.shields.io/badge/missing-orange) | beacon:beacon |
 | [net/beanstalkd](https://freshports.org/net/beanstalkd) | vsevolod@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wildbit:beanstalkd |
+| [net/belle-sip](https://freshports.org/net/belle-sip) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | linphone:belle\-sip |
 | [net/bird](https://freshports.org/net/bird) | olivier@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bird_project:bird,nic:bird |
 | [net/bird2](https://freshports.org/net/bird2) | olivier@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bird_project:bird,nic:bird |
 | [net/ceph14](https://freshports.org/net/ceph14) | wjw@digiware.nl | ![missing](https://img.shields.io/badge/missing-orange) | ceph:ceph,ceph_project:ceph,linuxfoundation:ceph,redhat:ceph |

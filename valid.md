@@ -1,6 +1,6 @@
 # CPE Status VALID
 
-Date: Saturday, 21-Aug-21 03:40:27 UTC
+Date: Saturday, 21-Aug-21 07:51:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -344,13 +344,13 @@ Date: Saturday, 21-Aug-21 03:40:27 UTC
 | [editors/vim-console](https://freshports.org/editors/vim-console) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 7583 CPE entries |
 | [editors/vim-tiny](https://freshports.org/editors/vim-tiny) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 7583 CPE entries |
 | [emulators/mednafen](https://freshports.org/emulators/mednafen) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 33 CPE entries |
-| [emulators/qemu](https://freshports.org/emulators/qemu) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 357 CPE entries |
-| [emulators/qemu-devel](https://freshports.org/emulators/qemu-devel) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 357 CPE entries |
-| [emulators/qemu-utils](https://freshports.org/emulators/qemu-utils) | ken@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 357 CPE entries |
-| [emulators/qemu31](https://freshports.org/emulators/qemu31) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 357 CPE entries |
-| [emulators/qemu41](https://freshports.org/emulators/qemu41) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 357 CPE entries |
-| [emulators/qemu42](https://freshports.org/emulators/qemu42) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 357 CPE entries |
-| [emulators/qemu50](https://freshports.org/emulators/qemu50) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 357 CPE entries |
+| [emulators/qemu](https://freshports.org/emulators/qemu) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
+| [emulators/qemu-devel](https://freshports.org/emulators/qemu-devel) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
+| [emulators/qemu-utils](https://freshports.org/emulators/qemu-utils) | ken@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
+| [emulators/qemu31](https://freshports.org/emulators/qemu31) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
+| [emulators/qemu41](https://freshports.org/emulators/qemu41) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
+| [emulators/qemu42](https://freshports.org/emulators/qemu42) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
+| [emulators/qemu50](https://freshports.org/emulators/qemu50) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
 | [emulators/virtualbox-ose](https://freshports.org/emulators/virtualbox-ose) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 232 CPE entries |
 | [emulators/virtualbox-ose-additions](https://freshports.org/emulators/virtualbox-ose-additions) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 232 CPE entries |
 | [emulators/virtualbox-ose-additions-legacy](https://freshports.org/emulators/virtualbox-ose-additions-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 232 CPE entries |
