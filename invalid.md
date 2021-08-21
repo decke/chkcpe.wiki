@@ -1,29 +1,20 @@
 # CPE Status INVALID
 
-Date: Friday, 20-Aug-21 10:28:54 UTC
+Date: Saturday, 21-Aug-21 03:40:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [audio/plasma5-plasma-pa](https://freshports.org/audio/plasma5-plasma-pa) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma\-pa Product plasma\-pa not found in DB |
-| [audio/pulseaudio-qt](https://freshports.org/audio/pulseaudio-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pulseaudio\-qt Product pulseaudio\-qt not found in DB |
 | [databases/proftpd-mod_sql_mysql](https://freshports.org/databases/proftpd-mod_sql_mysql) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_mysql Product mod_sql_mysql not found in DB |
 | [databases/proftpd-mod_sql_odbc](https://freshports.org/databases/proftpd-mod_sql_odbc) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_odbc Product mod_sql_odbc not found in DB |
 | [databases/proftpd-mod_sql_postgres](https://freshports.org/databases/proftpd-mod_sql_postgres) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_postgres Product mod_sql_postgres not found in DB |
 | [databases/proftpd-mod_sql_sqlite](https://freshports.org/databases/proftpd-mod_sql_sqlite) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_sqlite Product mod_sql_sqlite not found in DB |
 | [databases/proftpd-mod_sql_tds](https://freshports.org/databases/proftpd-mod_sql_tds) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_tds Product mod_sql_tds not found in DB |
-| [deskutils/plasma5-milou](https://freshports.org/deskutils/plasma5-milou) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor milou Product milou not found in DB |
-| [deskutils/plasma5-sddm-kcm](https://freshports.org/deskutils/plasma5-sddm-kcm) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kde Product sddm\-kcm not found in DB |
-| [devel/gnome-builder](https://freshports.org/devel/gnome-builder) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnome Product gnome\-builder not found in DB |
-| [devel/libspice-server](https://freshports.org/devel/libspice-server) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product libspice\-server not found in DB |
-| [devel/plasma5-khotkeys](https://freshports.org/devel/plasma5-khotkeys) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor khotkeys Product khotkeys not found in DB |
-| [devel/plasma5-kwrited](https://freshports.org/devel/plasma5-kwrited) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kwrited Product kwrited not found in DB |
 | [devel/plasma5-plasma-sdk](https://freshports.org/devel/plasma5-plasma-sdk) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma\-sdk Product plasma\-sdk not found in DB |
 | [devel/sonar-scanner-cli](https://freshports.org/devel/sonar-scanner-cli) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonar\-scanner\-cli not found in DB |
 | [devel/sonarqube-ant-task](https://freshports.org/devel/sonarqube-ant-task) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonarqube\-ant\-task not found in DB |
 | [dns/libasr](https://freshports.org/dns/libasr) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor openbsd Product libasr not found in DB |
 | [dns/libasr-devel](https://freshports.org/dns/libasr-devel) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor openbsd Product libasr not found in DB |
 | [dns/samba-nsupdate](https://freshports.org/dns/samba-nsupdate) | timur@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor isc Product nsupdate not found in DB |
-| [editors/calligraplan](https://freshports.org/editors/calligraplan) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor calligraplan Product calligraplan not found in DB |
 | [ftp/proftpd-mod_vroot](https://freshports.org/ftp/proftpd-mod_vroot) | joe@thrallingpenguin.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_vroot Product mod_vroot not found in DB |
 | [graphics/potrace](https://freshports.org/graphics/potrace) | ps.ports@smyrak.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor potrace Product potrace not found in DB |
 | [graphics/py-pillow](https://freshports.org/graphics/py-pillow) | koobs@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pillow Product pillow not found in DB |
@@ -34,7 +25,6 @@ Date: Friday, 20-Aug-21 10:28:54 UTC
 | [mail/spfmilter](https://freshports.org/mail/spfmilter) | leres@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor acme Product spfmilter not found in DB |
 | [math/py-PyWavelets](https://freshports.org/math/py-PyWavelets) | makc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pywavelets Product pywavelets not found in DB |
 | [net/c3270](https://freshports.org/net/c3270) | kbowling@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor paul_mattes Product c3270 not found in DB |
-| [net/nuster](https://freshports.org/net/nuster) | felix@userspace.com.au | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor nuster Product nuster not found in DB |
 | [net/ocserv](https://freshports.org/net/ocserv) | otis@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor infradead Product ocserv not found in DB |
 | [net/ooni-mini](https://freshports.org/net/ooni-mini) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor torproject Product ooni\-mini not found in DB |
 | [net/ooni-probe-cli](https://freshports.org/net/ooni-probe-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor torproject Product ooni\-probe\-cli not found in DB |

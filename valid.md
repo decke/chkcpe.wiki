@@ -1,6 +1,6 @@
 # CPE Status VALID
 
-Date: Friday, 20-Aug-21 10:28:54 UTC
+Date: Saturday, 21-Aug-21 03:40:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -245,6 +245,7 @@ Date: Friday, 20-Aug-21 10:28:54 UTC
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 17 CPE entries |
 | [devel/libevent](https://freshports.org/devel/libevent) | zeising@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 42 CPE entries |
 | [devel/libltdl](https://freshports.org/devel/libltdl) | tijl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 28 CPE entries |
+| [devel/libspice-server](https://freshports.org/devel/libspice-server) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 39 CPE entries |
 | [devel/libtar](https://freshports.org/devel/libtar) | manuelj.munoz@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 10 CPE entries |
 | [devel/libtool](https://freshports.org/devel/libtool) | tijl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 28 CPE entries |
 | [devel/libunit](https://freshports.org/devel/libunit) | osa@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 15 CPE entries |
@@ -842,6 +843,7 @@ Date: Friday, 20-Aug-21 10:28:54 UTC
 | [sysutils/screen](https://freshports.org/sysutils/screen) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 31 CPE entries |
 | [sysutils/squashfs-tools](https://freshports.org/sysutils/squashfs-tools) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 7 CPE entries |
 | [sysutils/synergy](https://freshports.org/sysutils/synergy) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1 CPE entries |
+| [sysutils/terraform](https://freshports.org/sysutils/terraform) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 121 CPE entries |
 | [sysutils/tmpwatch](https://freshports.org/sysutils/tmpwatch) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 2 CPE entries |
 | [sysutils/usermin](https://freshports.org/sysutils/usermin) | olgeni@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 107 CPE entries |
 | [sysutils/webmin](https://freshports.org/sysutils/webmin) | olgeni@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 201 CPE entries |

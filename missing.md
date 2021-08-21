@@ -1,6 +1,6 @@
 # CPE Status MISSING
 
-Date: Friday, 20-Aug-21 10:28:54 UTC
+Date: Saturday, 21-Aug-21 03:40:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2659,7 +2659,6 @@ Date: Friday, 20-Aug-21 10:28:54 UTC
 | [sysutils/syslinux](https://freshports.org/sysutils/syslinux) | beastieboy@beastieboy.net | ![missing](https://img.shields.io/badge/missing-orange) | gentoo:syslinux |
 | [sysutils/syslog-ng](https://freshports.org/sysutils/syslog-ng) | cy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | balabit:syslog\-ng,oneidentity:syslog\-ng |
 | [sysutils/tenshi](https://freshports.org/sysutils/tenshi) | 0mp@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | inversepath:tenshi |
-| [sysutils/terraform](https://freshports.org/sysutils/terraform) | 0mp@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hashicorp:terraform |
 | [sysutils/tmpreaper](https://freshports.org/sysutils/tmpreaper) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | debian:tmpreaper |
 | [sysutils/tmux](https://freshports.org/sysutils/tmux) | mat@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nicholas_marriott:tmux,tmux_project:tmux |
 | [sysutils/tmux23](https://freshports.org/sysutils/tmux23) | 000.fbsd@quip.cz | ![missing](https://img.shields.io/badge/missing-orange) | nicholas_marriott:tmux,tmux_project:tmux |
