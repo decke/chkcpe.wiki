@@ -1,4 +1,4 @@
-Date: Monday, 23-Aug-21 09:34:16 UTC
+Date: Monday, 23-Aug-21 14:47:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2294,6 +2294,7 @@ Date: Monday, 23-Aug-21 09:34:16 UTC
 | [security/aescrypt](https://freshports.org/security/aescrypt) | mauroeldritch@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | aescrypt_project:aescrypt |
 | [security/aide](https://freshports.org/security/aide) | cy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freebsd:aide |
 | [security/apg](https://freshports.org/security/apg) | egypcio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | watch4net:apg |
+| [security/authenticator](https://freshports.org/security/authenticator) | jbeich@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | google:authenticator |
 | [security/axTLS](https://freshports.org/security/axTLS) | umq@ueo.co.jp | ![missing](https://img.shields.io/badge/missing-orange) | axtls_project:axtls |
 | [security/base](https://freshports.org/security/base) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | basic_analysis_and_security_engine:base, gnustep:base, sas:base, secureideas:base |
 | [security/beecrypt](https://freshports.org/security/beecrypt) | mi@aldan.algebra.com | ![missing](https://img.shields.io/badge/missing-orange) | beecrypt_project:beecrypt |
