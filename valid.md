@@ -1,6 +1,4 @@
-# valid
-
-Date: Monday, 23-Aug-21 06:36:30 UTC
+Date: Monday, 23-Aug-21 09:34:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -453,7 +451,7 @@ Date: Monday, 23-Aug-21 06:36:30 UTC
 | [java/java-subversion](https://freshports.org/java/java-subversion) | lev@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 195 CPE entries |
 | [java/javamail](https://freshports.org/java/javamail) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 6 CPE entries |
 | [java/netty](https://freshports.org/java/netty) | glewis@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 189 CPE entries |
-| [lang/chicken5](https://freshports.org/lang/chicken5) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 96 CPE entries |
+| [lang/chicken5](https://freshports.org/lang/chicken5) | gahr@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 96 CPE entries |
 | [lang/gcc10](https://freshports.org/lang/gcc10) | gerald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 120 CPE entries |
 | [lang/gcc10-devel](https://freshports.org/lang/gcc10-devel) | gerald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 120 CPE entries |
 | [lang/gcc11](https://freshports.org/lang/gcc11) | gerald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 120 CPE entries |
