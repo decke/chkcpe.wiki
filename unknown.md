@@ -1,4 +1,4 @@
-Date: Monday, 23-Aug-21 14:47:15 UTC
+Date: Tuesday, 24-Aug-21 02:29:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1186,6 +1186,7 @@ Date: Monday, 23-Aug-21 14:47:15 UTC
 | [biology/bbmap](https://freshports.org/biology/bbmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bcftools](https://freshports.org/biology/bcftools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bedtools](https://freshports.org/biology/bedtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/bfc](https://freshports.org/biology/bfc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bioawk](https://freshports.org/biology/bioawk) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/biococoa](https://freshports.org/biology/biococoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/biolibc](https://freshports.org/biology/biolibc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -9438,6 +9439,7 @@ Date: Monday, 23-Aug-21 14:47:15 UTC
 | [dns/dnshistory](https://freshports.org/dns/dnshistory) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [dns/dnsjava](https://freshports.org/dns/dnsjava) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [dns/dnsmax-perl](https://freshports.org/dns/dnsmax-perl) | dan@algenta.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [dns/dnsperf](https://freshports.org/dns/dnsperf) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [dns/dnsproxy](https://freshports.org/dns/dnsproxy) | krion@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [dns/dnsrecon](https://freshports.org/dns/dnsrecon) | rihaz.jerrin@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [dns/dnsreflector](https://freshports.org/dns/dnsreflector) | ismail.yenigul@endersys.com.tr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -13768,7 +13770,6 @@ Date: Monday, 23-Aug-21 14:47:15 UTC
 | [math/nfft](https://freshports.org/math/nfft) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/ngraph](https://freshports.org/math/ngraph) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/nlopt](https://freshports.org/math/nlopt) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [math/normaliz](https://freshports.org/math/normaliz) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/ntl](https://freshports.org/math/ntl) | ndowens04@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/numdiff](https://freshports.org/math/numdiff) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/ocaml-ocamlgraph](https://freshports.org/math/ocaml-ocamlgraph) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -21513,6 +21514,7 @@ Date: Monday, 23-Aug-21 14:47:15 UTC
 | [textproc/py-sphinxcontrib-qthelp](https://freshports.org/textproc/py-sphinxcontrib-qthelp) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [textproc/py-sphinxcontrib-serializinghtml](https://freshports.org/textproc/py-sphinxcontrib-serializinghtml) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [textproc/py-sphinxcontrib-websupport](https://freshports.org/textproc/py-sphinxcontrib-websupport) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [textproc/py-sphinxext-opengraph](https://freshports.org/textproc/py-sphinxext-opengraph) | alexis.praga@free.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [textproc/py-spylls](https://freshports.org/textproc/py-spylls) | dbaio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [textproc/py-stemming](https://freshports.org/textproc/py-stemming) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [textproc/py-tabletext](https://freshports.org/textproc/py-tabletext) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |

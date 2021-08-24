@@ -1,4 +1,4 @@
-Date: Monday, 23-Aug-21 14:47:15 UTC
+Date: Tuesday, 24-Aug-21 02:29:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -902,7 +902,7 @@ Date: Monday, 23-Aug-21 14:47:15 UTC
 | [www/c-icap](https://freshports.org/www/c-icap) | rodrigo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 6 CPE entries |
 | [www/checkbot](https://freshports.org/www/checkbot) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 2 CPE entries |
 | [www/chromium](https://freshports.org/www/chromium) | chromium@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 5831 CPE entries |
-| [www/ckeditor](https://freshports.org/www/ckeditor) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 90 CPE entries |
+| [www/ckeditor](https://freshports.org/www/ckeditor) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 91 CPE entries |
 | [www/dokuwiki](https://freshports.org/www/dokuwiki) | delphij@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 124 CPE entries |
 | [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 153 CPE entries |
 | [www/e107](https://freshports.org/www/e107) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 115 CPE entries |

@@ -1,4 +1,4 @@
-Date: Monday, 23-Aug-21 14:47:21 UTC
+Date: Tuesday, 24-Aug-21 02:29:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -199,6 +199,7 @@ Date: Monday, 23-Aug-21 14:47:21 UTC
 | [benchmarks/sipp](https://freshports.org/benchmarks/sipp) | farrokhi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | icewalkers:sipp, sipp:sipp |
 | [biology/babel](https://freshports.org/biology/babel) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pocoo:babel |
 | [biology/diamond](https://freshports.org/biology/diamond) | jrm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bit\.diamonds:diamond, latticesemi:diamond |
+| [biology/flash](https://freshports.org/biology/flash) | jwb@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | adobe:flash, amcharts:flash, macromedia:flash, oliver_debon:flash |
 | [biology/htslib](https://freshports.org/biology/htslib) | jwb@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | htslib:htslib |
 | [biology/libsbml](https://freshports.org/biology/libsbml) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libsbml_project:libsbml |
 | [biology/mafft](https://freshports.org/biology/mafft) | cartwright@asu.edu | ![missing](https://img.shields.io/badge/missing-orange) | align\.bmr\.kyushu\-u\.ac:mafft |
@@ -2128,7 +2129,7 @@ Date: Monday, 23-Aug-21 14:47:21 UTC
 | [net-mgmt/cacti88-spine](https://freshports.org/net-mgmt/cacti88-spine) | egypcio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | spine:spine |
 | [net-mgmt/collectd5](https://freshports.org/net-mgmt/collectd5) | ports@bsdserwis.com | ![missing](https://img.shields.io/badge/missing-orange) | collectd:collectd |
 | [net-mgmt/crmsh](https://freshports.org/net-mgmt/crmsh) | egypcio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | clusterlabs:crmsh |
-| [net-mgmt/etherape](https://freshports.org/net-mgmt/etherape) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | juan_toledo:etherape |
+| [net-mgmt/etherape](https://freshports.org/net-mgmt/etherape) | nc@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | juan_toledo:etherape |
 | [net-mgmt/fprobe](https://freshports.org/net-mgmt/fprobe) | farrokhi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | slava_astashonok:fprobe |
 | [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | activepdf:server, anti\-spam_smtp_proxy:server, asianux:server, bitwarden:server, couchbase:server, icewarp:server, mattermost:server, microfocus:server, microsoft:server, nextcloud:server, octopus:server, prorat:server, tableau:server, tomedo:server, traccar:server, vmware:server, zend:server |
 | [net-mgmt/kismet](https://freshports.org/net-mgmt/kismet) | pi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kismet:kismet |
@@ -3042,7 +3043,7 @@ Date: Monday, 23-Aug-21 14:47:21 UTC
 | [www/p5-Mason](https://freshports.org/www/p5-Mason) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | william_stearns:mason |
 | [www/p5-MediaWiki](https://freshports.org/www/p5-MediaWiki) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mediawiki:mediawiki |
 | [www/p5-Mojolicious](https://freshports.org/www/p5-Mojolicious) | adamw@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mojolicious:mojolicious |
-| [www/p5-Newsletter](https://freshports.org/www/p5-Newsletter) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | knusperleicht:newsletter, sourceworkshop:newsletter, tribulant:newsletter |
+| [www/p5-Newsletter](https://freshports.org/www/p5-Newsletter) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | knusperleicht:newsletter, newsletter_project:newsletter, sourceworkshop:newsletter, tribulant:newsletter |
 | [www/p5-Plack](https://freshports.org/www/p5-Plack) | kuriyama@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | plack_project:plack |
 | [www/p5-REST-Client](https://freshports.org/www/p5-REST-Client) | michelle@sorbs.net | ![missing](https://img.shields.io/badge/missing-orange) | rest\-client_project:rest\-client |
 | [www/p5-libapreq2](https://freshports.org/www/p5-libapreq2) | pi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:libapreq2 |
