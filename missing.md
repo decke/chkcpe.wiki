@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Aug-21 02:29:35 UTC
+Date: Wednesday, 25-Aug-21 02:30:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -620,6 +620,7 @@ Date: Tuesday, 24-Aug-21 02:29:35 UTC
 | [devel/llvm10](https://freshports.org/devel/llvm10) | brooks@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llvm:llvm |
 | [devel/llvm11](https://freshports.org/devel/llvm11) | brooks@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llvm:llvm |
 | [devel/llvm12](https://freshports.org/devel/llvm12) | brooks@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llvm:llvm |
+| [devel/llvm13](https://freshports.org/devel/llvm13) | brooks@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llvm:llvm |
 | [devel/llvm70](https://freshports.org/devel/llvm70) | brooks@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llvm:llvm |
 | [devel/llvm80](https://freshports.org/devel/llvm80) | brooks@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llvm:llvm |
 | [devel/llvm90](https://freshports.org/devel/llvm90) | brooks@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llvm:llvm |
@@ -1842,6 +1843,7 @@ Date: Tuesday, 24-Aug-21 02:29:35 UTC
 | [multimedia/Bento4](https://freshports.org/multimedia/Bento4) | rodrigo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | axiosys:bento4, bento4:bento4 |
 | [multimedia/atomicparsley](https://freshports.org/multimedia/atomicparsley) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | atomicparsley_project:atomicparsley |
 | [multimedia/celluloid](https://freshports.org/multimedia/celluloid) | jbeich@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | celluloidapp:celluloid |
+| [multimedia/celluloid-devel](https://freshports.org/multimedia/celluloid-devel) | jbeich@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | celluloidapp:celluloid |
 | [multimedia/deforaos-player](https://freshports.org/multimedia/deforaos-player) | olivier@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | divx:player, vmware:player |
 | [multimedia/dragon](https://freshports.org/multimedia/dragon) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | enterasys:dragon |
 | [multimedia/gpac-libgpac](https://freshports.org/multimedia/gpac-libgpac) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gpac:gpac, gpac_project:gpac |

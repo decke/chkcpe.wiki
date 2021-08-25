@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Aug-21 02:29:33 UTC
+Date: Wednesday, 25-Aug-21 02:30:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -342,13 +342,13 @@ Date: Tuesday, 24-Aug-21 02:29:33 UTC
 | [editors/vim-console](https://freshports.org/editors/vim-console) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 7583 CPE entries |
 | [editors/vim-tiny](https://freshports.org/editors/vim-tiny) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 7583 CPE entries |
 | [emulators/mednafen](https://freshports.org/emulators/mednafen) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 33 CPE entries |
-| [emulators/qemu](https://freshports.org/emulators/qemu) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
-| [emulators/qemu-devel](https://freshports.org/emulators/qemu-devel) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
-| [emulators/qemu-utils](https://freshports.org/emulators/qemu-utils) | ken@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
-| [emulators/qemu31](https://freshports.org/emulators/qemu31) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
-| [emulators/qemu41](https://freshports.org/emulators/qemu41) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
-| [emulators/qemu42](https://freshports.org/emulators/qemu42) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
-| [emulators/qemu50](https://freshports.org/emulators/qemu50) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 358 CPE entries |
+| [emulators/qemu](https://freshports.org/emulators/qemu) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 361 CPE entries |
+| [emulators/qemu-devel](https://freshports.org/emulators/qemu-devel) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 361 CPE entries |
+| [emulators/qemu-utils](https://freshports.org/emulators/qemu-utils) | ken@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 361 CPE entries |
+| [emulators/qemu31](https://freshports.org/emulators/qemu31) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 361 CPE entries |
+| [emulators/qemu41](https://freshports.org/emulators/qemu41) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 361 CPE entries |
+| [emulators/qemu42](https://freshports.org/emulators/qemu42) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 361 CPE entries |
+| [emulators/qemu50](https://freshports.org/emulators/qemu50) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 361 CPE entries |
 | [emulators/virtualbox-ose](https://freshports.org/emulators/virtualbox-ose) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 232 CPE entries |
 | [emulators/virtualbox-ose-additions](https://freshports.org/emulators/virtualbox-ose-additions) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 232 CPE entries |
 | [emulators/virtualbox-ose-additions-legacy](https://freshports.org/emulators/virtualbox-ose-additions-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 232 CPE entries |
@@ -569,7 +569,7 @@ Date: Tuesday, 24-Aug-21 02:29:33 UTC
 | [misc/php73-calendar](https://freshports.org/misc/php73-calendar) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1244 CPE entries |
 | [misc/php74-calendar](https://freshports.org/misc/php74-calendar) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1244 CPE entries |
 | [misc/php80-calendar](https://freshports.org/misc/php80-calendar) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1244 CPE entries |
-| [multimedia/ffmpeg](https://freshports.org/multimedia/ffmpeg) | multimedia@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 443 CPE entries |
+| [multimedia/ffmpeg](https://freshports.org/multimedia/ffmpeg) | multimedia@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 444 CPE entries |
 | [multimedia/kaffeine](https://freshports.org/multimedia/kaffeine) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 5 CPE entries |
 | [multimedia/kodi](https://freshports.org/multimedia/kodi) | yzrh@noema.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 39 CPE entries |
 | [multimedia/libvpx](https://freshports.org/multimedia/libvpx) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 8 CPE entries |
@@ -902,7 +902,7 @@ Date: Tuesday, 24-Aug-21 02:29:33 UTC
 | [www/c-icap](https://freshports.org/www/c-icap) | rodrigo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 6 CPE entries |
 | [www/checkbot](https://freshports.org/www/checkbot) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 2 CPE entries |
 | [www/chromium](https://freshports.org/www/chromium) | chromium@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 5831 CPE entries |
-| [www/ckeditor](https://freshports.org/www/ckeditor) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 91 CPE entries |
+| [www/ckeditor](https://freshports.org/www/ckeditor) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 102 CPE entries |
 | [www/dokuwiki](https://freshports.org/www/dokuwiki) | delphij@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 124 CPE entries |
 | [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 153 CPE entries |
 | [www/e107](https://freshports.org/www/e107) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 115 CPE entries |
@@ -965,7 +965,7 @@ Date: Tuesday, 24-Aug-21 02:29:33 UTC
 | [www/npm](https://freshports.org/www/npm) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 726 CPE entries |
 | [www/npm-node14](https://freshports.org/www/npm-node14) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 726 CPE entries |
 | [www/orangehrm](https://freshports.org/www/orangehrm) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 59 CPE entries |
-| [www/otrs](https://freshports.org/www/otrs) | m.tsatsenko@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 447 CPE entries |
+| [www/otrs](https://freshports.org/www/otrs) | m.tsatsenko@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 450 CPE entries |
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 348 CPE entries |
 | [www/php73-opcache](https://freshports.org/www/php73-opcache) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1244 CPE entries |
 | [www/php73-session](https://freshports.org/www/php73-session) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1244 CPE entries |
