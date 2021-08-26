@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Aug-21 02:30:37 UTC
+Date: Thursday, 26-Aug-21 02:30:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -10617,7 +10617,7 @@ Date: Wednesday, 25-Aug-21 02:30:37 UTC
 | [games/magicmaze](https://freshports.org/games/magicmaze) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/mahjong](https://freshports.org/games/mahjong) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/maitretarot](https://freshports.org/games/maitretarot) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [games/manaplus](https://freshports.org/games/manaplus) | monwarez@mailoo.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [games/manaplus](https://freshports.org/games/manaplus) | ports@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/mancala](https://freshports.org/games/mancala) | jgh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/mangband](https://freshports.org/games/mangband) | flambard@mangband.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/marblemarcher](https://freshports.org/games/marblemarcher) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |

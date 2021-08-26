@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Aug-21 02:30:37 UTC
+Date: Thursday, 26-Aug-21 02:30:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -549,7 +549,7 @@ Date: Wednesday, 25-Aug-21 02:30:37 UTC
 | [mail/spamdyke](https://freshports.org/mail/spamdyke) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 34 CPE entries |
 | [mail/squirrelmail](https://freshports.org/mail/squirrelmail) | uzsolt@uzsolt.hu | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 119 CPE entries |
 | [mail/sympa](https://freshports.org/mail/sympa) | dgeo@centrale-marseille.fr | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 253 CPE entries |
-| [mail/thunderbird](https://freshports.org/mail/thunderbird) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 465 CPE entries |
+| [mail/thunderbird](https://freshports.org/mail/thunderbird) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 479 CPE entries |
 | [mail/trojita](https://freshports.org/mail/trojita) | marco.broeder@posteo.eu | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 17 CPE entries |
 | [mail/xbuffy](https://freshports.org/mail/xbuffy) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1 CPE entries |
 | [math/gnumeric](https://freshports.org/math/gnumeric) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 11 CPE entries |
@@ -599,15 +599,15 @@ Date: Wednesday, 25-Aug-21 02:30:37 UTC
 | [net/echoping](https://freshports.org/net/echoping) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 15 CPE entries |
 | [net/freerdp](https://freshports.org/net/freerdp) | vvd@unislabs.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 19 CPE entries |
 | [net/gnu-radius](https://freshports.org/net/gnu-radius) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 9 CPE entries |
-| [net/haproxy](https://freshports.org/net/haproxy) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy-devel](https://freshports.org/net/haproxy-devel) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy17](https://freshports.org/net/haproxy17) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy18](https://freshports.org/net/haproxy18) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy19](https://freshports.org/net/haproxy19) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy20](https://freshports.org/net/haproxy20) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy21](https://freshports.org/net/haproxy21) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy22](https://freshports.org/net/haproxy22) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
-| [net/haproxy23](https://freshports.org/net/haproxy23) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 284 CPE entries |
+| [net/haproxy](https://freshports.org/net/haproxy) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy-devel](https://freshports.org/net/haproxy-devel) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy17](https://freshports.org/net/haproxy17) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy18](https://freshports.org/net/haproxy18) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy19](https://freshports.org/net/haproxy19) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy20](https://freshports.org/net/haproxy20) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy21](https://freshports.org/net/haproxy21) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy22](https://freshports.org/net/haproxy22) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
+| [net/haproxy23](https://freshports.org/net/haproxy23) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 290 CPE entries |
 | [net/hostapd](https://freshports.org/net/hostapd) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 19 CPE entries |
 | [net/hostapd-devel](https://freshports.org/net/hostapd-devel) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 19 CPE entries |
 | [net/iodine](https://freshports.org/net/iodine) | lx@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 14 CPE entries |
@@ -913,8 +913,8 @@ Date: Wednesday, 25-Aug-21 02:30:37 UTC
 | [www/erlang-mochiweb](https://freshports.org/www/erlang-mochiweb) | erlang@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 8 CPE entries |
 | [www/fancybox](https://freshports.org/www/fancybox) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1 CPE entries |
 | [www/fcgi](https://freshports.org/www/fcgi) | john@essenz.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 1 CPE entries |
-| [www/firefox](https://freshports.org/www/firefox) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 554 CPE entries |
-| [www/firefox-esr](https://freshports.org/www/firefox-esr) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 168 CPE entries |
+| [www/firefox](https://freshports.org/www/firefox) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 563 CPE entries |
+| [www/firefox-esr](https://freshports.org/www/firefox-esr) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 169 CPE entries |
 | [www/foswiki](https://freshports.org/www/foswiki) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 66 CPE entries |
 | [www/geronimo](https://freshports.org/www/geronimo) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 22 CPE entries |
 | [www/glpi](https://freshports.org/www/glpi) | mathias@monnerville.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found 164 CPE entries |
