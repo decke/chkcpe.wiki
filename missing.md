@@ -1,4 +1,4 @@
-Date: Thursday, 26-Aug-21 20:13:45 UTC
+Date: Friday, 27-Aug-21 02:53:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -879,7 +879,9 @@ Date: Thursday, 26-Aug-21 20:13:45 UTC
 | [editors/joe](https://freshports.org/editors/joe) | juergen.gotteswinter@googlemail.com | ![missing](https://img.shields.io/badge/missing-orange) | \:\ ,\:\ |
 | [editors/kile](https://freshports.org/editors/kile) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |
 | [editors/lazarus](https://freshports.org/editors/lazarus) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |
+| [editors/lazarus-devel](https://freshports.org/editors/lazarus-devel) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |
 | [editors/lazarus-qt5](https://freshports.org/editors/lazarus-qt5) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |
+| [editors/lazarus-qt5-devel](https://freshports.org/editors/lazarus-qt5-devel) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |
 | [editors/led](https://freshports.org/editors/led) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |
 | [editors/libreoffice-af](https://freshports.org/editors/libreoffice-af) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |
 | [editors/libreoffice-am](https://freshports.org/editors/libreoffice-am) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | \:\ |

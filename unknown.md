@@ -1,4 +1,4 @@
-Date: Thursday, 26-Aug-21 20:13:45 UTC
+Date: Friday, 27-Aug-21 02:53:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -22709,6 +22709,7 @@ Date: Thursday, 26-Aug-21 20:13:45 UTC
 | [www/obhttpd](https://freshports.org/www/obhttpd) | koue@chaosophia.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/oneshot](https://freshports.org/www/oneshot) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/onionbalance](https://freshports.org/www/onionbalance) | egypcio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [www/openarc](https://freshports.org/www/openarc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/osrm-backend](https://freshports.org/www/osrm-backend) | freebsd@mosedal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/ot-recorder](https://freshports.org/www/ot-recorder) | dvl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/otter-browser](https://freshports.org/www/otter-browser) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
