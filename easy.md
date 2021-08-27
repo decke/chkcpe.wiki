@@ -1,4 +1,4 @@
-Date: Friday, 27-Aug-21 11:57:59 UTC
+Date: Friday, 27-Aug-21 13:02:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -759,7 +759,6 @@ Date: Friday, 27-Aug-21 11:57:59 UTC
 | [x11-toolkits/py-xlib](https://freshports.org/x11-toolkits/py-xlib) | fax@nohik.ee | ![missing](https://img.shields.io/badge/missing-orange) | xfree86_project:xlib |
 | [x11/mlterm](https://freshports.org/x11/mlterm) | nobutaka@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mlterm:mlterm |
 | [arabic/aspell](https://freshports.org/arabic/aspell) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:aspell |
-| [arabic/libreoffice](https://freshports.org/arabic/libreoffice) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [archivers/minizip](https://freshports.org/archivers/minizip) | lbartoletti@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | minizip_project:minizip |
 | [archivers/pear-Horde_Compress](https://freshports.org/archivers/pear-Horde_Compress) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_compress |
 | [archivers/pear-Horde_Compress_Fast](https://freshports.org/archivers/pear-Horde_Compress_Fast) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_compress_fast |
@@ -1043,7 +1042,6 @@ Date: Friday, 27-Aug-21 11:57:59 UTC
 | [archivers/unrar-iconv](https://freshports.org/archivers/unrar-iconv) | yarodin@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | rarlab:unrar |
 | [archivers/xar](https://freshports.org/archivers/xar) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xar_project:xar |
 | [astro/merkaartor](https://freshports.org/astro/merkaartor) | dev2@heesakkers.info | ![missing](https://img.shields.io/badge/missing-orange) | merkaartor:merkaartor |
-| [astro/p5-GPS](https://freshports.org/astro/p5-GPS) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fujitsu:gps |
 | [astro/weather](https://freshports.org/astro/weather) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | instaguide:weather |
 | [audio/aacplusenc](https://freshports.org/audio/aacplusenc) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | aacplusenc_project:aacplusenc |
 | [audio/aqualung](https://freshports.org/audio/aqualung) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | aqualung:aqualung |

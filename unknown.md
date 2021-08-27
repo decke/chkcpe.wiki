@@ -1,4 +1,4 @@
-Date: Friday, 27-Aug-21 11:57:59 UTC
+Date: Friday, 27-Aug-21 13:02:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -33,6 +33,7 @@ Date: Friday, 27-Aug-21 11:57:59 UTC
 | [arabic/kacst_fonts](https://freshports.org/arabic/kacst_fonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [arabic/khotot](https://freshports.org/arabic/khotot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [arabic/libitl](https://freshports.org/arabic/libitl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [arabic/libreoffice](https://freshports.org/arabic/libreoffice) | office@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/9e](https://freshports.org/archivers/9e) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/amigadepacker](https://freshports.org/archivers/amigadepacker) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/arj](https://freshports.org/archivers/arj) | garga@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -263,6 +264,7 @@ Date: Friday, 27-Aug-21 11:57:59 UTC
 | [astro/p5-Astro-Telescope](https://freshports.org/astro/p5-Astro-Telescope) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-WaveBand](https://freshports.org/astro/p5-Astro-WaveBand) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-satpass](https://freshports.org/astro/p5-Astro-satpass) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/p5-GPS](https://freshports.org/astro/p5-GPS) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-GPS-Babel](https://freshports.org/astro/p5-GPS-Babel) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-GPS-OID](https://freshports.org/astro/p5-GPS-OID) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-GPS-Point](https://freshports.org/astro/p5-GPS-Point) | bscott@bunyatech.com.au | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
