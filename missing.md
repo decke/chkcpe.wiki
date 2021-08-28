@@ -1,4 +1,4 @@
-Date: Friday, 27-Aug-21 13:02:02 UTC
+Date: Saturday, 28-Aug-21 02:57:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2347,7 +2347,7 @@ Date: Friday, 27-Aug-21 13:02:02 UTC
 | [security/heimdal](https://freshports.org/security/heimdal) | hrs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freebsd:heimdal heimdal:heimdal heimdal_project:heimdal heimdalsecurity:heimdal kth:heimdal |
 | [security/hydra](https://freshports.org/security/hydra) | rm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hydra_project:hydra ory:hydra |
 | [security/i2p](https://freshports.org/security/i2p) | m.muenz@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | geti2p:i2p |
-| [security/i2pd](https://freshports.org/security/i2pd) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | i2pd:i2pd |
+| [security/i2pd](https://freshports.org/security/i2pd) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | i2pd:i2pd |
 | [security/ipsec-tools](https://freshports.org/security/ipsec-tools) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ipsec\-tools:ipsec\-tools |
 | [security/keepass-plugin-keepassrpc](https://freshports.org/security/keepass-plugin-keepassrpc) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kee:keepassrpc |
 | [security/keepassx-devel](https://freshports.org/security/keepassx-devel) | eric@camachat.org | ![missing](https://img.shields.io/badge/missing-orange) | keepassx:keepassx keepassx_project:keepassx |

@@ -1,4 +1,4 @@
-Date: Friday, 27-Aug-21 13:02:02 UTC
+Date: Saturday, 28-Aug-21 02:57:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2170,7 +2170,7 @@ Date: Friday, 27-Aug-21 13:02:02 UTC
 | [security/fuzz](https://freshports.org/security/fuzz) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fuzz:fuzz |
 | [security/gitjacker](https://freshports.org/security/gitjacker) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gitjacker_project:gitjacker |
 | [security/i2p](https://freshports.org/security/i2p) | m.muenz@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | geti2p:i2p |
-| [security/i2pd](https://freshports.org/security/i2pd) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | i2pd:i2pd |
+| [security/i2pd](https://freshports.org/security/i2pd) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | i2pd:i2pd |
 | [security/keepass-plugin-keepassrpc](https://freshports.org/security/keepass-plugin-keepassrpc) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kee:keepassrpc |
 | [security/kleopatra](https://freshports.org/security/kleopatra) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kleopatra_project:kleopatra |
 | [security/nebula](https://freshports.org/security/nebula) | ashish@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | slack:nebula |

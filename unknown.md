@@ -1,4 +1,4 @@
-Date: Friday, 27-Aug-21 13:02:02 UTC
+Date: Saturday, 28-Aug-21 02:57:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -15021,6 +15021,7 @@ Date: Friday, 27-Aug-21 13:02:02 UTC
 | [multimedia/minisatip](https://freshports.org/multimedia/minisatip) | decke@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/minitube](https://freshports.org/multimedia/minitube) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/mjpegtools](https://freshports.org/multimedia/mjpegtools) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [multimedia/mjpg-streamer](https://freshports.org/multimedia/mjpg-streamer) | swills@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/mkvtoolnix](https://freshports.org/multimedia/mkvtoolnix) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/mkxvcd](https://freshports.org/multimedia/mkxvcd) | se@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [multimedia/mlt6](https://freshports.org/multimedia/mlt6) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
