@@ -1,4 +1,4 @@
-Date: Sunday, 29-Aug-21 02:50:47 UTC
+Date: Sunday, 29-Aug-21 16:07:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -22139,7 +22139,7 @@ Date: Sunday, 29-Aug-21 02:50:47 UTC
 | [www/gurl](https://freshports.org/www/gurl) | dch@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/gwsocket](https://freshports.org/www/gwsocket) | daniel@morante.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/h2c](https://freshports.org/www/h2c) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [www/hiawatha-monitor](https://freshports.org/www/hiawatha-monitor) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [www/hiawatha-monitor](https://freshports.org/www/hiawatha-monitor) | christopher.petrik@usm.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/hotcrp](https://freshports.org/www/hotcrp) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/hs-DAV](https://freshports.org/www/hs-DAV) | haskell@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [www/hs-hjsmin](https://freshports.org/www/hs-hjsmin) | haskell@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
