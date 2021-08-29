@@ -1,4 +1,4 @@
-Date: Saturday, 28-Aug-21 02:57:23 UTC
+Date: Sunday, 29-Aug-21 02:50:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -790,7 +790,7 @@ Date: Saturday, 28-Aug-21 02:57:23 UTC
 | [devel/py-Jinja2](https://freshports.org/devel/py-Jinja2) | nivit@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pocoo:jinja2 |
 | [devel/py-Jinja2-doc](https://freshports.org/devel/py-Jinja2-doc) | nivit@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pocoo:jinja2 |
 | [devel/py-RPyC](https://freshports.org/devel/py-RPyC) | skozlov@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rpyc_project:rpyc |
-| [devel/py-application](https://freshports.org/devel/py-application) | eugen@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nette:application |
+| [devel/py-application](https://freshports.org/devel/py-application) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nette:application |
 | [devel/py-arrow](https://freshports.org/devel/py-arrow) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:arrow arrow\-kt:arrow |
 | [devel/py-avro](https://freshports.org/devel/py-avro) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:avro |
 | [devel/py-babel](https://freshports.org/devel/py-babel) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pocoo:babel |
@@ -960,7 +960,6 @@ Date: Saturday, 28-Aug-21 02:57:23 UTC
 | [devel/rubygem-msgpack](https://freshports.org/devel/rubygem-msgpack) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | msgpack:msgpack |
 | [devel/rubygem-netaddr](https://freshports.org/devel/rubygem-netaddr) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | netaddr_project:netaddr |
 | [devel/rubygem-notify](https://freshports.org/devel/rubygem-notify) | meta@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avi_alkalay:notify notify_project:notify |
-| [devel/rubygem-paperclip](https://freshports.org/devel/rubygem-paperclip) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:paperclip |
 | [devel/rubygem-paperclip-rails5](https://freshports.org/devel/rubygem-paperclip-rails5) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:paperclip |
 | [devel/rubygem-paperclip-rails50](https://freshports.org/devel/rubygem-paperclip-rails50) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:paperclip |
 | [devel/rubygem-platform](https://freshports.org/devel/rubygem-platform) | don@na.rim.or.jp | ![missing](https://img.shields.io/badge/missing-orange) | eclipse:platform orchid:platform pega:platform siren:platform |
@@ -2980,7 +2979,7 @@ Date: Saturday, 28-Aug-21 02:57:23 UTC
 | [www/gstreamer1-plugins-neon](https://freshports.org/www/gstreamer1-plugins-neon) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
 | [www/gtkhtml4](https://freshports.org/www/gtkhtml4) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:gtkhtml |
 | [www/habari](https://freshports.org/www/habari) | ayu@commun.jp | ![missing](https://img.shields.io/badge/missing-orange) | habariproject:habari |
-| [www/hiawatha](https://freshports.org/www/hiawatha) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hiawatha\-webserver:hiawatha |
+| [www/hiawatha](https://freshports.org/www/hiawatha) | christopher.petrik@usm.edu | ![missing](https://img.shields.io/badge/missing-orange) | hiawatha\-webserver:hiawatha |
 | [www/html2hdml](https://freshports.org/www/html2hdml) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | html2hdml:html2hdml |
 | [www/httrack](https://freshports.org/www/httrack) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | httrack:httrack |
 | [www/hypermail](https://freshports.org/www/hypermail) | bapt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hypermail:hypermail hypermail\-project:hypermail hypermail_development:hypermail |

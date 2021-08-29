@@ -1,4 +1,4 @@
-Date: Saturday, 28-Aug-21 02:57:23 UTC
+Date: Sunday, 29-Aug-21 02:50:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -996,7 +996,7 @@ Date: Saturday, 28-Aug-21 02:57:23 UTC
 | [www/fnord](https://freshports.org/www/fnord) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fefe:fnord |
 | [www/gatling](https://freshports.org/www/gatling) | coco@executive-computing.de | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:gatling |
 | [www/gregarius](https://freshports.org/www/gregarius) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gregarius:gregarius |
-| [www/hiawatha](https://freshports.org/www/hiawatha) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hiawatha\-webserver:hiawatha |
+| [www/hiawatha](https://freshports.org/www/hiawatha) | christopher.petrik@usm.edu | ![missing](https://img.shields.io/badge/missing-orange) | hiawatha\-webserver:hiawatha |
 | [www/libapreq2](https://freshports.org/www/libapreq2) | apache@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:libapreq2 |
 | [www/mathopd](https://freshports.org/www/mathopd) | michiel@boland.org | ![missing](https://img.shields.io/badge/missing-orange) | mathopd:mathopd |
 | [www/mod_wsgi4](https://freshports.org/www/mod_wsgi4) | douglas@douglasthrift.net | ![missing](https://img.shields.io/badge/missing-orange) | modwsgi:mod_wsgi |
@@ -1654,7 +1654,7 @@ Date: Saturday, 28-Aug-21 02:57:23 UTC
 | [devel/psptoolchain-newlib](https://freshports.org/devel/psptoolchain-newlib) | tphilipp@potion-studios.com | ![missing](https://img.shields.io/badge/missing-orange) | newlib_project:newlib |
 | [devel/py-Jinja2-doc](https://freshports.org/devel/py-Jinja2-doc) | nivit@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pocoo:jinja2 |
 | [devel/py-RPyC](https://freshports.org/devel/py-RPyC) | skozlov@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rpyc_project:rpyc |
-| [devel/py-application](https://freshports.org/devel/py-application) | eugen@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nette:application |
+| [devel/py-application](https://freshports.org/devel/py-application) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nette:application |
 | [devel/py-avro](https://freshports.org/devel/py-avro) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:avro |
 | [devel/py-bsd](https://freshports.org/devel/py-bsd) | wg@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bsd:bsd |
 | [devel/py-buildbot](https://freshports.org/devel/py-buildbot) | koobs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | buildbot:buildbot |
@@ -1745,7 +1745,6 @@ Date: Saturday, 28-Aug-21 02:57:23 UTC
 | [devel/rubygem-mixlib-archive](https://freshports.org/devel/rubygem-mixlib-archive) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | progress:mixlib\-archive |
 | [devel/rubygem-mocha](https://freshports.org/devel/rubygem-mocha) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mochajs:mocha |
 | [devel/rubygem-netaddr](https://freshports.org/devel/rubygem-netaddr) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | netaddr_project:netaddr |
-| [devel/rubygem-paperclip](https://freshports.org/devel/rubygem-paperclip) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:paperclip |
 | [devel/rubygem-paperclip-rails5](https://freshports.org/devel/rubygem-paperclip-rails5) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:paperclip |
 | [devel/rubygem-paperclip-rails50](https://freshports.org/devel/rubygem-paperclip-rails50) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:paperclip |
 | [devel/rubygem-rack-mini-profiler](https://freshports.org/devel/rubygem-rack-mini-profiler) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | miniprofiler:rack\-mini\-profiler |
