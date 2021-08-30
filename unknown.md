@@ -1,4 +1,4 @@
-Date: Sunday, 29-Aug-21 16:07:05 UTC
+Date: Monday, 30-Aug-21 02:50:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -24656,7 +24656,6 @@ Date: Sunday, 29-Aug-21 16:07:05 UTC
 | [x11-wm/fluxbox](https://freshports.org/x11-wm/fluxbox) | jgh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [x11-wm/fluxter](https://freshports.org/x11-wm/fluxter) | jgh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [x11-wm/flwm](https://freshports.org/x11-wm/flwm) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [x11-wm/fvwm3](https://freshports.org/x11-wm/fvwm3) | felix@palmen-it.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [x11-wm/gamescope](https://freshports.org/x11-wm/gamescope) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [x11-wm/herbstluftwm](https://freshports.org/x11-wm/herbstluftwm) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [x11-wm/hikari](https://freshports.org/x11-wm/hikari) | ports@xanderio.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
