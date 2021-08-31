@@ -1,4 +1,4 @@
-Date: Tuesday, 31-Aug-21 02:52:56 UTC
+Date: Tuesday, 31-Aug-21 12:49:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -59,7 +59,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [x11/libXdmcp](https://freshports.org/x11/libXdmcp) | x11@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | x\.org:libxdmcp |
 | [graphics/xv](https://freshports.org/graphics/xv) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | john_bradley:xv xv_project:xv |
 | [graphics/Hermes](https://freshports.org/graphics/Hermes) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | facebook:hermes harman:hermes mercedes\-benz:hermes |
-| [security/chkrootkit](https://freshports.org/security/chkrootkit) | lacey.leanne@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | chkrootkit:chkrootkit |
 | [x11-servers/xorg-vfbserver](https://freshports.org/x11-servers/xorg-vfbserver) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xorg-vfbserver not found in DB |
 | [www/w3m](https://freshports.org/www/w3m) | nobutaka@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | w3m:w3m w3m_project:w3m |
 | [mail/imap-uw](https://freshports.org/mail/imap-uw) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cyrus:imap university_of_washington:imap |
@@ -94,7 +93,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [multimedia/vlc](https://freshports.org/multimedia/vlc) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | videolan:vlc |
 | [graphics/sdl_image](https://freshports.org/graphics/sdl_image) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libsdl:sdl_image sdl:sdl_image |
 | [sysutils/apcupsd](https://freshports.org/sysutils/apcupsd) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apc:apcupsd apcupsd:apcupsd |
-| [sysutils/gkrellm2](https://freshports.org/sysutils/gkrellm2) | ume@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gkrellm:gkrellm |
 | [devel/libdaemon](https://freshports.org/devel/libdaemon) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libdaemon_project:libdaemon |
 | [editors/joe](https://freshports.org/editors/joe) | juergen.gotteswinter@googlemail.com | ![missing](https://img.shields.io/badge/missing-orange) | joes_own_editor:joe joseph_allen:joe |
 | [graphics/sane-backends](https://freshports.org/graphics/sane-backends) | vvd@unislabs.com | ![missing](https://img.shields.io/badge/missing-orange) | sane\-backends_project:sane\-backends |
@@ -106,7 +104,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net-mgmt/p5-Net-SNMP](https://freshports.org/net-mgmt/p5-Net-SNMP) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | net\-snmp:net\-snmp sourceforge:net\-snmp |
 | [audio/amarok](https://freshports.org/audio/amarok) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | amarok:amarok kde:amarok |
 | [converters/recode](https://freshports.org/converters/recode) | demon@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nero:recode |
-| [databases/unixODBC](https://freshports.org/databases/unixODBC) | brnrd@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | unixodbc:unixodbc |
 | [math/gnuplot](https://freshports.org/math/gnuplot) | glewis@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnuplot:gnuplot gnuplot_project:gnuplot |
 | [graphics/py-cairo](https://freshports.org/graphics/py-cairo) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cairographics:cairo redhat:cairo |
 | [ftp/vsftpd](https://freshports.org/ftp/vsftpd) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | beasts:vsftpd vsftpd_project:vsftpd |
@@ -146,7 +143,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [www/node](https://freshports.org/www/node) | bhughes@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ovirt:node |
 | [comms/lrzsz](https://freshports.org/comms/lrzsz) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lrzsz_project:lrzsz |
 | [multimedia/libmatroska](https://freshports.org/multimedia/libmatroska) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | matroska:libmatroska |
-| [net/avahi-app](https://freshports.org/net/avahi-app) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [devel/p5-Spiffy](https://freshports.org/devel/p5-Spiffy) | svysh.fbsd@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | call\-cc:spiffy |
 | [editors/gedit](https://freshports.org/editors/gedit) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:gedit |
 | [textproc/libebml](https://freshports.org/textproc/libebml) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | matroska:libebml |
@@ -165,7 +161,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [sysutils/syslog-ng](https://freshports.org/sysutils/syslog-ng) | cy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | balabit:syslog\-ng oneidentity:syslog\-ng |
 | [editors/nedit](https://freshports.org/editors/nedit) | swills@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nedit:nedit |
 | [security/pam_ldap](https://freshports.org/security/pam_ldap) | marcus@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | padl:pam_ldap padl_software:pam_ldap |
-| [shells/scponly](https://freshports.org/shells/scponly) | garga@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | scponly:scponly |
 | [textproc/gsed](https://freshports.org/textproc/gsed) | danfe@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:sed |
 | [devel/libgtop](https://freshports.org/devel/libgtop) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libgtop:libgtop |
 | [sysutils/eject](https://freshports.org/sysutils/eject) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | eject:eject |
@@ -251,12 +246,10 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net/libnids](https://freshports.org/net/libnids) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libnids_project:libnids rafal_wojtczuk:libnids |
 | [devel/p5-Config-IniFiles](https://freshports.org/devel/p5-Config-IniFiles) | culot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | shlomi_fish:config\-inifiles |
 | [graphics/libcaca](https://freshports.org/graphics/libcaca) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libcaca_project:libcaca |
-| [lang/lua52](https://freshports.org/lang/lua52) | john@essenz.com | ![missing](https://img.shields.io/badge/missing-orange) | lua:lua |
 | [net-mgmt/kismet](https://freshports.org/net-mgmt/kismet) | pi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kismet:kismet |
 | [databases/redis](https://freshports.org/databases/redis) | osa@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | anynines:redis pivotal_software:redis redis\.js:redis redislabs:redis |
 | [devel/jsoncpp](https://freshports.org/devel/jsoncpp) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jsoncpp_project:jsoncpp |
 | [devel/py-babel](https://freshports.org/devel/py-babel) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pocoo:babel |
-| [editors/kile](https://freshports.org/editors/kile) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kile:kile |
 | [emulators/open-vm-tools](https://freshports.org/emulators/open-vm-tools) | garga@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | vmware:open\-vm\-tools |
 | [irc/epic4](https://freshports.org/irc/epic4) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | epic:epic4 |
 | [java/junit](https://freshports.org/java/junit) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:junit |
@@ -317,7 +310,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [print/gimp-gutenprint](https://freshports.org/print/gimp-gutenprint) | cmt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gutenprint_project:gutenprint |
 | [security/metasploit](https://freshports.org/security/metasploit) | tanawts@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | rapid7:metasploit |
 | [sysutils/devcpu-data](https://freshports.org/sysutils/devcpu-data) | sbruno@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | alex_barth:data drupal:data |
-| [www/libnghttp2](https://freshports.org/www/libnghttp2) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nghttp2:nghttp2 |
 | [www/p5-HTML-Scrubber](https://freshports.org/www/p5-HTML-Scrubber) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | html\-scrubber_project:html\-scrubber |
 | [www/pear-HTTP_Request](https://freshports.org/www/pear-HTTP_Request) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | http_request_project:http_request |
 | [x11-toolkits/gtk30](https://freshports.org/x11-toolkits/gtk30) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:gtk |
@@ -334,7 +326,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [print/fontforge](https://freshports.org/print/fontforge) | cyberbotx@cyberbotx.com | ![missing](https://img.shields.io/badge/missing-orange) | alexej_kryukov:fontforge fontforge:fontforge fontforge_project:fontforge |
 | [security/rhash](https://freshports.org/security/rhash) | danfe@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rhash_project:rhash |
 | [sysutils/LPRng](https://freshports.org/sysutils/LPRng) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | astart_technologies:lprng |
-| [www/httrack](https://freshports.org/www/httrack) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | httrack:httrack |
 | [www/py-requests](https://freshports.org/www/py-requests) | koobs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:requests python:requests python\-requests:requests wordpress:requests |
 | [databases/postgresql-odbc](https://freshports.org/databases/postgresql-odbc) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | anynines:postgresql postgresql:postgresql |
 | [devel/libunwind](https://freshports.org/devel/libunwind) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libunwind_project:libunwind |
@@ -442,7 +433,7 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [www/p5-libapreq2](https://freshports.org/www/p5-libapreq2) | pi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:libapreq2 |
 | [www/polipo](https://freshports.org/www/polipo) | frank@pinky.sax.de | ![missing](https://img.shields.io/badge/missing-orange) | polipo:polipo polipo_project:polipo pps\.jussieu:polipo |
 | [x11-themes/gnome-icons-crystal](https://freshports.org/x11-themes/gnome-icons-crystal) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nuuo:crystal |
-| [x11-toolkits/plib](https://freshports.org/x11-toolkits/plib) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | steve_j_baker:plib |
+| [x11-toolkits/plib](https://freshports.org/x11-toolkits/plib) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | plib_project:plib steve_j_baker:plib |
 | [archivers/unadf](https://freshports.org/archivers/unadf) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | unadf_project:unadf |
 | [archivers/upx](https://freshports.org/archivers/upx) | fjoe@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | upx_project:upx |
 | [benchmarks/iperf3](https://freshports.org/benchmarks/iperf3) | bmah@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | iperf_project:iperf |
@@ -453,7 +444,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [irc/bnc](https://freshports.org/irc/bnc) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | bnc:bnc |
 | [japanese/FreeWnn-lib](https://freshports.org/japanese/FreeWnn-lib) | hrs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freewnn:freewnn |
 | [mail/courier-authlib-vchkpw](https://freshports.org/mail/courier-authlib-vchkpw) | madpilot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | debian:courier\-authlib |
-| [math/py-numpy](https://freshports.org/math/py-numpy) | python@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | numpy:numpy |
 | [multimedia/zoneminder](https://freshports.org/multimedia/zoneminder) | bsd@abinet.ru | ![missing](https://img.shields.io/badge/missing-orange) | triornis:zoneminder zoneminder:zoneminder |
 | [net-mgmt/etherape](https://freshports.org/net-mgmt/etherape) | nc@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | juan_toledo:etherape |
 | [net/mpd5](https://freshports.org/net/mpd5) | eugen@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mpd_project:mpd |
@@ -470,13 +460,11 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [security/py-paramiko](https://freshports.org/security/py-paramiko) | sbz@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | paramiko:paramiko python_software_foundation:paramiko |
 | [sysutils/autopsy](https://freshports.org/sysutils/autopsy) | fbsd@dylanleigh.net | ![missing](https://img.shields.io/badge/missing-orange) | sleuthkit:autopsy |
 | [sysutils/duplicity](https://freshports.org/sysutils/duplicity) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | debian:duplicity duplicity_project:duplicity |
-| [sysutils/runit](https://freshports.org/sysutils/runit) | crees@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | runit:runit |
 | [sysutils/sysinfo](https://freshports.org/sysutils/sysinfo) | danger@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | coder\-world:sysinfo magnicomp:sysinfo |
 | [textproc/xerces-j](https://freshports.org/textproc/xerces-j) | ale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:xerces\-j |
 | [www/hypermail](https://freshports.org/www/hypermail) | bapt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hypermail:hypermail hypermail\-project:hypermail hypermail_development:hypermail |
 | [www/spawn-fcgi](https://freshports.org/www/spawn-fcgi) | rsimmons0@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | lighttpd:spawn\-fcgi |
 | [archivers/rzip](https://freshports.org/archivers/rzip) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rzip_project:rzip |
-| [audio/cmus](https://freshports.org/audio/cmus) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cmus:cmus |
 | [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | csound:csound csounds:csound |
 | [audio/ncmpc](https://freshports.org/audio/ncmpc) | laurent@nilio.ca | ![missing](https://img.shields.io/badge/missing-orange) | ncmpc_project:ncmpc |
 | [audio/soundtouch](https://freshports.org/audio/soundtouch) | crees@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bose:soundtouch surina:soundtouch |
@@ -491,7 +479,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [games/quake3-data](https://freshports.org/games/quake3-data) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | alex_barth:data drupal:data |
 | [games/xboard](https://freshports.org/games/xboard) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tim_mann:xboard |
 | [japanese/webalizer](https://freshports.org/japanese/webalizer) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bradford_barrett:webalizer |
-| [lang/lua53](https://freshports.org/lang/lua53) | russ.haley@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | lua:lua |
 | [mail/elm](https://freshports.org/mail/elm) | mi@aldan.algebra.com | ![missing](https://img.shields.io/badge/missing-orange) | elm_development_group:elm |
 | [misc/lv](https://freshports.org/misc/lv) | sue@iwmt.org | ![missing](https://img.shields.io/badge/missing-orange) | lv:lv redhat:lv |
 | [net/delegate](https://freshports.org/net/delegate) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | delegate:delegate etl:delegate |
@@ -507,7 +494,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [sysutils/flock](https://freshports.org/sysutils/flock) | franco@opnsense.org | ![missing](https://img.shields.io/badge/missing-orange) | flock:flock |
 | [sysutils/pslist](https://freshports.org/sysutils/pslist) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | microsoft:pslist |
 | [ukrainian/webalizer](https://freshports.org/ukrainian/webalizer) | mikef@LITech.lviv.ua | ![missing](https://img.shields.io/badge/missing-orange) | bradford_barrett:webalizer |
-| [www/phpsysinfo](https://freshports.org/www/phpsysinfo) | tremere@cainites.net | ![missing](https://img.shields.io/badge/missing-orange) | phpsysinfo:phpsysinfo |
 | [www/pound](https://freshports.org/www/pound) | zeus@gnu.org.ua | ![missing](https://img.shields.io/badge/missing-orange) | apsis:pound |
 | [x11-themes/gnome-icons-iris](https://freshports.org/x11-themes/gnome-icons-iris) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | eeye_digital_security:iris |
 | [archivers/unshield](https://freshports.org/archivers/unshield) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | unshield_project:unshield |
@@ -537,11 +523,9 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [mail/perdition](https://freshports.org/mail/perdition) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horms:perdition verge:perdition |
 | [multimedia/libbluray](https://freshports.org/multimedia/libbluray) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | videolan:libbluray |
 | [multimedia/libmtp](https://freshports.org/multimedia/libmtp) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libmtp_project:libmtp |
-| [net-mgmt/netdisco](https://freshports.org/net-mgmt/netdisco) | dgeo@centrale-marseille.fr | ![missing](https://img.shields.io/badge/missing-orange) | netdisco:netdisco |
 | [net-mgmt/netmask](https://freshports.org/net-mgmt/netmask) | mike@urgle.com | ![missing](https://img.shields.io/badge/missing-orange) | netmask_project:netmask |
 | [net-mgmt/nfdump](https://freshports.org/net-mgmt/nfdump) | pi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nfdump_project:nfdump |
 | [net/6tunnel](https://freshports.org/net/6tunnel) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pld:6tunnel |
-| [net/avahi-gtk](https://freshports.org/net/avahi-gtk) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/miniupnpc](https://freshports.org/net/miniupnpc) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | miniupnp_project:miniupnpc |
 | [net/mosquitto](https://freshports.org/net/mosquitto) | joe@thrallingpenguin.com | ![missing](https://img.shields.io/badge/missing-orange) | eclipse:mosquitto |
 | [net/qt5-network](https://freshports.org/net/qt5-network) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fidelissecurity:network hp:network |
@@ -582,7 +566,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [graphics/gdal](https://freshports.org/graphics/gdal) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gdal:gdal osgeo:gdal |
 | [graphics/gpicview](https://freshports.org/graphics/gpicview) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lxde:gpicview |
 | [graphics/p5-Cairo](https://freshports.org/graphics/p5-Cairo) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cairographics:cairo redhat:cairo |
-| [irc/ezbounce](https://freshports.org/irc/ezbounce) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | ezbounce:ezbounce |
 | [irc/irc](https://freshports.org/irc/irc) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:irc |
 | [japanese/slrn](https://freshports.org/japanese/slrn) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | slrn_development_team:slrn |
 | [java/icedtea-web](https://freshports.org/java/icedtea-web) | java@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | icedtea\-web_project:icedtea\-web redhat:icedtea\-web |
@@ -608,7 +591,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [security/p5-Module-Signature](https://freshports.org/security/p5-Module-Signature) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | module\-signature_project:module\-signature |
 | [security/pgpdump](https://freshports.org/security/pgpdump) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pgpdump_project:pgpdump |
 | [security/py-gnupg](https://freshports.org/security/py-gnupg) | cs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnupg:gnupg |
-| [security/zebedee](https://freshports.org/security/zebedee) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | zebedee:zebedee |
 | [sysutils/consolekit2](https://freshports.org/sysutils/consolekit2) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | consolekit_project:consolekit |
 | [sysutils/dtc](https://freshports.org/sysutils/dtc) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dtc_project:dtc |
 | [sysutils/exfat-utils](https://freshports.org/sysutils/exfat-utils) | samm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | exfat_project:exfat |
@@ -626,7 +608,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [www/mod_rpaf2](https://freshports.org/www/mod_rpaf2) | apache@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thomas_eibner:mod_rpaf |
 | [www/tidy-devel](https://freshports.org/www/tidy-devel) | thierry@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | htacg:tidy |
 | [www/webkit2-gtk3](https://freshports.org/www/webkit2-gtk3) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apple:webkit webkit:webkit |
-| [www/wwwoffle](https://freshports.org/www/wwwoffle) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wwwoffle:wwwoffle |
 | [x11-fm/pcmanfm](https://freshports.org/x11-fm/pcmanfm) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | pcmanfm_project:pcmanfm |
 | [x11/mrxvt](https://freshports.org/x11/mrxvt) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mrxvt:mrxvt mrxvt_project:mrxvt |
 | [audio/clementine-player](https://freshports.org/audio/clementine-player) | sbruno@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | clementine\-player:clementine |
@@ -634,10 +615,8 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [audio/p5-libvorbis](https://freshports.org/audio/p5-libvorbis) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xiph:libvorbis xiph\.org:libvorbis |
 | [databases/hiredis](https://freshports.org/databases/hiredis) | olgeni@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | redislabs:hiredis |
 | [databases/mantis](https://freshports.org/databases/mantis) | zab@zltech.eu | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:mantis mantis:mantis matisbt:mantis |
-| [deskutils/phpicalendar](https://freshports.org/deskutils/phpicalendar) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | phpicalendar:phpicalendar |
 | [devel/arduino](https://freshports.org/devel/arduino) | leres@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | arduino:arduino |
 | [devel/flyspray](https://freshports.org/devel/flyspray) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | flyspray:flyspray krishan:flyspray |
-| [devel/ipython](https://freshports.org/devel/ipython) | python@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ipython:ipython |
 | [devel/py-click](https://freshports.org/devel/py-click) | robak@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | click_project:click |
 | [dns/samba-nsupdate](https://freshports.org/dns/samba-nsupdate) | timur@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor isc Product nsupdate not found in DB |
 | [editors/nvi-m17n](https://freshports.org/editors/nvi-m17n) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | berkeley:nvi bsd:nvi |
@@ -648,22 +627,18 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [graphics/mozjpeg](https://freshports.org/graphics/mozjpeg) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mozilla:mozjpeg |
 | [graphics/optipng](https://freshports.org/graphics/optipng) | tom@hur.st | ![missing](https://img.shields.io/badge/missing-orange) | cosmin_truta:optipng optipng:optipng optipng_project:optipng |
 | [graphics/zgv](https://freshports.org/graphics/zgv) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | svgalib:zgv |
-| [irc/cgiirc](https://freshports.org/irc/cgiirc) | rodrigo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cgiirc:cgiirc |
 | [irc/konversation](https://freshports.org/irc/konversation) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | berlios:konversation konversation:konversation |
 | [japanese/FreeWnn-server](https://freshports.org/japanese/FreeWnn-server) | hrs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freewnn:freewnn |
 | [japanese/eterm](https://freshports.org/japanese/eterm) | nobutaka@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | eterm:eterm eterm_project:eterm michael_jennings:eterm |
 | [java/jdom](https://freshports.org/java/jdom) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jdom:jdom |
-| [lang/lua51](https://freshports.org/lang/lua51) | nicklaus.t@me.com | ![missing](https://img.shields.io/badge/missing-orange) | lua:lua |
 | [mail/heirloom-mailx](https://freshports.org/mail/heirloom-mailx) | cy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | heirloom:mailx sgi:mailx |
 | [misc/logsurfer](https://freshports.org/misc/logsurfer) | zi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | drusus:logsurfer logsurfer:logsurfer |
 | [multimedia/gstreamer1-plugins-good](https://freshports.org/multimedia/gstreamer1-plugins-good) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
-| [net-im/centerim](https://freshports.org/net-im/centerim) | frank@altpeter.de | ![missing](https://img.shields.io/badge/missing-orange) | centerim:centerim |
 | [net-im/telepathy-idle](https://freshports.org/net-im/telepathy-idle) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | canonical:telepathy\-idle |
 | [net-mgmt/argus3](https://freshports.org/net-mgmt/argus3) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | iceni:argus litronic:argus saflink:argus |
 | [net-mgmt/pads](https://freshports.org/net-mgmt/pads) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | matt_shelton:pads |
 | [net-mgmt/rancid3](https://freshports.org/net-mgmt/rancid3) | marcus@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | shrubbery:rancid |
 | [net-mgmt/tcpreplay](https://freshports.org/net-mgmt/tcpreplay) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | appneta:tcpreplay tcpreplay:tcpreplay |
-| [net/avahi-libdns](https://freshports.org/net/avahi-libdns) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/gopher](https://freshports.org/net/gopher) | aaron@baugher.biz | ![missing](https://img.shields.io/badge/missing-orange) | golangtc:gopher university_of_minnesota:gopher |
 | [net/gtk-vnc](https://freshports.org/net/gtk-vnc) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:gtk\-vnc |
 | [net/libmaxminddb](https://freshports.org/net/libmaxminddb) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | maxmind:libmaxminddb |
@@ -673,8 +648,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net/trickle](https://freshports.org/net/trickle) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | monkey:trickle |
 | [net/xrdp](https://freshports.org/net/xrdp) | meta@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | neutrinolabs:xrdp xrdp:xrdp |
 | [print/latex2rtf](https://freshports.org/print/latex2rtf) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | latex2rtf:latex2rtf latex2rtf_project:latex2rtf |
-| [print/lilypond](https://freshports.org/print/lilypond) | m.ne@gmx.net | ![missing](https://img.shields.io/badge/missing-orange) | lilypond:lilypond |
-| [print/pstotext](https://freshports.org/print/pstotext) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pstotext:pstotext |
 | [print/system-config-printer](https://freshports.org/print/system-config-printer) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | redhat:system\-config\-printer |
 | [print/texlive-full](https://freshports.org/print/texlive-full) | tex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tug:texlive |
 | [russian/xcode](https://freshports.org/russian/xcode) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apple:xcode |
@@ -688,19 +661,14 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [sysutils/sec](https://freshports.org/sysutils/sec) | ecu@200ok.org | ![missing](https://img.shields.io/badge/missing-orange) | sec_project:sec |
 | [textproc/libextractor](https://freshports.org/textproc/libextractor) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:libextractor libextractor:libextractor |
 | [textproc/libwpd010](https://freshports.org/textproc/libwpd010) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libwpd:libwpd libwpd_project:libwpd |
-| [www/davical](https://freshports.org/www/davical) | rigoletto@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | davical:davical |
-| [www/dillo2](https://freshports.org/www/dillo2) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dillo:dillo |
 | [www/p5-HTTP-Body](https://freshports.org/www/p5-HTTP-Body) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | http\-body_project:http\-body |
-| [www/p5-Mojolicious](https://freshports.org/www/p5-Mojolicious) | adamw@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mojolicious:mojolicious |
 | [www/py-formencode](https://freshports.org/www/py-formencode) | wg@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | formencode:formencode |
 | [www/rubygem-rack](https://freshports.org/www/rubygem-rack) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rack_project:rack |
 | [www/rubygem-redcloth](https://freshports.org/www/rubygem-redcloth) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | promptworks:redcloth |
-| [x11-toolkits/irrlicht](https://freshports.org/x11-toolkits/irrlicht) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | irrlicht:irrlicht |
 | [x11-wm/emerald](https://freshports.org/x11-wm/emerald) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | iea_software:emerald |
 | [x11-wm/i3](https://freshports.org/x11-wm/i3) | bapt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jisiwei:i3 |
 | [x11/idesk](https://freshports.org/x11/idesk) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nicecoder:idesk |
 | [archivers/snappy-java](https://freshports.org/archivers/snappy-java) | language.devel@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | google:snappy |
-| [audio/fluidsynth](https://freshports.org/audio/fluidsynth) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fluidsynth:fluidsynth |
 | [audio/picard](https://freshports.org/audio/picard) | jhale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | picard_project:picard |
 | [audio/timidity++-gtk](https://freshports.org/audio/timidity++-gtk) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | timidity\+\+_project:timidity\+\+ |
 | [cad/magic](https://freshports.org/cad/magic) | hrs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freedomscientific:magic |
@@ -725,7 +693,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [emulators/i386-wine](https://freshports.org/emulators/i386-wine) | Alexander88207@protonmail.com | ![missing](https://img.shields.io/badge/missing-orange) | wine:wine winehq:wine |
 | [ftp/ftpsync](https://freshports.org/ftp/ftpsync) | rodrigO@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | debian:ftpsync |
 | [ftp/hsftp](https://freshports.org/ftp/hsftp) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | samhain_labs:hsftp |
-| [ftp/wzdftpd](https://freshports.org/ftp/wzdftpd) | fuz@fuz.su | ![missing](https://img.shields.io/badge/missing-orange) | wzdftpd:wzdftpd |
 | [games/an](https://freshports.org/games/an) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | weban:an |
 | [games/bass](https://freshports.org/games/bass) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | un4seen:bass |
 | [games/spider](https://freshports.org/games/spider) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apexoo:spider |
@@ -733,7 +700,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [german/phone](https://freshports.org/german/phone) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | essential:phone samsung:phone |
 | [graphics/agg](https://freshports.org/graphics/agg) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | antigrain:agg |
 | [graphics/freeimage](https://freshports.org/graphics/freeimage) | eduardo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freeimage_project:freeimage |
-| [graphics/leptonica](https://freshports.org/graphics/leptonica) | hiroto.kagotani@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | leptonica:leptonica |
 | [graphics/openexr](https://freshports.org/graphics/openexr) | mandree@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | aswf:openexr ilm:openexr openexr:openexr |
 | [graphics/p5-Imager](https://freshports.org/graphics/p5-Imager) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | imager:imager tony_cook:imager |
 | [graphics/pngcheck](https://freshports.org/graphics/pngcheck) | cyberbotx@cyberbotx.com | ![missing](https://img.shields.io/badge/missing-orange) | libpng:pngcheck |
@@ -772,14 +738,11 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net/liboping](https://freshports.org/net/liboping) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | noping:liboping |
 | [net/ocserv](https://freshports.org/net/ocserv) | otis@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor infradead Product ocserv not found in DB |
 | [net/py-impacket](https://freshports.org/net/py-impacket) | contato@kanazuchi.com | ![missing](https://img.shields.io/badge/missing-orange) | secureauth:impacket |
-| [net/scapy](https://freshports.org/net/scapy) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | scapy:scapy |
 | [net/tcpick](https://freshports.org/net/tcpick) | nobutaka@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | francesco_stablum:tcpick |
 | [net/tn5250](https://freshports.org/net/tn5250) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mochasoft:tn5250 |
 | [net/tshark-lite](https://freshports.org/net/tshark-lite) | marcus@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor tshark Product tshark not found in DB |
 | [net/vinagre](https://freshports.org/net/vinagre) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:vinagre |
 | [polish/kadu](https://freshports.org/polish/kadu) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kadu:kadu |
-| [science/py-scipy](https://freshports.org/science/py-scipy) | python@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | scipy:scipy |
-| [security/keybase](https://freshports.org/security/keybase) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | keybase:keybase |
 | [security/pear-Crypt_CBC](https://freshports.org/security/pear-Crypt_CBC) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lincoln_d\._stein:crypt_cbc |
 | [security/steghide](https://freshports.org/security/steghide) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | steghide_project:steghide |
 | [sysutils/bareos-client](https://freshports.org/sysutils/bareos-client) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bareos:bareos |
@@ -787,7 +750,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [sysutils/facter](https://freshports.org/sysutils/facter) | puppet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | puppet:facter puppetlabs:facter |
 | [sysutils/fcron](https://freshports.org/sysutils/fcron) | bob@eager.cx | ![missing](https://img.shields.io/badge/missing-orange) | thibault_godouet:fcron |
 | [sysutils/gksu](https://freshports.org/sysutils/gksu) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nongnu:gksu |
-| [sysutils/graylog](https://freshports.org/sysutils/graylog) | dch@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | graylog:graylog |
 | [sysutils/memtester](https://freshports.org/sysutils/memtester) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pryopus:memtester |
 | [sysutils/packer](https://freshports.org/sysutils/packer) | brad@facefault.org | ![missing](https://img.shields.io/badge/missing-orange) | hashicorp:packer |
 | [sysutils/vagrant](https://freshports.org/sysutils/vagrant) | joe@thrallingpenguin.com | ![missing](https://img.shields.io/badge/missing-orange) | hashicorp:vagrant vagrant_project:vagrant |
@@ -805,13 +767,10 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [www/py-httplib2](https://freshports.org/www/py-httplib2) | lwhsu@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | httplib2_project:httplib2 |
 | [www/resin3](https://freshports.org/www/resin3) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | caucho:resin caucho_technology:resin |
 | [x11-toolkits/gstreamer1-plugins-pango](https://freshports.org/x11-toolkits/gstreamer1-plugins-pango) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
-| [x11/multi-aterm](https://freshports.org/x11/multi-aterm) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | multi\-aterm:multi\-aterm |
 | [x11/terminology](https://freshports.org/x11/terminology) | enlightenment@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | enlightenment:terminology |
 | [x11/xcb](https://freshports.org/x11/xcb) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xcb_project:xcb |
 | [archivers/quazip](https://freshports.org/archivers/quazip) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | quazip_project:quazip |
-| [archivers/unalz](https://freshports.org/archivers/unalz) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | unalz:unalz |
 | [archivers/xmill](https://freshports.org/archivers/xmill) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | att:xmill |
-| [audio/ampache](https://freshports.org/audio/ampache) | crees@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ampache:ampache |
 | [audio/crip](https://freshports.org/audio/crip) | philip@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | crip:crip |
 | [audio/gstreamer1-plugins-a52dec](https://freshports.org/audio/gstreamer1-plugins-a52dec) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
 | [audio/gstreamer1-plugins-ogg](https://freshports.org/audio/gstreamer1-plugins-ogg) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
@@ -858,21 +817,14 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [games/nexuiz](https://freshports.org/games/nexuiz) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | alientrap:nexuiz |
 | [games/pinball](https://freshports.org/games/pinball) | thierry@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jochen_friedrich:pinball |
 | [games/quake2-data](https://freshports.org/games/quake2-data) | danfe@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | alex_barth:data drupal:data |
-| [games/sauerbraten](https://freshports.org/games/sauerbraten) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | sauerbraten:sauerbraten |
-| [games/tremulous](https://freshports.org/games/tremulous) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tremulous:tremulous |
 | [games/typespeed](https://freshports.org/games/typespeed) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | typespeed:typespeed |
-| [games/xshisen](https://freshports.org/games/xshisen) | TsurutaniNaoki@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | xshisen:xshisen |
 | [graphics/aview](https://freshports.org/graphics/aview) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | amiga:aview |
 | [graphics/gstreamer1-plugins-png](https://freshports.org/graphics/gstreamer1-plugins-png) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
 | [graphics/libgxps](https://freshports.org/graphics/libgxps) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:libgxps |
 | [graphics/librsvg2-rust](https://freshports.org/graphics/librsvg2-rust) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:librsvg |
 | [graphics/okular](https://freshports.org/graphics/okular) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:okular |
-| [graphics/pngquant](https://freshports.org/graphics/pngquant) | ak@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pngquant:pngquant |
-| [graphics/py-graphviz](https://freshports.org/graphics/py-graphviz) | lbartoletti@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | graphviz:graphviz |
 | [graphics/qgis](https://freshports.org/graphics/qgis) | rhurlin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor qgis Product qgis not found in DB |
-| [graphics/synaesthesia](https://freshports.org/graphics/synaesthesia) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | synaesthesia:synaesthesia |
 | [hungarian/aspell](https://freshports.org/hungarian/aspell) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:aspell |
-| [irc/dircproxy](https://freshports.org/irc/dircproxy) | mm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dircproxy:dircproxy |
 | [japanese/font-std](https://freshports.org/japanese/font-std) | hrs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | amag:std |
 | [japanese/xpdf](https://freshports.org/japanese/xpdf) | hrs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | foolabs:xpdf glyphandcog:xpdf xpdf:xpdf xpdfreader:xpdf |
 | [japanese/xv](https://freshports.org/japanese/xv) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | john_bradley:xv xv_project:xv |
@@ -881,7 +833,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [lang/nim](https://freshports.org/lang/nim) | ports@nicandneal.net | ![missing](https://img.shields.io/badge/missing-orange) | nim\-lang:nim |
 | [mail/claws-mail-vcalendar](https://freshports.org/mail/claws-mail-vcalendar) | portmaster@bsdforge.com | ![missing](https://img.shields.io/badge/missing-orange) | claws\-mail:vcalendar |
 | [mail/mailutils](https://freshports.org/mail/mailutils) | zeus@gnu.org.ua | ![missing](https://img.shields.io/badge/missing-orange) | gnu:mailutils |
-| [mail/neomutt](https://freshports.org/mail/neomutt) | bapt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | neomutt:neomutt |
 | [mail/pear-Horde_Imap_Client](https://freshports.org/mail/pear-Horde_Imap_Client) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_imap_client |
 | [mail/pear-Horde_Mime_Viewer](https://freshports.org/mail/pear-Horde_Mime_Viewer) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_mime_viewer |
 | [mail/rspamd-devel](https://freshports.org/mail/rspamd-devel) | vsevolod@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rspamd_project:rspamd |
@@ -896,12 +847,7 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [multimedia/gstreamer1-plugins-theora](https://freshports.org/multimedia/gstreamer1-plugins-theora) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
 | [multimedia/gstreamer1-plugins-ugly](https://freshports.org/multimedia/gstreamer1-plugins-ugly) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
 | [multimedia/mkvalidator](https://freshports.org/multimedia/mkvalidator) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | matroska:mkvalidator |
-| [net-im/mcabber](https://freshports.org/net-im/mcabber) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mcabber:mcabber |
-| [net-mgmt/nagvis](https://freshports.org/net-mgmt/nagvis) | egypcio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nagvis:nagvis |
-| [net-mgmt/phpipam](https://freshports.org/net-mgmt/phpipam) | jake@xz.cx | ![missing](https://img.shields.io/badge/missing-orange) | phpipam:phpipam |
 | [net-mgmt/prometheus2](https://freshports.org/net-mgmt/prometheus2) | dor.bsd@xm0.uk | ![missing](https://img.shields.io/badge/missing-orange) | jason_orcutt:prometheus prometheus:prometheus |
-| [net-p2p/litecoin](https://freshports.org/net-p2p/litecoin) | hsw@bitmark.com | ![missing](https://img.shields.io/badge/missing-orange) | litecoin:litecoin |
-| [net/avahi-autoipd](https://freshports.org/net/avahi-autoipd) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/cloud-init](https://freshports.org/net/cloud-init) | andrey@bsdnir.info | ![missing](https://img.shields.io/badge/missing-orange) | canonical:cloud\-init |
 | [net/p5-Net-Ping-External](https://freshports.org/net/p5-Net-Ping-External) | douglas@douglasthrift.net | ![missing](https://img.shields.io/badge/missing-orange) | net\-ping\-external_project:net\-ping\-external |
 | [net/pecl-oauth2](https://freshports.org/net/pecl-oauth2) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | atlassian:oauth |
@@ -921,14 +867,10 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [security/opensc](https://freshports.org/security/opensc) | ale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | opensc\-project:opensc opensc_project:opensc |
 | [security/pecl-ssh2](https://freshports.org/security/pecl-ssh2) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ssh:ssh2 |
 | [security/phpsecinfo](https://freshports.org/security/phpsecinfo) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | phpsec:phpsecinfo |
-| [security/proxytunnel](https://freshports.org/security/proxytunnel) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | proxytunnel:proxytunnel |
 | [security/signing-party](https://freshports.org/security/signing-party) | romain@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | signing\-party_project:signing\-party |
 | [security/snoopy](https://freshports.org/security/snoopy) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | andrei_zmievski:snoopy snoopy:snoopy snoopy_project:snoopy |
 | [security/whatweb](https://freshports.org/security/whatweb) | rm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | morningstarsecurity:whatweb |
-| [shells/dash](https://freshports.org/shells/dash) | bdrewery@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dash:dash |
-| [sysutils/bacula9-server](https://freshports.org/sysutils/bacula9-server) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bareos-server](https://freshports.org/sysutils/bareos-server) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bareos:bareos |
-| [sysutils/froxlor](https://freshports.org/sysutils/froxlor) | coco@executive-computing.de | ![missing](https://img.shields.io/badge/missing-orange) | froxlor:froxlor |
 | [sysutils/inotify-tools](https://freshports.org/sysutils/inotify-tools) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | inotify:inotify\-tools |
 | [sysutils/mcollective](https://freshports.org/sysutils/mcollective) | puppet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | puppet:mcollective puppetlabs:mcollective |
 | [sysutils/password-store](https://freshports.org/sysutils/password-store) | rene@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | zx2c4:password\-store |
@@ -938,15 +880,11 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [textproc/luaexpat](https://freshports.org/textproc/luaexpat) | lx@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | matthewwild:luaexpat |
 | [textproc/markdown](https://freshports.org/textproc/markdown) | miguel@gocobachi.dev | ![missing](https://img.shields.io/badge/missing-orange) | cebe:markdown |
 | [textproc/pear-Horde_Xml_Wbxml](https://freshports.org/textproc/pear-Horde_Xml_Wbxml) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_xml_wbxml |
-| [textproc/po4a](https://freshports.org/textproc/po4a) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | po4a:po4a |
 | [textproc/py-CommonMark](https://freshports.org/textproc/py-CommonMark) | romain@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thephpleague:commonmark |
 | [textproc/rubygem-asciidoctor](https://freshports.org/textproc/rubygem-asciidoctor) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | asciidoctor:asciidoctor |
 | [textproc/xp](https://freshports.org/textproc/xp) | mike@vee.net | ![missing](https://img.shields.io/badge/missing-orange) | citrix:xp |
 | [ukrainian/aspell](https://freshports.org/ukrainian/aspell) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:aspell |
 | [www/aria2](https://freshports.org/www/aria2) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | aria2_project:aria2 tatsuhiro_tsujikawa:aria2 |
-| [www/dhttpd](https://freshports.org/www/dhttpd) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dhttpd:dhttpd |
-| [www/fusionpbx](https://freshports.org/www/fusionpbx) | richard2891@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | fusionpbx:fusionpbx |
-| [www/jitsi-meet](https://freshports.org/www/jitsi-meet) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jitsi:jitsi |
 | [www/man2web](https://freshports.org/www/man2web) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | man2web:man2web |
 | [www/mod_auth_kerb2](https://freshports.org/www/mod_auth_kerb2) | apache@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mod_auth_kerb:mod_auth_kerb |
 | [www/pear-Horde_Browser](https://freshports.org/www/pear-Horde_Browser) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_browser |
@@ -955,11 +893,9 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [www/qdecoder](https://freshports.org/www/qdecoder) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | qdecoder:qdecoder |
 | [www/shellinabox](https://freshports.org/www/shellinabox) | olivier@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | shellinabox_project:shellinabox |
 | [www/validator](https://freshports.org/www/validator) | cyberbotx@cyberbotx.com | ![missing](https://img.shields.io/badge/missing-orange) | hibernate:validator |
-| [x11-fm/krusader2](https://freshports.org/x11-fm/krusader2) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | krusader:krusader |
 | [x11-servers/xorg-dmx](https://freshports.org/x11-servers/xorg-dmx) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xorg-dmx not found in DB |
 | [x11-servers/xwayland](https://freshports.org/x11-servers/xwayland) | x11@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor x.org Product xwayland not found in DB |
 | [x11-toolkits/py-xlib](https://freshports.org/x11-toolkits/py-xlib) | fax@nohik.ee | ![missing](https://img.shields.io/badge/missing-orange) | xfree86_project:xlib |
-| [x11/mlterm](https://freshports.org/x11/mlterm) | nobutaka@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mlterm:mlterm |
 | [x11/xtrlock](https://freshports.org/x11/xtrlock) | romain@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xtrlock:xtrlock xtrlock_project:xtrlock |
 | [arabic/aspell](https://freshports.org/arabic/aspell) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:aspell |
 | [archivers/minizip](https://freshports.org/archivers/minizip) | lbartoletti@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | minizip_project:minizip |
@@ -986,12 +922,10 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [databases/cassandra3](https://freshports.org/databases/cassandra3) | language.devel@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | apache:cassandra |
 | [databases/clickhouse](https://freshports.org/databases/clickhouse) | olevole@olevole.ru | ![missing](https://img.shields.io/badge/missing-orange) | yandex:clickhouse |
 | [databases/jasperreports](https://freshports.org/databases/jasperreports) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jaspersoft:jasperreports |
-| [databases/neo4j](https://freshports.org/databases/neo4j) | jonathan@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | neo4j:neo4j |
 | [databases/p5-MongoDB](https://freshports.org/databases/p5-MongoDB) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | anynines:mongodb jenkins:mongodb mongodb:mongodb |
 | [databases/pear-Horde_Db](https://freshports.org/databases/pear-Horde_Db) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_db |
 | [databases/pear-Horde_HashTable](https://freshports.org/databases/pear-Horde_HashTable) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_hashtable |
 | [databases/phpminiadmin](https://freshports.org/databases/phpminiadmin) | cyberbotx@cyberbotx.com | ![missing](https://img.shields.io/badge/missing-orange) | phpminiadmin_project:phpminiadmin |
-| [databases/tarantool](https://freshports.org/databases/tarantool) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tarantool:tarantool |
 | [deskutils/virt-manager](https://freshports.org/deskutils/virt-manager) | novel@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | redhat:virt\-manager |
 | [devel/atlas-devel](https://freshports.org/devel/atlas-devel) | oliver@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:atlas |
 | [devel/cmake-gui](https://freshports.org/devel/cmake-gui) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cmake_project:cmake kitware:cmake |
@@ -1009,7 +943,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [devel/kio-extras](https://freshports.org/devel/kio-extras) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:kio\-extras |
 | [devel/libosinfo](https://freshports.org/devel/libosinfo) | novel@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libosinfo:libosinfo |
 | [devel/libvterm](https://freshports.org/devel/libvterm) | aaron.kaufman@pm.me | ![missing](https://img.shields.io/badge/missing-orange) | leonerd:libvterm |
-| [devel/log4sh](https://freshports.org/devel/log4sh) | lx@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | log4sh:log4sh |
 | [devel/msgpack](https://freshports.org/devel/msgpack) | adamw@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | msgpack:msgpack |
 | [devel/obby](https://freshports.org/devel/obby) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ubuntu_developers:obby |
 | [devel/ocaml-pcre](https://freshports.org/devel/ocaml-pcre) | hrs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pcre:pcre perl:pcre |
@@ -1062,38 +995,26 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [devel/rvm](https://freshports.org/devel/rvm) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rvm_project:rvm |
 | [devel/st](https://freshports.org/devel/st) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mitel:st st_project:st |
 | [devel/valgrind-devel](https://freshports.org/devel/valgrind-devel) | pjfloyd@wanadoo.fr | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:valgrind valgrind:valgrind |
-| [dns/gdnsd2](https://freshports.org/dns/gdnsd2) | zi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gdnsd:gdnsd |
-| [dns/opendnssec2](https://freshports.org/dns/opendnssec2) | jaap@NLnetLabs.nl | ![missing](https://img.shields.io/badge/missing-orange) | opendnssec:opendnssec |
 | [editors/e3](https://freshports.org/editors/e3) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | elipse:e3 |
 | [editors/gobby](https://freshports.org/editors/gobby) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gobby_project:gobby |
-| [editors/lazarus](https://freshports.org/editors/lazarus) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lazarus:lazarus |
-| [editors/neovim](https://freshports.org/editors/neovim) | adamw@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | neovim:neovim |
 | [editors/ssed](https://freshports.org/editors/ssed) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:sed |
 | [emulators/fuse](https://freshports.org/emulators/fuse) | rene@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | debian:fuse fuse:fuse fuse_project:fuse miklos_szeredi:fuse redhat:fuse |
 | [emulators/hercules](https://freshports.org/emulators/hercules) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | citadel:hercules |
 | [finance/weberp](https://freshports.org/finance/weberp) | wen@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | weberp:weberp |
 | [french/hunspell](https://freshports.org/french/hunspell) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hunspell_project:hunspell |
 | [ftp/ftplib](https://freshports.org/ftp/ftplib) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ftplib:ftplib |
-| [ftp/oftpd](https://freshports.org/ftp/oftpd) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | oftpd:oftpd |
-| [ftp/phpwebftp](https://freshports.org/ftp/phpwebftp) | coco@executive-computing.de | ![missing](https://img.shields.io/badge/missing-orange) | phpwebftp:phpwebftp |
 | [ftp/rexx-curl](https://freshports.org/ftp/rexx-curl) | bob@eager.cx | ![missing](https://img.shields.io/badge/missing-orange) | curl:curl curl_project:curl daniel_stenberg:curl haxx:curl |
-| [ftp/smbftpd](https://freshports.org/ftp/smbftpd) | jnlin@freebsd.cs.nctu.edu.tw | ![missing](https://img.shields.io/badge/missing-orange) | smbftpd:smbftpd |
 | [games/crimson](https://freshports.org/games/crimson) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | redlion:crimson |
 | [games/falconseye](https://freshports.org/games/falconseye) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | falconseye_project:falconseye |
 | [games/ioquake3-server](https://freshports.org/games/ioquake3-server) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ioquake3:ioquake3 |
 | [games/omega](https://freshports.org/games/omega) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xapian:omega |
 | [games/robocode](https://freshports.org/games/robocode) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | robocode:robocode robocode_project:robocode |
-| [games/vavoom](https://freshports.org/games/vavoom) | bar@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | vavoom:vavoom |
-| [games/widelands](https://freshports.org/games/widelands) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | widelands:widelands |
 | [games/xconq](https://freshports.org/games/xconq) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | stanley_t\._shebs:xconq |
-| [graphics/geomview](https://freshports.org/graphics/geomview) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | geomview:geomview |
-| [graphics/geoserver](https://freshports.org/graphics/geoserver) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | geoserver:geoserver |
 | [graphics/kdegraphics](https://freshports.org/graphics/kdegraphics) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:kdegraphics |
 | [graphics/kf5-kimageformats](https://freshports.org/graphics/kf5-kimageformats) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:kimageformats |
 | [graphics/libemf](https://freshports.org/graphics/libemf) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libemf_project:libemf |
 | [graphics/libheif](https://freshports.org/graphics/libheif) | freebsd@sebastiansteinmetz.ch | ![missing](https://img.shields.io/badge/missing-orange) | struktur:libheif |
 | [graphics/libnsgif](https://freshports.org/graphics/libnsgif) | nc@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | netsurf\-browser:libnsgif |
-| [graphics/libpgf](https://freshports.org/graphics/libpgf) | jhale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libpgf:libpgf |
 | [graphics/pear-Horde_Image](https://freshports.org/graphics/pear-Horde_Image) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_image |
 | [graphics/pngwriter](https://freshports.org/graphics/pngwriter) | rakuco@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pngwriter_project:pngwriter |
 | [graphics/podofo](https://freshports.org/graphics/podofo) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | podofo_project:podofo |
@@ -1125,13 +1046,11 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [lang/fpc-base](https://freshports.org/lang/fpc-base) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | basic_analysis_and_security_engine:base gnustep:base sas:base secureideas:base |
 | [lang/groovy](https://freshports.org/lang/groovy) | egypcio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:groovy jenkins:groovy |
 | [lang/scala](https://freshports.org/lang/scala) | freebsd-ports@jan0sch.de | ![missing](https://img.shields.io/badge/missing-orange) | jetbrains:scala scala\-lang:scala |
-| [lang/yabasic](https://freshports.org/lang/yabasic) | wen@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | yabasic:yabasic |
 | [mail/antivirus-milter](https://freshports.org/mail/antivirus-milter) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avast:antivirus avira:antivirus bitdefender:antivirus comodo:antivirus gdata:antivirus jiangmin:antivirus k7computing:antivirus pcprotect:antivirus symantec:antivirus trendmicro:antivirus trustix:antivirus trustport:antivirus |
 | [mail/gmime26](https://freshports.org/mail/gmime26) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:gmime |
 | [mail/hashcash](https://freshports.org/mail/hashcash) | chalpin@cs.wisc.edu | ![missing](https://img.shields.io/badge/missing-orange) | hashcash:hashcash simon_rycroft:hashcash |
 | [mail/mailman3](https://freshports.org/mail/mailman3) | vishwin@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:mailman kjtechforce:mailman mailman:mailman suse:mailman |
 | [mail/mailx](https://freshports.org/mail/mailx) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | heirloom:mailx sgi:mailx |
-| [mail/nbsmtp](https://freshports.org/mail/nbsmtp) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nbsmtp:nbsmtp |
 | [mail/pear-Horde_ListHeaders](https://freshports.org/mail/pear-Horde_ListHeaders) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_listheaders |
 | [mail/pear-Horde_Mail](https://freshports.org/mail/pear-Horde_Mail) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_mail |
 | [mail/pear-Horde_Mapi](https://freshports.org/mail/pear-Horde_Mapi) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_mapi |
@@ -1153,11 +1072,8 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net-im/profanity](https://freshports.org/net-im/profanity) | arved@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | profanity_project:profanity |
 | [net-mgmt/blackbox_exporter](https://freshports.org/net-mgmt/blackbox_exporter) | bsam@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | prometheus:blackbox_exporter |
 | [net-mgmt/fprobe](https://freshports.org/net-mgmt/fprobe) | farrokhi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | slava_astashonok:fprobe |
-| [net-mgmt/observium](https://freshports.org/net-mgmt/observium) | feld@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | observium:observium |
 | [net-mgmt/p5-Mon](https://freshports.org/net-mgmt/p5-Mon) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jim_trocki:mon mon_project:mon |
 | [net-mgmt/routers2](https://freshports.org/net-mgmt/routers2) | kiwi@oav.net | ![missing](https://img.shields.io/badge/missing-orange) | routers2_project:routers2 |
-| [net-p2p/amule-devel](https://freshports.org/net-p2p/amule-devel) | bar@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | amule:amule |
-| [net-p2p/bitflu](https://freshports.org/net-p2p/bitflu) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bitflu:bitflu |
 | [net/R-cran-twitteR](https://freshports.org/net/R-cran-twitteR) | tota@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:twitter twitter:twitter twitter_project:twitter |
 | [net/avahi-header](https://freshports.org/net/avahi-header) | desktop@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/csync2](https://freshports.org/net/csync2) | olevole@olevole.ru | ![missing](https://img.shields.io/badge/missing-orange) | linbit:csync2 |
@@ -1172,18 +1088,15 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net/pear-Horde_Url](https://freshports.org/net/pear-Horde_Url) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_url |
 | [net/py-netaddr](https://freshports.org/net/py-netaddr) | koobs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | netaddr_project:netaddr |
 | [net/rp-pppoe](https://freshports.org/net/rp-pppoe) | mandree@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rp\-pppoe_project:rp\-pppoe |
-| [net/rtpproxy](https://freshports.org/net/rtpproxy) | farrokhi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rtpproxy:rtpproxy |
 | [net/rubygem-tweetstream](https://freshports.org/net/rubygem-tweetstream) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tweetstream_project:tweetstream |
 | [net/rubygem-twitter](https://freshports.org/net/rubygem-twitter) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:twitter twitter:twitter twitter_project:twitter |
 | [net/smb4k](https://freshports.org/net/smb4k) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | smb4k:smb4k smb4k_project:smb4k |
 | [net/spread-j](https://freshports.org/net/spread-j) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | canonical:spread |
-| [net/tcpreen](https://freshports.org/net/tcpreen) | jmohacsi@bsd.hu | ![missing](https://img.shields.io/badge/missing-orange) | tcpreen:tcpreen |
 | [net/traefik](https://freshports.org/net/traefik) | riggs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | containous:traefik traefik:traefik |
 | [news/inn-current](https://freshports.org/news/inn-current) | kbowling@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor isc Product inn-current not found in DB |
 | [portuguese/webalizer-pt_PT](https://freshports.org/portuguese/webalizer-pt_PT) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bradford_barrett:webalizer |
 | [print/foo2zjs](https://freshports.org/print/foo2zjs) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rkkda:foo2zjs |
 | [print/lout](https://freshports.org/print/lout) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lout_project:lout |
-| [print/pcal](https://freshports.org/print/pcal) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pcal:pcal |
 | [print/py-pdf](https://freshports.org/print/py-pdf) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | irfanview:pdf |
 | [print/rlpr](https://freshports.org/print/rlpr) | mi@aldan.algebra.com | ![missing](https://img.shields.io/badge/missing-orange) | rlpr:rlpr |
 | [print/texlive-docs](https://freshports.org/print/texlive-docs) | tex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tug:texlive |
@@ -1209,8 +1122,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [security/samhain-server](https://freshports.org/security/samhain-server) | freebsd@gregv.net | ![missing](https://img.shields.io/badge/missing-orange) | samhain_labs:samhain |
 | [security/veracrypt](https://freshports.org/security/veracrypt) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | idrix:veracrypt veracrypt:veracrypt |
 | [security/yara](https://freshports.org/security/yara) | antoine@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | virustotal:yara |
-| [sysutils/bacula11-server](https://freshports.org/sysutils/bacula11-server) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
-| [sysutils/bacula9-client](https://freshports.org/sysutils/bacula9-client) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bastille](https://freshports.org/sysutils/bastille) | christer.edwards@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | hp:bastille |
 | [sysutils/burp](https://freshports.org/sysutils/burp) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | burp_project:burp |
 | [sysutils/docker](https://freshports.org/sysutils/docker) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | docker:docker jenkins:docker redhat:docker synology:docker |
@@ -1219,7 +1130,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [sysutils/ipfs-go](https://freshports.org/sysutils/ipfs-go) | jhixson@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | protocol:ipfs |
 | [sysutils/minikube](https://freshports.org/sysutils/minikube) | danilo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kubernetes:minikube |
 | [sysutils/nomad](https://freshports.org/sysutils/nomad) | jhixson@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hashicorp:nomad jenkins:nomad |
-| [sysutils/openzfs-kmod](https://freshports.org/sysutils/openzfs-kmod) | freqlabs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | openzfs:openzfs |
 | [sysutils/pear-Horde_Log](https://freshports.org/sysutils/pear-Horde_Log) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_log |
 | [sysutils/plasma5-ksysguard](https://freshports.org/sysutils/plasma5-ksysguard) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor ksysguard Product ksysguard not found in DB |
 | [sysutils/plasma5-libksysguard](https://freshports.org/sysutils/plasma5-libksysguard) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor libksysguard Product libksysguard not found in DB |
@@ -1255,21 +1165,15 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [www/adguardhome](https://freshports.org/www/adguardhome) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | adguard:adguardhome |
 | [www/c-icap-modules](https://freshports.org/www/c-icap-modules) | rodrigo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | c\-icap_project:c\-icap |
 | [www/crawl](https://freshports.org/www/crawl) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | linley_henzell:crawl |
-| [www/domoticz](https://freshports.org/www/domoticz) | kiwi@oav.net | ![missing](https://img.shields.io/badge/missing-orange) | domoticz:domoticz |
 | [www/fnord](https://freshports.org/www/fnord) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fefe:fnord |
 | [www/gatling](https://freshports.org/www/gatling) | coco@executive-computing.de | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:gatling |
-| [www/gregarius](https://freshports.org/www/gregarius) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gregarius:gregarius |
 | [www/hiawatha](https://freshports.org/www/hiawatha) | christopher.petrik@usm.edu | ![missing](https://img.shields.io/badge/missing-orange) | hiawatha\-webserver:hiawatha |
 | [www/interchange](https://freshports.org/www/interchange) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | icdevgroup:interchange interchange_development_group:interchange redhat:interchange |
 | [www/libapreq2](https://freshports.org/www/libapreq2) | apache@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:libapreq2 |
-| [www/mathopd](https://freshports.org/www/mathopd) | michiel@boland.org | ![missing](https://img.shields.io/badge/missing-orange) | mathopd:mathopd |
 | [www/mod_wsgi4](https://freshports.org/www/mod_wsgi4) | douglas@douglasthrift.net | ![missing](https://img.shields.io/badge/missing-orange) | modwsgi:mod_wsgi |
-| [www/nanoblogger](https://freshports.org/www/nanoblogger) | tobias.rehbein@web.de | ![missing](https://img.shields.io/badge/missing-orange) | nanoblogger:nanoblogger |
-| [www/nghttp2](https://freshports.org/www/nghttp2) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nghttp2:nghttp2 |
 | [www/node14](https://freshports.org/www/node14) | bhughes@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ovirt:node |
 | [www/npapi-xine](https://freshports.org/www/npapi-xine) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xine:xine |
 | [www/p5-Catalyst-Plugin-Static-Simple](https://freshports.org/www/p5-Catalyst-Plugin-Static-Simple) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | catalyst\-plugin\-static\-simple_project:catalyst\-plugin\-static\-simple |
-| [www/paros](https://freshports.org/www/paros) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | paros:paros |
 | [www/pear-Horde_Css_Parser](https://freshports.org/www/pear-Horde_Css_Parser) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_css_parser |
 | [www/pear-Horde_Dav](https://freshports.org/www/pear-Horde_Dav) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_dav |
 | [www/pear-Horde_Editor](https://freshports.org/www/pear-Horde_Editor) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_editor |
@@ -1288,13 +1192,11 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [www/py-mechanize](https://freshports.org/www/py-mechanize) | lwhsu@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mechanize_project:mechanize |
 | [www/py-paste](https://freshports.org/www/py-paste) | nivit@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pythonpaste:paste |
 | [www/qt5-webkit](https://freshports.org/www/qt5-webkit) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apple:webkit webkit:webkit |
-| [www/qutebrowser](https://freshports.org/www/qutebrowser) | novel@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | qutebrowser:qutebrowser |
 | [www/rubygem-faraday](https://freshports.org/www/rubygem-faraday) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | faraday_project:faraday |
 | [www/rubygem-httpclient](https://freshports.org/www/rubygem-httpclient) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:httpclient sensiolabs:httpclient |
 | [www/rubygem-sinatra](https://freshports.org/www/rubygem-sinatra) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | sinatrarb:sinatra |
 | [www/webfs](https://freshports.org/www/webfs) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | webfs:webfs |
 | [www/webresolve](https://freshports.org/www/webresolve) | joseph@randomnetworks.com | ![missing](https://img.shields.io/badge/missing-orange) | webresolve:webresolve |
-| [www/yabb](https://freshports.org/www/yabb) | rodrigo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | yabb:yabb |
 | [x11-fm/dolphin](https://freshports.org/x11-fm/dolphin) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | attachmax:dolphin boonex:dolphin changyou:dolphin |
 | [x11-fm/konqueror](https://freshports.org/x11-fm/konqueror) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:konqueror konqueror:konqueror |
 | [x11-fonts/geminifonts](https://freshports.org/x11-fonts/geminifonts) | mi@aldan.algebra.com | ![missing](https://img.shields.io/badge/missing-orange) | countersoft:gemini |
@@ -1327,10 +1229,8 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [astro/merkaartor](https://freshports.org/astro/merkaartor) | dev2@heesakkers.info | ![missing](https://img.shields.io/badge/missing-orange) | merkaartor:merkaartor |
 | [astro/weather](https://freshports.org/astro/weather) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | instaguide:weather |
 | [audio/aacplusenc](https://freshports.org/audio/aacplusenc) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | aacplusenc_project:aacplusenc |
-| [audio/aqualung](https://freshports.org/audio/aqualung) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | aqualung:aqualung |
 | [audio/cam](https://freshports.org/audio/cam) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nzxt:cam |
 | [audio/ezstream](https://freshports.org/audio/ezstream) | ayu@commun.jp | ![missing](https://img.shields.io/badge/missing-orange) | icecast:ezstream |
-| [audio/festalon](https://freshports.org/audio/festalon) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | festalon:festalon |
 | [audio/gstreamer1-plugins-cdparanoia](https://freshports.org/audio/gstreamer1-plugins-cdparanoia) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
 | [audio/gstreamer1-plugins-chromaprint](https://freshports.org/audio/gstreamer1-plugins-chromaprint) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
 | [audio/gstreamer1-plugins-faac](https://freshports.org/audio/gstreamer1-plugins-faac) | multimedia@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gstreamer:gstreamer gstreamer_project:gstreamer |
@@ -1351,12 +1251,9 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [audio/nosefart](https://freshports.org/audio/nosefart) | sethk@meowfishies.com | ![missing](https://img.shields.io/badge/missing-orange) | nosefart_project:nosefart |
 | [audio/p5-Shout](https://freshports.org/audio/p5-Shout) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | shout_project:shout |
 | [audio/pithos](https://freshports.org/audio/pithos) | jhixson@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kevinmehall:pithos pithos_project:pithos |
-| [audio/playmidi](https://freshports.org/audio/playmidi) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | playmidi:playmidi |
 | [audio/sonata](https://freshports.org/audio/sonata) | nivit@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | voyant_technologies:sonata |
 | [audio/timidity++-slang](https://freshports.org/audio/timidity++-slang) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | timidity\+\+_project:timidity\+\+ |
 | [audio/timidity++-xskin](https://freshports.org/audio/timidity++-xskin) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | timidity\+\+_project:timidity\+\+ |
-| [cad/brlcad](https://freshports.org/cad/brlcad) | erik@brlcad.org | ![missing](https://img.shields.io/badge/missing-orange) | brlcad:brlcad |
-| [cad/leocad](https://freshports.org/cad/leocad) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | leocad:leocad |
 | [cad/librecad](https://freshports.org/cad/librecad) | jhale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | librecad:librecad |
 | [chinese/tintin++](https://freshports.org/chinese/tintin++) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tintin:tintin\+\+ tintin\+\+_project:tintin\+\+ |
 | [chinese/wordpress-zh_CN](https://freshports.org/chinese/wordpress-zh_CN) | joneum@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wordpress:wordpress |
@@ -1598,14 +1495,9 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net-mgmt/crmsh](https://freshports.org/net-mgmt/crmsh) | egypcio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | clusterlabs:crmsh |
 | [net-mgmt/lg](https://freshports.org/net-mgmt/lg) | mat@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lg_project:lg |
 | [net-mgmt/metronome](https://freshports.org/net-mgmt/metronome) | krion@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lightwitch:metronome |
-| [net-mgmt/netbox](https://freshports.org/net-mgmt/netbox) | kai@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | netbox_project:netbox s2sys:netbox |
 | [net-mgmt/portmon](https://freshports.org/net-mgmt/portmon) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | aboleo\.net:portmon |
 | [net-mgmt/prometheus1](https://freshports.org/net-mgmt/prometheus1) | ports@ecadlabs.com | ![missing](https://img.shields.io/badge/missing-orange) | jason_orcutt:prometheus prometheus:prometheus |
-| [net-p2p/amule](https://freshports.org/net-p2p/amule) | bar@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | amule:amule |
-| [net-p2p/litecoin-daemon](https://freshports.org/net-p2p/litecoin-daemon) | hsw@bitmark.com | ![missing](https://img.shields.io/badge/missing-orange) | litecoin:litecoin |
 | [net-p2p/vuze](https://freshports.org/net-p2p/vuze) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | vuze:vuze |
-| [net/avahi-gtk3](https://freshports.org/net/avahi-gtk3) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
-| [net/avahi-sharp](https://freshports.org/net/avahi-sharp) | mono@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/beacon](https://freshports.org/net/beacon) | portmaster@bsdforge.com | ![missing](https://img.shields.io/badge/missing-orange) | beacon:beacon |
 | [net/beanstalkd](https://freshports.org/net/beanstalkd) | vsevolod@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wildbit:beanstalkd |
 | [net/belle-sip](https://freshports.org/net/belle-sip) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | linphone:belle\-sip |
@@ -1629,7 +1521,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net/pear-XML_RPC](https://freshports.org/net/pear-XML_RPC) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pear:xml_rpc |
 | [net/pecl-mosquitto](https://freshports.org/net/pecl-mosquitto) | gasol.wu@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | eclipse:mosquitto |
 | [net/pfinger](https://freshports.org/net/pfinger) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | michael_baumer:pfinger |
-| [net/py-avahi](https://freshports.org/net/py-avahi) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/py-iptools](https://freshports.org/net/py-iptools) | jbaggs2016@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | kepler_lam:iptools |
 | [net/py-ldap](https://freshports.org/net/py-ldap) | rm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | go\-ldap_project:ldap ldap_project:ldap |
 | [net/py-qt5-network](https://freshports.org/net/py-qt5-network) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fidelissecurity:network hp:network |
@@ -1700,7 +1591,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [sysutils/ansible-sysrc](https://freshports.org/sysutils/ansible-sysrc) | lcook@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ansible:ansible ansibleworks:ansible jenkins:ansible redhat:ansible |
 | [sysutils/backuppc-devel](https://freshports.org/sysutils/backuppc-devel) | moiseev@mezonplus.ru | ![missing](https://img.shields.io/badge/missing-orange) | craig_barratt:backuppc |
 | [sysutils/backuppc4](https://freshports.org/sysutils/backuppc4) | moiseev@mezonplus.ru | ![missing](https://img.shields.io/badge/missing-orange) | craig_barratt:backuppc |
-| [sysutils/bacula11-client](https://freshports.org/sysutils/bacula11-client) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bacula11-docs](https://freshports.org/sysutils/bacula11-docs) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bareos17-client](https://freshports.org/sysutils/bareos17-client) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bareos:bareos |
 | [sysutils/bareos17-server](https://freshports.org/sysutils/bareos17-server) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bareos:bareos |
@@ -2349,7 +2239,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [editors/deforaos-editor](https://freshports.org/editors/deforaos-editor) | olivier@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hidemaru:editor |
 | [editors/gmanedit](https://freshports.org/editors/gmanedit) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gmanedit2:gmanedit |
 | [editors/lazarus-devel](https://freshports.org/editors/lazarus-devel) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lazarus:lazarus |
-| [editors/lazarus-qt5](https://freshports.org/editors/lazarus-qt5) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lazarus:lazarus |
 | [editors/lazarus-qt5-devel](https://freshports.org/editors/lazarus-qt5-devel) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lazarus:lazarus |
 | [editors/led](https://freshports.org/editors/led) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | latexeditor:led |
 | [editors/libreoffice-af](https://freshports.org/editors/libreoffice-af) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
@@ -2609,7 +2498,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [lang/guile1](https://freshports.org/lang/guile1) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:guile |
 | [lang/hermes](https://freshports.org/lang/hermes) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | facebook:hermes harman:hermes mercedes\-benz:hermes |
 | [lang/kotlin](https://freshports.org/lang/kotlin) | mizhka@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jetbrains:kotlin |
-| [lang/lua54](https://freshports.org/lang/lua54) | russ.haley@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | lua:lua |
 | [lang/mujs](https://freshports.org/lang/mujs) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | artifex:mujs |
 | [lang/onyx](https://freshports.org/lang/onyx) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | plesk:onyx |
 | [lang/quickjs](https://freshports.org/lang/quickjs) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | quickjs_project:quickjs |
@@ -2730,18 +2618,14 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [net-im/zoom](https://freshports.org/net-im/zoom) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | zoom:zoom |
 | [net-mgmt/cacti88-spine](https://freshports.org/net-mgmt/cacti88-spine) | egypcio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | spine:spine |
 | [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | activepdf:server anti\-spam_smtp_proxy:server asianux:server bitwarden:server couchbase:server icewarp:server mattermost:server microfocus:server microsoft:server nextcloud:server octopus:server prorat:server tableau:server tomedo:server traccar:server vmware:server zend:server |
-| [net-mgmt/nagios-check_bacula11](https://freshports.org/net-mgmt/nagios-check_bacula11) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
-| [net-mgmt/nagios-check_bacula9](https://freshports.org/net-mgmt/nagios-check_bacula9) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [net-mgmt/openvmps](https://freshports.org/net-mgmt/openvmps) | vladimir.pushkar@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | openvmps:openvmps |
 | [net-mgmt/p5-Xymon](https://freshports.org/net-mgmt/p5-Xymon) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xymon:xymon |
 | [net-mgmt/p5-Zenoss](https://freshports.org/net-mgmt/p5-Zenoss) | pphillips@experts-exchange.com | ![missing](https://img.shields.io/badge/missing-orange) | zenoss:zenoss |
 | [net-mgmt/rubygem-snmp](https://freshports.org/net-mgmt/rubygem-snmp) | mhjacks@swbell.net | ![missing](https://img.shields.io/badge/missing-orange) | snmp:snmp |
 | [net-mgmt/virt-viewer](https://freshports.org/net-mgmt/virt-viewer) | novel@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product virt-viewer not found in DB |
 | [net-p2p/c-lightning](https://freshports.org/net-p2p/c-lightning) | vd@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | elementsproject:c\-lightning |
-| [net-p2p/litecoin-utils](https://freshports.org/net-p2p/litecoin-utils) | hsw@bitmark.com | ![missing](https://img.shields.io/badge/missing-orange) | litecoin:litecoin |
 | [net-p2p/phex](https://freshports.org/net-p2p/phex) | jhale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | phex:phex |
 | [net-p2p/qtum](https://freshports.org/net-p2p/qtum) | vd@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | qtum:qtum |
-| [net/avahi-qt5](https://freshports.org/net/avahi-qt5) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | avahi:avahi |
 | [net/c3270](https://freshports.org/net/c3270) | kbowling@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor paul_mattes Product c3270 not found in DB |
 | [net/charm](https://freshports.org/net/charm) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jhu:charm |
 | [net/concourse-fly](https://freshports.org/net/concourse-fly) | dumbbell@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pivotal_software:concourse |
@@ -2920,8 +2804,6 @@ Date: Tuesday, 31-Aug-21 02:52:56 UTC
 | [sysutils/R-cran-ps](https://freshports.org/sysutils/R-cran-ps) | ygy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | umbraengineering:ps |
 | [sysutils/apache-mesos](https://freshports.org/sysutils/apache-mesos) | james.wright@digital-chaos.com | ![missing](https://img.shields.io/badge/missing-orange) | apache:mesos |
 | [sysutils/autojump](https://freshports.org/sysutils/autojump) | michel@boaventura.dev | ![missing](https://img.shields.io/badge/missing-orange) | autojump_project:autojump |
-| [sysutils/bacula11-client-static](https://freshports.org/sysutils/bacula11-client-static) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
-| [sysutils/bacula9-client-static](https://freshports.org/sysutils/bacula9-client-static) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bacula9-docs](https://freshports.org/sysutils/bacula9-docs) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bareos-traymonitor](https://freshports.org/sysutils/bareos-traymonitor) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bareos:bareos |
 | [sysutils/bareos17-client-static](https://freshports.org/sysutils/bareos17-client-static) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bareos:bareos |
