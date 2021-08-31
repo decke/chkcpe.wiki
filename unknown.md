@@ -1,4 +1,4 @@
-Date: Monday, 30-Aug-21 05:27:47 UTC
+Date: Tuesday, 31-Aug-21 02:52:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1192,6 +1192,7 @@ Date: Monday, 30-Aug-21 05:27:47 UTC
 | [biology/bioawk](https://freshports.org/biology/bioawk) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/biococoa](https://freshports.org/biology/biococoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/biolibc](https://freshports.org/biology/biolibc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/biolibc-tools](https://freshports.org/biology/biolibc-tools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bioparser](https://freshports.org/biology/bioparser) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/biosig](https://freshports.org/biology/biosig) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/biosoup](https://freshports.org/biology/biosoup) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -10120,6 +10121,7 @@ Date: Monday, 30-Aug-21 05:27:47 UTC
 | [games/atr3d](https://freshports.org/games/atr3d) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/atris](https://freshports.org/games/atris) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/atris-sounds](https://freshports.org/games/atris-sounds) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [games/augustus](https://freshports.org/games/augustus) | pkubaj@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/auralquiz](https://freshports.org/games/auralquiz) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/automuteus](https://freshports.org/games/automuteus) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [games/avanor](https://freshports.org/games/avanor) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -19991,6 +19993,7 @@ Date: Monday, 30-Aug-21 05:27:47 UTC
 | [sysutils/smenu](https://freshports.org/sysutils/smenu) | dbaio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/smp_utils](https://freshports.org/sysutils/smp_utils) | delphij@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/snap](https://freshports.org/sysutils/snap) | wchunhao@cs.nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [sysutils/snapraid](https://freshports.org/sysutils/snapraid) | fuz@fuz.su | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/snmp_exporter](https://freshports.org/sysutils/snmp_exporter) | fabian.freyer@physik.tu-berlin.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/snooze](https://freshports.org/sysutils/snooze) | krion@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [sysutils/sockaddr](https://freshports.org/sysutils/sockaddr) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
