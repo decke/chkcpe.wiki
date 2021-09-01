@@ -1,4 +1,4 @@
-Date: Tuesday, 31-Aug-21 20:17:21 UTC
+Date: Wednesday, 01-Sep-21 02:53:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -15939,7 +15939,7 @@ Date: Tuesday, 31-Aug-21 20:17:21 UTC
 | [net/geoclue](https://freshports.org/net/geoclue) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/geocode-glib](https://freshports.org/net/geocode-glib) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/geoipupdate](https://freshports.org/net/geoipupdate) | adamw@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [net/gerbera](https://freshports.org/net/gerbera) | daniel.engberg.lists@pyret.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [net/gerbera](https://freshports.org/net/gerbera) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/gfbgraph](https://freshports.org/net/gfbgraph) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/gitlab-agent](https://freshports.org/net/gitlab-agent) | mfechner@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [net/gitup](https://freshports.org/net/gitup) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
