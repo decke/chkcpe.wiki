@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Sep-21 02:53:34 UTC
+Date: Thursday, 02-Sep-21 02:56:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -336,7 +336,6 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [net/vtun](https://freshports.org/net/vtun) | mat@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | maxim_krasnyansky:vtun vtun:vtun |
 | [security/cops](https://freshports.org/security/cops) | cy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cops:cops |
 | [security/samhain](https://freshports.org/security/samhain) | freebsd@gregv.net | ![missing](https://img.shields.io/badge/missing-orange) | samhain_labs:samhain |
-| [sysutils/bchunk](https://freshports.org/sysutils/bchunk) | kai@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bchunk_project:bchunk |
 | [textproc/py-sphinx](https://freshports.org/textproc/py-sphinx) | python@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | sphinxsearch:sphinx |
 | [x11/gnome-session](https://freshports.org/x11/gnome-session) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:gnome\-session |
 | [archivers/snappy](https://freshports.org/archivers/snappy) | vanilla@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | google:snappy |
@@ -1372,7 +1371,6 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [ftp/bftpd](https://freshports.org/ftp/bftpd) | jsmith@resonatingmedia.com | ![missing](https://img.shields.io/badge/missing-orange) | bftpd:bftpd bftpd_project:bftpd jesse_smith:bftpd max\-wilhelm_bruker:bftpd |
 | [ftp/linux-c7-curl](https://freshports.org/ftp/linux-c7-curl) | emulation@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | curl:curl curl_project:curl daniel_stenberg:curl haxx:curl |
 | [ftp/tnftp](https://freshports.org/ftp/tnftp) | danilo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | luke_mewburn:tnftp |
-| [ftp/weex](https://freshports.org/ftp/weex) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | weex:weex |
 | [games/einstein](https://freshports.org/games/einstein) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bfriendly\.com:einstein |
 | [games/freedroidrpg](https://freshports.org/games/freedroidrpg) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freedroid:freedroidrpg |
 | [games/fretsonfire-data](https://freshports.org/games/fretsonfire-data) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | alex_barth:data drupal:data |
@@ -2096,6 +2094,7 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [devel/rubygem-cocaine](https://freshports.org/devel/rubygem-cocaine) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:cocaine |
 | [devel/rubygem-configuration](https://freshports.org/devel/rubygem-configuration) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | edx:configuration |
 | [devel/rubygem-console](https://freshports.org/devel/rubygem-console) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | altiris:console |
+| [devel/rubygem-contracts](https://freshports.org/devel/rubygem-contracts) | mfechner@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | openzeppelin:contracts |
 | [devel/rubygem-crack](https://freshports.org/devel/rubygem-crack) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | john_nunemaker:crack |
 | [devel/rubygem-curses](https://freshports.org/devel/rubygem-curses) | freebsd@jonathanprice.org | ![missing](https://img.shields.io/badge/missing-orange) | curses_project:curses |
 | [devel/rubygem-date](https://freshports.org/devel/rubygem-date) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | date_project:date karen_stevenson:date |

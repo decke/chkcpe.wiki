@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Sep-21 02:53:34 UTC
+Date: Thursday, 02-Sep-21 02:56:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -100,7 +100,6 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [devel/rubygem-msgpack](https://freshports.org/devel/rubygem-msgpack) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | msgpack:msgpack |
 | [finance/ledgersmb12](https://freshports.org/finance/ledgersmb12) | ty@eye-of-odin.com | ![missing](https://img.shields.io/badge/missing-orange) | ledgersmb:ledgersmb |
 | [french/libreoffice](https://freshports.org/french/libreoffice) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
-| [ftp/weex](https://freshports.org/ftp/weex) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | weex:weex |
 | [games/openarena-server](https://freshports.org/games/openarena-server) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | openarena:openarena |
 | [games/pioneers](https://freshports.org/games/pioneers) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pioneers:pioneers |
 | [games/pvpgn](https://freshports.org/games/pvpgn) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pvpgn:pvpgn |

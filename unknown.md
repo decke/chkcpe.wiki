@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Sep-21 02:53:34 UTC
+Date: Thursday, 02-Sep-21 02:56:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -461,7 +461,7 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [audio/eteroj-lv2](https://freshports.org/audio/eteroj-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/etktab](https://freshports.org/audio/etktab) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/exaile](https://freshports.org/audio/exaile) | rm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/exhale](https://freshports.org/audio/exhale) | daniel.engberg.lists@pyret.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/exhale](https://freshports.org/audio/exhale) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/faac](https://freshports.org/audio/faac) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fabla2-lv2](https://freshports.org/audio/fabla2-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fapg](https://freshports.org/audio/fapg) | m.muenz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -4236,7 +4236,6 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [devel/mage](https://freshports.org/devel/mage) | gspurki@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/magit](https://freshports.org/devel/magit) | yasu@utahime.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/magit-devel](https://freshports.org/devel/magit-devel) | yasu@utahime.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [devel/magit-popup](https://freshports.org/devel/magit-popup) | yasu@utahime.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/make++](https://freshports.org/devel/make++) | gavin@16degrees.com.au | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/makedepend](https://freshports.org/devel/makedepend) | x11@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/marisa-trie](https://freshports.org/devel/marisa-trie) | iblis@hs.ntnu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -8485,7 +8484,6 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [devel/rubygem-concurrent-ruby-ext](https://freshports.org/devel/rubygem-concurrent-ruby-ext) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rubygem-configatron](https://freshports.org/devel/rubygem-configatron) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rubygem-configstruct](https://freshports.org/devel/rubygem-configstruct) | mose@mose.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [devel/rubygem-contracts](https://freshports.org/devel/rubygem-contracts) | mfechner@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rubygem-cookbook-omnifetch](https://freshports.org/devel/rubygem-cookbook-omnifetch) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rubygem-cool.io](https://freshports.org/devel/rubygem-cool.io) | kuriyama@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [devel/rubygem-corefines](https://freshports.org/devel/rubygem-corefines) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -13783,7 +13781,7 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [math/numdiff](https://freshports.org/math/numdiff) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/obake](https://freshports.org/math/obake) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/ocaml-ocamlgraph](https://freshports.org/math/ocaml-ocamlgraph) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [math/ocaml-zarith](https://freshports.org/math/ocaml-zarith) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [math/ocaml-zarith](https://freshports.org/math/ocaml-zarith) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/ocamlgsl](https://freshports.org/math/ocamlgsl) | michipili@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/octave](https://freshports.org/math/octave) | stephen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [math/octave-forge](https://freshports.org/math/octave-forge) | stephen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |

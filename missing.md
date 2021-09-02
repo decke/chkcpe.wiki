@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Sep-21 02:53:34 UTC
+Date: Thursday, 02-Sep-21 02:56:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -847,6 +847,7 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [devel/rubygem-cocaine](https://freshports.org/devel/rubygem-cocaine) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | thoughtbot:cocaine |
 | [devel/rubygem-configuration](https://freshports.org/devel/rubygem-configuration) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | edx:configuration |
 | [devel/rubygem-console](https://freshports.org/devel/rubygem-console) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | altiris:console |
+| [devel/rubygem-contracts](https://freshports.org/devel/rubygem-contracts) | mfechner@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | openzeppelin:contracts |
 | [devel/rubygem-crack](https://freshports.org/devel/rubygem-crack) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | john_nunemaker:crack |
 | [devel/rubygem-curses](https://freshports.org/devel/rubygem-curses) | freebsd@jonathanprice.org | ![missing](https://img.shields.io/badge/missing-orange) | curses_project:curses |
 | [devel/rubygem-date](https://freshports.org/devel/rubygem-date) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | date_project:date karen_stevenson:date |
@@ -1133,7 +1134,6 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [ftp/tnftp](https://freshports.org/ftp/tnftp) | danilo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | luke_mewburn:tnftp |
 | [ftp/tnftpd](https://freshports.org/ftp/tnftpd) | cejkar@fit.vutbr.cz | ![missing](https://img.shields.io/badge/missing-orange) | luke_mewburn:tnftpd |
 | [ftp/vsftpd](https://freshports.org/ftp/vsftpd) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | beasts:vsftpd vsftpd_project:vsftpd |
-| [ftp/weex](https://freshports.org/ftp/weex) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | weex:weex |
 | [games/alephone-data](https://freshports.org/games/alephone-data) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | alex_barth:data drupal:data |
 | [games/an](https://freshports.org/games/an) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | weban:an |
 | [games/bass](https://freshports.org/games/bass) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | un4seen:bass |
@@ -2290,7 +2290,6 @@ Date: Wednesday, 01-Sep-21 02:53:34 UTC
 | [sysutils/bacula11-docs](https://freshports.org/sysutils/bacula11-docs) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bacula9-docs](https://freshports.org/sysutils/bacula9-docs) | dvl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bacula:bacula |
 | [sysutils/bastille](https://freshports.org/sysutils/bastille) | christer.edwards@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | hp:bastille |
-| [sysutils/bchunk](https://freshports.org/sysutils/bchunk) | kai@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bchunk_project:bchunk |
 | [sysutils/burp](https://freshports.org/sysutils/burp) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | burp_project:burp |
 | [sysutils/burp-devel](https://freshports.org/sysutils/burp-devel) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | burp_project:burp |
 | [sysutils/byobu](https://freshports.org/sysutils/byobu) | cws@cybersecu.red | ![missing](https://img.shields.io/badge/missing-orange) | byobu:byobu |
