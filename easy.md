@@ -1,4 +1,4 @@
-Date: Friday, 03-Sep-21 13:10:59 UTC
+Date: Friday, 03-Sep-21 20:30:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -75,7 +75,6 @@ Date: Friday, 03-Sep-21 13:10:59 UTC
 | [security/pecl-mcrypt](https://freshports.org/security/pecl-mcrypt) | pizzamig@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mcrypt:mcrypt |
 | [textproc/rubygem-nokogiri](https://freshports.org/textproc/rubygem-nokogiri) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nokogiri:nokogiri |
 | [www/npapi-xine](https://freshports.org/www/npapi-xine) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xine:xine |
-| [www/perlbal](https://freshports.org/www/perlbal) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | perlbal:perlbal |
 | [www/py-gunicorn](https://freshports.org/www/py-gunicorn) | koobs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gunicorn:gunicorn |
 | [www/py-httpie](https://freshports.org/www/py-httpie) | ale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | httpie:httpie |
 | [www/webfs](https://freshports.org/www/webfs) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | webfs:webfs |
