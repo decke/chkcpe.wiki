@@ -1,4 +1,4 @@
-Date: Friday, 03-Sep-21 02:51:58 UTC
+Date: Friday, 03-Sep-21 10:12:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -374,6 +374,7 @@ Date: Friday, 03-Sep-21 02:51:58 UTC
 | [devel/R-cran-lifecycle](https://freshports.org/devel/R-cran-lifecycle) | tota@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | adobe:lifecycle |
 | [devel/R-cran-progress](https://freshports.org/devel/R-cran-progress) | wen@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | progress:progress vermontsystems:progress |
 | [devel/R-cran-registry](https://freshports.org/devel/R-cran-registry) | tota@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | docker:registry silverstripe:registry |
+| [devel/R-cran-whisker](https://freshports.org/devel/R-cran-whisker) | ygy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:whisker |
 | [devel/aarch64-none-elf-gcc](https://freshports.org/devel/aarch64-none-elf-gcc) | manu@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gcc:gcc gnu:gcc groups_communities_and_co_project:gcc |
 | [devel/arcanist](https://freshports.org/devel/arcanist) | grembo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hujiang:arcanist |
 | [devel/arcanist-lib](https://freshports.org/devel/arcanist-lib) | grembo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hujiang:arcanist |
@@ -688,7 +689,6 @@ Date: Friday, 03-Sep-21 02:51:58 UTC
 | [devel/php-composer](https://freshports.org/devel/php-composer) | cyberbotx@cyberbotx.com | ![missing](https://img.shields.io/badge/missing-orange) | docker:composer getcomposer:composer |
 | [devel/php-composer2](https://freshports.org/devel/php-composer2) | cyberbotx@cyberbotx.com | ![missing](https://img.shields.io/badge/missing-orange) | docker:composer getcomposer:composer |
 | [devel/php-geshi](https://freshports.org/devel/php-geshi) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | geshi:geshi qbnz:geshi |
-| [devel/pickle](https://freshports.org/devel/pickle) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pickle:pickle |
 | [devel/plasma](https://freshports.org/devel/plasma) | kai@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:plasma |
 | [devel/please](https://freshports.org/devel/please) | swills@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | please_project:please |
 | [devel/pmd](https://freshports.org/devel/pmd) | danilo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:pmd pmd_project:pmd |

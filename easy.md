@@ -1,4 +1,4 @@
-Date: Friday, 03-Sep-21 02:51:58 UTC
+Date: Friday, 03-Sep-21 10:12:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -145,7 +145,6 @@ Date: Friday, 03-Sep-21 02:51:58 UTC
 | [devel/pear-htmlpurifier](https://freshports.org/devel/pear-htmlpurifier) | feld@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | htmlpurifier:htmlpurifier |
 | [devel/pecl-msgpack](https://freshports.org/devel/pecl-msgpack) | fluffy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | msgpack:msgpack |
 | [devel/pecl-swoole](https://freshports.org/devel/pecl-swoole) | vanilla@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | swoole:swoole |
-| [devel/pickle](https://freshports.org/devel/pickle) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pickle:pickle |
 | [devel/py-bsd](https://freshports.org/devel/py-bsd) | wg@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bsd:bsd |
 | [devel/py-codecov](https://freshports.org/devel/py-codecov) | ygy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | codecov:codecov |
 | [devel/racer](https://freshports.org/devel/racer) | rust@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | racer:racer |
