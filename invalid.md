@@ -1,4 +1,4 @@
-Date: Thursday, 02-Sep-21 02:56:45 UTC
+Date: Friday, 03-Sep-21 02:51:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -7,9 +7,11 @@ Date: Thursday, 02-Sep-21 02:56:45 UTC
 | [databases/proftpd-mod_sql_postgres](https://freshports.org/databases/proftpd-mod_sql_postgres) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_postgres Product mod_sql_postgres not found in DB |
 | [databases/proftpd-mod_sql_sqlite](https://freshports.org/databases/proftpd-mod_sql_sqlite) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_sqlite Product mod_sql_sqlite not found in DB |
 | [databases/proftpd-mod_sql_tds](https://freshports.org/databases/proftpd-mod_sql_tds) | mm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor mod_sql_tds Product mod_sql_tds not found in DB |
+| [devel/gittrac](https://freshports.org/devel/gittrac) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gittrac Product gittrac not found in DB |
 | [devel/plasma5-plasma-sdk](https://freshports.org/devel/plasma5-plasma-sdk) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-sdk Product plasma-sdk not found in DB |
 | [devel/sonar-scanner-cli](https://freshports.org/devel/sonar-scanner-cli) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonar-scanner-cli not found in DB |
 | [devel/sonarqube-ant-task](https://freshports.org/devel/sonarqube-ant-task) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonarqube-ant-task not found in DB |
+| [devel/svntrac](https://freshports.org/devel/svntrac) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor svntrac Product svntrac not found in DB |
 | [dns/libasr](https://freshports.org/dns/libasr) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor openbsd Product libasr not found in DB |
 | [dns/libasr-devel](https://freshports.org/dns/libasr-devel) | fluffy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor openbsd Product libasr not found in DB |
 | [dns/samba-nsupdate](https://freshports.org/dns/samba-nsupdate) | timur@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor isc Product nsupdate not found in DB |
