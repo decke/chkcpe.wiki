@@ -1,10 +1,8 @@
-Date: Saturday, 04-Sep-21 02:49:20 UTC
+Date: Saturday, 04-Sep-21 12:00:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [devel/plasma5-plasma-sdk](https://freshports.org/devel/plasma5-plasma-sdk) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-sdk Product plasma-sdk not found in DB |
-| [devel/sonar-scanner-cli](https://freshports.org/devel/sonar-scanner-cli) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonar-scanner-cli not found in DB |
-| [devel/sonarqube-ant-task](https://freshports.org/devel/sonarqube-ant-task) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonarqube-ant-task not found in DB |
 | [devel/tlsh](https://freshports.org/devel/tlsh) | cgull@glup.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor trendmicro Product tlsh not found in DB |
 | [graphics/py-pillow](https://freshports.org/graphics/py-pillow) | koobs@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pillow Product pillow not found in DB |
 | [graphics/py-scikit-image](https://freshports.org/graphics/py-scikit-image) | makc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor scikit-image Product scikit-image not found in DB |
@@ -17,7 +15,6 @@ Date: Saturday, 04-Sep-21 02:49:20 UTC
 | [sysutils/plasma5-polkit-kde-agent-1](https://freshports.org/sysutils/plasma5-polkit-kde-agent-1) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor polkit-kde-agent-1 Product polkit-kde-agent-1 not found in DB |
 | [sysutils/plasma5-powerdevil](https://freshports.org/sysutils/plasma5-powerdevil) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor powerdevil Product powerdevil not found in DB |
 | [sysutils/plasma5-systemsettings](https://freshports.org/sysutils/plasma5-systemsettings) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor systemsettings Product systemsettings not found in DB |
-| [sysutils/py-ansible-runner](https://freshports.org/sysutils/py-ansible-runner) | dch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product ansible-runner not found in DB |
 | [www/mod_auth_mellon](https://freshports.org/www/mod_auth_mellon) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor latchset Product mod_auth_mellon not found in DB |
 | [x11-toolkits/plasma5-kdeplasma-addons](https://freshports.org/x11-toolkits/plasma5-kdeplasma-addons) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kdeplasma-addons Product kdeplasma-addons not found in DB |
 | [x11-wm/plasma5-kdecoration](https://freshports.org/x11-wm/plasma5-kdecoration) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor kdecoration Product kdecoration not found in DB |

@@ -1,4 +1,4 @@
-Date: Saturday, 04-Sep-21 02:49:20 UTC
+Date: Saturday, 04-Sep-21 12:00:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1530,7 +1530,6 @@ Date: Saturday, 04-Sep-21 02:49:20 UTC
 | [sysutils/lsyncd](https://freshports.org/sysutils/lsyncd) | junichi@junichi.org | ![missing](https://img.shields.io/badge/missing-orange) | lsyncd_project:lsyncd |
 | [sysutils/lxterminal](https://freshports.org/sysutils/lxterminal) | portmaster@BSDforge.com | ![missing](https://img.shields.io/badge/missing-orange) | lxterminal_project:lxterminal |
 | [sysutils/p5-User](https://freshports.org/sysutils/p5-User) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | user_project:user |
-| [sysutils/py-ansible-runner](https://freshports.org/sysutils/py-ansible-runner) | dch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor redhat Product ansible-runner not found in DB |
 | [sysutils/rubygem-bolt](https://freshports.org/sysutils/rubygem-bolt) | puppet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bolt:bolt boltcms:bolt |
 | [sysutils/rubygem-facter](https://freshports.org/sysutils/rubygem-facter) | puppet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | puppet:facter puppetlabs:facter |
 | [sysutils/rubygem-fluentd](https://freshports.org/sysutils/rubygem-fluentd) | girgen@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | fluentd:fluentd |
@@ -1543,7 +1542,6 @@ Date: Saturday, 04-Sep-21 02:49:20 UTC
 | [sysutils/slurm-wlm](https://freshports.org/sysutils/slurm-wlm) | jwb@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | llnl:slurm schedmd:slurm |
 | [sysutils/u-boot-beaglebone](https://freshports.org/sysutils/u-boot-beaglebone) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-orangepi-one](https://freshports.org/sysutils/u-boot-orangepi-one) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
-| [sysutils/u-boot-wandboard](https://freshports.org/sysutils/u-boot-wandboard) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [textproc/artha](https://freshports.org/textproc/artha) | lichray@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | artha_project:artha |
 | [textproc/aspell-ispell](https://freshports.org/textproc/aspell-ispell) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:aspell |
 | [textproc/dom4j](https://freshports.org/textproc/dom4j) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dom4j_project:dom4j |
@@ -1934,6 +1932,7 @@ Date: Saturday, 04-Sep-21 02:49:20 UTC
 | [devel/pear-Horde_Thrift](https://freshports.org/devel/pear-Horde_Thrift) | horde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | horde:horde_thrift |
 | [devel/pear-PhpDocumentor](https://freshports.org/devel/pear-PhpDocumentor) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | joshua_eichorn:phpdocumentor |
 | [devel/pear-SebastianBergmann_Git](https://freshports.org/devel/pear-SebastianBergmann_Git) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | cygwin:git git:git git\-scm:git git_project:git gitforwindows:git jenkins:git |
+| [devel/pear-Symfony_Component_Console](https://freshports.org/devel/pear-Symfony_Component_Console) | wg@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | altiris:console |
 | [devel/pear-Symfony_Component_Finder](https://freshports.org/devel/pear-Symfony_Component_Finder) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apple:finder danielb:finder finder_project:finder |
 | [devel/pear-channel-doctrine](https://freshports.org/devel/pear-channel-doctrine) | wg@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | doctrine\-project:doctrine |
 | [devel/pear-channel-geshi](https://freshports.org/devel/pear-channel-geshi) | michael.osipov@siemens.com | ![missing](https://img.shields.io/badge/missing-orange) | geshi:geshi qbnz:geshi |
@@ -2104,8 +2103,6 @@ Date: Saturday, 04-Sep-21 02:49:20 UTC
 | [devel/sfml1](https://freshports.org/devel/sfml1) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | sfml_project:sfml |
 | [devel/simdjson](https://freshports.org/devel/simdjson) | olevole@olevole.ru | ![missing](https://img.shields.io/badge/missing-orange) | simdjson_project:simdjson |
 | [devel/slf4j](https://freshports.org/devel/slf4j) | skreuzer@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | qos:slf4j slf4j:slf4j |
-| [devel/sonar-scanner-cli](https://freshports.org/devel/sonar-scanner-cli) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonar-scanner-cli not found in DB |
-| [devel/sonarqube-ant-task](https://freshports.org/devel/sonarqube-ant-task) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonarqube-ant-task not found in DB |
 | [devel/stack](https://freshports.org/devel/stack) | haskell@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | stack_project:stack |
 | [devel/stb](https://freshports.org/devel/stb) | yuri@rawbw.com | ![missing](https://img.shields.io/badge/missing-orange) | stb_project:stb |
 | [devel/sysfsutils](https://freshports.org/devel/sysfsutils) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | sysfsutils_project:sysfsutils |
@@ -2706,7 +2703,6 @@ Date: Saturday, 04-Sep-21 02:49:20 UTC
 | [sysutils/u-boot-a13-olinuxino](https://freshports.org/sysutils/u-boot-a13-olinuxino) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-a64-olinuxino](https://freshports.org/sysutils/u-boot-a64-olinuxino) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-bananapi](https://freshports.org/sysutils/u-boot-bananapi) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
-| [sysutils/u-boot-bananapim2](https://freshports.org/sysutils/u-boot-bananapim2) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-chip](https://freshports.org/sysutils/u-boot-chip) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-clearfog](https://freshports.org/sysutils/u-boot-clearfog) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-cubieboard](https://freshports.org/sysutils/u-boot-cubieboard) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
