@@ -1,10 +1,11 @@
-Date: Friday, 03-Sep-21 20:30:24 UTC
+Date: Saturday, 04-Sep-21 02:49:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [devel/plasma5-plasma-sdk](https://freshports.org/devel/plasma5-plasma-sdk) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor plasma-sdk Product plasma-sdk not found in DB |
 | [devel/sonar-scanner-cli](https://freshports.org/devel/sonar-scanner-cli) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonar-scanner-cli not found in DB |
 | [devel/sonarqube-ant-task](https://freshports.org/devel/sonarqube-ant-task) | netchild@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor sonarsource Product sonarqube-ant-task not found in DB |
+| [devel/tlsh](https://freshports.org/devel/tlsh) | cgull@glup.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor trendmicro Product tlsh not found in DB |
 | [graphics/py-pillow](https://freshports.org/graphics/py-pillow) | koobs@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pillow Product pillow not found in DB |
 | [graphics/py-scikit-image](https://freshports.org/graphics/py-scikit-image) | makc@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor scikit-image Product scikit-image not found in DB |
 | [graphics/qgis-ltr](https://freshports.org/graphics/qgis-ltr) | rhurlin@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor qgis Product qgis not found in DB |
