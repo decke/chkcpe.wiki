@@ -1,4 +1,4 @@
-Date: Saturday, 04-Sep-21 12:26:03 UTC
+Date: Sunday, 05-Sep-21 02:45:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -428,7 +428,6 @@ Date: Saturday, 04-Sep-21 12:26:03 UTC
 | [dns/pdnsd](https://freshports.org/dns/pdnsd) | ashish@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [dns/powerdns](https://freshports.org/dns/powerdns) | tremere@cainites.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [dns/powerdns-recursor](https://freshports.org/dns/powerdns-recursor) | tremere@cainites.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [dns/py-ldns](https://freshports.org/dns/py-ldns) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [dns/samba-nsupdate](https://freshports.org/dns/samba-nsupdate) | timur@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [dns/yadifa](https://freshports.org/dns/yadifa) | freebsd@dns.company | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -578,7 +577,6 @@ Date: Saturday, 04-Sep-21 12:26:03 UTC
 | [graphics/potrace](https://freshports.org/graphics/potrace) | ps.ports@smyrak.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [graphics/py-graphviz](https://freshports.org/graphics/py-graphviz) | lbartoletti@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [graphics/py-pillow](https://freshports.org/graphics/py-pillow) | koobs@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [graphics/radiance](https://freshports.org/graphics/radiance) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [graphics/rawstudio](https://freshports.org/graphics/rawstudio) | samm@os2.kiev.ua | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [graphics/svgalib](https://freshports.org/graphics/svgalib) | zeising@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [graphics/synaesthesia](https://freshports.org/graphics/synaesthesia) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
