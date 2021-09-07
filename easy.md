@@ -1,4 +1,4 @@
-Date: Monday, 06-Sep-21 13:54:15 UTC
+Date: Tuesday, 07-Sep-21 02:42:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -184,6 +184,7 @@ Date: Monday, 06-Sep-21 13:54:15 UTC
 | [editors/libreoffice-fy](https://freshports.org/editors/libreoffice-fy) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-ga](https://freshports.org/editors/libreoffice-ga) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-gd](https://freshports.org/editors/libreoffice-gd) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
+| [editors/libreoffice-gl](https://freshports.org/editors/libreoffice-gl) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-gu](https://freshports.org/editors/libreoffice-gu) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-gug](https://freshports.org/editors/libreoffice-gug) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-hi](https://freshports.org/editors/libreoffice-hi) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
@@ -258,7 +259,7 @@ Date: Monday, 06-Sep-21 13:54:15 UTC
 | [finance/electrum](https://freshports.org/finance/electrum) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | electrum:electrum |
 | [finance/py-bitcoin](https://freshports.org/finance/py-bitcoin) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | bitcoin:bitcoin |
 | [games/doomsday](https://freshports.org/games/doomsday) | danilo@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | doomsday:doomsday |
-| [games/greed](https://freshports.org/games/greed) | culot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | greed:greed |
+| [games/greed](https://freshports.org/games/greed) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | greed:greed |
 | [games/jzip](https://freshports.org/games/jzip) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jzip:jzip |
 | [games/openarena](https://freshports.org/games/openarena) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | openarena:openarena |
 | [games/zoom](https://freshports.org/games/zoom) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | zoom:zoom |
@@ -307,7 +308,6 @@ Date: Monday, 06-Sep-21 13:54:15 UTC
 | [net/rubygem-whois](https://freshports.org/net/rubygem-whois) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | whois:whois |
 | [news/noffle](https://freshports.org/news/noffle) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | noffle:noffle |
 | [polish/libreoffice](https://freshports.org/polish/libreoffice) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
-| [portuguese/libreoffice](https://freshports.org/portuguese/libreoffice) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [portuguese/libreoffice-pt_BR](https://freshports.org/portuguese/libreoffice-pt_BR) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [print/lilypond-devel](https://freshports.org/print/lilypond-devel) | m.ne@gmx.net | ![missing](https://img.shields.io/badge/missing-orange) | lilypond:lilypond |
 | [print/rtf2latex2e](https://freshports.org/print/rtf2latex2e) | martin.dieringer@gmx.de | ![missing](https://img.shields.io/badge/missing-orange) | rtf2latex2e:rtf2latex2e |
