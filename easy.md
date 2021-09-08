@@ -1,4 +1,4 @@
-Date: Tuesday, 07-Sep-21 02:42:42 UTC
+Date: Wednesday, 08-Sep-21 02:44:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -308,6 +308,7 @@ Date: Tuesday, 07-Sep-21 02:42:42 UTC
 | [net/rubygem-whois](https://freshports.org/net/rubygem-whois) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | whois:whois |
 | [news/noffle](https://freshports.org/news/noffle) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | noffle:noffle |
 | [polish/libreoffice](https://freshports.org/polish/libreoffice) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
+| [portuguese/libreoffice](https://freshports.org/portuguese/libreoffice) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [portuguese/libreoffice-pt_BR](https://freshports.org/portuguese/libreoffice-pt_BR) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [print/lilypond-devel](https://freshports.org/print/lilypond-devel) | m.ne@gmx.net | ![missing](https://img.shields.io/badge/missing-orange) | lilypond:lilypond |
 | [print/rtf2latex2e](https://freshports.org/print/rtf2latex2e) | martin.dieringer@gmx.de | ![missing](https://img.shields.io/badge/missing-orange) | rtf2latex2e:rtf2latex2e |
