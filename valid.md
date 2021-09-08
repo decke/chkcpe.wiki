@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Sep-21 12:55:20 UTC
+Date: Wednesday, 08-Sep-21 13:25:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -858,7 +858,6 @@ Date: Wednesday, 08-Sep-21 12:55:20 UTC
 | [net/tshark-lite](https://freshports.org/net/tshark-lite) | marcus@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/vino](https://freshports.org/net/vino) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/wireshark](https://freshports.org/net/wireshark) | marcus@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [net/wireshark-lite](https://freshports.org/net/wireshark-lite) | marcus@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/zebra](https://freshports.org/net/zebra) | bdrewery@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [news/inn-current](https://freshports.org/news/inn-current) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |

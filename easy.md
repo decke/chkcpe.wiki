@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Sep-21 12:55:21 UTC
+Date: Wednesday, 08-Sep-21 13:25:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -160,7 +160,6 @@ Date: Wednesday, 08-Sep-21 12:55:21 UTC
 | [editors/libreoffice-kok](https://freshports.org/editors/libreoffice-kok) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-ks](https://freshports.org/editors/libreoffice-ks) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-lb](https://freshports.org/editors/libreoffice-lb) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
-| [editors/libreoffice-lo](https://freshports.org/editors/libreoffice-lo) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-lt](https://freshports.org/editors/libreoffice-lt) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-lv](https://freshports.org/editors/libreoffice-lv) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-mai](https://freshports.org/editors/libreoffice-mai) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |

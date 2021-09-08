@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Sep-21 12:55:20 UTC
+Date: Wednesday, 08-Sep-21 13:25:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -35,6 +35,7 @@ Date: Wednesday, 08-Sep-21 12:55:20 UTC
 | [devel/log4sh](https://freshports.org/devel/log4sh) | lx@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor log4sh Product log4sh not found in DB |
 | [devel/m4](https://freshports.org/devel/m4) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor gnu Product m4 not found in DB |
 | [devel/qgit](https://freshports.org/devel/qgit) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor qgit Product qgit not found in DB |
+| [devel/svntrac](https://freshports.org/devel/svntrac) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor cvstrac Product cvstrac not found in DB |
 | [dns/dnrd](https://freshports.org/dns/dnrd) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor dnrd Product dnrd not found in DB |
 | [dns/pdnsd](https://freshports.org/dns/pdnsd) | ashish@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor pdnsd Product pdnsd not found in DB |
 | [dns/powerdns](https://freshports.org/dns/powerdns) | tremere@cainites.net | ![invalid](https://img.shields.io/badge/invalid-red) | Vendor powerdns Product powerdns not found in DB |
