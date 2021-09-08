@@ -1,12 +1,10 @@
-Date: Wednesday, 08-Sep-21 18:55:50 UTC
+Date: Wednesday, 08-Sep-21 21:10:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [lang/python](https://freshports.org/lang/python) | python@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | python:python |
 | [shells/zsh](https://freshports.org/shells/zsh) | bapt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | zsh:zsh |
 | [audio/mpg123](https://freshports.org/audio/mpg123) | novel@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mpg123:mpg123 |
 | [mail/qmail](https://freshports.org/mail/qmail) | erdgeist@erdgeist.org | ![missing](https://img.shields.io/badge/missing-orange) | netqmail:netqmail |
-| [x11-wm/xfce4](https://freshports.org/x11-wm/xfce4) | xfce@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | xfce:xfce |
 | [print/pecl-pdflib](https://freshports.org/print/pecl-pdflib) | ale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pdflib:pdflib |
 | [www/linux-opera](https://freshports.org/www/linux-opera) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | opera:opera |
 | [x11-wm/enlightenment](https://freshports.org/x11-wm/enlightenment) | enlightenment@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | enlightenment:enlightenment |
@@ -38,7 +36,6 @@ Date: Wednesday, 08-Sep-21 18:55:50 UTC
 | [devel/libgit2](https://freshports.org/devel/libgit2) | mfechner@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libgit2:libgit2 |
 | [devel/py-freebsd](https://freshports.org/devel/py-freebsd) | python@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freebsd:freebsd |
 | [devel/py-lxml](https://freshports.org/devel/py-lxml) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lxml:lxml |
-| [japanese/namazu2](https://freshports.org/japanese/namazu2) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | namazu:namazu |
 | [mail/exim-doc-postscript](https://freshports.org/mail/exim-doc-postscript) | fluffy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | exim:exim |
 | [security/py-gnupg](https://freshports.org/security/py-gnupg) | cs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnupg:gnupg |
 | [devel/arduino](https://freshports.org/devel/arduino) | leres@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | arduino:arduino |
@@ -97,6 +94,7 @@ Date: Wednesday, 08-Sep-21 18:55:50 UTC
 | [databases/php-tarantool](https://freshports.org/databases/php-tarantool) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tarantool:tarantool |
 | [databases/phpliteadmin](https://freshports.org/databases/phpliteadmin) | ports@freebsd.org | ![missing](https://img.shields.io/badge/missing-orange) | phpliteadmin:phpliteadmin |
 | [databases/py-tarantool](https://freshports.org/databases/py-tarantool) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tarantool:tarantool |
+| [databases/rubygem-tarantool](https://freshports.org/databases/rubygem-tarantool) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tarantool:tarantool |
 | [devel/R-cran-caret](https://freshports.org/devel/R-cran-caret) | tota@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | caret:caret |
 | [devel/elixir-quantum](https://freshports.org/devel/elixir-quantum) | erlang@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | quantum:quantum |
 | [devel/p5-JQuery](https://freshports.org/devel/p5-JQuery) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | jquery:jquery |

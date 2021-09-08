@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Sep-21 18:55:50 UTC
+Date: Wednesday, 08-Sep-21 21:10:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -148,6 +148,8 @@ Date: Wednesday, 08-Sep-21 18:55:50 UTC
 | [databases/mongodb50](https://freshports.org/databases/mongodb50) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [databases/mysql-connector-java](https://freshports.org/databases/mysql-connector-java) | ultima@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [databases/mysql-connector-java51](https://freshports.org/databases/mysql-connector-java51) | ultima@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [databases/mysql55-client](https://freshports.org/databases/mysql55-client) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [databases/mysql55-server](https://freshports.org/databases/mysql55-server) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [databases/mysql56-client](https://freshports.org/databases/mysql56-client) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [databases/mysql56-server](https://freshports.org/databases/mysql56-server) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [databases/mysql57-client](https://freshports.org/databases/mysql57-client) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -882,6 +884,7 @@ Date: Wednesday, 08-Sep-21 18:55:50 UTC
 | [net/dhcpcd](https://freshports.org/net/dhcpcd) | driesm.michiels@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/echoping](https://freshports.org/net/echoping) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/freeradius3](https://freshports.org/net/freeradius3) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [net/freerdp](https://freshports.org/net/freerdp) | vvd@unislabs.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/freeswitch](https://freshports.org/net/freeswitch) | pi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/gnu-radius](https://freshports.org/net/gnu-radius) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/haproxy](https://freshports.org/net/haproxy) | demon@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -1025,6 +1028,7 @@ Date: Wednesday, 08-Sep-21 18:55:50 UTC
 | [security/keybase](https://freshports.org/security/keybase) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [security/kgpg](https://freshports.org/security/kgpg) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [security/krb5](https://freshports.org/security/krb5) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [security/krb5-117](https://freshports.org/security/krb5-117) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [security/krb5-118](https://freshports.org/security/krb5-118) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [security/krb5-119](https://freshports.org/security/krb5-119) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [security/krb5-devel](https://freshports.org/security/krb5-devel) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -1244,6 +1248,7 @@ Date: Wednesday, 08-Sep-21 18:55:50 UTC
 | [textproc/po4a](https://freshports.org/textproc/po4a) | dbaio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [textproc/py-libxml2](https://freshports.org/textproc/py-libxml2) | desktop@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [textproc/py-pygments](https://freshports.org/textproc/py-pygments) | nivit@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [textproc/py-pygments-25](https://freshports.org/textproc/py-pygments-25) | nivit@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [textproc/tkdiff](https://freshports.org/textproc/tkdiff) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [textproc/txt2man](https://freshports.org/textproc/txt2man) | eduardo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [textproc/unrtf](https://freshports.org/textproc/unrtf) | jharris@widomaker.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -1270,6 +1275,7 @@ Date: Wednesday, 08-Sep-21 18:55:50 UTC
 | [www/efront](https://freshports.org/www/efront) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [www/elgg](https://freshports.org/www/elgg) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [www/elinks](https://freshports.org/www/elinks) | beat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [www/epiphany](https://freshports.org/www/epiphany) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [www/erlang-mochiweb](https://freshports.org/www/erlang-mochiweb) | erlang@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [www/fancybox](https://freshports.org/www/fancybox) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [www/fcgi](https://freshports.org/www/fcgi) | john@essenz.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
