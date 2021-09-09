@@ -1,9 +1,7 @@
-Date: Wednesday, 08-Sep-21 21:10:22 UTC
+Date: Thursday, 09-Sep-21 02:40:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [shells/zsh](https://freshports.org/shells/zsh) | bapt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | zsh:zsh |
-| [audio/mpg123](https://freshports.org/audio/mpg123) | novel@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mpg123:mpg123 |
 | [mail/qmail](https://freshports.org/mail/qmail) | erdgeist@erdgeist.org | ![missing](https://img.shields.io/badge/missing-orange) | netqmail:netqmail |
 | [print/pecl-pdflib](https://freshports.org/print/pecl-pdflib) | ale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pdflib:pdflib |
 | [www/linux-opera](https://freshports.org/www/linux-opera) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | opera:opera |
@@ -36,6 +34,7 @@ Date: Wednesday, 08-Sep-21 21:10:22 UTC
 | [devel/libgit2](https://freshports.org/devel/libgit2) | mfechner@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libgit2:libgit2 |
 | [devel/py-freebsd](https://freshports.org/devel/py-freebsd) | python@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | freebsd:freebsd |
 | [devel/py-lxml](https://freshports.org/devel/py-lxml) | amdmi3@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | lxml:lxml |
+| [japanese/namazu2](https://freshports.org/japanese/namazu2) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | namazu:namazu |
 | [mail/exim-doc-postscript](https://freshports.org/mail/exim-doc-postscript) | fluffy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | exim:exim |
 | [security/py-gnupg](https://freshports.org/security/py-gnupg) | cs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnupg:gnupg |
 | [devel/arduino](https://freshports.org/devel/arduino) | leres@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | arduino:arduino |
@@ -197,7 +196,6 @@ Date: Wednesday, 08-Sep-21 21:10:22 UTC
 | [editors/libreoffice-ta](https://freshports.org/editors/libreoffice-ta) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-te](https://freshports.org/editors/libreoffice-te) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-tg](https://freshports.org/editors/libreoffice-tg) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
-| [editors/libreoffice-th](https://freshports.org/editors/libreoffice-th) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-tn](https://freshports.org/editors/libreoffice-tn) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-tr](https://freshports.org/editors/libreoffice-tr) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-ts](https://freshports.org/editors/libreoffice-ts) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
