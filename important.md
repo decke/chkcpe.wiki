@@ -1,4 +1,4 @@
-Date: Friday, 10-Sep-21 21:38:04 UTC
+Date: Saturday, 11-Sep-21 02:43:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -192,7 +192,6 @@ Date: Friday, 10-Sep-21 21:38:04 UTC
 | [devel/qt5-core](https://freshports.org/devel/qt5-core) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | api\-platform:core mobileiron:core ractf:core |
 | [multimedia/mediainfo](https://freshports.org/multimedia/mediainfo) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | mediaarea:mediainfo |
 | [net/x11vnc](https://freshports.org/net/x11vnc) | dinoex@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | x11vnc_project:x11vnc |
-| [print/t1utils](https://freshports.org/print/t1utils) | mwm@mired.org | ![missing](https://img.shields.io/badge/missing-orange) | t1utils_project:t1utils |
 | [www/p5-libapreq2](https://freshports.org/www/p5-libapreq2) | pi@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:libapreq2 |
 | [www/polipo](https://freshports.org/www/polipo) | frank@pinky.sax.de | ![missing](https://img.shields.io/badge/missing-orange) | polipo_project:polipo |
 | [x11-themes/gnome-icons-crystal](https://freshports.org/x11-themes/gnome-icons-crystal) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nuuo:crystal |
@@ -1090,7 +1089,6 @@ Date: Friday, 10-Sep-21 21:38:04 UTC
 | [www/rubygem-rack16](https://freshports.org/www/rubygem-rack16) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rack_project:rack |
 | [www/rubygem-rest-client](https://freshports.org/www/rubygem-rest-client) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | rest\-client_project:rest\-client |
 | [www/rubygem-sinatra1](https://freshports.org/www/rubygem-sinatra1) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | sinatrarb:sinatra |
-| [www/selenium](https://freshports.org/www/selenium) | daniel@blodan.se | ![missing](https://img.shields.io/badge/missing-orange) | jenkins:selenium |
 | [www/smarty3](https://freshports.org/www/smarty3) | ports@michael-fausten.de | ![missing](https://img.shields.io/badge/missing-orange) | newmediacompany:smarty smarty:smarty |
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | inverse:sogo |
 | [www/surf](https://freshports.org/www/surf) | dmgk@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | suckless:surf |
@@ -1564,6 +1562,8 @@ Date: Friday, 10-Sep-21 21:38:04 UTC
 | [editors/libreoffice-ckb](https://freshports.org/editors/libreoffice-ckb) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-cs](https://freshports.org/editors/libreoffice-cs) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-cy](https://freshports.org/editors/libreoffice-cy) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
+| [editors/libreoffice-da](https://freshports.org/editors/libreoffice-da) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
+| [editors/libreoffice-dgo](https://freshports.org/editors/libreoffice-dgo) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-dsb](https://freshports.org/editors/libreoffice-dsb) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-dz](https://freshports.org/editors/libreoffice-dz) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-el](https://freshports.org/editors/libreoffice-el) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
@@ -1643,6 +1643,7 @@ Date: Friday, 10-Sep-21 21:38:04 UTC
 | [editors/libreoffice-ts](https://freshports.org/editors/libreoffice-ts) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-tt](https://freshports.org/editors/libreoffice-tt) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-ug](https://freshports.org/editors/libreoffice-ug) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
+| [editors/libreoffice-uz](https://freshports.org/editors/libreoffice-uz) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-ve](https://freshports.org/editors/libreoffice-ve) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-vec](https://freshports.org/editors/libreoffice-vec) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-xh](https://freshports.org/editors/libreoffice-xh) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
@@ -2056,6 +2057,7 @@ Date: Friday, 10-Sep-21 21:38:04 UTC
 | [sysutils/u-boot-orangepi-plus-2e](https://freshports.org/sysutils/u-boot-orangepi-plus-2e) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-orangepi-r1](https://freshports.org/sysutils/u-boot-orangepi-r1) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-orangepi-zero](https://freshports.org/sysutils/u-boot-orangepi-zero) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
+| [sysutils/u-boot-orangepi-zero-plus](https://freshports.org/sysutils/u-boot-orangepi-zero-plus) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-pandaboard](https://freshports.org/sysutils/u-boot-pandaboard) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-pcduino3](https://freshports.org/sysutils/u-boot-pcduino3) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
 | [sysutils/u-boot-pine-h64](https://freshports.org/sysutils/u-boot-pine-h64) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | denx:u\-boot |
@@ -2191,6 +2193,7 @@ Date: Friday, 10-Sep-21 21:38:04 UTC
 | [www/mirrorselect](https://freshports.org/www/mirrorselect) | aly@aaronly.me | ![missing](https://img.shields.io/badge/missing-orange) | gentoo:mirrorselect |
 | [www/mongoose](https://freshports.org/www/mongoose) | lytboris@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | cesanta:mongoose mongoosejs:mongoose |
 | [www/nextcloud-deck](https://freshports.org/www/nextcloud-deck) | brnrd@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | nextcloud:deck |
+| [www/nextcloud-forms](https://freshports.org/www/nextcloud-forms) | brnrd@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | forms_project:forms madeit:forms oracle:forms |
 | [www/nextcloud-notes](https://freshports.org/www/nextcloud-notes) | brnrd@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | hcltech:notes ibm:notes samsung:notes |
 | [www/osticket](https://freshports.org/www/osticket) | otis@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | enhancesoft:osticket osticket:osticket |
 | [www/p5-Ark](https://freshports.org/www/p5-Ark) | kuriyama@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:ark |
