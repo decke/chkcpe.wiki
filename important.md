@@ -1,4 +1,4 @@
-Date: Saturday, 11-Sep-21 12:16:40 UTC
+Date: Sunday, 12-Sep-21 02:40:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -947,7 +947,6 @@ Date: Saturday, 11-Sep-21 12:16:40 UTC
 | [net/libzapojit](https://freshports.org/net/libzapojit) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:libzapojit |
 | [net/messagelib](https://freshports.org/net/messagelib) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:messagelib |
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | linuxfoundation:nats\-server |
-| [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wouter_verhelst:nbd |
 | [net/ndpi](https://freshports.org/net/ndpi) | madpilot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ntop:ndpi |
 | [net/onedrive](https://freshports.org/net/onedrive) | hiroo.ono+freebsd@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | microsoft:onedrive |
 | [net/p5-XML-RPC](https://freshports.org/net/p5-XML-RPC) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:xml\-rpc |
@@ -1575,6 +1574,7 @@ Date: Saturday, 11-Sep-21 12:16:40 UTC
 | [editors/libreoffice-fy](https://freshports.org/editors/libreoffice-fy) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-ga](https://freshports.org/editors/libreoffice-ga) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-gd](https://freshports.org/editors/libreoffice-gd) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
+| [editors/libreoffice-gl](https://freshports.org/editors/libreoffice-gl) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-gu](https://freshports.org/editors/libreoffice-gu) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-gug](https://freshports.org/editors/libreoffice-gug) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
 | [editors/libreoffice-hi](https://freshports.org/editors/libreoffice-hi) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
