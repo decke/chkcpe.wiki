@@ -1,4 +1,4 @@
-Date: Monday, 13-Sep-21 02:40:37 UTC
+Date: Monday, 13-Sep-21 13:05:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -42,6 +42,8 @@ Date: Monday, 13-Sep-21 02:40:37 UTC
 | [www/py-gunicorn](https://freshports.org/www/py-gunicorn) | koobs@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gunicorn:gunicorn |
 | [www/py-httpie](https://freshports.org/www/py-httpie) | ale@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | httpie:httpie |
 | [archivers/rubygem-minitar](https://freshports.org/archivers/rubygem-minitar) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | minitar:minitar |
+| [audio/linux-c7-pulseaudio-libs](https://freshports.org/audio/linux-c7-pulseaudio-libs) | emulation@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pulseaudio:pulseaudio |
+| [audio/linux-c7-pulseaudio-utils](https://freshports.org/audio/linux-c7-pulseaudio-utils) | emulation@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | pulseaudio:pulseaudio |
 | [chinese/wordpress-zh_CN](https://freshports.org/chinese/wordpress-zh_CN) | joneum@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wordpress:wordpress |
 | [chinese/wordpress-zh_TW](https://freshports.org/chinese/wordpress-zh_TW) | joneum@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wordpress:wordpress |
 | [databases/py-whisper](https://freshports.org/databases/py-whisper) | skreuzer@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | whisper:whisper |
