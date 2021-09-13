@@ -1,4 +1,4 @@
-Date: Sunday, 12-Sep-21 02:40:46 UTC
+Date: Monday, 13-Sep-21 02:40:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -947,6 +947,7 @@ Date: Sunday, 12-Sep-21 02:40:46 UTC
 | [net/libzapojit](https://freshports.org/net/libzapojit) | gnome@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnome:libzapojit |
 | [net/messagelib](https://freshports.org/net/messagelib) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | kde:messagelib |
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | linuxfoundation:nats\-server |
+| [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | wouter_verhelst:nbd |
 | [net/ndpi](https://freshports.org/net/ndpi) | madpilot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | ntop:ndpi |
 | [net/onedrive](https://freshports.org/net/onedrive) | hiroo.ono+freebsd@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | microsoft:onedrive |
 | [net/p5-XML-RPC](https://freshports.org/net/p5-XML-RPC) | perl@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | apache:xml\-rpc |
@@ -1438,6 +1439,7 @@ Date: Sunday, 12-Sep-21 02:40:46 UTC
 | [devel/py-watermark](https://freshports.org/devel/py-watermark) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | marekkis:watermark |
 | [devel/py-websockets](https://freshports.org/devel/py-websockets) | ehaupt@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | myks:websockets websockets_project:websockets |
 | [devel/qbs](https://freshports.org/devel/qbs) | kde@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | qbs_project:qbs |
+| [devel/quantum](https://freshports.org/devel/quantum) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | quantum:quantum |
 | [devel/rapidjson](https://freshports.org/devel/rapidjson) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tencent:rapidjson |
 | [devel/riscv32-unknown-elf-gcc](https://freshports.org/devel/riscv32-unknown-elf-gcc) | manu@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:gcc groups_communities_and_co_project:gcc |
 | [devel/riscv64-gcc](https://freshports.org/devel/riscv64-gcc) | lwhsu@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | gnu:gcc groups_communities_and_co_project:gcc |

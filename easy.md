@@ -1,4 +1,4 @@
-Date: Sunday, 12-Sep-21 02:40:46 UTC
+Date: Monday, 13-Sep-21 02:40:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -83,6 +83,7 @@ Date: Sunday, 12-Sep-21 02:40:46 UTC
 | [devel/pecl-msgpack](https://freshports.org/devel/pecl-msgpack) | fluffy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | msgpack:msgpack |
 | [devel/pecl-swoole](https://freshports.org/devel/pecl-swoole) | vanilla@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | swoole:swoole |
 | [devel/py-codecov](https://freshports.org/devel/py-codecov) | ygy@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | codecov:codecov |
+| [devel/quantum](https://freshports.org/devel/quantum) | yuri@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | quantum:quantum |
 | [devel/rubygem-delegate](https://freshports.org/devel/rubygem-delegate) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | delegate:delegate |
 | [devel/rubygem-redis-store](https://freshports.org/devel/rubygem-redis-store) | ruby@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | redis\-store:redis\-store |
 | [editors/libreoffice-af](https://freshports.org/editors/libreoffice-af) | office@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | libreoffice:libreoffice |
