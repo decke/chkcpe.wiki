@@ -1,4 +1,4 @@
-Date: Monday, 13-Sep-21 13:05:12 UTC
+Date: Monday, 13-Sep-21 13:28:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1705,7 +1705,6 @@ Date: Monday, 13-Sep-21 13:05:12 UTC
 | [sysutils/cronic](https://freshports.org/sysutils/cronic) | dharrigan@gmail.com | ![missing](https://img.shields.io/badge/missing-orange) | cronic_project:cronic |
 | [sysutils/devcpu-data](https://freshports.org/sysutils/devcpu-data) | sbruno@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | alex_barth:data drupal:data |
 | [sysutils/dmg2img](https://freshports.org/sysutils/dmg2img) | sunpoet@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dmg2img_project:dmg2img |
-| [sysutils/docker](https://freshports.org/sysutils/docker) | ports@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | docker:docker jenkins:docker redhat:docker synology:docker |
 | [sysutils/dtc](https://freshports.org/sysutils/dtc) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | dtc_project:dtc |
 | [sysutils/duplicity](https://freshports.org/sysutils/duplicity) | dbaio@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | debian:duplicity duplicity_project:duplicity |
 | [sysutils/edk2](https://freshports.org/sysutils/edk2) | uboot@FreeBSD.org | ![missing](https://img.shields.io/badge/missing-orange) | tianocore:edk2 |
