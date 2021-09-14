@@ -1,4 +1,4 @@
-Date: Tuesday, 14-Sep-21 15:25:30 UTC
+Date: Tuesday, 14-Sep-21 16:31:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1211,7 +1211,6 @@ Date: Tuesday, 14-Sep-21 15:25:30 UTC
 | [sysutils/fusefs-afuse](https://freshports.org/sysutils/fusefs-afuse) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/gkrellm2](https://freshports.org/sysutils/gkrellm2) | ume@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/graylog](https://freshports.org/sysutils/graylog) | dch@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [sysutils/grub2-efi](https://freshports.org/sysutils/grub2-efi) | kevlo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/grub2-pcbsd](https://freshports.org/sysutils/grub2-pcbsd) | kevlo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/helm](https://freshports.org/sysutils/helm) | danilo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/htop](https://freshports.org/sysutils/htop) | gaod@hychen.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
