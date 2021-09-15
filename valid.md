@@ -1,4 +1,4 @@
-Date: Wednesday, 15-Sep-21 21:07:38 UTC
+Date: Wednesday, 15-Sep-21 21:15:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -978,7 +978,6 @@ Date: Wednesday, 15-Sep-21 21:07:38 UTC
 | [net/corosync2](https://freshports.org/net/corosync2) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/corosync3](https://freshports.org/net/corosync3) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/delegate](https://freshports.org/net/delegate) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [net/dhcpcd](https://freshports.org/net/dhcpcd) | driesm.michiels@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/echoping](https://freshports.org/net/echoping) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/freediameter](https://freshports.org/net/freediameter) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [net/freeradius3](https://freshports.org/net/freeradius3) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -1257,6 +1256,8 @@ Date: Wednesday, 15-Sep-21 21:07:38 UTC
 | [sysutils/cfengine-masterfiles-devel](https://freshports.org/sysutils/cfengine-masterfiles-devel) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles310](https://freshports.org/sysutils/cfengine-masterfiles310) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles311](https://freshports.org/sysutils/cfengine-masterfiles311) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [sysutils/cfengine-masterfiles315](https://freshports.org/sysutils/cfengine-masterfiles315) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [sysutils/cfengine-masterfiles316](https://freshports.org/sysutils/cfengine-masterfiles316) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles317](https://freshports.org/sysutils/cfengine-masterfiles317) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles318](https://freshports.org/sysutils/cfengine-masterfiles318) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine310](https://freshports.org/sysutils/cfengine310) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -1284,8 +1285,6 @@ Date: Wednesday, 15-Sep-21 21:07:38 UTC
 | [sysutils/k4dirstat](https://freshports.org/sysutils/k4dirstat) | danilo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/less](https://freshports.org/sysutils/less) | jharris@widomaker.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/libcdio](https://freshports.org/sysutils/libcdio) | jhale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [sysutils/loganalyzer](https://freshports.org/sysutils/loganalyzer) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [sysutils/logrotate](https://freshports.org/sysutils/logrotate) | js@iksz.hu | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/logstash6](https://freshports.org/sysutils/logstash6) | elastic@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/logstash7](https://freshports.org/sysutils/logstash7) | elastic@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/lsof](https://freshports.org/sysutils/lsof) | ler@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
