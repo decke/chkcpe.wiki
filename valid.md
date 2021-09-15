@@ -1,4 +1,4 @@
-Date: Wednesday, 15-Sep-21 20:39:45 UTC
+Date: Wednesday, 15-Sep-21 21:07:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -686,6 +686,7 @@ Date: Wednesday, 15-Sep-21 20:39:45 UTC
 | [irc/kvirc](https://freshports.org/irc/kvirc) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | fgsch@lodoss.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/quassel](https://freshports.org/irc/quassel) | fluffy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [irc/quassel-core](https://freshports.org/irc/quassel-core) | fluffy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/srvx](https://freshports.org/irc/srvx) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/unreal](https://freshports.org/irc/unreal) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/weechat](https://freshports.org/irc/weechat) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -799,6 +800,8 @@ Date: Wednesday, 15-Sep-21 20:39:45 UTC
 | [mail/fetchmail](https://freshports.org/mail/fetchmail) | chalpin@cs.wisc.edu | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [mail/gnubiff](https://freshports.org/mail/gnubiff) | tdb@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [mail/gnumail](https://freshports.org/mail/gnumail) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [mail/horde-imp](https://freshports.org/mail/horde-imp) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [mail/horde-ingo](https://freshports.org/mail/horde-ingo) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [mail/horde-turba](https://freshports.org/mail/horde-turba) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [mail/horde-webmail](https://freshports.org/mail/horde-webmail) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
@@ -1254,8 +1257,6 @@ Date: Wednesday, 15-Sep-21 20:39:45 UTC
 | [sysutils/cfengine-masterfiles-devel](https://freshports.org/sysutils/cfengine-masterfiles-devel) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles310](https://freshports.org/sysutils/cfengine-masterfiles310) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles311](https://freshports.org/sysutils/cfengine-masterfiles311) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [sysutils/cfengine-masterfiles315](https://freshports.org/sysutils/cfengine-masterfiles315) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
-| [sysutils/cfengine-masterfiles316](https://freshports.org/sysutils/cfengine-masterfiles316) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles317](https://freshports.org/sysutils/cfengine-masterfiles317) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine-masterfiles318](https://freshports.org/sysutils/cfengine-masterfiles318) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [sysutils/cfengine310](https://freshports.org/sysutils/cfengine310) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
