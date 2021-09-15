@@ -1,4 +1,4 @@
-Date: Wednesday, 15-Sep-21 12:06:35 UTC
+Date: Wednesday, 15-Sep-21 18:52:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -650,6 +650,7 @@ Date: Wednesday, 15-Sep-21 12:06:35 UTC
 | [irc/ezbounce](https://freshports.org/irc/ezbounce) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/inspircd](https://freshports.org/irc/inspircd) | driesm.michiels@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/ircII](https://freshports.org/irc/ircII) | andrew@tao11.riddles.org.uk | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
+| [irc/irssi](https://freshports.org/irc/irssi) | dor.bsd@xm0.uk | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/konversation](https://freshports.org/irc/konversation) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/kvirc](https://freshports.org/irc/kvirc) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | fgsch@lodoss.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | found CPE |
