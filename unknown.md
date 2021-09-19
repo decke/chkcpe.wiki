@@ -1,4 +1,4 @@
-Date: Sunday, 19-Sep-21 02:45:12 UTC
+Date: Sunday, 19-Sep-21 17:18:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -34,6 +34,7 @@ Date: Sunday, 19-Sep-21 02:45:12 UTC
 | [arabic/khotot](https://freshports.org/arabic/khotot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [arabic/libitl](https://freshports.org/arabic/libitl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/9e](https://freshports.org/archivers/9e) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/R-cran-zip](https://freshports.org/archivers/R-cran-zip) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/amigadepacker](https://freshports.org/archivers/amigadepacker) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/arj](https://freshports.org/archivers/arj) | garga@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/atool](https://freshports.org/archivers/atool) | mcy@lm7.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1002,4 +1003,3 @@ Date: Sunday, 19-Sep-21 02:45:12 UTC
 | [audio/stmp](https://freshports.org/audio/stmp) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stone-phaser-lv2](https://freshports.org/audio/stone-phaser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/strawberry](https://freshports.org/audio/strawberry) | menelkir@itroll.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/streamtranscoder](https://freshports.org/audio/streamtranscoder) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
