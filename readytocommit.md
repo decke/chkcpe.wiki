@@ -1,17 +1,8 @@
-Date: Monday, 20-Sep-21 13:14:45 UTC
+Date: Monday, 20-Sep-21 15:13:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/ha](https://freshports.org/archivers/ha) | ak@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:linux-ha:ha:*:*:*:*:*:*:*:*` |
-| [archivers/snappy](https://freshports.org/archivers/snappy) | vanilla@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:google:snappy:*:*:*:*:*:*:*:*` |
-| [audio/libgig](https://freshports.org/audio/libgig) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:linuxsampler:libgig:*:*:*:*:*:*:*:*` |
-| [audio/mp3gain](https://freshports.org/audio/mp3gain) | dinoex@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mp3gain_project:mp3gain:*:*:*:*:*:*:*:*` |
-| [comms/nmealib](https://freshports.org/comms/nmealib) | skreuzer@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nmealib_project:nmealib:*:*:*:*:*:*:*:*` |
-| [comms/snap7](https://freshports.org/comms/snap7) | vova@fbsd.ru | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:snap7_project:snap7:*:*:*:*:*:*:*:*` |
 | [databases/R-cran-RMySQL](https://freshports.org/databases/R-cran-RMySQL) | tota@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:r-consortium:rmysql:*:*:*:*:*:*:*:*` |
-| [databases/hiredis](https://freshports.org/databases/hiredis) | olgeni@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:redislabs:hiredis:*:*:*:*:*:*:*:*` |
-| [databases/jasperreports](https://freshports.org/databases/jasperreports) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:jaspersoft:jasperreports:*:*:*:*:*:*:*:*` |
-| [databases/sqliteodbc](https://freshports.org/databases/sqliteodbc) | madpilot@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:sqliteodbc_project:sqliteodbc:*:*:*:*:*:*:*:*` |
 | [devel/etcd34](https://freshports.org/devel/etcd34) | olgeni@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:etcd:etcd:*:*:*:*:*:*:*:*` |
 | [devel/fossil](https://freshports.org/devel/fossil) | gahr@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:fossil-scm:fossil:*:*:*:*:*:*:*:*` |
 | [devel/gradle](https://freshports.org/devel/gradle) | ygy@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gradle:gradle:*:*:*:*:*:*:*:*` |
