@@ -1,4 +1,4 @@
-Date: Tuesday, 21-Sep-21 13:27:23 UTC
+Date: Tuesday, 21-Sep-21 15:04:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -83,7 +83,7 @@ Date: Tuesday, 21-Sep-21 13:27:23 UTC
 | [archivers/lzip](https://freshports.org/archivers/lzip) | gerald@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lziprecover](https://freshports.org/archivers/lziprecover) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzlib](https://freshports.org/archivers/lzlib) | delphij@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/lzma](https://freshports.org/archivers/lzma) | ndowens@yahoo.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/lzma](https://freshports.org/archivers/lzma) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzmalib](https://freshports.org/archivers/lzmalib) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzop](https://freshports.org/archivers/lzop) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/makeself](https://freshports.org/archivers/makeself) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |

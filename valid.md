@@ -1,4 +1,4 @@
-Date: Tuesday, 21-Sep-21 13:27:23 UTC
+Date: Tuesday, 21-Sep-21 15:04:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -747,7 +747,7 @@ Date: Tuesday, 21-Sep-21 13:27:23 UTC
 | [irc/quassel-core](https://freshports.org/irc/quassel-core) | fluffy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:quassel-irc:quassel_irc:0.14.r1:*:*:*:*:freebsd13:x64:0` |
 | [irc/srvx](https://freshports.org/irc/srvx) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:srvx:srvx:1.3.1:*:*:*:*:freebsd13:x64:0` |
 | [irc/unreal](https://freshports.org/irc/unreal) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:unrealircd:unrealircd:3.2.10.7:*:*:*:*:freebsd13:x64:0` |
-| [irc/weechat](https://freshports.org/irc/weechat) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:weechat:weechat:3.2.1:*:*:*:*:freebsd13:x64:0` |
+| [irc/weechat](https://freshports.org/irc/weechat) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:weechat:weechat:3.3:*:*:*:*:freebsd13:x64:0` |
 | [irc/znc](https://freshports.org/irc/znc) | dbaio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:znc:znc:1.8.2:*:*:*:*:freebsd13:x64:2` |
 | [japanese/eterm](https://freshports.org/japanese/eterm) | nobutaka@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:eterm_project:eterm:0.9.6:*:*:*:*:freebsd13:x64:5` |
 | [japanese/gd](https://freshports.org/japanese/gd) | ichiro@ichiro.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libgd:libgd:2.3.1:*:*:*:*:freebsd13:x64:0` |
