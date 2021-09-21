@@ -1,4 +1,4 @@
-Date: Tuesday, 21-Sep-21 15:04:02 UTC
+Date: Tuesday, 21-Sep-21 20:26:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -325,7 +325,7 @@ Date: Tuesday, 21-Sep-21 15:04:02 UTC
 | [astro/swe](https://freshports.org/astro/swe) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tclgeomap](https://freshports.org/astro/tclgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tkgeomap](https://freshports.org/astro/tkgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/wcslib](https://freshports.org/astro/wcslib) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/wcslib](https://freshports.org/astro/wcslib) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/weather](https://freshports.org/astro/weather) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmglobe](https://freshports.org/astro/wmglobe) | jd.fbsd@goneja.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmjupiter](https://freshports.org/astro/wmjupiter) | tkuiper@inxsoft.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
