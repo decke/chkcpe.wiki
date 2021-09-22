@@ -1,4 +1,4 @@
-Date: Wednesday, 22-Sep-21 02:48:40 UTC
+Date: Wednesday, 22-Sep-21 08:58:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -170,8 +170,8 @@ Date: Wednesday, 22-Sep-21 02:48:40 UTC
 | [databases/memcached](https://freshports.org/databases/memcached) | swills@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:memcached:memcached:1.6.10:*:*:*:*:freebsd13:x64:0` |
 | [databases/metabase](https://freshports.org/databases/metabase) | daniel@morante.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:metabase:metabase:0.40.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb36](https://freshports.org/databases/mongodb36) | dev@dudu.ro | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:3.6.23:*:*:*:*:freebsd13:x64:0` |
-| [databases/mongodb40](https://freshports.org/databases/mongodb40) | dev.ashevchuk@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.0.25:*:*:*:*:freebsd13:x64:0` |
-| [databases/mongodb42](https://freshports.org/databases/mongodb42) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.2.15:*:*:*:*:freebsd13:x64:0` |
+| [databases/mongodb40](https://freshports.org/databases/mongodb40) | dev.ashevchuk@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.0.27:*:*:*:*:freebsd13:x64:0` |
+| [databases/mongodb42](https://freshports.org/databases/mongodb42) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.2.16:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb44](https://freshports.org/databases/mongodb44) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.4.8:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb50](https://freshports.org/databases/mongodb50) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:5.0.2:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql-connector-java](https://freshports.org/databases/mysql-connector-java) | ultima@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql_connector_j:8.0.26:*:*:*:*:freebsd13:x64:0` |
