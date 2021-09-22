@@ -1,4 +1,4 @@
-Date: Tuesday, 21-Sep-21 20:26:51 UTC
+Date: Wednesday, 22-Sep-21 02:48:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -65,7 +65,6 @@ Date: Tuesday, 21-Sep-21 20:26:51 UTC
 | [devel/qt5-core](https://freshports.org/devel/qt5-core) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:api-platform:core:*:*:*:*:*:*:*:*` `cpe:2.3:a:mobileiron:core:*:*:*:*:*:*:*:*` `cpe:2.3:a:ractf:core:*:*:*:*:*:*:*:*` |
 | [devel/qt5-dbus](https://freshports.org/devel/qt5-dbus) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:dbus:*:*:*:*:*:*:*:*` |
 | [devel/radare2](https://freshports.org/devel/radare2) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:radare:radare2:*:*:*:*:*:*:*:*` |
-| [devel/ruby-gems](https://freshports.org/devel/ruby-gems) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sgpsys:gems:*:*:*:*:*:*:*:*` |
 | [dns/adns](https://freshports.org/dns/adns) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:adns:*:*:*:*:*:*:*:*` |
 | [dns/dnstracer](https://freshports.org/dns/dnstracer) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnstracer_project:dnstracer:*:*:*:*:*:*:*:*` |
 | [emulators/i386-wine-devel](https://freshports.org/emulators/i386-wine-devel) | Alexander88207@protonmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:winehq:wine:*:*:*:*:*:*:*:*` |
@@ -797,7 +796,6 @@ Date: Tuesday, 21-Sep-21 20:26:51 UTC
 | [devel/rubygem-gettext](https://freshports.org/devel/rubygem-gettext) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gettext:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-gettext32](https://freshports.org/devel/rubygem-gettext32) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gettext:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-git](https://freshports.org/devel/rubygem-git) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cygwin:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:gitforwindows:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:jenkins:git:*:*:*:*:*:*:*:*` |
-| [devel/rubygem-grape](https://freshports.org/devel/rubygem-grape) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grape_project:grape:*:*:*:*:*:*:*:*` `cpe:2.3:a:ruby-grape:grape:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-grape140](https://freshports.org/devel/rubygem-grape140) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grape_project:grape:*:*:*:*:*:*:*:*` `cpe:2.3:a:ruby-grape:grape:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-hana](https://freshports.org/devel/rubygem-hana) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sap:hana:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-i18n](https://freshports.org/devel/rubygem-i18n) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:i18n_project:i18n:*:*:*:*:*:*:*:*` |
@@ -811,7 +809,6 @@ Date: Tuesday, 21-Sep-21 20:26:51 UTC
 | [devel/rubygem-paperclip-rails5](https://freshports.org/devel/rubygem-paperclip-rails5) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thoughtbot:paperclip:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-paperclip-rails50](https://freshports.org/devel/rubygem-paperclip-rails50) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thoughtbot:paperclip:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-platform](https://freshports.org/devel/rubygem-platform) | don@na.rim.or.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:orchid:platform:*:*:*:*:*:*:*:*` `cpe:2.3:a:pega:platform:*:*:*:*:*:*:*:*` `cpe:2.3:a:siren:platform:*:*:*:*:*:*:*:*` |
-| [devel/rubygem-rdoc](https://freshports.org/devel/rubygem-rdoc) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ruby-lang:rdoc:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-rice](https://freshports.org/devel/rubygem-rice) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rice_project:rice:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-rubocop](https://freshports.org/devel/rubygem-rubocop) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubocop_project:rubocop:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-ruby_parser](https://freshports.org/devel/rubygem-ruby_parser) | voldern@hoeggen.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ryan_davis:ruby_parser:*:*:*:*:*:*:*:*` |
@@ -1003,3 +1000,6 @@ Date: Tuesday, 21-Sep-21 20:26:51 UTC
 | [games/freedroidrpg](https://freshports.org/games/freedroidrpg) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedroid:freedroidrpg:*:*:*:*:*:*:*:*` |
 | [games/fretsonfire-data](https://freshports.org/games/fretsonfire-data) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alex_barth:data:*:*:*:*:*:*:*:*` `cpe:2.3:a:drupal:data:*:*:*:*:*:*:*:*` |
 | [games/glest-data](https://freshports.org/games/glest-data) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alex_barth:data:*:*:*:*:*:*:*:*` `cpe:2.3:a:drupal:data:*:*:*:*:*:*:*:*` |
+| [games/ioquake3](https://freshports.org/games/ioquake3) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ioquake3:ioquake3:*:*:*:*:*:*:*:*` |
+| [games/ioquake3-server](https://freshports.org/games/ioquake3-server) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ioquake3:ioquake3:*:*:*:*:*:*:*:*` |
+| [games/jigsaw](https://freshports.org/games/jigsaw) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3:jigsaw:*:*:*:*:*:*:*:*` |
