@@ -1,4 +1,4 @@
-Date: Thursday, 23-Sep-21 02:50:26 UTC
+Date: Friday, 24-Sep-21 02:49:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -134,6 +134,7 @@ Date: Thursday, 23-Sep-21 02:50:26 UTC
 | [multimedia/x265](https://freshports.org/multimedia/x265) | mi@aldan.algebra.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multicorewareinc:x265:*:*:*:*:*:*:*:*` |
 | [net-im/psi](https://freshports.org/net-im/psi) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:psi-plus:psi:*:*:*:*:*:*:*:*` |
 | [net-mgmt/argus3](https://freshports.org/net-mgmt/argus3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:iceni:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:litronic:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:saflink:argus:*:*:*:*:*:*:*:*` |
+| [net-mgmt/arpwatch](https://freshports.org/net-mgmt/arpwatch) | leres@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:suse:arpwatch:*:*:*:*:*:*:*:*` |
 | [net-mgmt/netmask](https://freshports.org/net-mgmt/netmask) | mike@urgle.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netmask_project:netmask:*:*:*:*:*:*:*:*` |
 | [net-mgmt/tcpreplay](https://freshports.org/net-mgmt/tcpreplay) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:appneta:tcpreplay:*:*:*:*:*:*:*:*` `cpe:2.3:a:tcpreplay:tcpreplay:*:*:*:*:*:*:*:*` |
 | [net-p2p/deluge](https://freshports.org/net-p2p/deluge) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:deluge-torrent:deluge:*:*:*:*:*:*:*:*` |
@@ -530,7 +531,6 @@ Date: Thursday, 23-Sep-21 02:50:26 UTC
 | [devel/genie](https://freshports.org/devel/genie) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netgear:genie:*:*:*:*:*:*:*:*` |
 | [devel/ghidra](https://freshports.org/devel/ghidra) | sghctoma@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nsa:ghidra:*:*:*:*:*:*:*:*` |
 | [devel/git-delta](https://freshports.org/devel/git-delta) | greg@unrelenting.technology | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:delta_project:delta:*:*:*:*:*:*:*:*` |
-| [devel/gitaly](https://freshports.org/devel/gitaly) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitlab:gitaly:*:*:*:*:*:*:*:*` |
 | [devel/go-protobuf](https://freshports.org/devel/go-protobuf) | cs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:protobuf:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/godot-tools](https://freshports.org/devel/godot-tools) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot:*:*:*:*:*:*:*:*` |
 | [devel/godot2](https://freshports.org/devel/godot2) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot:*:*:*:*:*:*:*:*` |

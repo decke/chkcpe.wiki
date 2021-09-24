@@ -1,4 +1,4 @@
-Date: Thursday, 23-Sep-21 02:50:26 UTC
+Date: Friday, 24-Sep-21 02:49:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -999,7 +999,7 @@ Date: Thursday, 23-Sep-21 02:50:26 UTC
 | [audio/squash](https://freshports.org/audio/squash) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/squeezelite](https://freshports.org/audio/squeezelite) | jockl@pianojockl.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sratom](https://freshports.org/audio/sratom) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/ssr-lv2](https://freshports.org/audio/ssr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stegosaurus-lv2](https://freshports.org/audio/stegosaurus-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stmp](https://freshports.org/audio/stmp) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stone-phaser-lv2](https://freshports.org/audio/stone-phaser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/strawberry](https://freshports.org/audio/strawberry) | menelkir@itroll.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |

@@ -1,4 +1,4 @@
-Date: Thursday, 23-Sep-21 02:50:26 UTC
+Date: Friday, 24-Sep-21 02:49:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -399,7 +399,7 @@ Date: Thursday, 23-Sep-21 02:50:26 UTC
 | [devel/llvm10](https://freshports.org/devel/llvm10) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:10.0.1:*:*:*:*:freebsd13:x64:7` |
 | [devel/llvm11](https://freshports.org/devel/llvm11) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:11.0.1:*:*:*:*:freebsd13:x64:1` |
 | [devel/llvm12](https://freshports.org/devel/llvm12) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:12.0.1:*:*:*:*:freebsd13:x64:4` |
-| [devel/llvm13](https://freshports.org/devel/llvm13) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:13.0.0.r2:*:*:*:*:freebsd13:x64:1` |
+| [devel/llvm13](https://freshports.org/devel/llvm13) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:13.0.0.r3:*:*:*:*:freebsd13:x64:0` |
 | [devel/llvm70](https://freshports.org/devel/llvm70) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:7.0.1:*:*:*:*:freebsd13:x64:5` |
 | [devel/llvm80](https://freshports.org/devel/llvm80) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:8.0.1:*:*:*:*:freebsd13:x64:4` |
 | [devel/llvm90](https://freshports.org/devel/llvm90) | brooks@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:llvm:llvm:9.0.1:*:*:*:*:freebsd13:x64:3` |
