@@ -1,4 +1,4 @@
-Date: Friday, 24-Sep-21 02:49:09 UTC
+Date: Saturday, 25-Sep-21 02:49:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -264,13 +264,13 @@ Date: Friday, 24-Sep-21 02:49:09 UTC
 | [databases/postgresql13-plpython](https://freshports.org/databases/postgresql13-plpython) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:13.4:*:*:*:*:freebsd13:x64:0` |
 | [databases/postgresql13-pltcl](https://freshports.org/databases/postgresql13-pltcl) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:13.4:*:*:*:*:freebsd13:x64:0` |
 | [databases/postgresql13-server](https://freshports.org/databases/postgresql13-server) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:13.4:*:*:*:*:freebsd13:x64:0` |
-| [databases/postgresql14-client](https://freshports.org/databases/postgresql14-client) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.b3:*:*:*:*:freebsd13:x64:0` |
-| [databases/postgresql14-contrib](https://freshports.org/databases/postgresql14-contrib) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.b3:*:*:*:*:freebsd13:x64:0` |
-| [databases/postgresql14-docs](https://freshports.org/databases/postgresql14-docs) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.b3:*:*:*:*:freebsd13:x64:0` |
-| [databases/postgresql14-plperl](https://freshports.org/databases/postgresql14-plperl) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.b3:*:*:*:*:freebsd13:x64:0` |
-| [databases/postgresql14-plpython](https://freshports.org/databases/postgresql14-plpython) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.b3:*:*:*:*:freebsd13:x64:0` |
-| [databases/postgresql14-pltcl](https://freshports.org/databases/postgresql14-pltcl) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.b3:*:*:*:*:freebsd13:x64:0` |
-| [databases/postgresql14-server](https://freshports.org/databases/postgresql14-server) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.b3:*:*:*:*:freebsd13:x64:0` |
+| [databases/postgresql14-client](https://freshports.org/databases/postgresql14-client) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.r1:*:*:*:*:freebsd13:x64:0` |
+| [databases/postgresql14-contrib](https://freshports.org/databases/postgresql14-contrib) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.r1:*:*:*:*:freebsd13:x64:0` |
+| [databases/postgresql14-docs](https://freshports.org/databases/postgresql14-docs) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.r1:*:*:*:*:freebsd13:x64:0` |
+| [databases/postgresql14-plperl](https://freshports.org/databases/postgresql14-plperl) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.r1:*:*:*:*:freebsd13:x64:0` |
+| [databases/postgresql14-plpython](https://freshports.org/databases/postgresql14-plpython) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.r1:*:*:*:*:freebsd13:x64:0` |
+| [databases/postgresql14-pltcl](https://freshports.org/databases/postgresql14-pltcl) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.r1:*:*:*:*:freebsd13:x64:0` |
+| [databases/postgresql14-server](https://freshports.org/databases/postgresql14-server) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:14.r1:*:*:*:*:freebsd13:x64:0` |
 | [databases/postgresql96-client](https://freshports.org/databases/postgresql96-client) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:9.6.23:*:*:*:*:freebsd13:x64:0` |
 | [databases/postgresql96-contrib](https://freshports.org/databases/postgresql96-contrib) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:9.6.23:*:*:*:*:freebsd13:x64:0` |
 | [databases/postgresql96-docs](https://freshports.org/databases/postgresql96-docs) | pgsql@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:postgresql:postgresql:9.6.23:*:*:*:*:freebsd13:x64:0` |
@@ -692,7 +692,7 @@ Date: Friday, 24-Sep-21 02:49:09 UTC
 | [graphics/mupdf](https://freshports.org/graphics/mupdf) | uzsolt@uzsolt.hu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:artifex:mupdf:1.18.0:*:*:*:*:freebsd13:x64:1` |
 | [graphics/netpbm](https://freshports.org/graphics/netpbm) | leres@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:netpbm_project:netpbm:10.91.01:*:*:*:*:freebsd13:x64:0` |
 | [graphics/okular](https://freshports.org/graphics/okular) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:kde:okular:21.08.1:*:*:*:*:freebsd13:x64:1` |
-| [graphics/opencv](https://freshports.org/graphics/opencv) | tcberner@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opencv:opencv:4.5.3:*:*:*:*:freebsd13:x64:3` |
+| [graphics/opencv](https://freshports.org/graphics/opencv) | tcberner@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opencv:opencv:4.5.3:*:*:*:*:freebsd13:x64:4` |
 | [graphics/openjpeg](https://freshports.org/graphics/openjpeg) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:uclouvain:openjpeg:2.4.0:*:*:*:*:freebsd13:x64:0` |
 | [graphics/openjpeg15](https://freshports.org/graphics/openjpeg15) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:uclouvain:openjpeg:1.5.2:*:*:*:*:freebsd13:x64:1` |
 | [graphics/p5-GraphViz](https://freshports.org/graphics/p5-GraphViz) | perl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:graphviz:graphviz:2.24:*:*:*:*:freebsd13:x64:0` |
@@ -719,7 +719,7 @@ Date: Friday, 24-Sep-21 02:49:09 UTC
 | [graphics/sdl_image](https://freshports.org/graphics/sdl_image) | amdmi3@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libsdl:sdl_image:1.2.12:*:*:*:*:freebsd13:x64:12` |
 | [graphics/svgalib](https://freshports.org/graphics/svgalib) | zeising@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:svgalib:svgalib:1.4.3:*:*:*:*:freebsd13:x64:7` |
 | [graphics/synaesthesia](https://freshports.org/graphics/synaesthesia) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:synaesthesia:synaesthesia:2.4:*:*:*:*:freebsd13:x64:7` |
-| [graphics/vips](https://freshports.org/graphics/vips) | danilo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:vips:vips:8.11.3:*:*:*:*:freebsd13:x64:0` |
+| [graphics/vips](https://freshports.org/graphics/vips) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:vips:vips:8.11.4:*:*:*:*:freebsd13:x64:0` |
 | [graphics/wayland](https://freshports.org/graphics/wayland) | x11@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:wayland:wayland:1.19.0:*:*:*:*:freebsd13:x64:1` |
 | [graphics/xfig](https://freshports.org/graphics/xfig) | mjl@luckie.org.nz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xfig_project:xfig:3.2.8a:*:*:*:*:freebsd13:x64:0` |
 | [graphics/xli](https://freshports.org/graphics/xli) | lichray@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xli:xli:1.17.0:*:*:*:*:freebsd13:x64:17` |
