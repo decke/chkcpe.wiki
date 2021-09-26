@@ -1,4 +1,4 @@
-Date: Saturday, 25-Sep-21 02:49:25 UTC
+Date: Sunday, 26-Sep-21 02:49:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -171,7 +171,6 @@ Date: Saturday, 25-Sep-21 02:49:25 UTC
 | [archivers/rubygem-fpm](https://freshports.org/archivers/rubygem-fpm) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rubygem-minitar-cli](https://freshports.org/archivers/rubygem-minitar-cli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rubygem-ruby-xz](https://freshports.org/archivers/rubygem-ruby-xz) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/rubygem-rubyzip2](https://freshports.org/archivers/rubygem-rubyzip2) | hhyou@cs.nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/sectar](https://freshports.org/archivers/sectar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/snzip](https://freshports.org/archivers/snzip) | mizhka@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/squsq](https://freshports.org/archivers/squsq) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1003,3 +1002,4 @@ Date: Saturday, 25-Sep-21 02:49:25 UTC
 | [audio/stegosaurus-lv2](https://freshports.org/audio/stegosaurus-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stmp](https://freshports.org/audio/stmp) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stone-phaser-lv2](https://freshports.org/audio/stone-phaser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/strawberry](https://freshports.org/audio/strawberry) | menelkir@itroll.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
