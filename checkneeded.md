@@ -1,4 +1,4 @@
-Date: Thursday, 30-Sep-21 10:03:42 UTC
+Date: Thursday, 30-Sep-21 15:35:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1523,6 +1523,7 @@ Date: Thursday, 30-Sep-21 10:03:42 UTC
 | [sysutils/rubygem-fluentd](https://freshports.org/sysutils/rubygem-fluentd) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fluentd:fluentd:*:*:*:*:*:*:*:*` |
 | [sysutils/rubygem-hammer_cli](https://freshports.org/sysutils/rubygem-hammer_cli) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:theforeman:hammer_cli:*:*:*:*:*:*:*:*` |
 | [sysutils/rubygem-hiera](https://freshports.org/sysutils/rubygem-hiera) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:puppet:hiera:*:*:*:*:*:*:*:*` |
+| [sysutils/rundeck2](https://freshports.org/sysutils/rundeck2) | daniel.tihanyi@tetragir.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:rundeck:*:*:*:*:*:*:*:*` `cpe:2.3:a:pagerduty:rundeck:*:*:*:*:*:*:*:*` |
 | [sysutils/rundeck3](https://freshports.org/sysutils/rundeck3) | daniel.tihanyi@tetragir.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:rundeck:*:*:*:*:*:*:*:*` `cpe:2.3:a:pagerduty:rundeck:*:*:*:*:*:*:*:*` |
 | [sysutils/rush](https://freshports.org/sysutils/rush) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:rush:*:*:*:*:*:*:*:*` |
 | [sysutils/serf](https://freshports.org/sysutils/serf) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:serf_project:serf:*:*:*:*:*:*:*:*` |
