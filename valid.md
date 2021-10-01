@@ -1,4 +1,4 @@
-Date: Friday, 01-Oct-21 02:56:57 UTC
+Date: Friday, 01-Oct-21 08:53:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1371,7 +1371,7 @@ Date: Friday, 01-Oct-21 02:56:57 UTC
 | [security/tinc](https://freshports.org/security/tinc) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tinc-vpn:tinc:1.0.36:*:*:*:*:freebsd13:x64:2` |
 | [security/tinc-devel](https://freshports.org/security/tinc-devel) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tinc-vpn:tinc:1.1pre18:*:*:*:*:freebsd13:x64:0` |
 | [security/tor](https://freshports.org/security/tor) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:torproject:tor:0.4.6.7:*:*:*:*:freebsd13:x64:0` |
-| [security/tor-devel](https://freshports.org/security/tor-devel) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:torproject:tor:0.4.6.4.r:*:*:*:*:freebsd13:x64:0` |
+| [security/tor-devel](https://freshports.org/security/tor-devel) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:torproject:tor:0.4.7.1.a:*:*:*:*:freebsd13:x64:0` |
 | [security/tripwire](https://freshports.org/security/tripwire) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tripwire:tripwire:2.4.3.7:*:*:*:*:freebsd13:x64:1` |
 | [security/tripwire-131](https://freshports.org/security/tripwire-131) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tripwire:tripwire:1.3.1:*:*:*:*:freebsd13:x64:0` |
 | [security/truecrypt](https://freshports.org/security/truecrypt) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:truecrypt_project:truecrypt:7.1a:*:*:*:*:freebsd13:x64:4` |
@@ -1637,9 +1637,9 @@ Date: Friday, 01-Oct-21 02:56:57 UTC
 | [www/mathjax](https://freshports.org/www/mathjax) | marko.cupac@mimar.rs | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mathjax:mathjax:2.7.8:*:*:*:*:freebsd13:x64:0` |
 | [www/mathopd](https://freshports.org/www/mathopd) | michiel@boland.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mathopd:mathopd:1.5p8:*:*:*:*:freebsd13:x64:1` |
 | [www/matomo](https://freshports.org/www/matomo) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:matomo:matomo:4.2.1:*:*:*:*:freebsd13:x64:0` |
-| [www/mediawiki131](https://freshports.org/www/mediawiki131) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mediawiki:mediawiki:1.31.15:*:*:*:*:freebsd13:x64:0` |
-| [www/mediawiki135](https://freshports.org/www/mediawiki135) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mediawiki:mediawiki:1.35.3:*:*:*:*:freebsd13:x64:0` |
-| [www/mediawiki136](https://freshports.org/www/mediawiki136) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mediawiki:mediawiki:1.36.1:*:*:*:*:freebsd13:x64:0` |
+| [www/mediawiki131](https://freshports.org/www/mediawiki131) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mediawiki:mediawiki:1.31.16:*:*:*:*:freebsd13:x64:0` |
+| [www/mediawiki135](https://freshports.org/www/mediawiki135) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mediawiki:mediawiki:1.35.4:*:*:*:*:freebsd13:x64:0` |
+| [www/mediawiki136](https://freshports.org/www/mediawiki136) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mediawiki:mediawiki:1.36.2:*:*:*:*:freebsd13:x64:0` |
 | [www/mhonarc](https://freshports.org/www/mhonarc) | kerndtr@kerndt.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mhonarc:mhonarc:2.6.24:*:*:*:*:freebsd13:x64:0` |
 | [www/micro_httpd](https://freshports.org/www/micro_httpd) | user@unknown.nu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:acme:micro_httpd:2014.08.14:*:*:*:*:freebsd13:x64:0` |
 | [www/midori](https://freshports.org/www/midori) | xfce@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:midori-browser:midori:9.0:*:*:*:*:freebsd13:x64:5` |
