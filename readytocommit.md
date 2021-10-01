@@ -1,10 +1,17 @@
-Date: Friday, 01-Oct-21 11:53:50 UTC
+Date: Friday, 01-Oct-21 13:11:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [archivers/php-horde_lz4](https://freshports.org/archivers/php-horde_lz4) | mm@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_lz4:*:*:*:*:*:*:*:*` |
+| [archivers/rzip](https://freshports.org/archivers/rzip) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:rzip_project:rzip:*:*:*:*:*:*:*:*` |
 | [archivers/unadf](https://freshports.org/archivers/unadf) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:unadf_project:unadf:*:*:*:*:*:*:*:*` |
+| [archivers/unshield](https://freshports.org/archivers/unshield) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:unshield_project:unshield:*:*:*:*:*:*:*:*` |
 | [archivers/upx](https://freshports.org/archivers/upx) | fjoe@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:upx_project:upx:*:*:*:*:*:*:*:*` |
 | [astro/cfitsio](https://freshports.org/astro/cfitsio) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nasa:cfitsio:*:*:*:*:*:*:*:*` |
+| [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:csounds:csound:*:*:*:*:*:*:*:*` |
+| [audio/mp3splt](https://freshports.org/audio/mp3splt) | citrin@citrin.ru | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mp3splt_project:mp3splt:*:*:*:*:*:*:*:*` |
+| [audio/ncmpc](https://freshports.org/audio/ncmpc) | laurent@nilio.ca | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ncmpc_project:ncmpc:*:*:*:*:*:*:*:*` |
+| [audio/soundtouch](https://freshports.org/audio/soundtouch) | crees@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:surina:soundtouch:*:*:*:*:*:*:*:*` |
 | [benchmarks/iperf3](https://freshports.org/benchmarks/iperf3) | bmah@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:iperf_project:iperf:*:*:*:*:*:*:*:*` |
 | [comms/hylafax](https://freshports.org/comms/hylafax) | koobs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:hylafax:hylafax:*:*:*:*:*:*:*:*` |
 | [comms/mgetty+sendfax](https://freshports.org/comms/mgetty+sendfax) | olgeni@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mgetty_project:mgetty:*:*:*:*:*:*:*:*` |
@@ -79,20 +86,28 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [print/gutenprint](https://freshports.org/print/gutenprint) | cmt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gutenprint_project:gutenprint:*:*:*:*:*:*:*:*` |
 | [print/py-reportlab](https://freshports.org/print/py-reportlab) | bofh@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:reportlab:reportlab:*:*:*:*:*:*:*:*` |
 | [print/t1utils](https://freshports.org/print/t1utils) | mwm@mired.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:t1utils_project:t1utils:*:*:*:*:*:*:*:*` |
+| [print/texlive-base](https://freshports.org/print/texlive-base) | tex@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:tug:texlive:*:*:*:*:*:*:*:*` |
+| [print/texlive-texmf](https://freshports.org/print/texlive-texmf) | tex@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:tug:texlive:*:*:*:*:*:*:*:*` |
+| [print/texlive-tlmgr](https://freshports.org/print/texlive-tlmgr) | tex@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:tug:texlive:*:*:*:*:*:*:*:*` |
+| [science/hdf5](https://freshports.org/science/hdf5) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` |
 | [security/heimdal](https://freshports.org/security/heimdal) | hrs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:heimdal_project:heimdal:*:*:*:*:*:*:*:*` |
 | [security/makepasswd](https://freshports.org/security/makepasswd) | toni.viemero@iki.fi | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:makepasswd_project:makepasswd:*:*:*:*:*:*:*:*` |
 | [security/nikto](https://freshports.org/security/nikto) | mbeis@xs4all.nl | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:cirt.net:nikto:*:*:*:*:*:*:*:*` |
 | [security/py-cryptography](https://freshports.org/security/py-cryptography) | koobs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:cryptography_project:cryptography:*:*:*:*:*:*:*:*` |
+| [security/py-m2crypto](https://freshports.org/security/py-m2crypto) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:m2crypto_project:m2crypto:*:*:*:*:*:*:*:*` |
 | [security/rhash](https://freshports.org/security/rhash) | danfe@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:rhash_project:rhash:*:*:*:*:*:*:*:*` |
 | [security/trousers](https://freshports.org/security/trousers) | hrs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:trousers_project:trousers:*:*:*:*:*:*:*:*` |
 | [shells/rc](https://freshports.org/shells/rc) | quanstro@quanstro.net | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:rc_project:rc:*:*:*:*:*:*:*:*` |
 | [sysutils/apcupsd](https://freshports.org/sysutils/apcupsd) | dbaio@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:apcupsd:apcupsd:*:*:*:*:*:*:*:*` |
+| [sysutils/autopsy](https://freshports.org/sysutils/autopsy) | fbsd@dylanleigh.net | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:sleuthkit:autopsy:*:*:*:*:*:*:*:*` |
+| [sysutils/duplicity](https://freshports.org/sysutils/duplicity) | dbaio@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:duplicity_project:duplicity:*:*:*:*:*:*:*:*` |
 | [sysutils/file](https://freshports.org/sysutils/file) | jharris@widomaker.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` |
 | [sysutils/monit](https://freshports.org/sysutils/monit) | martinp@tildeslash.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mmonit:monit:*:*:*:*:*:*:*:*` |
 | [sysutils/py-psutil](https://freshports.org/sysutils/py-psutil) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:psutil_project:psutil:*:*:*:*:*:*:*:*` |
 | [textproc/catdoc](https://freshports.org/textproc/catdoc) | amdmi3@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:fossies:catdoc:*:*:*:*:*:*:*:*` |
 | [textproc/exempi](https://freshports.org/textproc/exempi) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:exempi_project:exempi:*:*:*:*:*:*:*:*` |
 | [textproc/flex](https://freshports.org/textproc/flex) | mandree@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:flex_project:flex:*:*:*:*:*:*:*:*` |
+| [textproc/htdig](https://freshports.org/textproc/htdig) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:htdig_project:htdig:*:*:*:*:*:*:*:*` |
 | [textproc/htmldoc](https://freshports.org/textproc/htmldoc) | jose@diasfernandes.pt | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:htmldoc_project:htmldoc:*:*:*:*:*:*:*:*` |
 | [textproc/hunspell](https://freshports.org/textproc/hunspell) | office@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:hunspell_project:hunspell:*:*:*:*:*:*:*:*` |
 | [textproc/py-feedparser](https://freshports.org/textproc/py-feedparser) | sbz@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mark_pilgrim:feedparser:*:*:*:*:*:*:*:*` |
@@ -100,6 +115,7 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [www/neon](https://freshports.org/www/neon) | lev@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:webdav:neon:*:*:*:*:*:*:*:*` |
 | [www/p5-libapreq2](https://freshports.org/www/p5-libapreq2) | pi@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:apache:libapreq2:*:*:*:*:*:*:*:*` |
 | [www/polipo](https://freshports.org/www/polipo) | frank@pinky.sax.de | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:polipo_project:polipo:*:*:*:*:*:*:*:*` |
+| [www/pound](https://freshports.org/www/pound) | zeus@gnu.org.ua | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:apsis:pound:*:*:*:*:*:*:*:*` |
 | [www/py-beaker](https://freshports.org/www/py-beaker) | python@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:beakerbrowser:beaker:*:*:*:*:*:*:*:*` |
 | [www/py-requests](https://freshports.org/www/py-requests) | koobs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:python:requests:*:*:*:*:*:*:*:*` |
 | [www/rubygem-gon-rails5](https://freshports.org/www/rubygem-gon-rails5) | mfechner@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gon_project:gon:*:*:*:*:*:*:*:*` |

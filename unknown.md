@@ -1,4 +1,4 @@
-Date: Friday, 01-Oct-21 11:53:50 UTC
+Date: Friday, 01-Oct-21 13:11:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -57,6 +57,7 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [archivers/grzip](https://freshports.org/archivers/grzip) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/gzip-hpp](https://freshports.org/archivers/gzip-hpp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/gzrecover](https://freshports.org/archivers/gzrecover) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/ha](https://freshports.org/archivers/ha) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/hlextract](https://freshports.org/archivers/hlextract) | kpedersen@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/innoextract](https://freshports.org/archivers/innoextract) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/javatar](https://freshports.org/archivers/javatar) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -143,6 +144,8 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [archivers/pear-File_Archive](https://freshports.org/archivers/pear-File_Archive) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/pear-PHP_Archive](https://freshports.org/archivers/pear-PHP_Archive) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/pecl-lzf](https://freshports.org/archivers/pecl-lzf) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/pecl-rar](https://freshports.org/archivers/pecl-rar) | fluffy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | daniel@shafer.cc | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/php-zstd](https://freshports.org/archivers/php-zstd) | pave@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/pixz](https://freshports.org/archivers/pixz) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/plzip](https://freshports.org/archivers/plzip) | delphij@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [converters/p5-XML-WBXML](https://freshports.org/converters/p5-XML-WBXML) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-bsdconv](https://freshports.org/converters/p5-bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-plutil](https://freshports.org/converters/p5-plutil) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/pdf2djvu](https://freshports.org/converters/pdf2djvu) | samy.mahmoudi@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/pear-Services_JSON](https://freshports.org/converters/pear-Services_JSON) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/pecl-igbinary](https://freshports.org/converters/pecl-igbinary) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24421 more ports
+ 24451 more ports

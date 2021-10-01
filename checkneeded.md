@@ -1,30 +1,7 @@
-Date: Friday, 01-Oct-21 11:53:50 UTC
+Date: Friday, 01-Oct-21 13:11:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [textproc/htdig](https://freshports.org/textproc/htdig) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:htdig_project:htdig:*:*:*:*:*:*:*:*` |
-| [science/hdf5](https://freshports.org/science/hdf5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` |
-| [security/hydra](https://freshports.org/security/hydra) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hydra_project:hydra:*:*:*:*:*:*:*:*` `cpe:2.3:a:ory:hydra:*:*:*:*:*:*:*:*` |
-| [security/py-m2crypto](https://freshports.org/security/py-m2crypto) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heikkitoivonen:m2crypto:*:*:*:*:*:*:*:*` `cpe:2.3:a:m2crypto_project:m2crypto:*:*:*:*:*:*:*:*` |
-| [sysutils/autopsy](https://freshports.org/sysutils/autopsy) | fbsd@dylanleigh.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sleuthkit:autopsy:*:*:*:*:*:*:*:*` |
-| [sysutils/duplicity](https://freshports.org/sysutils/duplicity) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:debian:duplicity:*:*:*:*:*:*:*:*` `cpe:2.3:a:duplicity_project:duplicity:*:*:*:*:*:*:*:*` |
-| [sysutils/sysinfo](https://freshports.org/sysutils/sysinfo) | danger@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:magnicomp:sysinfo:*:*:*:*:*:*:*:*` |
-| [archivers/rzip](https://freshports.org/archivers/rzip) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rzip_project:rzip:*:*:*:*:*:*:*:*` |
-| [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:csounds:csound:*:*:*:*:*:*:*:*` |
-| [audio/ncmpc](https://freshports.org/audio/ncmpc) | laurent@nilio.ca | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ncmpc_project:ncmpc:*:*:*:*:*:*:*:*` |
-| [audio/soundtouch](https://freshports.org/audio/soundtouch) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bose:soundtouch:*:*:*:*:*:*:*:*` `cpe:2.3:a:surina:soundtouch:*:*:*:*:*:*:*:*` |
-| [databases/pecl-redis](https://freshports.org/databases/pecl-redis) | daniel@blodan.se | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
-| [games/quake3-data](https://freshports.org/games/quake3-data) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alex_barth:data:*:*:*:*:*:*:*:*` `cpe:2.3:a:drupal:data:*:*:*:*:*:*:*:*` |
-| [misc/lv](https://freshports.org/misc/lv) | sue@iwmt.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:lv:*:*:*:*:*:*:*:*` |
-| [print/texlive-base](https://freshports.org/print/texlive-base) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tug:texlive:*:*:*:*:*:*:*:*` |
-| [print/texlive-texmf](https://freshports.org/print/texlive-texmf) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tug:texlive:*:*:*:*:*:*:*:*` |
-| [print/texlive-tlmgr](https://freshports.org/print/texlive-tlmgr) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tug:texlive:*:*:*:*:*:*:*:*` |
-| [sysutils/pslist](https://freshports.org/sysutils/pslist) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:pslist:*:*:*:*:*:*:*:*` |
-| [textproc/highlight](https://freshports.org/textproc/highlight) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dna88:highlight:*:*:*:*:*:*:*:*` |
-| [www/pound](https://freshports.org/www/pound) | zeus@gnu.org.ua | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apsis:pound:*:*:*:*:*:*:*:*` |
-| [archivers/unshield](https://freshports.org/archivers/unshield) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unshield_project:unshield:*:*:*:*:*:*:*:*` |
-| [audio/mp3splt](https://freshports.org/audio/mp3splt) | citrin@citrin.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mp3splt_project:mp3splt:*:*:*:*:*:*:*:*` |
-| [databases/pecl-memcached](https://freshports.org/databases/pecl-memcached) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcached:memcached:*:*:*:*:*:*:*:*` |
 | [deskutils/ical](https://freshports.org/deskutils/ical) | fbsd@opal.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:ical:*:*:*:*:*:*:*:*` |
 | [devel/pear-I18N](https://freshports.org/devel/pear-I18N) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:i18n_project:i18n:*:*:*:*:*:*:*:*` |
 | [devel/py-lxml](https://freshports.org/devel/py-lxml) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lxml:lxml:*:*:*:*:*:*:*:*` |
@@ -48,7 +25,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [sysutils/tenshi](https://freshports.org/sysutils/tenshi) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inversepath:tenshi:*:*:*:*:*:*:*:*` |
 | [www/caddy](https://freshports.org/www/caddy) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:caddy_project:caddy:*:*:*:*:*:*:*:*` `cpe:2.3:a:caddyserver:caddy:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/qt5-widgets](https://freshports.org/x11-toolkits/qt5-widgets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:widgets_project:widgets:*:*:*:*:*:*:*:*` `cpe:2.3:a:yahoo:widgets:*:*:*:*:*:*:*:*` |
-| [archivers/ha](https://freshports.org/archivers/ha) | ak@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linux-ha:ha:*:*:*:*:*:*:*:*` |
 | [devel/radare2](https://freshports.org/devel/radare2) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:radare:radare2:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Cairo](https://freshports.org/graphics/p5-Cairo) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
 | [irc/irc](https://freshports.org/irc/irc) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:irc:*:*:*:*:*:*:*:*` |
@@ -100,9 +76,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [archivers/lhasa](https://freshports.org/archivers/lhasa) | cs@innolan.dk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lhasa_project:lhasa:*:*:*:*:*:*:*:*` |
 | [archivers/lua-zlib](https://freshports.org/archivers/lua-zlib) | sirl33tname@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:zlib:*:*:*:*:*:*:*:*` |
 | [archivers/ocaml-zip](https://freshports.org/archivers/ocaml-zip) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:info-zip_project:zip:*:*:*:*:*:*:*:*` `cpe:2.3:a:zip_project:zip:*:*:*:*:*:*:*:*` |
-| [archivers/pecl-rar](https://freshports.org/archivers/pecl-rar) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rarlab:rar:*:*:*:*:*:*:*:*` |
-| [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:brotli:*:*:*:*:*:*:*:*` |
-| [archivers/php-horde_lz4](https://freshports.org/archivers/php-horde_lz4) | mm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_lz4:*:*:*:*:*:*:*:*` |
 | [archivers/php-lz4](https://freshports.org/archivers/php-lz4) | pave@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lz4_project:lz4:*:*:*:*:*:*:*:*` |
 | [archivers/php-snappy](https://freshports.org/archivers/php-snappy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:snappy:*:*:*:*:*:*:*:*` |
 | [archivers/py-brotli](https://freshports.org/archivers/py-brotli) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:brotli:*:*:*:*:*:*:*:*` |
@@ -235,8 +208,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [databases/pear-Horde_Db](https://freshports.org/databases/pear-Horde_Db) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_db:*:*:*:*:*:*:*:*` |
 | [databases/pear-Horde_HashTable](https://freshports.org/databases/pear-Horde_HashTable) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_hashtable:*:*:*:*:*:*:*:*` |
 | [databases/pear-Horde_Imsp](https://freshports.org/databases/pear-Horde_Imsp) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_imsp:*:*:*:*:*:*:*:*` |
-| [databases/pecl-cassandra](https://freshports.org/databases/pecl-cassandra) | daniel@blodan.se | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:cassandra:*:*:*:*:*:*:*:*` |
-| [databases/pecl-mongodb](https://freshports.org/databases/pecl-mongodb) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:mongodb:*:*:*:*:*:*:*:*` `cpe:2.3:a:jenkins:mongodb:*:*:*:*:*:*:*:*` `cpe:2.3:a:mongodb:mongodb:*:*:*:*:*:*:*:*` |
 | [databases/pg_partman](https://freshports.org/databases/pg_partman) | lacey.leanne@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pgxn:pg_partman:*:*:*:*:*:*:*:*` |
 | [databases/pgbouncer](https://freshports.org/databases/pgbouncer) | m.tsatsenko@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pgbouncer:pgbouncer:*:*:*:*:*:*:*:*` |
 | [databases/pglogical](https://freshports.org/databases/pglogical) | matthew@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:2ndquadrant:pglogical:*:*:*:*:*:*:*:*` |
@@ -465,13 +436,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [devel/pear-channel-twig](https://freshports.org/devel/pear-channel-twig) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:symfony:twig:*:*:*:*:*:*:*:*` |
 | [devel/pear-geshi](https://freshports.org/devel/pear-geshi) | michael.osipov@siemens.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qbnz:geshi:*:*:*:*:*:*:*:*` |
 | [devel/pear-htmlpurifier](https://freshports.org/devel/pear-htmlpurifier) | feld@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:htmlpurifier:htmlpurifier:*:*:*:*:*:*:*:*` |
-| [devel/pecl-dio](https://freshports.org/devel/pecl-dio) | flo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flutterchina:dio:*:*:*:*:*:*:*:*` |
-| [devel/pecl-ev](https://freshports.org/devel/pecl-ev) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php-nuke:ev:*:*:*:*:*:*:*:*` |
-| [devel/pecl-grpc](https://freshports.org/devel/pecl-grpc) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grpc:grpc:*:*:*:*:*:*:*:*` |
-| [devel/pecl-msgpack](https://freshports.org/devel/pecl-msgpack) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msgpack:msgpack:*:*:*:*:*:*:*:*` |
-| [devel/pecl-protobuf](https://freshports.org/devel/pecl-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:protobuf:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
-| [devel/pecl-swoole](https://freshports.org/devel/pecl-swoole) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swoole:swoole:*:*:*:*:*:*:*:*` |
-| [devel/pecl-zookeeper](https://freshports.org/devel/pecl-zookeeper) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:zookeeper:*:*:*:*:*:*:*:*` |
 | [devel/phabricator](https://freshports.org/devel/phabricator) | grembo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phacility:phabricator:*:*:*:*:*:*:*:*` |
 | [devel/php-composer](https://freshports.org/devel/php-composer) | cyberbotx@cyberbotx.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getcomposer:composer:*:*:*:*:*:*:*:*` |
 | [devel/php-composer2](https://freshports.org/devel/php-composer2) | cyberbotx@cyberbotx.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getcomposer:composer:*:*:*:*:*:*:*:*` |
@@ -734,8 +698,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [graphics/p5-Visio](https://freshports.org/graphics/p5-Visio) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:visio:*:*:*:*:*:*:*:*` |
 | [graphics/p5-ming](https://freshports.org/graphics/p5-ming) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libming:ming:*:*:*:*:*:*:*:*` |
 | [graphics/pear-Horde_Image](https://freshports.org/graphics/pear-Horde_Image) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_image:*:*:*:*:*:*:*:*` |
-| [graphics/pecl-imagick-im7](https://freshports.org/graphics/pecl-imagick-im7) | 000.fbsd@quip.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php:imagick:*:*:*:*:*:*:*:*` |
-| [graphics/pecl-vips](https://freshports.org/graphics/pecl-vips) | mops@punkt.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vips:vips:*:*:*:*:*:*:*:*` |
 | [graphics/pixie](https://freshports.org/graphics/pixie) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lucidcrew:pixie:*:*:*:*:*:*:*:*` `cpe:2.3:a:pixie_project:pixie:*:*:*:*:*:*:*:*` |
 | [graphics/plasma-kmod](https://freshports.org/graphics/plasma-kmod) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:plasma:*:*:*:*:*:*:*:*` |
 | [graphics/pngcheck](https://freshports.org/graphics/pngcheck) | cyberbotx@cyberbotx.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libpng:pngcheck:*:*:*:*:*:*:*:*` |
@@ -983,9 +945,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [net/pear-Horde_Socket_Client](https://freshports.org/net/pear-Horde_Socket_Client) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_socket_client:*:*:*:*:*:*:*:*` |
 | [net/pear-Horde_Url](https://freshports.org/net/pear-Horde_Url) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_url:*:*:*:*:*:*:*:*` |
 | [net/pear-Services_Twitter](https://freshports.org/net/pear-Services_Twitter) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:services_twitter_group:services_twitter:*:*:*:*:*:*:*:*` |
-| [net/pecl-mosquitto](https://freshports.org/net/pecl-mosquitto) | gasol.wu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:mosquitto:*:*:*:*:*:*:*:*` |
-| [net/pecl-oauth2](https://freshports.org/net/pecl-oauth2) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atlassian:oauth:*:*:*:*:*:*:*:*` |
-| [net/pecl-radius](https://freshports.org/net/pecl-radius) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:radius:*:*:*:*:*:*:*:*` `cpe:2.3:a:lucent:radius:*:*:*:*:*:*:*:*` `cpe:2.3:a:radius_extension_project:radius:*:*:*:*:*:*:*:*` |
 | [net/pen](https://freshports.org/net/pen) | portmaster@BSDforge.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pen_project:pen:*:*:*:*:*:*:*:*` |
 | [net/pichi](https://freshports.org/net/pichi) | pichi@elude.in | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pichi_project:pichi:*:*:*:*:*:*:*:*` |
 | [net/py-eventlet](https://freshports.org/net/py-eventlet) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eventlet:eventlet:*:*:*:*:*:*:*:*` |
@@ -1071,9 +1030,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [security/pear-Horde_Perms](https://freshports.org/security/pear-Horde_Perms) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_perms:*:*:*:*:*:*:*:*` |
 | [security/pear-Horde_Secret](https://freshports.org/security/pear-Horde_Secret) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_secret:*:*:*:*:*:*:*:*` |
 | [security/pear-Horde_Share](https://freshports.org/security/pear-Horde_Share) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_share:*:*:*:*:*:*:*:*` |
-| [security/pecl-crypto](https://freshports.org/security/pecl-crypto) | gasol.wu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:crypto:*:*:*:*:*:*:*:*` `cpe:2.3:a:golang:crypto:*:*:*:*:*:*:*:*` |
-| [security/pecl-gnupg](https://freshports.org/security/pecl-gnupg) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnupg:gnupg:*:*:*:*:*:*:*:*` |
-| [security/pecl-ssh2](https://freshports.org/security/pecl-ssh2) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ssh:ssh2:*:*:*:*:*:*:*:*` |
 | [security/py-asyncssh](https://freshports.org/security/py-asyncssh) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:asyncssh_project:asyncssh:*:*:*:*:*:*:*:*` |
 | [security/py-gnutls](https://freshports.org/security/py-gnutls) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gnutls:*:*:*:*:*:*:*:*` |
 | [security/py-kerberos](https://freshports.org/security/py-kerberos) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kerberos_project:kerberos:*:*:*:*:*:*:*:*` `cpe:2.3:a:mit:kerberos:*:*:*:*:*:*:*:*` |
@@ -1319,8 +1275,6 @@ Date: Friday, 01-Oct-21 11:53:50 UTC
 | [www/pear-Horde_Service_Twitter](https://freshports.org/www/pear-Horde_Service_Twitter) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_service_twitter:*:*:*:*:*:*:*:*` |
 | [www/pear-Horde_Service_Weather](https://freshports.org/www/pear-Horde_Service_Weather) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_service_weather:*:*:*:*:*:*:*:*` |
 | [www/pear-Horde_Template](https://freshports.org/www/pear-Horde_Template) | horde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:horde:horde_template:*:*:*:*:*:*:*:*` |
-| [www/pecl-http](https://freshports.org/www/pecl-http) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dart:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyper:http:*:*:*:*:*:*:*:*` |
-| [www/pecl-solr](https://freshports.org/www/pecl-solr) | gaod@hychen.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:solr:*:*:*:*:*:*:*:*` |
 | [www/proxygen](https://freshports.org/www/proxygen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facebook:proxygen:*:*:*:*:*:*:*:*` |
 | [www/punbb](https://freshports.org/www/punbb) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:punbb:*:*:*:*:*:*:*:*` |
 | [www/py-adblock](https://freshports.org/www/py-adblock) | vendion@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getadblock:adblock:*:*:*:*:*:*:*:*` |
