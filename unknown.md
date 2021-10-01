@@ -1,4 +1,4 @@
-Date: Friday, 01-Oct-21 08:53:22 UTC
+Date: Friday, 01-Oct-21 10:31:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1958,6 +1958,7 @@ Date: Friday, 01-Oct-21 08:53:22 UTC
 | [converters/p5-Encoding-BER](https://freshports.org/converters/p5-Encoding-BER) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encoding-FixLatin](https://freshports.org/converters/p5-Encoding-FixLatin) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Format-Human-Bytes](https://freshports.org/converters/p5-Format-Human-Bytes) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-JSON](https://freshports.org/converters/p5-JSON) | kuriyama@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-JSON-Any](https://freshports.org/converters/p5-JSON-Any) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-JSON-DWIW](https://freshports.org/converters/p5-JSON-DWIW) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-JSON-MaybeXS](https://freshports.org/converters/p5-JSON-MaybeXS) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 01-Oct-21 08:53:22 UTC
 | [converters/py-bencode.py](https://freshports.org/converters/py-bencode.py) | antoine@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/py-bencoder](https://freshports.org/converters/py-bencoder) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/py-better-bencode](https://freshports.org/converters/py-better-bencode) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/py-bsdconv](https://freshports.org/converters/py-bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24280 more ports
+ 24311 more ports
