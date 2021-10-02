@@ -1,4 +1,4 @@
-Date: Saturday, 02-Oct-21 02:47:38 UTC
+Date: Saturday, 02-Oct-21 07:32:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1834,7 +1834,7 @@ Date: Saturday, 02-Oct-21 02:47:38 UTC
 | [x11/eterm](https://freshports.org/x11/eterm) | enlightenment@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:eterm_project:eterm:0.9.6:*:*:*:*:freebsd13:x64:5` |
 | [x11/gdm](https://freshports.org/x11/gdm) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnome:gnome_display_manager:3.28.4:*:*:*:*:freebsd13:x64:6` |
 | [x11/gnome-desktop](https://freshports.org/x11/gnome-desktop) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnome:gnome-desktop:41.0:*:*:*:*:freebsd13:x64:0` |
-| [x11/gnome-shell](https://freshports.org/x11/gnome-shell) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnome:gnome-shell:41.0:*:*:*:*:freebsd13:x64:0` |
+| [x11/gnome-shell](https://freshports.org/x11/gnome-shell) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnome:gnome-shell:41.0:*:*:*:*:freebsd13:x64:1` |
 | [x11/gnome-terminal](https://freshports.org/x11/gnome-terminal) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnome:gnome-terminal:3.42.0:*:*:*:*:freebsd13:x64:0` |
 | [x11/kitty](https://freshports.org/x11/kitty) | alexis.praga@free.fr | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:kitty_project:kitty:0.23.1:*:*:*:*:freebsd13:x64:0` |
 | [x11/libICE](https://freshports.org/x11/libICE) | x11@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freedesktop:libice:1.0.10:*:*:*:*:freebsd13:x64:0` |

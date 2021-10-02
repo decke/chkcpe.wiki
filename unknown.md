@@ -1,4 +1,4 @@
-Date: Saturday, 02-Oct-21 02:47:38 UTC
+Date: Saturday, 02-Oct-21 07:32:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -474,6 +474,7 @@ Date: Saturday, 02-Oct-21 02:47:38 UTC
 | [audio/eq10q-lv2](https://freshports.org/audio/eq10q-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/espeak](https://freshports.org/audio/espeak) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/espressivo-lv2](https://freshports.org/audio/espressivo-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/etcd](https://freshports.org/audio/etcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/eteroj-lv2](https://freshports.org/audio/eteroj-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/etktab](https://freshports.org/audio/etktab) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/exaile](https://freshports.org/audio/exaile) | rm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 02-Oct-21 02:47:38 UTC
 | [converters/p5-WAP-wbxml](https://freshports.org/converters/p5-WAP-wbxml) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-XML-WBXML](https://freshports.org/converters/p5-XML-WBXML) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-bsdconv](https://freshports.org/converters/p5-bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-plutil](https://freshports.org/converters/p5-plutil) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24453 more ports
+ 24467 more ports
