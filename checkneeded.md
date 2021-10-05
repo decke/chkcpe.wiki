@@ -1,32 +1,7 @@
-Date: Tuesday, 05-Oct-21 16:26:33 UTC
+Date: Tuesday, 05-Oct-21 20:26:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/xmill](https://freshports.org/archivers/xmill) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:att:xmill:*:*:*:*:*:*:*:*` |
-| [archivers/zutils](https://freshports.org/archivers/zutils) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nongnu:zutils:*:*:*:*:*:*:*:*` |
-| [astro/p5-Astro](https://freshports.org/astro/p5-Astro) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:saxum2003:astro:*:*:*:*:*:*:*:*` |
-| [audio/asterisk-flite](https://freshports.org/audio/asterisk-flite) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cmu:flite:*:*:*:*:*:*:*:*` |
-| [audio/cam](https://freshports.org/audio/cam) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nzxt:cam:*:*:*:*:*:*:*:*` |
-| [audio/cava](https://freshports.org/audio/cava) | vendion@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:emc:cava:*:*:*:*:*:*:*:*` |
-| [audio/harp](https://freshports.org/audio/harp) | heckendorfc@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:harpjs:harp:*:*:*:*:*:*:*:*` `cpe:2.3:a:npmjs:harp:*:*:*:*:*:*:*:*` |
-| [audio/icecast-kh](https://freshports.org/audio/icecast-kh) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xiph:icecast:*:*:*:*:*:*:*:*` |
-| [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adplug_project:adplug:*:*:*:*:*:*:*:*` |
-| [audio/libmysofa](https://freshports.org/audio/libmysofa) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:symonics:libmysofa:*:*:*:*:*:*:*:*` |
-| [audio/libopenmpt](https://freshports.org/audio/libopenmpt) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openmpt:libopenmpt:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-flac](https://freshports.org/audio/linux-c7-flac) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flac_project:flac:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-libsndfile](https://freshports.org/audio/linux-c7-libsndfile) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsndfile_project:libsndfile:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-libvorbis](https://freshports.org/audio/linux-c7-libvorbis) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xiph.org:libvorbis:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-pulseaudio-libs](https://freshports.org/audio/linux-c7-pulseaudio-libs) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pulseaudio:pulseaudio:*:*:*:*:*:*:*:*` `cpe:2.3:a:pulseaudio_project:pulseaudio:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-pulseaudio-utils](https://freshports.org/audio/linux-c7-pulseaudio-utils) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pulseaudio:pulseaudio:*:*:*:*:*:*:*:*` `cpe:2.3:a:pulseaudio_project:pulseaudio:*:*:*:*:*:*:*:*` |
-| [audio/listener](https://freshports.org/audio/listener) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:listener:*:*:*:*:*:*:*:*` |
-| [audio/lua-mpd](https://freshports.org/audio/lua-mpd) | demelier.david@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpd_project:mpd:*:*:*:*:*:*:*:*` |
-| [audio/milkytracker](https://freshports.org/audio/milkytracker) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:milkytracker_project:milkytracker:*:*:*:*:*:*:*:*` |
-| [audio/miniaudio](https://freshports.org/audio/miniaudio) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniaudio_project:miniaudio:*:*:*:*:*:*:*:*` |
-| [audio/mps](https://freshports.org/audio/mps) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:mps:*:*:*:*:*:*:*:*` |
-| [audio/nosefart](https://freshports.org/audio/nosefart) | sethk@meowfishies.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nosefart_project:nosefart:*:*:*:*:*:*:*:*` |
-| [audio/p5-Shout](https://freshports.org/audio/p5-Shout) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shout_project:shout:*:*:*:*:*:*:*:*` |
-| [audio/picard](https://freshports.org/audio/picard) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:picard_project:picard:*:*:*:*:*:*:*:*` |
-| [audio/pithos](https://freshports.org/audio/pithos) | jhixson@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pithos_project:pithos:*:*:*:*:*:*:*:*` |
 | [audio/prelude-lv2](https://freshports.org/audio/prelude-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:prelude:*:*:*:*:*:*:*:*` |
 | [audio/py-eyed3](https://freshports.org/audio/py-eyed3) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:travis_shirk:eyed3:*:*:*:*:*:*:*:*` |
 | [audio/py-mpd](https://freshports.org/audio/py-mpd) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpd_project:mpd:*:*:*:*:*:*:*:*` |

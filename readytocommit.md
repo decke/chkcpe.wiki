@@ -1,24 +1,20 @@
-Date: Tuesday, 05-Oct-21 16:26:33 UTC
+Date: Tuesday, 05-Oct-21 20:26:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/lhasa](https://freshports.org/archivers/lhasa) | cs@innolan.dk | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:lhasa_project:lhasa:*:*:*:*:*:*:*:*` |
 | [archivers/php-horde_lz4](https://freshports.org/archivers/php-horde_lz4) | mm@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_lz4:*:*:*:*:*:*:*:*` |
-| [archivers/py-brotli](https://freshports.org/archivers/py-brotli) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:google:brotli:*:*:*:*:*:*:*:*` |
-| [archivers/rzip](https://freshports.org/archivers/rzip) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:rzip_project:rzip:*:*:*:*:*:*:*:*` |
-| [archivers/unadf](https://freshports.org/archivers/unadf) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:unadf_project:unadf:*:*:*:*:*:*:*:*` |
-| [archivers/unshield](https://freshports.org/archivers/unshield) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:unshield_project:unshield:*:*:*:*:*:*:*:*` |
-| [archivers/upx](https://freshports.org/archivers/upx) | fjoe@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:upx_project:upx:*:*:*:*:*:*:*:*` |
-| [archivers/xar](https://freshports.org/archivers/xar) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:xar_project:xar:*:*:*:*:*:*:*:*` |
-| [astro/cfitsio](https://freshports.org/astro/cfitsio) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nasa:cfitsio:*:*:*:*:*:*:*:*` |
-| [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:csounds:csound:*:*:*:*:*:*:*:*` |
-| [audio/mp3splt](https://freshports.org/audio/mp3splt) | citrin@citrin.ru | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mp3splt_project:mp3splt:*:*:*:*:*:*:*:*` |
-| [audio/ncmpc](https://freshports.org/audio/ncmpc) | laurent@nilio.ca | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ncmpc_project:ncmpc:*:*:*:*:*:*:*:*` |
-| [audio/soundtouch](https://freshports.org/audio/soundtouch) | crees@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:surina:soundtouch:*:*:*:*:*:*:*:*` |
-| [benchmarks/iperf3](https://freshports.org/benchmarks/iperf3) | bmah@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:iperf_project:iperf:*:*:*:*:*:*:*:*` |
-| [comms/hylafax](https://freshports.org/comms/hylafax) | koobs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:hylafax:hylafax:*:*:*:*:*:*:*:*` |
-| [comms/mgetty+sendfax](https://freshports.org/comms/mgetty+sendfax) | olgeni@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mgetty_project:mgetty:*:*:*:*:*:*:*:*` |
-| [comms/pear-Horde_ActiveSync](https://freshports.org/comms/pear-Horde_ActiveSync) | horde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_activesync:*:*:*:*:*:*:*:*` |
+| [archivers/zutils](https://freshports.org/archivers/zutils) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nongnu:zutils:*:*:*:*:*:*:*:*` |
+| [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:adplug_project:adplug:*:*:*:*:*:*:*:*` |
+| [audio/libmysofa](https://freshports.org/audio/libmysofa) | jhale@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:symonics:libmysofa:*:*:*:*:*:*:*:*` |
+| [audio/libopenmpt](https://freshports.org/audio/libopenmpt) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:openmpt:libopenmpt:*:*:*:*:*:*:*:*` |
+| [audio/linux-c7-flac](https://freshports.org/audio/linux-c7-flac) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:flac_project:flac:*:*:*:*:*:*:*:*` |
+| [audio/linux-c7-libsndfile](https://freshports.org/audio/linux-c7-libsndfile) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libsndfile_project:libsndfile:*:*:*:*:*:*:*:*` |
+| [audio/linux-c7-libvorbis](https://freshports.org/audio/linux-c7-libvorbis) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:xiph.org:libvorbis:*:*:*:*:*:*:*:*` |
+| [audio/linux-c7-pulseaudio-libs](https://freshports.org/audio/linux-c7-pulseaudio-libs) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pulseaudio:pulseaudio:*:*:*:*:*:*:*:*` |
+| [audio/linux-c7-pulseaudio-utils](https://freshports.org/audio/linux-c7-pulseaudio-utils) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pulseaudio:pulseaudio:*:*:*:*:*:*:*:*` |
+| [audio/milkytracker](https://freshports.org/audio/milkytracker) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:milkytracker_project:milkytracker:*:*:*:*:*:*:*:*` |
+| [audio/miniaudio](https://freshports.org/audio/miniaudio) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:miniaudio_project:miniaudio:*:*:*:*:*:*:*:*` |
+| [audio/nosefart](https://freshports.org/audio/nosefart) | sethk@meowfishies.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nosefart_project:nosefart:*:*:*:*:*:*:*:*` |
 | [comms/pear-Horde_SyncMl](https://freshports.org/comms/pear-Horde_SyncMl) | horde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_syncml:*:*:*:*:*:*:*:*` |
 | [databases/influxdb](https://freshports.org/databases/influxdb) | driesm.michiels@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:influxdata:influxdb:*:*:*:*:*:*:*:*` |
 | [databases/pear-Horde_Db](https://freshports.org/databases/pear-Horde_Db) | horde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_db:*:*:*:*:*:*:*:*` |
