@@ -1,4 +1,4 @@
-Date: Monday, 04-Oct-21 02:51:51 UTC
+Date: Tuesday, 05-Oct-21 04:41:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -140,7 +140,7 @@ Date: Monday, 04-Oct-21 02:51:51 UTC
 | [comms/qt5-connectivity](https://freshports.org/comms/qt5-connectivity) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hummingbird:connectivity:*:*:*:*:*:*:*:*` |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pocoo:babel:*:*:*:*:*:*:*:*` |
 | [converters/lua-json](https://freshports.org/converters/lua-json) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
-| [converters/p5-JSON1](https://freshports.org/converters/p5-JSON1) | kuriyama@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
+| [converters/p5-JSON1](https://freshports.org/converters/p5-JSON1) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
 | [converters/py-rencode](https://freshports.org/converters/py-rencode) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rencode_project:rencode:*:*:*:*:*:*:*:*` |
 | [converters/ytnef](https://freshports.org/converters/ytnef) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ytnef_project:ytnef:*:*:*:*:*:*:*:*` |
 | [databases/R-cran-DBI](https://freshports.org/databases/R-cran-DBI) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl:dbi:*:*:*:*:*:*:*:*` |
@@ -1173,7 +1173,6 @@ Date: Monday, 04-Oct-21 02:51:51 UTC
 | [www/py-libsass](https://freshports.org/www/py-libsass) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sass-lang:libsass:*:*:*:*:*:*:*:*` |
 | [www/py-mechanize](https://freshports.org/www/py-mechanize) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mechanize_project:mechanize:*:*:*:*:*:*:*:*` |
 | [www/py-postorius](https://freshports.org/www/py-postorius) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:postorius_project:postorius:*:*:*:*:*:*:*:*` |
-| [www/py-pyjwt](https://freshports.org/www/py-pyjwt) | terje@elde.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pyjwt_project:pyjwt:*:*:*:*:*:*:*:*` |
 | [www/py-qt5-webkit](https://freshports.org/www/py-qt5-webkit) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:webkit:*:*:*:*:*:*:*:*` `cpe:2.3:a:webkit:webkit:*:*:*:*:*:*:*:*` |
 | [www/py-qt5-websockets](https://freshports.org/www/py-qt5-websockets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:myks:websockets:*:*:*:*:*:*:*:*` `cpe:2.3:a:websockets_project:websockets:*:*:*:*:*:*:*:*` |
 | [www/py-selenium](https://freshports.org/www/py-selenium) | douglas@douglasthrift.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:selenium:*:*:*:*:*:*:*:*` |
