@@ -1,4 +1,4 @@
-Date: Tuesday, 05-Oct-21 20:26:18 UTC
+Date: Wednesday, 06-Oct-21 02:48:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -686,8 +686,6 @@ Date: Tuesday, 05-Oct-21 20:26:18 UTC
 | [net/glusterfs](https://freshports.org/net/glusterfs) | daniel@morante.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gluster:glusterfs:*:*:*:*:*:*:*:*` |
 | [net/grilo](https://freshports.org/net/grilo) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:grilo:*:*:*:*:*:*:*:*` |
 | [net/gupnp](https://freshports.org/net/gupnp) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gupnp:*:*:*:*:*:*:*:*` |
-| [net/isc-dhcp44-client](https://freshports.org/net/isc-dhcp44-client) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:isc:dhcp:*:*:*:*:*:*:*:*` |
-| [net/isc-dhcp44-relay](https://freshports.org/net/isc-dhcp44-relay) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:isc:dhcp:*:*:*:*:*:*:*:*` |
 | [net/jose](https://freshports.org/net/jose) | hdholm@alumni.iastate.edu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jose_project:jose:*:*:*:*:*:*:*:*` |
 | [net/jsch](https://freshports.org/net/jsch) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jcraft:jsch:*:*:*:*:*:*:*:*` |
 | [net/kafka](https://freshports.org/net/kafka) | timp87@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:kafka:*:*:*:*:*:*:*:*` |
