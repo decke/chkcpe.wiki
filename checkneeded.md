@@ -1,4 +1,4 @@
-Date: Thursday, 07-Oct-21 02:54:26 UTC
+Date: Thursday, 07-Oct-21 08:18:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -669,6 +669,7 @@ Date: Thursday, 07-Oct-21 02:54:26 UTC
 | [net-im/zoom](https://freshports.org/net-im/zoom) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zoom:zoom:*:*:*:*:*:*:*:*` |
 | [net-mgmt/aggregate](https://freshports.org/net-mgmt/aggregate) | jabley@automagic.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tibbo:aggregate:*:*:*:*:*:*:*:*` |
 | [net-mgmt/blackbox_exporter](https://freshports.org/net-mgmt/blackbox_exporter) | bsam@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prometheus:blackbox_exporter:*:*:*:*:*:*:*:*` |
+| [net-mgmt/coovachilli](https://freshports.org/net-mgmt/coovachilli) | venture37@geeklan.co.uk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coovachilli_project:coovachilli:*:*:*:*:*:*:*:*` |
 | [net-mgmt/crmsh](https://freshports.org/net-mgmt/crmsh) | egypcio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clusterlabs:crmsh:*:*:*:*:*:*:*:*` |
 | [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bitwarden:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:icewarp:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:microfocus:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:microsoft:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:octopus:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:tomedo:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:traccar:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:vmware:server:*:*:*:*:*:*:*:*` |
 | [net-mgmt/lg](https://freshports.org/net-mgmt/lg) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lg_project:lg:*:*:*:*:*:*:*:*` |

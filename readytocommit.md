@@ -1,19 +1,7 @@
-Date: Thursday, 07-Oct-21 02:54:26 UTC
+Date: Thursday, 07-Oct-21 08:18:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/php-horde_lz4](https://freshports.org/archivers/php-horde_lz4) | mm@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_lz4:*:*:*:*:*:*:*:*` |
-| [archivers/zutils](https://freshports.org/archivers/zutils) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nongnu:zutils:*:*:*:*:*:*:*:*` |
-| [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:adplug_project:adplug:*:*:*:*:*:*:*:*` |
-| [audio/libmysofa](https://freshports.org/audio/libmysofa) | jhale@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:symonics:libmysofa:*:*:*:*:*:*:*:*` |
-| [audio/libopenmpt](https://freshports.org/audio/libopenmpt) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:openmpt:libopenmpt:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-flac](https://freshports.org/audio/linux-c7-flac) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:flac_project:flac:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-libsndfile](https://freshports.org/audio/linux-c7-libsndfile) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libsndfile_project:libsndfile:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-libvorbis](https://freshports.org/audio/linux-c7-libvorbis) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:xiph.org:libvorbis:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-pulseaudio-libs](https://freshports.org/audio/linux-c7-pulseaudio-libs) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pulseaudio:pulseaudio:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-pulseaudio-utils](https://freshports.org/audio/linux-c7-pulseaudio-utils) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pulseaudio:pulseaudio:*:*:*:*:*:*:*:*` |
-| [audio/milkytracker](https://freshports.org/audio/milkytracker) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:milkytracker_project:milkytracker:*:*:*:*:*:*:*:*` |
-| [audio/miniaudio](https://freshports.org/audio/miniaudio) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:miniaudio_project:miniaudio:*:*:*:*:*:*:*:*` |
 | [audio/nosefart](https://freshports.org/audio/nosefart) | sethk@meowfishies.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nosefart_project:nosefart:*:*:*:*:*:*:*:*` |
 | [devel/pear-Horde_Constraint](https://freshports.org/devel/pear-Horde_Constraint) | horde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_constraint:*:*:*:*:*:*:*:*` |
 | [devel/pear-Horde_Controller](https://freshports.org/devel/pear-Horde_Controller) | horde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:horde:horde_controller:*:*:*:*:*:*:*:*` |
