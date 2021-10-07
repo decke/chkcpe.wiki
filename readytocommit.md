@@ -1,4 +1,4 @@
-Date: Thursday, 07-Oct-21 08:18:31 UTC
+Date: Thursday, 07-Oct-21 12:51:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -41,7 +41,6 @@ Date: Thursday, 07-Oct-21 08:18:31 UTC
 | [emulators/i386-wine-devel](https://freshports.org/emulators/i386-wine-devel) | Alexander88207@protonmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:winehq:wine:*:*:*:*:*:*:*:*` |
 | [finance/libofx](https://freshports.org/finance/libofx) | jhale@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libofx_project:libofx:*:*:*:*:*:*:*:*` |
 | [ftp/axel](https://freshports.org/ftp/axel) | prudhvi-krishna-bsd@surapaneni.in | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` |
-| [games/jzip](https://freshports.org/games/jzip) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:jzip:jzip:*:*:*:*:*:*:*:*` |
 | [graphics/clutter](https://freshports.org/graphics/clutter) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:clutter_project:clutter:*:*:*:*:*:*:*:*` |
 | [graphics/dcraw](https://freshports.org/graphics/dcraw) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:dcraw_project:dcraw:*:*:*:*:*:*:*:*` |
 | [graphics/gifsicle](https://freshports.org/graphics/gifsicle) | tagattie@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gifsicle_project:gifsicle:*:*:*:*:*:*:*:*` |

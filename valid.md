@@ -1,4 +1,4 @@
-Date: Thursday, 07-Oct-21 08:18:31 UTC
+Date: Thursday, 07-Oct-21 12:51:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -645,7 +645,7 @@ Date: Thursday, 07-Oct-21 08:18:31 UTC
 | [devel/svntrac](https://freshports.org/devel/svntrac) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cvstrac:cvstrac:2.0.1:*:*:*:*:freebsd13:x64:1` |
 | [devel/t1lib](https://freshports.org/devel/t1lib) | ler@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:t1lib:t1lib:5.1.2:*:*:*:*:freebsd13:x64:5` |
 | [devel/truc](https://freshports.org/devel/truc) | jsi@jules.de | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jan_schutze:truc:0.12.0:*:*:*:*:freebsd13:x64:3` |
-| [devel/upnp](https://freshports.org/devel/upnp) | driesm.michiels@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libupnp_project:libupnp:1.14.10:*:*:*:*:freebsd13:x64:0` |
+| [devel/upnp](https://freshports.org/devel/upnp) | driesm.michiels@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libupnp_project:libupnp:1.14.12:*:*:*:*:freebsd13:x64:0` |
 | [devel/valgrind](https://freshports.org/devel/valgrind) | pjfloyd@wanadoo.fr | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:valgrind:valgrind:3.17.0.g20210319:*:*:*:*:freebsd13:x64:0` |
 | [devel/viewvc-devel](https://freshports.org/devel/viewvc-devel) | dvl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:viewvc:viewvc:1.3.0.20201006:*:*:*:*:freebsd13:x64:1` |
 | [devel/websvn](https://freshports.org/devel/websvn) | michael.osipov@siemens.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:websvn:websvn:2.6.0:*:*:*:*:freebsd13:x64:0` |
@@ -1413,6 +1413,7 @@ Date: Thursday, 07-Oct-21 08:18:31 UTC
 | [security/calife](https://freshports.org/security/calife) | roberto@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:calife:calife:3.0.6:*:*:*:*:freebsd13:x64:1` |
 | [security/chkrootkit](https://freshports.org/security/chkrootkit) | lacey.leanne@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:chkrootkit:chkrootkit:0.53:*:*:*:*:freebsd13:x64:0` |
 | [security/clamav](https://freshports.org/security/clamav) | yasu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:clamav:clamav:0.103.3:*:*:*:*:freebsd13:x64:0` |
+| [security/clamav-lts](https://freshports.org/security/clamav-lts) | yasu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:clamav:clamav:0.103.3:*:*:*:*:freebsd13:x64:0` |
 | [security/cracklib](https://freshports.org/security/cracklib) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cracklib_project:cracklib:2.9.7:*:*:*:*:freebsd13:x64:0` |
 | [security/cryptlib](https://freshports.org/security/cryptlib) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cryptlib:cryptlib:3.4.3:*:*:*:*:freebsd13:x64:0` |
 | [security/cryptopp](https://freshports.org/security/cryptopp) | jhale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cryptopp:crypto++:8.5.0:*:*:*:*:freebsd13:x64:1` |
@@ -2002,6 +2003,5 @@ Date: Thursday, 07-Oct-21 08:18:31 UTC
 | [x11/libXtst](https://freshports.org/x11/libXtst) | x11@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:x:libxtst:1.2.3:*:*:*:*:freebsd13:x64:2` |
 | [x11/libXv](https://freshports.org/x11/libXv) | x11@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:x:libxv:1.0.11:*:*:*:*:freebsd13:x64:2` |
 | [x11/libXvMC](https://freshports.org/x11/libXvMC) | x11@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:x:libxvmc:1.0.12:*:*:*:*:freebsd13:x64:0` |
-| [x11/libXxf86dga](https://freshports.org/x11/libXxf86dga) | x11@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:x:libxxf86dga:1.1.5:*:*:*:*:freebsd13:x64:0` |
 
- 20 more ports
+ 21 more ports
