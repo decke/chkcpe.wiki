@@ -1,7 +1,46 @@
-Date: Friday, 08-Oct-21 13:00:32 UTC
+Date: Friday, 08-Oct-21 13:28:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [audio/py-eyed3](https://freshports.org/audio/py-eyed3) | rm@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:travis_shirk:eyed3:*:*:*:*:*:*:*:*` |
+| [audio/wildmidi](https://freshports.org/audio/wildmidi) | liangtai.s16@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mindwerks:wildmidi:*:*:*:*:*:*:*:*` |
+| [base/gcc6](https://freshports.org/base/gcc6) | bapt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnu:gcc:*:*:*:*:*:*:*:*` |
+| [cad/PrusaSlicer](https://freshports.org/cad/PrusaSlicer) | teodorsigaev@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:prusa3d:prusaslicer:*:*:*:*:*:*:*:*` |
+| [cad/libopencad](https://freshports.org/cad/libopencad) | lbartoletti@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libopencad_project:libopencad:*:*:*:*:*:*:*:*` |
+| [comms/libusbmuxd](https://freshports.org/comms/libusbmuxd) | jhale@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libimobiledevice:libusbmuxd:*:*:*:*:*:*:*:*` |
+| [comms/picocom](https://freshports.org/comms/picocom) | rmm1.bob@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:picocom_project:picocom:*:*:*:*:*:*:*:*` |
+| [converters/py-rencode](https://freshports.org/converters/py-rencode) | python@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:rencode_project:rencode:*:*:*:*:*:*:*:*` |
+| [converters/ytnef](https://freshports.org/converters/ytnef) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ytnef_project:ytnef:*:*:*:*:*:*:*:*` |
+| [databases/adminer](https://freshports.org/databases/adminer) | uzsolt@uzsolt.hu | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:adminer:adminer:*:*:*:*:*:*:*:*` |
+| [databases/adodb5](https://freshports.org/databases/adodb5) | fluffy@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:adodb_project:adodb:*:*:*:*:*:*:*:*` |
+| [databases/c3p0](https://freshports.org/databases/c3p0) | olgeni@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mchange:c3p0:*:*:*:*:*:*:*:*` |
+| [databases/libgda5](https://freshports.org/databases/libgda5) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libgda5-bdb](https://freshports.org/databases/libgda5-bdb) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libgda5-jdbc](https://freshports.org/databases/libgda5-jdbc) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libgda5-ldap](https://freshports.org/databases/libgda5-ldap) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libgda5-mdb](https://freshports.org/databases/libgda5-mdb) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libgda5-mysql](https://freshports.org/databases/libgda5-mysql) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libgda5-postgresql](https://freshports.org/databases/libgda5-postgresql) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libgda5-ui](https://freshports.org/databases/libgda5-ui) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgda:*:*:*:*:*:*:*:*` |
+| [databases/libpg_query](https://freshports.org/databases/libpg_query) | mfechner@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libpg_query_project:libpg_query:*:*:*:*:*:*:*:*` |
+| [databases/pg_partman](https://freshports.org/databases/pg_partman) | lacey.leanne@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pgxn:pg_partman:*:*:*:*:*:*:*:*` |
+| [databases/pgbouncer](https://freshports.org/databases/pgbouncer) | m.tsatsenko@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pgbouncer:pgbouncer:*:*:*:*:*:*:*:*` |
+| [databases/pglogical](https://freshports.org/databases/pglogical) | matthew@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:2ndquadrant:pglogical:*:*:*:*:*:*:*:*` |
+| [databases/phpminiadmin](https://freshports.org/databases/phpminiadmin) | cyberbotx@cyberbotx.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:phpminiadmin_project:phpminiadmin:*:*:*:*:*:*:*:*` |
+| [databases/puppetdb6](https://freshports.org/databases/puppetdb6) | puppet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:puppet:puppetdb:*:*:*:*:*:*:*:*` |
+| [databases/puppetdb7](https://freshports.org/databases/puppetdb7) | puppet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:puppet:puppetdb:*:*:*:*:*:*:*:*` |
+| [databases/py-asyncpg](https://freshports.org/databases/py-asyncpg) | farrokhi@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:magic:asyncpg:*:*:*:*:*:*:*:*` |
+| [databases/recutils](https://freshports.org/databases/recutils) | zeus@gnu.org.ua | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnu:recutils:*:*:*:*:*:*:*:*` |
+| [databases/redis-devel](https://freshports.org/databases/redis-devel) | osa@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
+| [databases/rrdtool12](https://freshports.org/databases/rrdtool12) | beat@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:rrdtool_project:rrdtool:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-marginalia](https://freshports.org/databases/rubygem-marginalia) | mfechner@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:marginalia_project:marginalia:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-pghero](https://freshports.org/databases/rubygem-pghero) | ruby@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pghero_project:pghero:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-pghero-rails5](https://freshports.org/databases/rubygem-pghero-rails5) | ruby@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pghero_project:pghero:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-pghero-rails50](https://freshports.org/databases/rubygem-pghero-rails50) | ruby@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pghero_project:pghero:*:*:*:*:*:*:*:*` |
+| [deskutils/py-autokey](https://freshports.org/deskutils/py-autokey) | daniel@shafer.cc | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:autokey_project:autokey:*:*:*:*:*:*:*:*` |
+| [devel/py-avro](https://freshports.org/devel/py-avro) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:apache:avro:*:*:*:*:*:*:*:*` |
+| [devel/py-fabric](https://freshports.org/devel/py-fabric) | koobs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` |
+| [devel/py-flatbuffers](https://freshports.org/devel/py-flatbuffers) | koobs@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:google:flatbuffers:*:*:*:*:*:*:*:*` |
 | [lang/gcc](https://freshports.org/lang/gcc) | gerald@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnu:gcc:*:*:*:*:*:*:*:*` |
 | [net/libnids](https://freshports.org/net/libnids) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libnids_project:libnids:*:*:*:*:*:*:*:*` |
 | [print/gimp-gutenprint](https://freshports.org/print/gimp-gutenprint) | cmt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gutenprint_project:gutenprint:*:*:*:*:*:*:*:*` |
