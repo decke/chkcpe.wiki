@@ -1,4 +1,4 @@
-Date: Friday, 08-Oct-21 04:19:02 UTC
+Date: Friday, 08-Oct-21 07:31:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -602,7 +602,7 @@ Date: Friday, 08-Oct-21 04:19:02 UTC
 | [devel/py-twisted](https://freshports.org/devel/py-twisted) | python@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:twistedmatrix:twisted:21.7.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/py-virtualenv](https://freshports.org/devel/py-virtualenv) | nivit@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:virtualenv:virtualenv:16.7.5:*:*:*:*:freebsd13:x64:0` |
 | [devel/qgit](https://freshports.org/devel/qgit) | adridg@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qgit:qgit:2.9:*:*:*:*:freebsd13:x64:0` |
-| [devel/re2c](https://freshports.org/devel/re2c) | chalpin@cs.wisc.edu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:re2c:re2c:0.14.3:*:*:*:*:freebsd13:x64:0` |
+| [devel/re2c](https://freshports.org/devel/re2c) | chalpin@cs.wisc.edu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:re2c:re2c:2.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/readline](https://freshports.org/devel/readline) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:readline:8.1:1:*:*:*:freebsd13:x64:0` |
 | [devel/ruby-gems](https://freshports.org/devel/ruby-gems) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rubygems:rubygems:3.0.8:*:*:*:*:freebsd13:x64:0` |
 | [devel/ruby-subversion](https://freshports.org/devel/ruby-subversion) | lev@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:subversion:1.14.1:*:*:*:*:freebsd13:x64:0` |

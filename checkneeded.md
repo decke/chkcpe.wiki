@@ -1,4 +1,4 @@
-Date: Friday, 08-Oct-21 04:19:02 UTC
+Date: Friday, 08-Oct-21 07:31:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -71,7 +71,7 @@ Date: Friday, 08-Oct-21 04:19:02 UTC
 | [databases/py-asyncpg](https://freshports.org/databases/py-asyncpg) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:magic:asyncpg:*:*:*:*:*:*:*:*` |
 | [databases/py-carbon](https://freshports.org/databases/py-carbon) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wso2:carbon:*:*:*:*:*:*:*:*` |
 | [databases/py-couchdb](https://freshports.org/databases/py-couchdb) | niwi@niwi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:couchdb:*:*:*:*:*:*:*:*` |
-| [databases/py-hiredis](https://freshports.org/databases/py-hiredis) | gd.workbox@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redislabs:hiredis:*:*:*:*:*:*:*:*` |
+| [databases/py-hiredis](https://freshports.org/databases/py-hiredis) | gd.workbox@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:hiredis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:hiredis:*:*:*:*:*:*:*:*` |
 | [databases/py-influxdb](https://freshports.org/databases/py-influxdb) | vladimirv@ixsystems.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:influxdata:influxdb:*:*:*:*:*:*:*:*` |
 | [databases/py-motor](https://freshports.org/databases/py-motor) | demon@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:magzter:motor:*:*:*:*:*:*:*:*` `cpe:2.3:a:motor_project:motor:*:*:*:*:*:*:*:*` |
 | [databases/py-postgresql](https://freshports.org/databases/py-postgresql) | c.kworr@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:postgresql:*:*:*:*:*:*:*:*` `cpe:2.3:a:postgresql:postgresql:*:*:*:*:*:*:*:*` |
@@ -86,7 +86,7 @@ Date: Friday, 08-Oct-21 04:19:02 UTC
 | [databases/redis-devel](https://freshports.org/databases/redis-devel) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/rrdtool12](https://freshports.org/databases/rrdtool12) | beat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rrdtool_project:rrdtool:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-dbi](https://freshports.org/databases/rubygem-dbi) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl:dbi:*:*:*:*:*:*:*:*` |
-| [databases/rubygem-hiredis](https://freshports.org/databases/rubygem-hiredis) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redislabs:hiredis:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-hiredis](https://freshports.org/databases/rubygem-hiredis) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:hiredis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:hiredis:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-influxdb](https://freshports.org/databases/rubygem-influxdb) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eficode:influxdb:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-marginalia](https://freshports.org/databases/rubygem-marginalia) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:marginalia_project:marginalia:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-memcache](https://freshports.org/databases/rubygem-memcache) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcache_project:memcache:*:*:*:*:*:*:*:*` |
