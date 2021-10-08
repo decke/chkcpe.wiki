@@ -1,14 +1,7 @@
-Date: Friday, 08-Oct-21 07:52:16 UTC
+Date: Friday, 08-Oct-21 09:47:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [devel/poco](https://freshports.org/devel/poco) | henry.hu.sh@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pocoproject:poco:*:*:*:*:*:*:*:*` |
-| [devel/protobuf](https://freshports.org/devel/protobuf) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
-| [devel/py-Jinja2](https://freshports.org/devel/py-Jinja2) | nivit@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pocoo:jinja2:*:*:*:*:*:*:*:*` |
-| [devel/py-babel](https://freshports.org/devel/py-babel) | bofh@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pocoo:babel:*:*:*:*:*:*:*:*` |
-| [devel/py-lxml](https://freshports.org/devel/py-lxml) | amdmi3@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:lxml:lxml:*:*:*:*:*:*:*:*` |
-| [devel/radare2](https://freshports.org/devel/radare2) | swills@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:radare:radare2:*:*:*:*:*:*:*:*` |
-| [dns/adns](https://freshports.org/dns/adns) | pi@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnu:adns:*:*:*:*:*:*:*:*` |
 | [dns/dnstracer](https://freshports.org/dns/dnstracer) | 0mp@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:dnstracer_project:dnstracer:*:*:*:*:*:*:*:*` |
 | [emulators/i386-wine-devel](https://freshports.org/emulators/i386-wine-devel) | Alexander88207@protonmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:winehq:wine:*:*:*:*:*:*:*:*` |
 | [finance/libofx](https://freshports.org/finance/libofx) | jhale@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libofx_project:libofx:*:*:*:*:*:*:*:*` |
@@ -16,12 +9,8 @@ Date: Friday, 08-Oct-21 07:52:16 UTC
 | [graphics/clutter](https://freshports.org/graphics/clutter) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:clutter_project:clutter:*:*:*:*:*:*:*:*` |
 | [graphics/dcraw](https://freshports.org/graphics/dcraw) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:dcraw_project:dcraw:*:*:*:*:*:*:*:*` |
 | [graphics/gifsicle](https://freshports.org/graphics/gifsicle) | tagattie@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gifsicle_project:gifsicle:*:*:*:*:*:*:*:*` |
-| [graphics/gthumb](https://freshports.org/graphics/gthumb) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:gthumb:*:*:*:*:*:*:*:*` |
 | [graphics/jhead](https://freshports.org/graphics/jhead) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:jhead_project:jhead:*:*:*:*:*:*:*:*` |
 | [graphics/libspiro](https://freshports.org/graphics/libspiro) | cyberbotx@cyberbotx.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libspiro_project:libspiro:*:*:*:*:*:*:*:*` |
-| [graphics/libwmf](https://freshports.org/graphics/libwmf) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:wvware:libwmf:*:*:*:*:*:*:*:*` |
-| [graphics/libwmf-nox11](https://freshports.org/graphics/libwmf-nox11) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:wvware:libwmf:*:*:*:*:*:*:*:*` |
-| [graphics/mozjpeg](https://freshports.org/graphics/mozjpeg) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mozilla:mozjpeg:*:*:*:*:*:*:*:*` |
 | [graphics/optipng](https://freshports.org/graphics/optipng) | tom@hur.st | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:optipng_project:optipng:*:*:*:*:*:*:*:*` |
 | [graphics/pecl-imagick](https://freshports.org/graphics/pecl-imagick) | 000.fbsd@quip.cz | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:php:imagick:*:*:*:*:*:*:*:*` |
 | [graphics/pngcrush](https://freshports.org/graphics/pngcrush) | vsasjason@gmail.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pngcrush_project:pngcrush:*:*:*:*:*:*:*:*` |

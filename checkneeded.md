@@ -1,4 +1,4 @@
-Date: Friday, 08-Oct-21 07:52:16 UTC
+Date: Friday, 08-Oct-21 09:47:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -262,7 +262,6 @@ Date: Friday, 08-Oct-21 07:52:16 UTC
 | [devel/php-composer2](https://freshports.org/devel/php-composer2) | cyberbotx@cyberbotx.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getcomposer:composer:*:*:*:*:*:*:*:*` |
 | [devel/php-geshi](https://freshports.org/devel/php-geshi) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qbnz:geshi:*:*:*:*:*:*:*:*` |
 | [devel/plasma](https://freshports.org/devel/plasma) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:plasma:*:*:*:*:*:*:*:*` |
-| [devel/protobuf25](https://freshports.org/devel/protobuf25) | demon@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:protobuf:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/psptoolchain-binutils](https://freshports.org/devel/psptoolchain-binutils) | tphilipp@potion-studios.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:binutils:*:*:*:*:*:*:*:*` |
 | [devel/psptoolchain-gcc-stage1](https://freshports.org/devel/psptoolchain-gcc-stage1) | tphilipp@potion-studios.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gcc:*:*:*:*:*:*:*:*` `cpe:2.3:a:groups_communities_and_co_project:gcc:*:*:*:*:*:*:*:*` |
 | [devel/psptoolchain-gdb](https://freshports.org/devel/psptoolchain-gdb) | tphilipp@potion-studios.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gdb:*:*:*:*:*:*:*:*` |
