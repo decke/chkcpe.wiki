@@ -1,4 +1,4 @@
-Date: Friday, 08-Oct-21 09:47:13 UTC
+Date: Friday, 08-Oct-21 12:27:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -568,7 +568,6 @@ Date: Friday, 08-Oct-21 09:47:13 UTC
 | [lang/racket](https://freshports.org/lang/racket) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:racket-lang:racket:*:*:*:*:*:*:*:*` |
 | [lang/racket-minimal](https://freshports.org/lang/racket-minimal) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:racket-lang:racket:*:*:*:*:*:*:*:*` |
 | [lang/rust-bootstrap](https://freshports.org/lang/rust-bootstrap) | rust@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rust-lang:rust:*:*:*:*:*:*:*:*` |
-| [lang/rust-nightly](https://freshports.org/lang/rust-nightly) | rust@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rust-lang:rust:*:*:*:*:*:*:*:*` |
 | [lang/scala](https://freshports.org/lang/scala) | freebsd-ports@jan0sch.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:scala:*:*:*:*:*:*:*:*` `cpe:2.3:a:scala-lang:scala:*:*:*:*:*:*:*:*` |
 | [lang/solidity](https://freshports.org/lang/solidity) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:soliditylang:solidity:*:*:*:*:*:*:*:*` |
 | [mail/antivirus-milter](https://freshports.org/mail/antivirus-milter) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:avast:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:avira:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:bitdefender:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:comodo:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:jiangmin:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:k7computing:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:pcprotect:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:symantec:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:trendmicro:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:trustix:antivirus:*:*:*:*:*:*:*:*` |
@@ -609,7 +608,6 @@ Date: Friday, 08-Oct-21 09:47:13 UTC
 | [math/ecos](https://freshports.org/math/ecos) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silver-peak:ecos:*:*:*:*:*:*:*:*` |
 | [math/form](https://freshports.org/math/form) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:neos:form:*:*:*:*:*:*:*:*` |
 | [math/gh-bc](https://freshports.org/math/gh-bc) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:bc:*:*:*:*:*:*:*:*` |
-| [math/gnuplot-lite](https://freshports.org/math/gnuplot-lite) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot:gnuplot:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnuplot_project:gnuplot:*:*:*:*:*:*:*:*` |
 | [math/gnuplot-tex-extras](https://freshports.org/math/gnuplot-tex-extras) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot:gnuplot:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnuplot_project:gnuplot:*:*:*:*:*:*:*:*` |
 | [math/gravity](https://freshports.org/math/gravity) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:creolabs:gravity:*:*:*:*:*:*:*:*` |
 | [math/igraph](https://freshports.org/math/igraph) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:igraph:igraph:*:*:*:*:*:*:*:*` |
