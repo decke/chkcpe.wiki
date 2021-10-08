@@ -1,7 +1,8 @@
-Date: Thursday, 07-Oct-21 15:33:52 UTC
+Date: Friday, 08-Oct-21 04:19:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [audio/lms](https://freshports.org/audio/lms) | bram@cbbg.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lms:lms:*:*:*:*:*:*:*:*` |
 | [audio/prelude-lv2](https://freshports.org/audio/prelude-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:prelude:*:*:*:*:*:*:*:*` |
 | [audio/py-eyed3](https://freshports.org/audio/py-eyed3) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:travis_shirk:eyed3:*:*:*:*:*:*:*:*` |
 | [audio/py-mpd](https://freshports.org/audio/py-mpd) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpd_project:mpd:*:*:*:*:*:*:*:*` |
