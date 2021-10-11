@@ -1,4 +1,4 @@
-Date: Sunday, 10-Oct-21 02:46:37 UTC
+Date: Monday, 11-Oct-21 02:49:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -349,6 +349,7 @@ Date: Sunday, 10-Oct-21 02:46:37 UTC
 | [games/retroarch](https://freshports.org/games/retroarch) | greg@unrelenting.technology | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libretro:retroarch:*:*:*:*:*:*:*:*` |
 | [games/robocode](https://freshports.org/games/robocode) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:robocode_project:robocode:*:*:*:*:*:*:*:*` |
 | [games/robocode-naval](https://freshports.org/games/robocode-naval) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:robocode_project:robocode:*:*:*:*:*:*:*:*` |
+| [games/runelite](https://freshports.org/games/runelite) | Alexander88207@protonmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:runelite:runelite:*:*:*:*:*:*:*:*` |
 | [games/spider](https://freshports.org/games/spider) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apexoo:spider:*:*:*:*:*:*:*:*` |
 | [games/tesseract](https://freshports.org/games/tesseract) | operator@myrechenzentrum.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tesseract_project:tesseract:*:*:*:*:*:*:*:*` |
 | [games/tesseract-data](https://freshports.org/games/tesseract-data) | operator@myrechenzentrum.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tesseract_project:tesseract:*:*:*:*:*:*:*:*` |

@@ -1,4 +1,4 @@
-Date: Sunday, 10-Oct-21 02:46:37 UTC
+Date: Monday, 11-Oct-21 02:49:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -825,7 +825,7 @@ Date: Sunday, 10-Oct-21 02:46:37 UTC
 | [graphics/argyllcms](https://freshports.org/graphics/argyllcms) | kwm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:argyllcms:argyllcms:1.9.2:*:*:*:*:freebsd13:x64:5` |
 | [graphics/autotrace](https://freshports.org/graphics/autotrace) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:autotrace_project:autotrace:0.31.1:*:*:*:*:freebsd13:x64:32` |
 | [graphics/batik](https://freshports.org/graphics/batik) | makc@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:batik:1.14:*:*:*:*:freebsd13:x64:0` |
-| [graphics/blender](https://freshports.org/graphics/blender) | FreeBSD@Shaneware.biz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:blender:blender:2.91.0:*:*:*:*:freebsd13:x64:13` |
+| [graphics/blender](https://freshports.org/graphics/blender) | FreeBSD@Shaneware.biz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:blender:blender:2.91.0:*:*:*:*:freebsd13:x64:14` |
 | [graphics/cairo](https://freshports.org/graphics/cairo) | desktop@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cairographics:cairo:1.17.4:*:*:*:*:freebsd13:x64:0` |
 | [graphics/clutter](https://freshports.org/graphics/clutter) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:clutter_project:clutter:1.26.4:*:*:*:*:freebsd13:x64:0` |
 | [graphics/dcraw](https://freshports.org/graphics/dcraw) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:dcraw_project:dcraw:9.28:*:*:*:*:freebsd13:x64:1` |
@@ -1653,8 +1653,8 @@ Date: Sunday, 10-Oct-21 02:46:37 UTC
 | [shells/scponly](https://freshports.org/shells/scponly) | garga@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:scponly:scponly:4.8.20110526:*:*:*:*:freebsd13:x64:5` |
 | [shells/zsh](https://freshports.org/shells/zsh) | bapt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:zsh:zsh:5.8:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/accountsservice](https://freshports.org/sysutils/accountsservice) | kwm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freedesktop:accountsservice:0.6.55:*:*:*:*:freebsd13:x64:1` |
-| [sysutils/ansible](https://freshports.org/sysutils/ansible) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:4.3.0:*:*:*:*:freebsd13:x64:0` |
-| [sysutils/ansible2](https://freshports.org/sysutils/ansible2) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:2.9.24:*:*:*:*:freebsd13:x64:0` |
+| [sysutils/ansible](https://freshports.org/sysutils/ansible) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:4.6.0:*:*:*:*:freebsd13:x64:0` |
+| [sysutils/ansible2](https://freshports.org/sysutils/ansible2) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:2.9.26:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/apachetop](https://freshports.org/sysutils/apachetop) | lukasz@wasikowski.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apachetop:apachetop:0.18.4:*:*:*:*:freebsd13:x64:1` |
 | [sysutils/backuppc](https://freshports.org/sysutils/backuppc) | moiseev@mezonplus.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:craig_barratt:backuppc:3.3.2:*:*:*:*:freebsd13:x64:5` |
 | [sysutils/backuppc-devel](https://freshports.org/sysutils/backuppc-devel) | moiseev@mezonplus.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:craig_barratt:backuppc:4.3.3.20200531:*:*:*:*:freebsd13:x64:0` |
@@ -1740,8 +1740,8 @@ Date: Sunday, 10-Oct-21 02:46:37 UTC
 | [sysutils/puppet6](https://freshports.org/sysutils/puppet6) | puppet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:puppet:puppet:6.23.0:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/puppet7](https://freshports.org/sysutils/puppet7) | puppet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:puppet:puppet:7.11.0:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/pwgen](https://freshports.org/sysutils/pwgen) | andrey@hm.perm.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pwgen_project:pwgen:2.08:*:*:*:*:freebsd13:x64:0` |
-| [sysutils/py-ansible-base](https://freshports.org/sysutils/py-ansible-base) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:2.10.12:*:*:*:*:freebsd13:x64:0` |
-| [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:2.11.3:*:*:*:*:freebsd13:x64:0` |
+| [sysutils/py-ansible-base](https://freshports.org/sysutils/py-ansible-base) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:2.10.14:*:*:*:*:freebsd13:x64:0` |
+| [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible:2.11.5:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/py-ansible-runner](https://freshports.org/sysutils/py-ansible-runner) | dch@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redhat:ansible-runner:2.0.2:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/py-salt](https://freshports.org/sysutils/py-salt) | christer.edwards@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:saltstack:salt:3003.3:*:*:*:*:freebsd13:x64:1` |
 | [sysutils/py-supervisor](https://freshports.org/sysutils/py-supervisor) | thomas@gibfest.dk | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:supervisord:supervisor:4.2.1:*:*:*:*:freebsd13:x64:0` |
