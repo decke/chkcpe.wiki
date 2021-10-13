@@ -1,8 +1,13 @@
-Date: Wednesday, 13-Oct-21 02:50:02 UTC
+Date: Wednesday, 13-Oct-21 13:58:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [devel/git](https://freshports.org/devel/git) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cygwin:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:gitforwindows:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:jenkins:git:*:*:*:*:*:*:*:*` |
+| [databases/pecl-redis](https://freshports.org/databases/pecl-redis) | daniel@blodan.se | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
+| [databases/p5-Redis](https://freshports.org/databases/p5-Redis) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
+| [databases/py-redis](https://freshports.org/databases/py-redis) | koobs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
+| [databases/py-redis2](https://freshports.org/databases/py-redis2) | koobs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-redis](https://freshports.org/databases/rubygem-redis) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
 | [devel/git-cvs](https://freshports.org/devel/git-cvs) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cygwin:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:gitforwindows:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:jenkins:git:*:*:*:*:*:*:*:*` |
 | [devel/git-gui](https://freshports.org/devel/git-gui) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cygwin:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:gitforwindows:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:jenkins:git:*:*:*:*:*:*:*:*` |
 | [devel/git-p4](https://freshports.org/devel/git-p4) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cygwin:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:gitforwindows:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:jenkins:git:*:*:*:*:*:*:*:*` |

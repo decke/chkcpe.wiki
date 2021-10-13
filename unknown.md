@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Oct-21 02:50:02 UTC
+Date: Wednesday, 13-Oct-21 13:58:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1420,6 +1420,8 @@ Date: Wednesday, 13-Oct-21 02:50:02 UTC
 | [biology/py-orange3-bioinformatics](https://freshports.org/biology/py-orange3-bioinformatics) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-orange3-single-cell](https://freshports.org/biology/py-orange3-single-cell) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-pandas-charm](https://freshports.org/biology/py-pandas-charm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-py2bit](https://freshports.org/biology/py-py2bit) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-pybigwig](https://freshports.org/biology/py-pybigwig) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-pyfaidx](https://freshports.org/biology/py-pyfaidx) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-pysam](https://freshports.org/biology/py-pysam) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-python-libsbml](https://freshports.org/biology/py-python-libsbml) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Wednesday, 13-Oct-21 02:50:02 UTC
 | [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-PEM](https://freshports.org/converters/p5-Convert-PEM) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Recode](https://freshports.org/converters/p5-Convert-Recode) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-TNEF](https://freshports.org/converters/p5-Convert-TNEF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-UU](https://freshports.org/converters/p5-Convert-UU) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24836 more ports
+ 24841 more ports
