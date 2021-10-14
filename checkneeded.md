@@ -1,4 +1,4 @@
-Date: Thursday, 14-Oct-21 02:48:05 UTC
+Date: Thursday, 14-Oct-21 14:02:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -481,6 +481,7 @@ Date: Thursday, 14-Oct-21 02:48:05 UTC
 | [textproc/popup](https://freshports.org/textproc/popup) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pharos:popup:*:*:*:*:*:*:*:*` `cpe:2.3:a:supsystic:popup:*:*:*:*:*:*:*:*` |
 | [textproc/popup-stacks](https://freshports.org/textproc/popup-stacks) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pharos:popup:*:*:*:*:*:*:*:*` `cpe:2.3:a:supsystic:popup:*:*:*:*:*:*:*:*` |
 | [textproc/pugixml](https://freshports.org/textproc/pugixml) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pugixml_project:pugixml:*:*:*:*:*:*:*:*` |
+| [textproc/py-mkdocs](https://freshports.org/textproc/py-mkdocs) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mkdocs:mkdocs:*:*:*:*:*:*:*:*` |
 | [textproc/rand](https://freshports.org/textproc/rand) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rand_project:rand:*:*:*:*:*:*:*:*` |
 | [textproc/ripgrep](https://freshports.org/textproc/ripgrep) | petteri.valkonen@iki.fi | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ripgrep_project:ripgrep:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-asciidoctor](https://freshports.org/textproc/rubygem-asciidoctor) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:asciidoctor:asciidoctor:*:*:*:*:*:*:*:*` |
