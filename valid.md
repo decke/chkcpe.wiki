@@ -1,4 +1,4 @@
-Date: Friday, 15-Oct-21 02:49:12 UTC
+Date: Friday, 15-Oct-21 09:36:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2002,6 +2002,6 @@ Date: Friday, 15-Oct-21 02:49:12 UTC
 | [textproc/exempi](https://freshports.org/textproc/exempi) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:exempi_project:exempi:2.5.2:*:*:*:*:freebsd13:x64:1` |
 | [textproc/expat2](https://freshports.org/textproc/expat2) | desktop@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libexpat_project:libexpat:2.4.1:*:*:*:*:freebsd13:x64:0` |
 | [textproc/flex](https://freshports.org/textproc/flex) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:flex_project:flex:2.6.4:*:*:*:*:freebsd13:x64:2` |
-| [textproc/gnugrep](https://freshports.org/textproc/gnugrep) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:grep:3.6:*:*:*:*:freebsd13:x64:0` |
+| [textproc/gnugrep](https://freshports.org/textproc/gnugrep) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:grep:3.7:*:*:*:*:freebsd13:x64:0` |
 
  449 more ports
