@@ -1,4 +1,4 @@
-Date: Saturday, 16-Oct-21 02:58:22 UTC
+Date: Sunday, 17-Oct-21 02:48:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -52,7 +52,9 @@ Date: Saturday, 16-Oct-21 02:58:22 UTC
 | [editors/ssed](https://freshports.org/editors/ssed) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:sed:*:*:*:*:*:*:*:*` |
 | [emulators/hugo](https://freshports.org/emulators/hugo) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gohugo:hugo:*:*:*:*:*:*:*:*` |
 | [emulators/i386-wine](https://freshports.org/emulators/i386-wine) | Alexander88207@protonmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:winehq:wine:*:*:*:*:*:*:*:*` |
+| [emulators/py-unicorn](https://freshports.org/emulators/py-unicorn) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:django-unicorn:unicorn:*:*:*:*:*:*:*:*` |
 | [emulators/qemu-guest-agent](https://freshports.org/emulators/qemu-guest-agent) | zhecka@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qemu:qemu:*:*:*:*:*:*:*:*` |
+| [emulators/unicorn](https://freshports.org/emulators/unicorn) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:django-unicorn:unicorn:*:*:*:*:*:*:*:*` |
 | [finance/electrum](https://freshports.org/finance/electrum) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:electrum:electrum:*:*:*:*:*:*:*:*` |
 | [finance/ledger](https://freshports.org/finance/ledger) | woodycarey@hotmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ledger-cli:ledger:*:*:*:*:*:*:*:*` |
 | [finance/ledgersmb12](https://freshports.org/finance/ledgersmb12) | ty@eye-of-odin.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ledgersmb:ledgersmb:*:*:*:*:*:*:*:*` |
@@ -558,6 +560,7 @@ Date: Saturday, 16-Oct-21 02:58:22 UTC
 | [www/rubygem-sinatra](https://freshports.org/www/rubygem-sinatra) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sinatrarb:sinatra:*:*:*:*:*:*:*:*` |
 | [www/rubygem-sinatra1](https://freshports.org/www/rubygem-sinatra1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sinatrarb:sinatra:*:*:*:*:*:*:*:*` |
 | [www/rubygem-smashing](https://freshports.org/www/rubygem-smashing) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:smashing_project:smashing:*:*:*:*:*:*:*:*` |
+| [www/rubygem-unicorn](https://freshports.org/www/rubygem-unicorn) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:django-unicorn:unicorn:*:*:*:*:*:*:*:*` |
 | [www/rubygem-websocket](https://freshports.org/www/rubygem-websocket) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gorillatoolkit:websocket:*:*:*:*:*:*:*:*` |
 | [www/sakai](https://freshports.org/www/sakai) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sakailms:sakai:*:*:*:*:*:*:*:*` |
 | [www/shellinabox](https://freshports.org/www/shellinabox) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shellinabox_project:shellinabox:*:*:*:*:*:*:*:*` |
