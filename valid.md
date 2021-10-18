@@ -1,4 +1,4 @@
-Date: Sunday, 17-Oct-21 20:42:20 UTC
+Date: Monday, 18-Oct-21 02:53:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1331,7 +1331,7 @@ Date: Sunday, 17-Oct-21 20:42:20 UTC
 | [mail/qpopper](https://freshports.org/mail/qpopper) | eugen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qualcomm:qpopper:4.1.0:*:*:*:*:freebsd13:x64:6` |
 | [mail/roundcube](https://freshports.org/mail/roundcube) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:roundcube:webmail:1.4.11:*:*:*:*:freebsd13:x64:1` |
 | [mail/rspamd](https://freshports.org/mail/rspamd) | vsevolod@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rspamd_project:rspamd:3.0:*:*:*:*:freebsd13:x64:0` |
-| [mail/sendmail](https://freshports.org/mail/sendmail) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sendmail:sendmail:8.17.1:*:*:*:*:freebsd13:x64:0` |
+| [mail/sendmail](https://freshports.org/mail/sendmail) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sendmail:sendmail:8.17.1:*:*:*:*:freebsd13:x64:1` |
 | [mail/sendmail-devel](https://freshports.org/mail/sendmail-devel) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sendmail:sendmail:8.17.0.5:*:*:*:*:freebsd13:x64:0` |
 | [mail/spamassassin](https://freshports.org/mail/spamassassin) | zeising@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:spamassassin:3.4.5:*:*:*:*:freebsd13:x64:0` |
 | [mail/spamassassin-devel](https://freshports.org/mail/spamassassin-devel) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:spamassassin:2021.10.04:*:*:*:*:freebsd13:x64:0` |
