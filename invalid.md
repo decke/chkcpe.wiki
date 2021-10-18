@@ -1,4 +1,47 @@
-Date: Monday, 18-Oct-21 15:33:58 UTC
+Date: Monday, 18-Oct-21 15:39:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [accessibility/linux-c7-at-spi2-atk](https://freshports.org/accessibility/linux-c7-at-spi2-atk) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:at-spi2-atk:2.26.2:*:*:*:*:freebsd13:x64:0` |
+| [archivers/linux-c7-lz4](https://freshports.org/archivers/linux-c7-lz4) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lz4_project:lz4:1.8.3:*:*:*:*:freebsd13:x64:0` |
+| [audio/linux-c7-audiofile](https://freshports.org/audio/linux-c7-audiofile) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:audiofile:audiofile:0.3.6:*:*:*:*:freebsd13:x64:2` |
+| [audio/linux-c7-flac](https://freshports.org/audio/linux-c7-flac) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:flac_project:flac:1.3.0:*:*:*:*:freebsd13:x64:2` |
+| [audio/linux-c7-libsndfile](https://freshports.org/audio/linux-c7-libsndfile) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libsndfile_project:libsndfile:1.0.25:*:*:*:*:freebsd13:x64:6` |
+| [audio/linux-c7-libvorbis](https://freshports.org/audio/linux-c7-libvorbis) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xiph.org:libvorbis:1.3.3:*:*:*:*:freebsd13:x64:2` |
+| [audio/linux-c7-pulseaudio-libs](https://freshports.org/audio/linux-c7-pulseaudio-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pulseaudio:pulseaudio:10.0:*:*:*:*:freebsd13:x64:3` |
+| [audio/linux-c7-pulseaudio-utils](https://freshports.org/audio/linux-c7-pulseaudio-utils) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pulseaudio:pulseaudio:10.0:*:*:*:*:freebsd13:x64:2` |
+| [cad/brlcad](https://freshports.org/cad/brlcad) | erik@brlcad.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:brlcad:brlcad:7.30.2:*:*:*:*:freebsd13:x64:1` |
+| [converters/linux-c7-fribidi](https://freshports.org/converters/linux-c7-fribidi) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:fribidi:1.0.2:*:*:*:*:freebsd13:x64:1` |
+| [databases/linux-c7-sqlite3](https://freshports.org/databases/linux-c7-sqlite3) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sqlite:sqlite:3.7.17:*:*:*:*:freebsd13:x64:2` |
+| [databases/linux-c7-unixODBC](https://freshports.org/databases/linux-c7-unixODBC) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:unixodbc:unixodbc:2.3.1:*:*:*:*:freebsd13:x64:0` |
+| [devel/linux-c7-dbus-libs](https://freshports.org/devel/linux-c7-dbus-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freedesktop:dbus:1.10.24:*:*:*:*:freebsd13:x64:3` |
+| [devel/linux-c7-elfutils-libelf](https://freshports.org/devel/linux-c7-elfutils-libelf) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:elfutils_project:elfutils:0.176:*:*:*:*:freebsd13:x64:2` |
+| [devel/linux-c7-elfutils-libs](https://freshports.org/devel/linux-c7-elfutils-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:elfutils_project:elfutils:0.176:*:*:*:*:freebsd13:x64:2` |
+| [devel/linux-c7-libgfortran](https://freshports.org/devel/linux-c7-libgfortran) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:libgfortran:4.8.5:*:*:*:*:freebsd13:x64:6` |
+| [devel/linux-c7-libunwind](https://freshports.org/devel/linux-c7-libunwind) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libunwind_project:libunwind:1.2:*:*:*:*:freebsd13:x64:0` |
+| [devel/linux-c7-make](https://freshports.org/devel/linux-c7-make) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:make:3.82:*:*:*:*:freebsd13:x64:1` |
+| [devel/linux-c7-qt](https://freshports.org/devel/linux-c7-qt) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:qt:qt:4.8.7:*:*:*:*:freebsd13:x64:4` |
+| [devel/linux-c7-strace](https://freshports.org/devel/linux-c7-strace) | trasz@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:strace_project:strace:4.24:*:*:*:*:freebsd13:x64:3` |
+| [devel/linux-c7-systemd-libs](https://freshports.org/devel/linux-c7-systemd-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freedesktop:systemd:219:*:*:*:*:freebsd13:x64:10` |
+| [emulators/xen-kernel](https://freshports.org/emulators/xen-kernel) | royger@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xen:xen:4.15.0:*:*:*:*:freebsd13:x64:1` |
+| [ftp/linux-c7-curl](https://freshports.org/ftp/linux-c7-curl) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:haxx:curl:7.29.0:*:*:*:*:freebsd13:x64:12` |
+| [graphics/linux-c7-cairo](https://freshports.org/graphics/linux-c7-cairo) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cairographics:cairo:1.15.12:*:*:*:*:freebsd13:x64:1` |
+| [graphics/linux-c7-cairo-gobject](https://freshports.org/graphics/linux-c7-cairo-gobject) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cairographics:cairo:1.15.12:*:*:*:*:freebsd13:x64:1` |
+| [graphics/linux-c7-tiff](https://freshports.org/graphics/linux-c7-tiff) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libtiff:libtiff:4.0.3:*:*:*:*:freebsd13:x64:5` |
+| [graphics/linux-c7-wayland](https://freshports.org/graphics/linux-c7-wayland) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:wayland:wayland:1.15.0:*:*:*:*:freebsd13:x64:0` |
+| [lang/linux-c7-tcl85](https://freshports.org/lang/linux-c7-tcl85) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tcl:tcl:8.5.13:*:*:*:*:freebsd13:x64:1` |
+| [mail/qmail](https://freshports.org/mail/qmail) | erdgeist@erdgeist.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:netqmail:netqmail:1.06:*:*:*:*:freebsd13:x64:6` |
+| [mail/qmail-mysql](https://freshports.org/mail/qmail-mysql) | erdgeist@erdgeist.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:netqmail:netqmail:1.06.1.1.15:*:*:*:*:freebsd13:x64:3` |
+| [mail/qmail-tls](https://freshports.org/mail/qmail-tls) | erdgeist@erdgeist.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:netqmail:netqmail:1.06.20200107:*:*:*:*:freebsd13:x64:4` |
+| [net/linux-c7-avahi-libs](https://freshports.org/net/linux-c7-avahi-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:avahi:avahi:0.6.31:*:*:*:*:freebsd13:x64:4` |
+| [net/linux-c7-openldap](https://freshports.org/net/linux-c7-openldap) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openldap:openldap:2.4.44:*:*:*:*:freebsd13:x64:2` |
+| [print/linux-c7-freetype](https://freshports.org/print/linux-c7-freetype) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freetype:freetype:2.8:*:*:*:*:freebsd13:x64:2` |
+| [print/linux-c7-harfbuzz](https://freshports.org/print/linux-c7-harfbuzz) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:harfbuzz_project:harfbuzz:1.7.5:*:*:*:*:freebsd13:x64:0` |
+| [security/linux-c7-libssh2](https://freshports.org/security/linux-c7-libssh2) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libssh2:libssh2:1.8.0:*:*:*:*:freebsd13:x64:1` |
+| [security/linux-c7-libtasn1](https://freshports.org/security/linux-c7-libtasn1) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:libtasn1:4.10:*:*:*:*:freebsd13:x64:0` |
+| [security/zeek](https://freshports.org/security/zeek) | leres@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zeek:zeek:4.0.4:*:*:*:*:freebsd13:x64:0` |
+| [sysutils/linux-c7-dosfstools](https://freshports.org/sysutils/linux-c7-dosfstools) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dosfstools_project:dosfstools:3.0.20:*:*:*:*:freebsd13:x64:0` |
+| [textproc/linux-c7-aspell](https://freshports.org/textproc/linux-c7-aspell) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:aspell:0.60.6.1:*:*:*:*:freebsd13:x64:1` |
+| [x11-fonts/linux-c7-fontconfig](https://freshports.org/x11-fonts/linux-c7-fontconfig) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:fontconfig_project:fontconfig:2.13.0:*:*:*:*:freebsd13:x64:0` |
+| [x11-toolkits/linux-c7-qt-x11](https://freshports.org/x11-toolkits/linux-c7-qt-x11) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:qt:qt:4.8.7:*:*:*:*:freebsd13:x64:4` |
+| [x11/linux-c7-pixman](https://freshports.org/x11/linux-c7-pixman) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pixman:pixman:0.34.0:*:*:*:*:freebsd13:x64:0` |
