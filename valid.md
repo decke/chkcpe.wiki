@@ -1,4 +1,4 @@
-Date: Monday, 18-Oct-21 02:53:27 UTC
+Date: Monday, 18-Oct-21 09:01:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -886,7 +886,7 @@ Date: Monday, 18-Oct-21 02:53:27 UTC
 | [dns/mDNSResponder_nss](https://freshports.org/dns/mDNSResponder_nss) | mazhe@alkumuna.eu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apple:mdnsresponder:1310.40.42:*:*:*:*:freebsd13:x64:0` |
 | [dns/maradns](https://freshports.org/dns/maradns) | je3kmz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:maradns:maradns:2.0.15:*:*:*:*:freebsd13:x64:0` |
 | [dns/nsd](https://freshports.org/dns/nsd) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nlnetlabs:nsd:4.3.8:*:*:*:*:freebsd13:x64:0` |
-| [dns/opendnssec2](https://freshports.org/dns/opendnssec2) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opendnssec:opendnssec:2.1.9:*:*:*:*:freebsd13:x64:0` |
+| [dns/opendnssec2](https://freshports.org/dns/opendnssec2) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opendnssec:opendnssec:2.1.10:*:*:*:*:freebsd13:x64:0` |
 | [dns/p5-DNS-Ldns](https://freshports.org/dns/p5-DNS-Ldns) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nlnetlabs:ldns:1.7.1:*:*:*:*:freebsd13:x64:2` |
 | [dns/pdnsd](https://freshports.org/dns/pdnsd) | ashish@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pdnsd:pdnsd:1.2.9a:*:*:*:*:freebsd13:x64:0` |
 | [dns/pear-Horde_Idna](https://freshports.org/dns/pear-Horde_Idna) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:horde_idna:1.1.2:*:*:*:*:freebsd13:x64:0` |
