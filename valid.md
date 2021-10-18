@@ -1,4 +1,4 @@
-Date: Monday, 18-Oct-21 09:01:48 UTC
+Date: Monday, 18-Oct-21 09:40:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -134,6 +134,7 @@ Date: Monday, 18-Oct-21 09:01:48 UTC
 | [audio/icecast](https://freshports.org/audio/icecast) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xiph:icecast:2.4.4:*:*:*:*:freebsd13:x64:0` |
 | [audio/id3lib](https://freshports.org/audio/id3lib) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:id3lib:id3lib:3.8.3:*:*:*:*:freebsd13:x64:10` |
 | [audio/lame](https://freshports.org/audio/lame) | netchild@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:lame_project:lame:3.100:*:*:*:*:freebsd13:x64:3` |
+| [audio/libaacplus](https://freshports.org/audio/libaacplus) | takefu@airport.fm | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libaacplus_project:libaacplus:2.0.2:*:*:*:*:freebsd13:x64:9` |
 | [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:adplug_project:adplug:2.3.3:*:*:*:*:freebsd13:x64:0` |
 | [audio/libao](https://freshports.org/audio/libao) | naddy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xiph:libao:1.2.0:*:*:*:*:freebsd13:x64:5` |
 | [audio/libgig](https://freshports.org/audio/libgig) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:linuxsampler:libgig:4.3.0:*:*:*:*:freebsd13:x64:0` |
@@ -2002,6 +2003,5 @@ Date: Monday, 18-Oct-21 09:01:48 UTC
 | [sysutils/xen-tools](https://freshports.org/sysutils/xen-tools) | royger@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xen:xen:4.15.0:*:*:*:*:freebsd13:x64:2` |
 | [sysutils/xfsprogs](https://freshports.org/sysutils/xfsprogs) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sgi:xfsprogs:3.2.4:*:*:*:*:freebsd13:x64:2` |
 | [textproc/antiword](https://freshports.org/textproc/antiword) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:antiword_project:antiword:0.37:*:*:*:*:freebsd13:x64:4` |
-| [textproc/apache-poi](https://freshports.org/textproc/apache-poi) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:poi:4.1.2:*:*:*:*:freebsd13:x64:0` |
 
- 460 more ports
+ 461 more ports
