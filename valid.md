@@ -1,4 +1,4 @@
-Date: Tuesday, 19-Oct-21 09:10:13 UTC
+Date: Tuesday, 19-Oct-21 09:44:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1534,7 +1534,7 @@ Date: Tuesday, 19-Oct-21 09:10:13 UTC
 | [net/c3270](https://freshports.org/net/c3270) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:paul_mattes:x3270:4.0:*:*:*:*:freebsd13:x64:3` |
 | [net/chrony](https://freshports.org/net/chrony) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tuxfamily:chrony:4.1:*:*:*:*:freebsd13:x64:0` |
 | [net/chrony-lite](https://freshports.org/net/chrony-lite) | decke@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tuxfamily:chrony:4.1:*:*:*:*:freebsd13:x64:0` |
-| [net/cloudflared](https://freshports.org/net/cloudflared) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cloudflare:cloudflared:2021.4.0:*:*:*:*:freebsd13:x64:0` |
+| [net/cloudflared](https://freshports.org/net/cloudflared) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cloudflare:cloudflared:2021.10.3:*:*:*:*:freebsd13:x64:0` |
 | [net/concourse-fly](https://freshports.org/net/concourse-fly) | dumbbell@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pivotal_software:concourse:6.7.1:*:*:*:*:freebsd13:x64:0` |
 | [net/corosync2](https://freshports.org/net/corosync2) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:corosync:corosync:2.4.5:*:*:*:*:freebsd13:x64:1` |
 | [net/corosync3](https://freshports.org/net/corosync3) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:corosync:corosync:2.99.5:*:*:*:*:freebsd13:x64:1` |
