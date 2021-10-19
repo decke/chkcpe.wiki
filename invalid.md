@@ -1,4 +1,4 @@
-Date: Monday, 18-Oct-21 15:39:02 UTC
+Date: Tuesday, 19-Oct-21 02:49:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -25,6 +25,8 @@ Date: Monday, 18-Oct-21 15:39:02 UTC
 | [devel/linux-c7-systemd-libs](https://freshports.org/devel/linux-c7-systemd-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freedesktop:systemd:219:*:*:*:*:freebsd13:x64:10` |
 | [emulators/xen-kernel](https://freshports.org/emulators/xen-kernel) | royger@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xen:xen:4.15.0:*:*:*:*:freebsd13:x64:1` |
 | [ftp/linux-c7-curl](https://freshports.org/ftp/linux-c7-curl) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:haxx:curl:7.29.0:*:*:*:*:freebsd13:x64:12` |
+| [games/openarena](https://freshports.org/games/openarena) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openarena:openarena:0.8.8.s1910:*:*:*:*:freebsd13:x64:17` |
+| [games/openarena-server](https://freshports.org/games/openarena-server) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openarena:openarena:0.8.8.s1910:*:*:*:*:freebsd13:x64:17` |
 | [graphics/linux-c7-cairo](https://freshports.org/graphics/linux-c7-cairo) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cairographics:cairo:1.15.12:*:*:*:*:freebsd13:x64:1` |
 | [graphics/linux-c7-cairo-gobject](https://freshports.org/graphics/linux-c7-cairo-gobject) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cairographics:cairo:1.15.12:*:*:*:*:freebsd13:x64:1` |
 | [graphics/linux-c7-tiff](https://freshports.org/graphics/linux-c7-tiff) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libtiff:libtiff:4.0.3:*:*:*:*:freebsd13:x64:5` |
