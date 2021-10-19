@@ -1,5 +1,52 @@
-Date: Tuesday, 19-Oct-21 02:49:46 UTC
+Date: Tuesday, 19-Oct-21 09:10:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [devel/gnustep](https://freshports.org/devel/gnustep) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
+| [graphics/agg](https://freshports.org/graphics/agg) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:antigrain:agg:*:*:*:*:*:*:*:*` |
+| [graphics/blender-lts28](https://freshports.org/graphics/blender-lts28) | FreeBSD@Shaneware.biz | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:blender:blender:*:*:*:*:*:*:*:*` |
+| [graphics/dcmtk](https://freshports.org/graphics/dcmtk) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:offis:dcmtk:*:*:*:*:*:*:*:*` |
+| [graphics/freeimage](https://freshports.org/graphics/freeimage) | eduardo@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:freeimage_project:freeimage:*:*:*:*:*:*:*:*` |
+| [graphics/icoutils](https://freshports.org/graphics/icoutils) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:icoutils_project:icoutils:*:*:*:*:*:*:*:*` |
+| [graphics/jpegoptim](https://freshports.org/graphics/jpegoptim) | ehaupt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:jpegoptim_project:jpegoptim:*:*:*:*:*:*:*:*` |
+| [graphics/libavif](https://freshports.org/graphics/libavif) | jbeich@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:aomedia:libavif:*:*:*:*:*:*:*:*` |
+| [graphics/libbpg](https://freshports.org/graphics/libbpg) | mazhe@alkumuna.eu | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libbpg_project:libbpg:*:*:*:*:*:*:*:*` |
+| [graphics/libemf](https://freshports.org/graphics/libemf) | office@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libemf_project:libemf:*:*:*:*:*:*:*:*` |
+| [graphics/libgxps](https://freshports.org/graphics/libgxps) | gnome@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:libgxps:*:*:*:*:*:*:*:*` |
+| [graphics/libheif](https://freshports.org/graphics/libheif) | freebsd@sebastiansteinmetz.ch | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:struktur:libheif:*:*:*:*:*:*:*:*` |
+| [graphics/libjxl](https://freshports.org/graphics/libjxl) | jbeich@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libjxl_project:libjxl:*:*:*:*:*:*:*:*` |
+| [graphics/libnsbmp](https://freshports.org/graphics/libnsbmp) | nc@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:netsurf-browser:libnsbmp:*:*:*:*:*:*:*:*` |
+| [graphics/libnsgif](https://freshports.org/graphics/libnsgif) | nc@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:netsurf-browser:libnsgif:*:*:*:*:*:*:*:*` |
+| [graphics/libpano13](https://freshports.org/graphics/libpano13) | fuz@fuz.su | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libpano13_project:libpano13:*:*:*:*:*:*:*:*` |
+| [graphics/librsvg2-rust](https://freshports.org/graphics/librsvg2-rust) | desktop@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:librsvg:*:*:*:*:*:*:*:*` |
+| [graphics/libsixel](https://freshports.org/graphics/libsixel) | sue@iwmt.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libsixel_project:libsixel:*:*:*:*:*:*:*:*` |
+| [graphics/mesa-devel](https://freshports.org/graphics/mesa-devel) | jbeich@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
+| [graphics/nanosvg](https://freshports.org/graphics/nanosvg) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nanosvg_project:nanosvg:*:*:*:*:*:*:*:*` |
+| [graphics/nip2](https://freshports.org/graphics/nip2) | danilo@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nip2_project:nip2:*:*:*:*:*:*:*:*` |
+| [graphics/openexr](https://freshports.org/graphics/openexr) | mandree@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:openexr:openexr:*:*:*:*:*:*:*:*` |
+| [graphics/pngcheck](https://freshports.org/graphics/pngcheck) | cyberbotx@cyberbotx.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:libpng:pngcheck:*:*:*:*:*:*:*:*` |
+| [graphics/pngwriter](https://freshports.org/graphics/pngwriter) | rakuco@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pngwriter_project:pngwriter:*:*:*:*:*:*:*:*` |
+| [graphics/podofo](https://freshports.org/graphics/podofo) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:podofo_project:podofo:*:*:*:*:*:*:*:*` |
+| [graphics/ptex](https://freshports.org/graphics/ptex) | FreeBSD@Shaneware.biz | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:disneyanimation:ptex:*:*:*:*:*:*:*:*` |
+| [graphics/rubygem-pdfkit](https://freshports.org/graphics/rubygem-pdfkit) | ruby@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:pdfkit_project:pdfkit:*:*:*:*:*:*:*:*` |
+| [graphics/sam2p](https://freshports.org/graphics/sam2p) | des@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:sam2p_project:sam2p:*:*:*:*:*:*:*:*` |
+| [graphics/shotwell](https://freshports.org/graphics/shotwell) | cmt@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnome:shotwell:*:*:*:*:*:*:*:*` |
+| [graphics/xcftools](https://freshports.org/graphics/xcftools) | kalten@gmx.at | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:xcftools_project:xcftools:*:*:*:*:*:*:*:*` |
+| [graphics/yed](https://freshports.org/graphics/yed) | myc@barev.net | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:yworks:yed:*:*:*:*:*:*:*:*` |
+| [irc/hexchat](https://freshports.org/irc/hexchat) | pkubaj@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:hexchat_project:hexchat:*:*:*:*:*:*:*:*` |
+| [japanese/bugzilla44](https://freshports.org/japanese/bugzilla44) | bz-ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mozilla:bugzilla:*:*:*:*:*:*:*:*` |
+| [japanese/bugzilla50](https://freshports.org/japanese/bugzilla50) | bz-ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mozilla:bugzilla:*:*:*:*:*:*:*:*` |
+| [japanese/chasen-base](https://freshports.org/japanese/chasen-base) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:naist.jp:chasen:*:*:*:*:*:*:*:*` |
+| [japanese/kon2-14dot](https://freshports.org/japanese/kon2-14dot) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ishikawa_mutsumi:kon2:*:*:*:*:*:*:*:*` |
+| [japanese/kon2-16dot](https://freshports.org/japanese/kon2-16dot) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ishikawa_mutsumi:kon2:*:*:*:*:*:*:*:*` |
+| [japanese/namazu](https://freshports.org/japanese/namazu) | ports@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:namazu:namazu:*:*:*:*:*:*:*:*` |
+| [java/linux-oracle-jdk18](https://freshports.org/java/linux-oracle-jdk18) | java@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:oracle:jdk:*:*:*:*:*:*:*:*` |
+| [java/linux-oracle-jre18](https://freshports.org/java/linux-oracle-jre18) | java@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:oracle:jre:*:*:*:*:*:*:*:*` |
+| [lang/asn1c](https://freshports.org/lang/asn1c) | vlm@lionet.info | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:asn1c_project:asn1c:*:*:*:*:*:*:*:*` |
+| [lang/gravity](https://freshports.org/lang/gravity) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:creolabs:gravity:*:*:*:*:*:*:*:*` |
+| [lang/groovy](https://freshports.org/lang/groovy) | egypcio@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:apache:groovy:*:*:*:*:*:*:*:*` |
+| [lang/guile1](https://freshports.org/lang/guile1) | bofh@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gnu:guile:*:*:*:*:*:*:*:*` |
+| [lang/jython](https://freshports.org/lang/jython) | python@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:python:jython:*:*:*:*:*:*:*:*` |
+| [lang/luajit-openresty](https://freshports.org/lang/luajit-openresty) | mm@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:luajit:luajit:*:*:*:*:*:*:*:*` |
+| [lang/mujs](https://freshports.org/lang/mujs) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:artifex:mujs:*:*:*:*:*:*:*:*` |
+| [lang/picoc](https://freshports.org/lang/picoc) | portmaster@bsdforge.com | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:picoc_project:picoc:*:*:*:*:*:*:*:*` |
