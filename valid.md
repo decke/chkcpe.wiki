@@ -1,4 +1,4 @@
-Date: Thursday, 21-Oct-21 13:48:23 UTC
+Date: Thursday, 21-Oct-21 14:58:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1806,7 +1806,7 @@ Date: Thursday, 21-Oct-21 13:48:23 UTC
 | [net/xrdp](https://freshports.org/net/xrdp) | meta@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:neutrinolabs:xrdp:0.9.17:*:*:*:*:freebsd13:x64:0` |
 | [net/zebra](https://freshports.org/net/zebra) | bdrewery@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:zebra:0.95a:*:*:*:*:freebsd13:x64:10` |
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:inn:2.6.4:*:*:*:*:freebsd13:x64:0` |
-| [news/inn-current](https://freshports.org/news/inn-current) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:inn:20211003:*:*:*:*:freebsd13:x64:0` |
+| [news/inn-current](https://freshports.org/news/inn-current) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:inn:20211019:*:*:*:*:freebsd13:x64:0` |
 | [news/leafnode](https://freshports.org/news/leafnode) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:leafnode:leafnode:1.11.12:*:*:*:*:freebsd13:x64:0` |
 | [news/newsx](https://freshports.org/news/newsx) | thierry@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:newsx:newsx:1.6:*:*:*:*:freebsd13:x64:4` |
 | [news/nzbget](https://freshports.org/news/nzbget) | alexis.praga@free.fr | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nzbget:nzbget:21.1:*:*:*:*:freebsd13:x64:0` |
