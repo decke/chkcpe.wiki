@@ -1,4 +1,4 @@
-Date: Wednesday, 20-Oct-21 17:38:04 UTC
+Date: Thursday, 21-Oct-21 02:57:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -960,15 +960,15 @@ Date: Wednesday, 20-Oct-21 17:38:04 UTC
 | [emulators/qemu41](https://freshports.org/emulators/qemu41) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qemu:qemu:4.1.1:*:*:*:*:freebsd13:x64:1` |
 | [emulators/qemu42](https://freshports.org/emulators/qemu42) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qemu:qemu:4.2.1:*:*:*:*:freebsd13:x64:1` |
 | [emulators/qemu50](https://freshports.org/emulators/qemu50) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qemu:qemu:5.0.0:*:*:*:*:freebsd13:x64:1` |
-| [emulators/virtualbox-ose](https://freshports.org/emulators/virtualbox-ose) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.26:*:*:*:*:freebsd13:x64:3` |
-| [emulators/virtualbox-ose-additions](https://freshports.org/emulators/virtualbox-ose-additions) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.26:*:*:*:*:freebsd13:x64:1` |
+| [emulators/virtualbox-ose](https://freshports.org/emulators/virtualbox-ose) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.28:*:*:*:*:freebsd13:x64:0` |
+| [emulators/virtualbox-ose-additions](https://freshports.org/emulators/virtualbox-ose-additions) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.28:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-additions-legacy](https://freshports.org/emulators/virtualbox-ose-additions-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:3` |
-| [emulators/virtualbox-ose-additions-nox11](https://freshports.org/emulators/virtualbox-ose-additions-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.26:*:*:*:*:freebsd13:x64:1` |
+| [emulators/virtualbox-ose-additions-nox11](https://freshports.org/emulators/virtualbox-ose-additions-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.28:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-additions-nox11-legacy](https://freshports.org/emulators/virtualbox-ose-additions-nox11-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:3` |
-| [emulators/virtualbox-ose-kmod](https://freshports.org/emulators/virtualbox-ose-kmod) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.26:*:*:*:*:freebsd13:x64:0` |
+| [emulators/virtualbox-ose-kmod](https://freshports.org/emulators/virtualbox-ose-kmod) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.28:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-kmod-legacy](https://freshports.org/emulators/virtualbox-ose-kmod-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:5` |
 | [emulators/virtualbox-ose-legacy](https://freshports.org/emulators/virtualbox-ose-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:9` |
-| [emulators/virtualbox-ose-nox11](https://freshports.org/emulators/virtualbox-ose-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.26:*:*:*:*:freebsd13:x64:3` |
+| [emulators/virtualbox-ose-nox11](https://freshports.org/emulators/virtualbox-ose-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.28:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-nox11-legacy](https://freshports.org/emulators/virtualbox-ose-nox11-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:9` |
 | [emulators/wine](https://freshports.org/emulators/wine) | gerald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:winehq:wine:6.0.1:*:*:*:*:freebsd13:x64:2` |
 | [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | damjan.jov@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:winehq:wine:6.19:*:*:*:*:freebsd13:x64:0` |
@@ -1138,7 +1138,7 @@ Date: Wednesday, 20-Oct-21 17:38:04 UTC
 | [graphics/linux-c7-tiff](https://freshports.org/graphics/linux-c7-tiff) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libtiff:libtiff:4.0.3:*:*:*:*:freebsd13:x64:5` |
 | [graphics/linux-c7-wayland](https://freshports.org/graphics/linux-c7-wayland) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:wayland:wayland:1.15.0:*:*:*:*:freebsd13:x64:0` |
 | [graphics/mapserver](https://freshports.org/graphics/mapserver) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:osgeo:mapserver:7.6.4:*:*:*:*:freebsd13:x64:0` |
-| [graphics/mesa-devel](https://freshports.org/graphics/mesa-devel) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mesa3d:mesa:21.3.b.155:*:*:*:*:freebsd13:x64:0` |
+| [graphics/mesa-devel](https://freshports.org/graphics/mesa-devel) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mesa3d:mesa:21.3.b.225:*:*:*:*:freebsd13:x64:0` |
 | [graphics/ming](https://freshports.org/graphics/ming) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libming:ming:0.4.8:*:*:*:*:freebsd13:x64:0` |
 | [graphics/mozjpeg](https://freshports.org/graphics/mozjpeg) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mozilla:mozjpeg:4.0.3:*:*:*:*:freebsd13:x64:0` |
 | [graphics/mupdf](https://freshports.org/graphics/mupdf) | uzsolt@uzsolt.hu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:artifex:mupdf:1.18.0:*:*:*:*:freebsd13:x64:1` |
@@ -1386,9 +1386,9 @@ Date: Wednesday, 20-Oct-21 17:38:04 UTC
 | [mail/libetpan](https://freshports.org/mail/libetpan) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libetpan_project:libetpan:1.9.4:*:*:*:*:freebsd13:x64:0` |
 | [mail/libspf](https://freshports.org/mail/libspf) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libspf:libspf:1.0.0.p5:*:*:*:*:freebsd13:x64:1` |
 | [mail/maildrop](https://freshports.org/mail/maildrop) | madpilot@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:maildrop:maildrop:3.0.3:*:*:*:*:freebsd13:x64:0` |
-| [mail/mailman](https://freshports.org/mail/mailman) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.34:*:*:*:*:freebsd13:x64:0` |
-| [mail/mailman-exim4](https://freshports.org/mail/mailman-exim4) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.34:*:*:*:*:freebsd13:x64:0` |
-| [mail/mailman-postfix](https://freshports.org/mail/mailman-postfix) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.34:*:*:*:*:freebsd13:x64:0` |
+| [mail/mailman](https://freshports.org/mail/mailman) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.35:*:*:*:*:freebsd13:x64:0` |
+| [mail/mailman-exim4](https://freshports.org/mail/mailman-exim4) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.35:*:*:*:*:freebsd13:x64:0` |
+| [mail/mailman-postfix](https://freshports.org/mail/mailman-postfix) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.35:*:*:*:*:freebsd13:x64:0` |
 | [mail/mailman3](https://freshports.org/mail/mailman3) | vishwin@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:3.3.1:*:*:*:*:freebsd13:x64:1` |
 | [mail/mailscanner](https://freshports.org/mail/mailscanner) | crees@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mailscanner:mailscanner:5.3.4.3:*:*:*:*:freebsd13:x64:0` |
 | [mail/mailutils](https://freshports.org/mail/mailutils) | zeus@gnu.org.ua | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailutils:3.13:*:*:*:*:freebsd13:x64:0` |
@@ -1447,7 +1447,7 @@ Date: Wednesday, 20-Oct-21 17:38:04 UTC
 | [mail/squirrelmail](https://freshports.org/mail/squirrelmail) | uzsolt@uzsolt.hu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:squirrelmail:squirrelmail:20200422:*:*:*:*:freebsd13:x64:0` |
 | [mail/sylpheed](https://freshports.org/mail/sylpheed) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sylpheed_project:sylpheed:3.7.0:*:*:*:*:freebsd13:x64:5` |
 | [mail/sympa](https://freshports.org/mail/sympa) | dgeo@centrale-marseille.fr | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sympa:sympa:6.2.62:*:*:*:*:freebsd13:x64:0` |
-| [mail/thunderbird](https://freshports.org/mail/thunderbird) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mozilla:thunderbird:91.2.0:*:*:*:*:freebsd13:x64:2` |
+| [mail/thunderbird](https://freshports.org/mail/thunderbird) | gecko@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mozilla:thunderbird:91.2.1:*:*:*:*:freebsd13:x64:0` |
 | [mail/trojita](https://freshports.org/mail/trojita) | marco.broeder@posteo.eu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:trojita_project:trojita:0.7:*:*:*:*:freebsd13:x64:9` |
 | [mail/websieve](https://freshports.org/mail/websieve) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:websieve_project:websieve:0.63.a:*:*:*:*:freebsd13:x64:3` |
 | [mail/xbuffy](https://freshports.org/mail/xbuffy) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xbuffy_project:xbuffy:3.3.3:*:*:*:*:freebsd13:x64:4` |
