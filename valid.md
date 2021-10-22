@@ -1,4 +1,4 @@
-Date: Friday, 22-Oct-21 07:45:55 UTC
+Date: Friday, 22-Oct-21 08:20:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1018,6 +1018,8 @@ Date: Friday, 22-Oct-21 07:45:55 UTC
 | [games/gnuchess](https://freshports.org/games/gnuchess) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:chess:6.2.9:*:*:*:*:freebsd13:x64:0` |
 | [games/ioquake3](https://freshports.org/games/ioquake3) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ioquake3:ioquake3:1.36:*:*:*:*:freebsd13:x64:17` |
 | [games/ioquake3-server](https://freshports.org/games/ioquake3-server) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ioquake3:ioquake3:1.36:*:*:*:*:freebsd13:x64:17` |
+| [games/openarena](https://freshports.org/games/openarena) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openarena:openarena:0.8.8.s1910:*:*:*:*:freebsd13:x64:17` |
+| [games/openarena-server](https://freshports.org/games/openarena-server) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openarena:openarena:0.8.8.s1910:*:*:*:*:freebsd13:x64:17` |
 | [games/openbor](https://freshports.org/games/openbor) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openbor:openbor:7138:*:*:*:*:freebsd13:x64:1` |
 | [games/openbor3482](https://freshports.org/games/openbor3482) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openbor:openbor:3482:*:*:*:*:freebsd13:x64:2` |
 | [games/openbor3711](https://freshports.org/games/openbor3711) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openbor:openbor:3711:*:*:*:*:freebsd13:x64:2` |
@@ -2001,7 +2003,5 @@ Date: Friday, 22-Oct-21 07:45:55 UTC
 | [security/php73-sodium](https://freshports.org/security/php73-sodium) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:7.3.31:*:*:*:*:freebsd13:x64:0` |
 | [security/php74-filter](https://freshports.org/security/php74-filter) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:7.4.24:*:*:*:*:freebsd13:x64:0` |
 | [security/php74-openssl](https://freshports.org/security/php74-openssl) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:7.4.24:*:*:*:*:freebsd13:x64:0` |
-| [security/php74-sodium](https://freshports.org/security/php74-sodium) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:7.4.24:*:*:*:*:freebsd13:x64:0` |
-| [security/php80-filter](https://freshports.org/security/php80-filter) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.0.11:*:*:*:*:freebsd13:x64:0` |
 
- 800 more ports
+ 802 more ports
