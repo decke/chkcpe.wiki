@@ -1,4 +1,4 @@
-Date: Thursday, 21-Oct-21 17:55:02 UTC
+Date: Friday, 22-Oct-21 02:58:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 21-Oct-21 17:55:02 UTC
 | [security/php74-sodium](https://freshports.org/security/php74-sodium) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:7.4.24:*:*:*:*:freebsd13:x64:0` |
 | [security/php80-filter](https://freshports.org/security/php80-filter) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.0.11:*:*:*:*:freebsd13:x64:0` |
 
- 798 more ports
+ 800 more ports
