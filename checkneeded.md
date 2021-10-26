@@ -1,4 +1,5 @@
-Date: Monday, 25-Oct-21 02:55:19 UTC
+Date: Tuesday, 26-Oct-21 02:52:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [devel/rubygem-contracts016](https://freshports.org/devel/rubygem-contracts016) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openzeppelin:contracts:*:*:*:*:*:*:*:*` |
