@@ -1,4 +1,4 @@
-Date: Thursday, 28-Oct-21 02:48:51 UTC
+Date: Friday, 29-Oct-21 02:50:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -306,12 +306,14 @@ Date: Thursday, 28-Oct-21 02:48:51 UTC
 | [astro/py-astropy](https://freshports.org/astro/py-astropy) | nwhitehorn@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-astropy-helpers](https://freshports.org/astro/py-astropy-helpers) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-ephem](https://freshports.org/astro/py-ephem) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-extension-helpers](https://freshports.org/astro/py-extension-helpers) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-horoscopegenerator](https://freshports.org/astro/py-horoscopegenerator) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-indiweb](https://freshports.org/astro/py-indiweb) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-jplephem](https://freshports.org/astro/py-jplephem) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-kosmorrolib](https://freshports.org/astro/py-kosmorrolib) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-metar](https://freshports.org/astro/py-metar) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-metpy](https://freshports.org/astro/py-metpy) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-pyerfa](https://freshports.org/astro/py-pyerfa) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pykep](https://freshports.org/astro/py-pykep) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pymeeus](https://freshports.org/astro/py-pymeeus) | koobs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pymetar](https://freshports.org/astro/py-pymetar) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Thursday, 28-Oct-21 02:48:51 UTC
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-PEM](https://freshports.org/converters/p5-Convert-PEM) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Recode](https://freshports.org/converters/p5-Convert-Recode) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25064 more ports
+ 25069 more ports
