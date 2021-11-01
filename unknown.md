@@ -1,4 +1,4 @@
-Date: Sunday, 31-Oct-21 02:52:36 UTC
+Date: Monday, 01-Nov-21 02:50:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 31-Oct-21 02:52:36 UTC
 | [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25071 more ports
+ 25069 more ports
