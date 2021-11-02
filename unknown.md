@@ -1,4 +1,4 @@
-Date: Monday, 01-Nov-21 02:50:39 UTC
+Date: Tuesday, 02-Nov-21 02:52:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -43,6 +43,7 @@ Date: Monday, 01-Nov-21 02:50:39 UTC
 | [archivers/bicom](https://freshports.org/archivers/bicom) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/bzip](https://freshports.org/archivers/bzip) | portmaster@bsdforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/c-blosc](https://freshports.org/archivers/c-blosc) | iblis.dif01@nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/c-blosc2](https://freshports.org/archivers/c-blosc2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/cmdpack](https://freshports.org/archivers/cmdpack) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/dact](https://freshports.org/archivers/dact) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/deb2targz](https://freshports.org/archivers/deb2targz) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -122,6 +123,7 @@ Date: Monday, 01-Nov-21 02:50:39 UTC
 | [archivers/p5-Compress-Raw-Lzma](https://freshports.org/archivers/p5-Compress-Raw-Lzma) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Raw-Zlib](https://freshports.org/archivers/p5-Compress-Raw-Zlib) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Snappy](https://freshports.org/archivers/p5-Compress-Snappy) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/p5-Compress-Zstd](https://freshports.org/archivers/p5-Compress-Zstd) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Gzip-Faster](https://freshports.org/archivers/p5-Gzip-Faster) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress](https://freshports.org/archivers/p5-IO-Compress) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress-Brotli](https://freshports.org/archivers/p5-IO-Compress-Brotli) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Monday, 01-Nov-21 02:50:39 UTC
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25069 more ports
+ 25080 more ports
