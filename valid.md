@@ -1,4 +1,4 @@
-Date: Tuesday, 02-Nov-21 13:41:04 UTC
+Date: Tuesday, 02-Nov-21 14:16:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1418,6 +1418,7 @@ Date: Tuesday, 02-Nov-21 13:41:04 UTC
 | [mail/mutt](https://freshports.org/mail/mutt) | dereks@lifeofadishwasher.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mutt:mutt:2.1.3:*:*:*:*:freebsd13:x64:0` |
 | [mail/nbsmtp](https://freshports.org/mail/nbsmtp) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nbsmtp:nbsmtp:1.00:*:*:*:*:freebsd13:x64:2` |
 | [mail/neomutt](https://freshports.org/mail/neomutt) | bapt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:neomutt:neomutt:20211029:*:*:*:*:freebsd13:x64:0` |
+| [mail/nextcloud-mail](https://freshports.org/mail/nextcloud-mail) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nextcloud:mail:1.10.5:*:*:*:*:freebsd13:x64:0` |
 | [mail/nmh](https://freshports.org/mail/nmh) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nmh:nmh:1.7.1:*:*:*:*:freebsd13:x64:2` |
 | [mail/nocc](https://freshports.org/mail/nocc) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nocc:nocc:1.9.10:*:*:*:*:freebsd13:x64:0` |
 | [mail/opendkim](https://freshports.org/mail/opendkim) | freebsd-ports@dan.me.uk | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opendkim:opendkim:2.10.3:*:*:*:*:freebsd13:x64:12` |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 02-Nov-21 13:41:04 UTC
 | [security/openconnect](https://freshports.org/security/openconnect) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:infradead:openconnect:8.10:*:*:*:*:freebsd13:x64:0` |
 | [security/openfortivpn](https://freshports.org/security/openfortivpn) | ygy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openfortivpn_project:openfortivpn:1.17.1:*:*:*:*:freebsd13:x64:0` |
 | [security/opensaml](https://freshports.org/security/opensaml) | girgen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:shibboleth:opensaml:3.2.0:*:*:*:*:freebsd13:x64:1` |
-| [security/opensc](https://freshports.org/security/opensc) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opensc_project:opensc:0.22.0:*:*:*:*:freebsd13:x64:0` |
 
- 831 more ports
+ 837 more ports
