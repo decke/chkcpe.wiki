@@ -1,4 +1,4 @@
-Date: Thursday, 04-Nov-21 02:52:49 UTC
+Date: Friday, 05-Nov-21 02:50:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -230,7 +230,6 @@ Date: Thursday, 04-Nov-21 02:52:49 UTC
 | [astro/R-cran-maptools](https://freshports.org/astro/R-cran-maptools) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/accrete](https://freshports.org/astro/accrete) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/astrometry](https://freshports.org/astro/astrometry) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/boinc-astropulse](https://freshports.org/astro/boinc-astropulse) | ler@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia](https://freshports.org/astro/celestia) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia-gtk](https://freshports.org/astro/celestia-gtk) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/fowsr](https://freshports.org/astro/fowsr) | netchild@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 04-Nov-21 02:52:49 UTC
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25088 more ports
+ 25090 more ports
