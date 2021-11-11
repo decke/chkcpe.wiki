@@ -1,4 +1,4 @@
-Date: Wednesday, 10-Nov-21 02:50:58 UTC
+Date: Thursday, 11-Nov-21 02:53:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1156,6 +1156,7 @@ Date: Wednesday, 10-Nov-21 02:50:58 UTC
 | [audio/zita-njbridge](https://freshports.org/audio/zita-njbridge) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/zita-resampler](https://freshports.org/audio/zita-resampler) | meka@tilda.center | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/zita-rev1](https://freshports.org/audio/zita-rev1) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/zmusic](https://freshports.org/audio/zmusic) | kevans@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/zplugins-lv2](https://freshports.org/audio/zplugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/zrythm](https://freshports.org/audio/zrythm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/zynaddsubfx](https://freshports.org/audio/zynaddsubfx) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1320,6 +1321,7 @@ Date: Wednesday, 10-Nov-21 02:50:58 UTC
 | [biology/gemma](https://freshports.org/biology/gemma) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/generand](https://freshports.org/biology/generand) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/gff2ps](https://freshports.org/biology/gff2ps) | egypcio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/gffread](https://freshports.org/biology/gffread) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/gmap](https://freshports.org/biology/gmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/gperiodic](https://freshports.org/biology/gperiodic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/graphlan](https://freshports.org/biology/graphlan) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1895,7 +1897,7 @@ Date: Wednesday, 10-Nov-21 02:50:58 UTC
 | [comms/soapysdr-rtlsdr](https://freshports.org/comms/soapysdr-rtlsdr) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/soapysdrhackrf](https://freshports.org/comms/soapysdrhackrf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/soapyuhd](https://freshports.org/comms/soapyuhd) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/spandsp](https://freshports.org/comms/spandsp) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/spandsp](https://freshports.org/comms/spandsp) | jailbird@fdf.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/splat](https://freshports.org/comms/splat) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/sredird](https://freshports.org/comms/sredird) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/sunxi-tools](https://freshports.org/comms/sunxi-tools) | manu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Wednesday, 10-Nov-21 02:50:58 UTC
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  25106 more ports
