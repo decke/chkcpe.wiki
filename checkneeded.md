@@ -1,9 +1,10 @@
-Date: Saturday, 13-Nov-21 02:53:55 UTC
+Date: Sunday, 14-Nov-21 02:53:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [devel/py-jsonpointer](https://freshports.org/devel/py-jsonpointer) | harm@weites.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jsonpointer_project:jsonpointer:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-debug](https://freshports.org/devel/rubygem-debug) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:debug_project:debug:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-thor10](https://freshports.org/devel/rubygem-thor10) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heimdalsecurity:thor:*:*:*:*:*:*:*:*` |
 | [devel/zydis](https://freshports.org/devel/zydis) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zyantific:zydis:*:*:*:*:*:*:*:*` |
 | [sysutils/barrier](https://freshports.org/sysutils/barrier) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:barrier_project:barrier:*:*:*:*:*:*:*:*` |
 | [sysutils/devcpu-data-amd](https://freshports.org/sysutils/devcpu-data-amd) | sbruno@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alex_barth:data:*:*:*:*:*:*:*:*` `cpe:2.3:a:drupal:data:*:*:*:*:*:*:*:*` |
