@@ -1,8 +1,12 @@
-Date: Wednesday, 17-Nov-21 02:49:20 UTC
+Date: Thursday, 18-Nov-21 02:49:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [audio/speex](https://freshports.org/audio/speex) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xiph:speex:*:*:*:*:*:*:*:*` |
+| [devel/performance](https://freshports.org/devel/performance) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:performance:*:*:*:*:*:*:*:*` |
+| [devel/py-dask](https://freshports.org/devel/py-dask) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anaconda:dask:*:*:*:*:*:*:*:*` |
 | [devel/py-jsonpointer](https://freshports.org/devel/py-jsonpointer) | harm@weites.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jsonpointer_project:jsonpointer:*:*:*:*:*:*:*:*` |
+| [devel/py-nbdime](https://freshports.org/devel/py-nbdime) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:nbdime:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-debug](https://freshports.org/devel/rubygem-debug) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:debug_project:debug:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-thor10](https://freshports.org/devel/rubygem-thor10) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heimdalsecurity:thor:*:*:*:*:*:*:*:*` |
 | [devel/zydis](https://freshports.org/devel/zydis) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zyantific:zydis:*:*:*:*:*:*:*:*` |
