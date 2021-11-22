@@ -1,4 +1,4 @@
-Date: Sunday, 21-Nov-21 02:54:42 UTC
+Date: Monday, 22-Nov-21 02:51:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -6,6 +6,7 @@ Date: Sunday, 21-Nov-21 02:54:42 UTC
 | [benchmarks/stream](https://freshports.org/benchmarks/stream) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xwp:stream:*:*:*:*:*:*:*:*` |
 | [devel/p5-Stream](https://freshports.org/devel/p5-Stream) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xwp:stream:*:*:*:*:*:*:*:*` |
 | [devel/performance](https://freshports.org/devel/performance) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:performance:*:*:*:*:*:*:*:*` |
+| [devel/py-click7](https://freshports.org/devel/py-click7) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:click_project:click:*:*:*:*:*:*:*:*` |
 | [devel/py-dask](https://freshports.org/devel/py-dask) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anaconda:dask:*:*:*:*:*:*:*:*` |
 | [devel/py-jsonpointer](https://freshports.org/devel/py-jsonpointer) | harm@weites.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jsonpointer_project:jsonpointer:*:*:*:*:*:*:*:*` |
 | [devel/py-nbdime](https://freshports.org/devel/py-nbdime) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:nbdime:*:*:*:*:*:*:*:*` |
