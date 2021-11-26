@@ -1,4 +1,4 @@
-Date: Thursday, 25-Nov-21 02:55:36 UTC
+Date: Friday, 26-Nov-21 02:55:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1852,6 +1852,8 @@ Date: Thursday, 25-Nov-21 02:55:36 UTC
 | [comms/p5-SMS-Send-TW-PChome](https://freshports.org/comms/p5-SMS-Send-TW-PChome) | snowfly@yuntech.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-SMS-Send-TW-Qma](https://freshports.org/comms/p5-SMS-Send-TW-Qma) | snowfly@yuntech.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-SMS-Send-TW-ShareSMS](https://freshports.org/comms/p5-SMS-Send-TW-ShareSMS) | snowfly@yuntech.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/p5-SMS-Send-TW-Socket2Air](https://freshports.org/comms/p5-SMS-Send-TW-Socket2Air) | jnlin@freebsd.cs.nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/p5-SMS-Send-TW-chtsns](https://freshports.org/comms/p5-SMS-Send-TW-chtsns) | jnlin@freebsd.cs.nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-SMS-Send-TW-emome](https://freshports.org/comms/p5-SMS-Send-TW-emome) | snowfly@yuntech.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/pr](https://freshports.org/comms/pr) | portmaster@bsdforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/predict](https://freshports.org/comms/predict) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Thursday, 25-Nov-21 02:55:36 UTC
 | [converters/p5-Convert-Bencode_XS](https://freshports.org/converters/p5-Convert-Bencode_XS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25142 more ports
+ 25146 more ports
