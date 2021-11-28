@@ -1,4 +1,4 @@
-Date: Saturday, 27-Nov-21 02:53:09 UTC
+Date: Sunday, 28-Nov-21 02:52:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -15,6 +15,7 @@ Date: Saturday, 27-Nov-21 02:53:09 UTC
 | [devel/rubygem-thor10](https://freshports.org/devel/rubygem-thor10) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heimdalsecurity:thor:*:*:*:*:*:*:*:*` |
 | [devel/zydis](https://freshports.org/devel/zydis) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zyantific:zydis:*:*:*:*:*:*:*:*` |
 | [graphics/nomacs](https://freshports.org/graphics/nomacs) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nomacs:nomacs:*:*:*:*:*:*:*:*` |
+| [graphics/rawstudio](https://freshports.org/graphics/rawstudio) | samm@os2.kiev.ua | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rawstudio:rawstudio:*:*:*:*:*:*:*:*` |
 | [sysutils/barrier](https://freshports.org/sysutils/barrier) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:barrier_project:barrier:*:*:*:*:*:*:*:*` |
 | [sysutils/devcpu-data-amd](https://freshports.org/sysutils/devcpu-data-amd) | sbruno@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alex_barth:data:*:*:*:*:*:*:*:*` `cpe:2.3:a:drupal:data:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-elasticsearch713](https://freshports.org/textproc/rubygem-elasticsearch713) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
