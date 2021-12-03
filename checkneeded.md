@@ -1,4 +1,4 @@
-Date: Thursday, 02-Dec-21 02:55:46 UTC
+Date: Friday, 03-Dec-21 02:52:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -15,6 +15,7 @@ Date: Thursday, 02-Dec-21 02:55:46 UTC
 | [devel/rubygem-stream](https://freshports.org/devel/rubygem-stream) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xwp:stream:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-thor10](https://freshports.org/devel/rubygem-thor10) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heimdalsecurity:thor:*:*:*:*:*:*:*:*` |
 | [devel/zydis](https://freshports.org/devel/zydis) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zyantific:zydis:*:*:*:*:*:*:*:*` |
+| [graphics/barcode](https://freshports.org/graphics/barcode) | jev@ecad.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:glpi-project:barcode:*:*:*:*:*:*:*:*` |
 | [graphics/nomacs](https://freshports.org/graphics/nomacs) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nomacs:nomacs:*:*:*:*:*:*:*:*` |
 | [graphics/rawstudio](https://freshports.org/graphics/rawstudio) | samm@os2.kiev.ua | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rawstudio:rawstudio:*:*:*:*:*:*:*:*` |
 | [sysutils/barrier](https://freshports.org/sysutils/barrier) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:barrier_project:barrier:*:*:*:*:*:*:*:*` |
