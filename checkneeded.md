@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Dec-21 02:55:14 UTC
+Date: Thursday, 09-Dec-21 02:53:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -20,6 +20,7 @@ Date: Wednesday, 08-Dec-21 02:55:14 UTC
 | [graphics/rawstudio](https://freshports.org/graphics/rawstudio) | samm@os2.kiev.ua | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rawstudio:rawstudio:*:*:*:*:*:*:*:*` |
 | [sysutils/barrier](https://freshports.org/sysutils/barrier) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:barrier_project:barrier:*:*:*:*:*:*:*:*` |
 | [sysutils/devcpu-data-amd](https://freshports.org/sysutils/devcpu-data-amd) | sbruno@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alex_barth:data:*:*:*:*:*:*:*:*` `cpe:2.3:a:drupal:data:*:*:*:*:*:*:*:*` |
+| [sysutils/racktables](https://freshports.org/sysutils/racktables) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:racktables_project:racktables:*:*:*:*:*:*:*:*` |
 | [sysutils/viddy](https://freshports.org/sysutils/viddy) | lcook@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:viddy:viddy:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-elasticsearch713](https://freshports.org/textproc/rubygem-elasticsearch713) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
 | [www/llhttp](https://freshports.org/www/llhttp) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:llhttp:llhttp:*:*:*:*:*:*:*:*` |
