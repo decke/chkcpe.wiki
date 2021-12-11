@@ -1,4 +1,4 @@
-Date: Friday, 10-Dec-21 02:52:21 UTC
+Date: Saturday, 11-Dec-21 02:58:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -20,6 +20,7 @@ Date: Friday, 10-Dec-21 02:52:21 UTC
 | [graphics/barcode](https://freshports.org/graphics/barcode) | jev@ecad.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:glpi-project:barcode:*:*:*:*:*:*:*:*` |
 | [graphics/nomacs](https://freshports.org/graphics/nomacs) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nomacs:nomacs:*:*:*:*:*:*:*:*` |
 | [graphics/rawstudio](https://freshports.org/graphics/rawstudio) | samm@os2.kiev.ua | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rawstudio:rawstudio:*:*:*:*:*:*:*:*` |
+| [math/R-cran-date](https://freshports.org/math/R-cran-date) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:date_project:date:*:*:*:*:*:*:*:*` `cpe:2.3:a:karen_stevenson:date:*:*:*:*:*:*:*:*` |
 | [sysutils/barrier](https://freshports.org/sysutils/barrier) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:barrier_project:barrier:*:*:*:*:*:*:*:*` |
 | [sysutils/devcpu-data-amd](https://freshports.org/sysutils/devcpu-data-amd) | sbruno@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alex_barth:data:*:*:*:*:*:*:*:*` `cpe:2.3:a:drupal:data:*:*:*:*:*:*:*:*` |
 | [sysutils/racktables](https://freshports.org/sysutils/racktables) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:racktables_project:racktables:*:*:*:*:*:*:*:*` |
