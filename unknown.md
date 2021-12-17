@@ -1,4 +1,4 @@
-Date: Thursday, 16-Dec-21 02:53:23 UTC
+Date: Friday, 17-Dec-21 02:57:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -191,7 +191,7 @@ Date: Thursday, 16-Dec-21 02:53:23 UTC
 | [archivers/rvm](https://freshports.org/archivers/rvm) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/sectar](https://freshports.org/archivers/sectar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/snappy-java](https://freshports.org/archivers/snappy-java) | language.devel@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/snzip](https://freshports.org/archivers/snzip) | mizhka@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/snzip](https://freshports.org/archivers/snzip) | mizhka@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/squsq](https://freshports.org/archivers/squsq) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/star](https://freshports.org/archivers/star) | fuz@fuz.su | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/streamvbyte](https://freshports.org/archivers/streamvbyte) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 16-Dec-21 02:53:23 UTC
 | [converters/p5-Convert-BER](https://freshports.org/converters/p5-Convert-BER) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Base32](https://freshports.org/converters/p5-Convert-Base32) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25196 more ports
+ 25195 more ports
