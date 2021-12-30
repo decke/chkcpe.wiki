@@ -1,4 +1,4 @@
-Date: Wednesday, 29-Dec-21 02:56:45 UTC
+Date: Thursday, 30-Dec-21 02:57:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1509,6 +1509,7 @@ Date: Wednesday, 29-Dec-21 02:56:45 UTC
 | [cad/csxcad](https://freshports.org/cad/csxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/cura](https://freshports.org/cad/cura) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/cura-engine](https://freshports.org/cad/cura-engine) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/cvc](https://freshports.org/cad/cvc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/digital](https://freshports.org/cad/digital) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/dinotrace](https://freshports.org/cad/dinotrace) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ecpprog](https://freshports.org/cad/ecpprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 29-Dec-21 02:56:45 UTC
 | [converters/p5-Bencode](https://freshports.org/converters/p5-Bencode) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Boulder](https://freshports.org/converters/p5-Boulder) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-ASN1](https://freshports.org/converters/p5-Convert-ASN1) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25153 more ports
+ 25150 more ports
