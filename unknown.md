@@ -1,4 +1,4 @@
-Date: Thursday, 30-Dec-21 02:57:12 UTC
+Date: Friday, 31-Dec-21 02:58:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1576,6 +1576,7 @@ Date: Thursday, 30-Dec-21 02:57:12 UTC
 | [cad/oregano](https://freshports.org/cad/oregano) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/p5-GDS2](https://freshports.org/cad/p5-GDS2) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/p5-Verilog-Perl](https://freshports.org/cad/p5-Verilog-Perl) | otacilio.neto@bsd.com.br | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/padring](https://freshports.org/cad/padring) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pcb](https://freshports.org/cad/pcb) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pdnmesh](https://freshports.org/cad/pdnmesh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cadquery](https://freshports.org/cad/py-cadquery) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 30-Dec-21 02:57:12 UTC
 | [converters/osm2pgsql](https://freshports.org/converters/osm2pgsql) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Bencode](https://freshports.org/converters/p5-Bencode) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Boulder](https://freshports.org/converters/p5-Boulder) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25150 more ports
+ 25154 more ports
