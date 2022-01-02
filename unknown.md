@@ -1,4 +1,4 @@
-Date: Saturday, 01-Jan-22 03:02:32 UTC
+Date: Sunday, 02-Jan-22 02:59:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -237,7 +237,6 @@ Date: Saturday, 01-Jan-22 03:02:32 UTC
 | [astro/geographiclib](https://freshports.org/astro/geographiclib) | tatsuki_makino@hotmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gkrellmoon2](https://freshports.org/astro/gkrellmoon2) | w@wrzask.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gnuastro](https://freshports.org/astro/gnuastro) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/google-earth](https://freshports.org/astro/google-earth) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpsbabel](https://freshports.org/astro/gpsbabel) | dev2@heesakkers.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpsbabel14](https://freshports.org/astro/gpsbabel14) | dev2@heesakkers.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpscorrelate](https://freshports.org/astro/gpscorrelate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Saturday, 01-Jan-22 03:02:32 UTC
 | [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25107 more ports
+ 25111 more ports
