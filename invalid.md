@@ -1,4 +1,4 @@
-Date: Monday, 03-Jan-22 14:58:57 UTC
+Date: Monday, 03-Jan-22 15:43:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -6,4 +6,3 @@ Date: Monday, 03-Jan-22 14:58:57 UTC
 | [math/cblas](https://freshports.org/math/cblas) | fortran@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lapack_project:cblas:3.10.0:*:*:*:*:freebsd13:x64:0` |
 | [math/lapacke](https://freshports.org/math/lapacke) | phd_kimberlite@yahoo.co.jp | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lapack_project:lapacke:3.10.0:*:*:*:*:freebsd13:x64:0` |
 | [math/xlapack](https://freshports.org/math/xlapack) | fortran@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lapack_project:xlapack:3.10.0:*:*:*:*:freebsd13:x64:0` |
-| [www/wt](https://freshports.org/www/wt) | info@babaei.net | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:emweb:wt:4.6.1:*:*:*:*:freebsd13:x64:0` |
