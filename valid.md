@@ -1,4 +1,4 @@
-Date: Monday, 03-Jan-22 02:59:54 UTC
+Date: Monday, 03-Jan-22 14:58:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -824,7 +824,7 @@ Date: Monday, 03-Jan-22 02:59:54 UTC
 | [devel/rbenv](https://freshports.org/devel/rbenv) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rbenv_project:rbenv:1.2.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/re2c](https://freshports.org/devel/re2c) | chalpin@cs.wisc.edu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:re2c:re2c:2.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/readline](https://freshports.org/devel/readline) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:readline:8.1:1:*:*:*:freebsd13:x64:0` |
-| [devel/rebar3](https://freshports.org/devel/rebar3) | erlang@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:erlang:rebar3:3.17.0:*:*:*:*:freebsd13:x64:0` |
+| [devel/rebar3](https://freshports.org/devel/rebar3) | erlang@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:erlang:rebar3:3.18.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/riscv32-unknown-elf-gcc](https://freshports.org/devel/riscv32-unknown-elf-gcc) | manu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:gcc:8.4.0:*:*:*:*:freebsd13:x64:3` |
 | [devel/riscv64-gcc](https://freshports.org/devel/riscv64-gcc) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:gcc:8.3.0:*:*:*:*:freebsd13:x64:1` |
 | [devel/riscv64-none-elf-gcc](https://freshports.org/devel/riscv64-none-elf-gcc) | manu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:gcc:8.4.0:*:*:*:*:freebsd13:x64:3` |

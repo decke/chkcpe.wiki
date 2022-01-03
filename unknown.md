@@ -1,4 +1,4 @@
-Date: Monday, 03-Jan-22 02:59:54 UTC
+Date: Monday, 03-Jan-22 14:58:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -589,6 +589,7 @@ Date: Monday, 03-Jan-22 02:59:54 UTC
 | [audio/gonic](https://freshports.org/audio/gonic) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/goobox](https://freshports.org/audio/goobox) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gqradio](https://freshports.org/audio/gqradio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/gradio](https://freshports.org/audio/gradio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gramofile](https://freshports.org/audio/gramofile) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/grip](https://freshports.org/audio/grip) | freebsd-ports@jan0sch.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gsequencer](https://freshports.org/audio/gsequencer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 03-Jan-22 02:59:54 UTC
 | [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25112 more ports
+ 25117 more ports
