@@ -1,4 +1,4 @@
-Date: Sunday, 02-Jan-22 02:59:00 UTC
+Date: Monday, 03-Jan-22 02:59:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1063,7 +1063,7 @@ Date: Sunday, 02-Jan-22 02:59:00 UTC
 | [games/robocode-naval](https://freshports.org/games/robocode-naval) | dbaio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:robocode_project:robocode:0.9.2:*:*:*:*:freebsd13:x64:1` |
 | [games/runelite](https://freshports.org/games/runelite) | Alexander88207@protonmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:runelite:runelite:2.2.0:*:*:*:*:freebsd13:x64:0` |
 | [games/sauerbraten](https://freshports.org/games/sauerbraten) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sauerbraten:sauerbraten:20201221:*:*:*:*:freebsd13:x64:1` |
-| [games/scummvm](https://freshports.org/games/scummvm) | kai@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:scummvm:scummvm:2.5.0:*:*:*:*:freebsd13:x64:1` |
+| [games/scummvm](https://freshports.org/games/scummvm) | kai@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:scummvm:scummvm:2.5.1:*:*:*:*:freebsd13:x64:0` |
 | [games/slashem-tty](https://freshports.org/games/slashem-tty) | glewis@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freebsd:slashem-tty:0.0.7e.7f.3:*:*:*:*:freebsd13:x64:0` |
 | [games/teeworlds](https://freshports.org/games/teeworlds) | amdmi3@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:teeworlds:teeworlds:7.5:*:*:*:*:freebsd13:x64:1` |
 | [games/torcs](https://freshports.org/games/torcs) | monwarez@mailoo.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bernhard_wymann:torcs:1.3.7:*:*:*:*:freebsd13:x64:5` |
