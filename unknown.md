@@ -1,4 +1,4 @@
-Date: Thursday, 06-Jan-22 03:01:32 UTC
+Date: Friday, 07-Jan-22 03:01:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1737,8 +1737,6 @@ Date: Thursday, 06-Jan-22 03:01:32 UTC
 | [chinese/ttfm](https://freshports.org/chinese/ttfm) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ve](https://freshports.org/chinese/ve) | gaod@hychen.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/wenju](https://freshports.org/chinese/wenju) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/wordpress-zh_CN](https://freshports.org/chinese/wordpress-zh_CN) | joneum@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/wordpress-zh_TW](https://freshports.org/chinese/wordpress-zh_TW) | joneum@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/acfax](https://freshports.org/comms/acfax) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/airspy](https://freshports.org/comms/airspy) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/aldo](https://freshports.org/comms/aldo) | lambert@lambertfam.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Thursday, 06-Jan-22 03:01:32 UTC
 | [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  25120 more ports
