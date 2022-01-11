@@ -1,4 +1,4 @@
-Date: Monday, 10-Jan-22 02:59:29 UTC
+Date: Tuesday, 11-Jan-22 02:59:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -409,7 +409,7 @@ Date: Monday, 10-Jan-22 02:59:29 UTC
 | [audio/bcg729](https://freshports.org/audio/bcg729) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bchoppr-lv2](https://freshports.org/audio/bchoppr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/beep](https://freshports.org/audio/beep) | garga@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/beets](https://freshports.org/audio/beets) | stiginge@pvv.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/beets](https://freshports.org/audio/beets) | rigoletto@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bharvestr-lv2](https://freshports.org/audio/bharvestr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bjumblr-lv2](https://freshports.org/audio/bjumblr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bliss](https://freshports.org/audio/bliss) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 10-Jan-22 02:59:29 UTC
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25129 more ports
+ 25134 more ports
