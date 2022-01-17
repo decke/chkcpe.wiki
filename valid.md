@@ -1,4 +1,4 @@
-Date: Monday, 17-Jan-22 03:02:01 UTC
+Date: Monday, 17-Jan-22 11:14:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -244,7 +244,7 @@ Date: Monday, 17-Jan-22 03:02:01 UTC
 | [databases/c3p0](https://freshports.org/databases/c3p0) | olgeni@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mchange:c3p0:0.9.5.3:*:*:*:*:freebsd13:x64:0` |
 | [databases/cassandra3](https://freshports.org/databases/cassandra3) | language.devel@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:cassandra:3.11.10:*:*:*:*:freebsd13:x64:0` |
 | [databases/cassandra4](https://freshports.org/databases/cassandra4) | language.devel@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:cassandra:4.0.b2:*:*:*:*:freebsd13:x64:0` |
-| [databases/clickhouse](https://freshports.org/databases/clickhouse) | olevole@olevole.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:yandex:clickhouse:21.7.4.18:*:*:*:*:freebsd13:x64:0` |
+| [databases/clickhouse](https://freshports.org/databases/clickhouse) | olevole@olevole.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:yandex:clickhouse:21.12.3.32:*:*:*:*:freebsd13:x64:0` |
 | [databases/couchdb3](https://freshports.org/databases/couchdb3) | dch@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:couchdb:3.2.1:*:*:*:*:freebsd13:x64:1` |
 | [databases/evolution-data-server](https://freshports.org/databases/evolution-data-server) | gnome@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnome:evolution-data-server:3.42.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/firebird25-client](https://freshports.org/databases/firebird25-client) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:firebirdsql:firebird:2.5.9:*:*:*:*:freebsd13:x64:1` |
@@ -724,7 +724,7 @@ Date: Monday, 17-Jan-22 03:02:01 UTC
 | [devel/pear-htmlpurifier](https://freshports.org/devel/pear-htmlpurifier) | feld@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:htmlpurifier:htmlpurifier:4.9.2:*:*:*:*:freebsd13:x64:1` |
 | [devel/phabricator](https://freshports.org/devel/phabricator) | grembo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:phacility:phabricator:20201119:*:*:*:*:freebsd13:x64:2` |
 | [devel/php-composer](https://freshports.org/devel/php-composer) | cyberbotx@cyberbotx.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:getcomposer:composer:1.10.24:*:*:*:*:freebsd13:x64:0` |
-| [devel/php-composer2](https://freshports.org/devel/php-composer2) | cyberbotx@cyberbotx.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:getcomposer:composer:2.2.2:*:*:*:*:freebsd13:x64:0` |
+| [devel/php-composer2](https://freshports.org/devel/php-composer2) | cyberbotx@cyberbotx.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:getcomposer:composer:2.2.4:*:*:*:*:freebsd13:x64:0` |
 | [devel/php-geshi](https://freshports.org/devel/php-geshi) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qbnz:geshi:1.0.9.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/php73-gettext](https://freshports.org/devel/php73-gettext) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:7.3.33:*:*:*:*:freebsd13:x64:0` |
 | [devel/php73-intl](https://freshports.org/devel/php73-intl) | tz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:7.3.33:*:*:*:*:freebsd13:x64:0` |
