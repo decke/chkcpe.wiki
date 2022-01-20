@@ -1,4 +1,4 @@
-Date: Wednesday, 19-Jan-22 02:52:31 UTC
+Date: Thursday, 20-Jan-22 02:57:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -629,7 +629,8 @@ Date: Wednesday, 19-Jan-22 02:52:31 UTC
 | [audio/intersect-lv2](https://freshports.org/audio/intersect-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/invada-studio-plugins-lv2](https://freshports.org/audio/invada-studio-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ir-lv2](https://freshports.org/audio/ir-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/jack](https://freshports.org/audio/jack) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/jack](https://freshports.org/audio/jack) | dev@submerge.ch | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/jack-example-tools](https://freshports.org/audio/jack-example-tools) | dev@submerge.ch | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack-keyboard](https://freshports.org/audio/jack-keyboard) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack-smf-utils](https://freshports.org/audio/jack-smf-utils) | trasz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack_ghero](https://freshports.org/audio/jack_ghero) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 19-Jan-22 02:52:31 UTC
 | [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25191 more ports
+ 25188 more ports
