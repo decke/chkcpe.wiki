@@ -1,4 +1,4 @@
-Date: Thursday, 20-Jan-22 02:57:50 UTC
+Date: Friday, 21-Jan-22 02:52:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -991,20 +991,20 @@ Date: Thursday, 20-Jan-22 02:57:50 UTC
 | [emulators/qemu-user-static](https://freshports.org/emulators/qemu-user-static) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qemu:qemu:3.1.0:*:*:*:*:freebsd13:x64:13` |
 | [emulators/qemu-user-static-devel](https://freshports.org/emulators/qemu-user-static-devel) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qemu:qemu:6.2.50:*:*:*:*:freebsd13:x64:0` |
 | [emulators/qemu5](https://freshports.org/emulators/qemu5) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qemu:qemu:5.2.0:*:*:*:*:freebsd13:x64:0` |
-| [emulators/virtualbox-ose](https://freshports.org/emulators/virtualbox-ose) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.30:*:*:*:*:freebsd13:x64:0` |
-| [emulators/virtualbox-ose-additions](https://freshports.org/emulators/virtualbox-ose-additions) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.30:*:*:*:*:freebsd13:x64:0` |
+| [emulators/virtualbox-ose](https://freshports.org/emulators/virtualbox-ose) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.32:*:*:*:*:freebsd13:x64:0` |
+| [emulators/virtualbox-ose-additions](https://freshports.org/emulators/virtualbox-ose-additions) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.32:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-additions-legacy](https://freshports.org/emulators/virtualbox-ose-additions-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:3` |
-| [emulators/virtualbox-ose-additions-nox11](https://freshports.org/emulators/virtualbox-ose-additions-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.30:*:*:*:*:freebsd13:x64:0` |
+| [emulators/virtualbox-ose-additions-nox11](https://freshports.org/emulators/virtualbox-ose-additions-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.32:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-additions-nox11-legacy](https://freshports.org/emulators/virtualbox-ose-additions-nox11-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:3` |
-| [emulators/virtualbox-ose-kmod](https://freshports.org/emulators/virtualbox-ose-kmod) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.30:*:*:*:*:freebsd13:x64:0` |
+| [emulators/virtualbox-ose-kmod](https://freshports.org/emulators/virtualbox-ose-kmod) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.32:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-kmod-legacy](https://freshports.org/emulators/virtualbox-ose-kmod-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:5` |
 | [emulators/virtualbox-ose-legacy](https://freshports.org/emulators/virtualbox-ose-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:9` |
-| [emulators/virtualbox-ose-nox11](https://freshports.org/emulators/virtualbox-ose-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.30:*:*:*:*:freebsd13:x64:0` |
+| [emulators/virtualbox-ose-nox11](https://freshports.org/emulators/virtualbox-ose-nox11) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:6.1.32:*:*:*:*:freebsd13:x64:0` |
 | [emulators/virtualbox-ose-nox11-legacy](https://freshports.org/emulators/virtualbox-ose-nox11-legacy) | vbox@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:vm_virtualbox:5.2.44:*:*:*:*:freebsd13:x64:9` |
 | [emulators/wine](https://freshports.org/emulators/wine) | gerald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:winehq:wine:6.0.2:*:*:*:*:freebsd13:x64:1` |
 | [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | damjan.jov@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:winehq:wine:7.0.r6:*:*:*:*:freebsd13:x64:0` |
 | [emulators/xen-kernel](https://freshports.org/emulators/xen-kernel) | royger@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xen:xen:4.15.0:*:*:*:*:freebsd13:x64:2` |
-| [finance/electrum](https://freshports.org/finance/electrum) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electrum:electrum:4.1.5:*:*:*:*:freebsd13:x64:0` |
+| [finance/electrum](https://freshports.org/finance/electrum) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electrum:electrum:4.1.5:*:*:*:*:freebsd13:x64:1` |
 | [finance/frontaccounting](https://freshports.org/finance/frontaccounting) | ek@purplehat.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:frontaccounting:frontaccounting:2.3.25:*:*:*:*:freebsd13:x64:0` |
 | [finance/gnucash](https://freshports.org/finance/gnucash) | madpilot@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnucash:gnucash:4.9:*:*:*:*:freebsd13:x64:1` |
 | [finance/ledger](https://freshports.org/finance/ledger) | woodycarey@hotmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ledger-cli:ledger:3.2.1:*:*:*:*:freebsd13:x64:1` |
