@@ -1,4 +1,4 @@
-Date: Thursday, 27-Jan-22 02:52:16 UTC
+Date: Friday, 28-Jan-22 02:56:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1864,8 +1864,6 @@ Date: Thursday, 27-Jan-22 02:52:16 UTC
 | [comms/py-hid](https://freshports.org/comms/py-hid) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-pyserial](https://freshports.org/comms/py-pyserial) | sbz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/py-qt5-sensors](https://freshports.org/comms/py-qt5-sensors) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/py-qt5-serialport](https://freshports.org/comms/py-qt5-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-xmodem](https://freshports.org/comms/py-xmodem) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/pyla](https://freshports.org/comms/pyla) | mike@Reifenberger.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qico](https://freshports.org/comms/qico) | admin@5034.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Thursday, 27-Jan-22 02:52:16 UTC
 | [converters/p5-Convert-Base32](https://freshports.org/converters/p5-Convert-Base32) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Bencode](https://freshports.org/converters/p5-Convert-Bencode) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Bencode_XS](https://freshports.org/converters/p5-Convert-Bencode_XS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25216 more ports
+ 25188 more ports
