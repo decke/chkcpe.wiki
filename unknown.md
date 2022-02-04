@@ -1,4 +1,4 @@
-Date: Thursday, 03-Feb-22 02:52:53 UTC
+Date: Friday, 04-Feb-22 02:38:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1402,6 +1402,7 @@ Date: Thursday, 03-Feb-22 02:52:53 UTC
 | [biology/psi88](https://freshports.org/biology/psi88) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-Genesis-PyAPI](https://freshports.org/biology/py-Genesis-PyAPI) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-PySCeS](https://freshports.org/biology/py-PySCeS) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-bcbio-gff](https://freshports.org/biology/py-bcbio-gff) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-biom-format](https://freshports.org/biology/py-biom-format) | jrm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-biopython](https://freshports.org/biology/py-biopython) | mauricio@arareko.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-bx-python](https://freshports.org/biology/py-bx-python) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1409,6 +1410,7 @@ Date: Thursday, 03-Feb-22 02:52:53 UTC
 | [biology/py-cutadapt](https://freshports.org/biology/py-cutadapt) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-deeptools](https://freshports.org/biology/py-deeptools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-deeptoolsintervals](https://freshports.org/biology/py-deeptoolsintervals) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-dna-features-viewer](https://freshports.org/biology/py-dna-features-viewer) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-dnaio](https://freshports.org/biology/py-dnaio) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-ete3](https://freshports.org/biology/py-ete3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-gffutils](https://freshports.org/biology/py-gffutils) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Thursday, 03-Feb-22 02:52:53 UTC
 | [converters/p5-Convert-Base32](https://freshports.org/converters/p5-Convert-Base32) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Bencode](https://freshports.org/converters/p5-Convert-Bencode) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Bencode_XS](https://freshports.org/converters/p5-Convert-Bencode_XS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25198 more ports
+ 25200 more ports
