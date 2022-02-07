@@ -1,4 +1,4 @@
-Date: Sunday, 06-Feb-22 02:56:44 UTC
+Date: Monday, 07-Feb-22 02:50:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -428,6 +428,7 @@ Date: Sunday, 06-Feb-22 02:56:44 UTC
 | [audio/cam](https://freshports.org/audio/cam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/caps-lv2](https://freshports.org/audio/caps-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/caps-plugins](https://freshports.org/audio/caps-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/cardinal](https://freshports.org/audio/cardinal) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/carla](https://freshports.org/audio/carla) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cava](https://freshports.org/audio/cava) | vendion@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ccaudio2](https://freshports.org/audio/ccaudio2) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 06-Feb-22 02:56:44 UTC
 | [converters/p5-Convert-BER](https://freshports.org/converters/p5-Convert-BER) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Base32](https://freshports.org/converters/p5-Convert-Base32) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Bencode](https://freshports.org/converters/p5-Convert-Bencode) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Bencode_XS](https://freshports.org/converters/p5-Convert-Bencode_XS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25204 more ports
+ 25206 more ports
