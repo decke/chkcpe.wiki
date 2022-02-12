@@ -1,4 +1,4 @@
-Date: Friday, 11-Feb-22 02:54:54 UTC
+Date: Saturday, 12-Feb-22 02:59:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -10,6 +10,7 @@ Date: Friday, 11-Feb-22 02:54:54 UTC
 | [devel/loguru](https://freshports.org/devel/loguru) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:loguru_project:loguru:*:*:*:*:*:*:*:*` |
 | [devel/py-infinity](https://freshports.org/devel/py-infinity) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pega:infinity:*:*:*:*:*:*:*:*` |
 | [devel/py-loguru](https://freshports.org/devel/py-loguru) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:loguru_project:loguru:*:*:*:*:*:*:*:*` |
+| [devel/spin](https://freshports.org/devel/spin) | greg@unrelenting.technology | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spinroot:spin:*:*:*:*:*:*:*:*` |
 | [graphics/blender-lts29](https://freshports.org/graphics/blender-lts29) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:blender:blender:*:*:*:*:*:*:*:*` |
 | [graphics/proj](https://freshports.org/graphics/proj) | lbartoletti@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proj_project:proj:*:*:*:*:*:*:*:*` |
 | [mail/lens](https://freshports.org/mail/lens) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mirantis:lens:*:*:*:*:*:*:*:*` |
