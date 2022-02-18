@@ -1,4 +1,4 @@
-Date: Thursday, 17-Feb-22 02:49:39 UTC
+Date: Friday, 18-Feb-22 02:54:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -12,8 +12,10 @@ Date: Thursday, 17-Feb-22 02:49:39 UTC
 | [devel/py-loguru](https://freshports.org/devel/py-loguru) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:loguru_project:loguru:*:*:*:*:*:*:*:*` |
 | [devel/spin](https://freshports.org/devel/spin) | greg@unrelenting.technology | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spinroot:spin:*:*:*:*:*:*:*:*` |
 | [graphics/blender-lts29](https://freshports.org/graphics/blender-lts29) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:blender:blender:*:*:*:*:*:*:*:*` |
+| [graphics/camera](https://freshports.org/graphics/camera) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:camera:*:*:*:*:*:*:*:*` |
 | [graphics/proj](https://freshports.org/graphics/proj) | lbartoletti@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proj_project:proj:*:*:*:*:*:*:*:*` |
 | [mail/lens](https://freshports.org/mail/lens) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mirantis:lens:*:*:*:*:*:*:*:*` |
+| [multimedia/assimp](https://freshports.org/multimedia/assimp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:assimp:assimp:*:*:*:*:*:*:*:*` |
 | [multimedia/libde265](https://freshports.org/multimedia/libde265) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:struktur:libde265:*:*:*:*:*:*:*:*` |
 | [multimedia/navidrome](https://freshports.org/multimedia/navidrome) | daniel@morante.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:navidrome:navidrome:*:*:*:*:*:*:*:*` |
 | [textproc/diffutils](https://freshports.org/textproc/diffutils) | schaiba@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:diffutils:*:*:*:*:*:*:*:*` |
