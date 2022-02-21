@@ -1,4 +1,4 @@
-Date: Sunday, 20-Feb-22 02:52:22 UTC
+Date: Monday, 21-Feb-22 02:54:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1499,8 +1499,8 @@ Date: Sunday, 20-Feb-22 02:52:22 UTC
 | [cad/astk-serveur](https://freshports.org/cad/astk-serveur) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/atlc](https://freshports.org/cad/atlc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/basicdsp](https://freshports.org/cad/basicdsp) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/calculix](https://freshports.org/cad/calculix) | pfg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/calculix-ccx](https://freshports.org/cad/calculix-ccx) | pfg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/calculix](https://freshports.org/cad/calculix) | rsmith@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/calculix-ccx](https://freshports.org/cad/calculix-ccx) | rsmith@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/caneda](https://freshports.org/cad/caneda) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/cascade](https://freshports.org/cad/cascade) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/cascade-compiler](https://freshports.org/cad/cascade-compiler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 20-Feb-22 02:52:22 UTC
 | [converters/p5-Convert-BER](https://freshports.org/converters/p5-Convert-BER) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Base32](https://freshports.org/converters/p5-Convert-Base32) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25259 more ports
+ 25262 more ports
