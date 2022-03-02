@@ -1,4 +1,4 @@
-Date: Tuesday, 01-Mar-22 03:18:31 UTC
+Date: Wednesday, 02-Mar-22 03:08:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -456,7 +456,7 @@ Date: Tuesday, 01-Mar-22 03:18:31 UTC
 | [audio/cutmp3](https://freshports.org/audio/cutmp3) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cyanrip](https://freshports.org/audio/cyanrip) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dagrab](https://freshports.org/audio/dagrab) | clkao@CirX.ORG | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/darkice](https://freshports.org/audio/darkice) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/darkice](https://freshports.org/audio/darkice) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dcd](https://freshports.org/audio/dcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef](https://freshports.org/audio/deadbeef) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef-jack-plugin](https://freshports.org/audio/deadbeef-jack-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 01-Mar-22 03:18:31 UTC
 | [converters/p5-Convert-ASN1](https://freshports.org/converters/p5-Convert-ASN1) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-BER](https://freshports.org/converters/p5-Convert-BER) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25249 more ports
+ 25251 more ports
