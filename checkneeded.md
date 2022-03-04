@@ -1,4 +1,4 @@
-Date: Thursday, 03-Mar-22 03:06:53 UTC
+Date: Friday, 04-Mar-22 03:07:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -10,3 +10,4 @@ Date: Thursday, 03-Mar-22 03:06:53 UTC
 | [editors/diamond](https://freshports.org/editors/diamond) | adridg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bit.diamonds:diamond:*:*:*:*:*:*:*:*` `cpe:2.3:a:latticesemi:diamond:*:*:*:*:*:*:*:*` |
 | [editors/kate](https://freshports.org/editors/kate) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kate:*:*:*:*:*:*:*:*` |
 | [games/minetest](https://freshports.org/games/minetest) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:minetest:minetest:*:*:*:*:*:*:*:*` |
+| [x11-fonts/pcf2bdf](https://freshports.org/x11-fonts/pcf2bdf) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pcf2bdf_project:pcf2bdf:*:*:*:*:*:*:*:*` |
