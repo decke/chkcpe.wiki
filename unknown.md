@@ -1,4 +1,4 @@
-Date: Friday, 04-Mar-22 03:07:22 UTC
+Date: Saturday, 05-Mar-22 02:58:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -879,7 +879,7 @@ Date: Friday, 04-Mar-22 03:07:22 UTC
 | [audio/pacpl](https://freshports.org/audio/pacpl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/padthv1-lv2](https://freshports.org/audio/padthv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paman](https://freshports.org/audio/paman) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/pamixer](https://freshports.org/audio/pamixer) | menelkir@itroll.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pamixer](https://freshports.org/audio/pamixer) | dmenelkir@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paprefs](https://freshports.org/audio/paprefs) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol](https://freshports.org/audio/pavucontrol) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol-qt](https://freshports.org/audio/pavucontrol-qt) | jsm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1044,7 +1044,7 @@ Date: Friday, 04-Mar-22 03:07:22 UTC
 | [audio/stk](https://freshports.org/audio/stk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stmp](https://freshports.org/audio/stmp) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stone-phaser-lv2](https://freshports.org/audio/stone-phaser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/strawberry](https://freshports.org/audio/strawberry) | menelkir@itroll.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/strawberry](https://freshports.org/audio/strawberry) | dmenelkir@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/streamtranscoder](https://freshports.org/audio/streamtranscoder) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/string-machine-lv2](https://freshports.org/audio/string-machine-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stymulator](https://freshports.org/audio/stymulator) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 04-Mar-22 03:07:22 UTC
 | [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-ASN1](https://freshports.org/converters/p5-Convert-ASN1) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25249 more ports
+ 25251 more ports
