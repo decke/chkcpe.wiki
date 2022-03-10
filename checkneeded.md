@@ -1,7 +1,10 @@
-Date: Wednesday, 09-Mar-22 03:02:37 UTC
+Date: Thursday, 10-Mar-22 03:07:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [devel/jetbrains-clion](https://freshports.org/devel/jetbrains-clion) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:clion:*:*:*:*:*:*:*:*` |
+| [devel/jetbrains-phpstorm](https://freshports.org/devel/jetbrains-phpstorm) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:phpstorm:*:*:*:*:*:*:*:*` |
+| [devel/jetbrains-webstorm](https://freshports.org/devel/jetbrains-webstorm) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:webstorm:*:*:*:*:*:*:*:*` |
 | [devel/mustache](https://freshports.org/devel/mustache) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mustache_project:mustache:*:*:*:*:*:*:*:*` |
 | [devel/pecl-mustache](https://freshports.org/devel/pecl-mustache) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mustache_project:mustache:*:*:*:*:*:*:*:*` |
 | [devel/py-hatch](https://freshports.org/devel/py-hatch) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alienwp:hatch:*:*:*:*:*:*:*:*` |
@@ -9,6 +12,7 @@ Date: Wednesday, 09-Mar-22 03:02:37 UTC
 | [devel/rubygem-mustache](https://freshports.org/devel/rubygem-mustache) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mustache_project:mustache:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-mustache0](https://freshports.org/devel/rubygem-mustache0) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mustache_project:mustache:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-plist](https://freshports.org/devel/rubygem-plist) | renchap@cocoa-x.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plist_project:plist:*:*:*:*:*:*:*:*` |
+| [devel/rubymine](https://freshports.org/devel/rubymine) | rene@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:rubymine:*:*:*:*:*:*:*:*` |
 | [editors/diamond](https://freshports.org/editors/diamond) | adridg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bit.diamonds:diamond:*:*:*:*:*:*:*:*` `cpe:2.3:a:latticesemi:diamond:*:*:*:*:*:*:*:*` |
 | [editors/kate](https://freshports.org/editors/kate) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kate:*:*:*:*:*:*:*:*` |
 | [games/atomix](https://freshports.org/games/atomix) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atomix:atomix:*:*:*:*:*:*:*:*` |
