@@ -1,4 +1,4 @@
-Date: Thursday, 10-Mar-22 03:07:04 UTC
+Date: Friday, 11-Mar-22 03:05:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -17,4 +17,5 @@ Date: Thursday, 10-Mar-22 03:07:04 UTC
 | [editors/kate](https://freshports.org/editors/kate) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kate:*:*:*:*:*:*:*:*` |
 | [games/atomix](https://freshports.org/games/atomix) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atomix:atomix:*:*:*:*:*:*:*:*` |
 | [games/minetest](https://freshports.org/games/minetest) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:minetest:minetest:*:*:*:*:*:*:*:*` |
+| [net/nbdkit](https://freshports.org/net/nbdkit) | asomers@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nbdkit_project:nbdkit:*:*:*:*:*:*:*:*` |
 | [x11-fonts/pcf2bdf](https://freshports.org/x11-fonts/pcf2bdf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pcf2bdf_project:pcf2bdf:*:*:*:*:*:*:*:*` |
