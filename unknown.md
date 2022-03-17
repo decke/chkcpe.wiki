@@ -1,4 +1,4 @@
-Date: Wednesday, 16-Mar-22 03:09:27 UTC
+Date: Thursday, 17-Mar-22 03:00:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -879,7 +879,7 @@ Date: Wednesday, 16-Mar-22 03:09:27 UTC
 | [audio/pacpl](https://freshports.org/audio/pacpl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/padthv1-lv2](https://freshports.org/audio/padthv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paman](https://freshports.org/audio/paman) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/pamixer](https://freshports.org/audio/pamixer) | dmenelkir@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pamixer](https://freshports.org/audio/pamixer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paprefs](https://freshports.org/audio/paprefs) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol](https://freshports.org/audio/pavucontrol) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol-qt](https://freshports.org/audio/pavucontrol-qt) | jsm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
