@@ -1,7 +1,8 @@
-Date: Thursday, 17-Mar-22 03:00:51 UTC
+Date: Friday, 18-Mar-22 03:07:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [databases/liquibase](https://freshports.org/databases/liquibase) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liquibase:liquibase:*:*:*:*:*:*:*:*` |
 | [devel/jetbrains-clion](https://freshports.org/devel/jetbrains-clion) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:clion:*:*:*:*:*:*:*:*` |
 | [devel/jetbrains-phpstorm](https://freshports.org/devel/jetbrains-phpstorm) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:phpstorm:*:*:*:*:*:*:*:*` |
 | [devel/jetbrains-webstorm](https://freshports.org/devel/jetbrains-webstorm) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:webstorm:*:*:*:*:*:*:*:*` |
