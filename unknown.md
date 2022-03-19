@@ -1,4 +1,4 @@
-Date: Saturday, 19-Mar-22 12:49:17 UTC
+Date: Saturday, 19-Mar-22 12:54:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1312,6 +1312,7 @@ Date: Saturday, 19-Mar-22 12:49:17 UTC
 | [biology/fastdnaml](https://freshports.org/biology/fastdnaml) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastool](https://freshports.org/biology/fastool) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastp](https://freshports.org/biology/fastp) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/fastq-trim](https://freshports.org/biology/fastq-trim) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastqc](https://freshports.org/biology/fastqc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasttree](https://freshports.org/biology/fasttree) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastx-toolkit](https://freshports.org/biology/fastx-toolkit) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 19-Mar-22 12:49:17 UTC
 | [converters/p5-Bencode](https://freshports.org/converters/p5-Bencode) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Boulder](https://freshports.org/converters/p5-Boulder) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-ASN1](https://freshports.org/converters/p5-Convert-ASN1) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25285 more ports
+ 25286 more ports
