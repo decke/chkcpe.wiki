@@ -1,4 +1,4 @@
-Date: Saturday, 19-Mar-22 02:58:25 UTC
+Date: Saturday, 19-Mar-22 12:49:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1021,7 +1021,7 @@ Date: Saturday, 19-Mar-22 02:58:25 UTC
 | [ftp/smbftpd](https://freshports.org/ftp/smbftpd) | jnlin@freebsd.cs.nctu.edu.tw | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:smbftpd:smbftpd:2.4:*:*:*:*:freebsd13:x64:1` |
 | [ftp/vsftpd](https://freshports.org/ftp/vsftpd) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:vsftpd_project:vsftpd:3.0.5:*:*:*:*:freebsd13:x64:0` |
 | [ftp/weex](https://freshports.org/ftp/weex) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:weex:weex:2.8.4.1:*:*:*:*:freebsd13:x64:0` |
-| [ftp/wget](https://freshports.org/ftp/wget) | vd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:wget:1.21.2:*:*:*:*:freebsd13:x64:0` |
+| [ftp/wget](https://freshports.org/ftp/wget) | vd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:wget:1.21.3:*:*:*:*:freebsd13:x64:0` |
 | [ftp/wzdftpd](https://freshports.org/ftp/wzdftpd) | fuz@fuz.su | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:wzdftpd:wzdftpd:0.8.3:*:*:*:*:freebsd13:x64:8` |
 | [games/0verkill](https://freshports.org/games/0verkill) | mich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:0verkill:0verkill:0.16:*:*:*:*:freebsd13:x64:2` |
 | [games/abuse_sdl](https://freshports.org/games/abuse_sdl) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:abuse:abuse-sdl:0.8:*:*:*:*:freebsd13:x64:8` |
@@ -1478,7 +1478,7 @@ Date: Saturday, 19-Mar-22 02:58:25 UTC
 | [mail/roundcube](https://freshports.org/mail/roundcube) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:roundcube:webmail:1.5.2:*:*:*:*:freebsd13:x64:0` |
 | [mail/rspamd](https://freshports.org/mail/rspamd) | vsevolod@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rspamd_project:rspamd:3.1:*:*:*:*:freebsd13:x64:0` |
 | [mail/rspamd-devel](https://freshports.org/mail/rspamd-devel) | vsevolod@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rspamd_project:rspamd:3.2.a1.20211214:*:*:*:*:freebsd13:x64:1` |
-| [mail/rubygem-mail](https://freshports.org/mail/rubygem-mail) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mail_project:mail:2.7.1:*:*:*:*:freebsd13:x64:0` |
+| [mail/rubygem-mail](https://freshports.org/mail/rubygem-mail) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mail_project:mail:2.7.1:*:*:*:*:freebsd13:x64:1` |
 | [mail/sendmail](https://freshports.org/mail/sendmail) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sendmail:sendmail:8.17.1:*:*:*:*:freebsd13:x64:2` |
 | [mail/sendmail-devel](https://freshports.org/mail/sendmail-devel) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sendmail:sendmail:8.17.1.9:*:*:*:*:freebsd13:x64:0` |
 | [mail/spamassassin](https://freshports.org/mail/spamassassin) | zeising@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:spamassassin:3.4.5:*:*:*:*:freebsd13:x64:0` |
