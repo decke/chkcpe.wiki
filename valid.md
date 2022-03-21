@@ -1,4 +1,4 @@
-Date: Sunday, 20-Mar-22 02:58:23 UTC
+Date: Monday, 21-Mar-22 03:11:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -510,7 +510,7 @@ Date: Sunday, 20-Mar-22 02:58:23 UTC
 | [devel/git-gui](https://freshports.org/devel/git-gui) | garga@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:git-scm:git:2.35.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/git-p4](https://freshports.org/devel/git-p4) | garga@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:git-scm:git:2.35.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/git-svn](https://freshports.org/devel/git-svn) | garga@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:git-scm:git:2.35.1:*:*:*:*:freebsd13:x64:0` |
-| [devel/gitaly](https://freshports.org/devel/gitaly) | mfechner@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitlab:gitaly:14.8.2:*:*:*:*:freebsd13:x64:0` |
+| [devel/gitaly](https://freshports.org/devel/gitaly) | mfechner@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitlab:gitaly:14.8.4:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitlist](https://freshports.org/devel/gitlist) | freebsd-ports@misc.ark-ict.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitlist:gitlist:1.0.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitolite](https://freshports.org/devel/gitolite) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitolite:gitolite:3.6.12:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitolite2](https://freshports.org/devel/gitolite2) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitolite:gitolite:2.3.1:*:*:*:*:freebsd13:x64:1` |
@@ -643,7 +643,7 @@ Date: Sunday, 20-Mar-22 02:58:23 UTC
 | [devel/log4net](https://freshports.org/devel/log4net) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:log4net:1.2.10:*:*:*:*:freebsd13:x64:3` |
 | [devel/log4sh](https://freshports.org/devel/log4sh) | lx@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:log4sh:log4sh:1.4.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/m4](https://freshports.org/devel/m4) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:m4:1.4.19:*:*:*:*:freebsd13:x64:0` |
-| [devel/maven](https://freshports.org/devel/maven) | jonc@chen.org.nz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:maven:3.8.4:*:*:*:*:freebsd13:x64:0` |
+| [devel/maven](https://freshports.org/devel/maven) | michaelo@apache.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:maven:3.8.5:*:*:*:*:freebsd13:x64:0` |
 | [devel/maven3](https://freshports.org/devel/maven3) | wombat@marsupial.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:maven:3.0.5:*:*:*:*:freebsd13:x64:1` |
 | [devel/maven33](https://freshports.org/devel/maven33) | yerenkow@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:maven:3.3.9:*:*:*:*:freebsd13:x64:1` |
 | [devel/mcpp](https://freshports.org/devel/mcpp) | kmatsui@t3.rim.or.jp | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mcpp_project:mcpp:2.7.2:*:*:*:*:freebsd13:x64:3` |
@@ -746,7 +746,7 @@ Date: Sunday, 20-Mar-22 02:58:23 UTC
 | [devel/php81-tokenizer](https://freshports.org/devel/php81-tokenizer) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.1.4:*:*:*:*:freebsd13:x64:0` |
 | [devel/phpunit6](https://freshports.org/devel/phpunit6) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:phpunit_project:phpunit:6.5.14:*:*:*:*:freebsd13:x64:0` |
 | [devel/phpunit7](https://freshports.org/devel/phpunit7) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:phpunit_project:phpunit:7.5.20:*:*:*:*:freebsd13:x64:0` |
-| [devel/phpunit8](https://freshports.org/devel/phpunit8) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:phpunit_project:phpunit:8.5.23:*:*:*:*:freebsd13:x64:0` |
+| [devel/phpunit8](https://freshports.org/devel/phpunit8) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:phpunit_project:phpunit:8.5.25:*:*:*:*:freebsd13:x64:0` |
 | [devel/phpunit9](https://freshports.org/devel/phpunit9) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:phpunit_project:phpunit:9.5.16:*:*:*:*:freebsd13:x64:0` |
 | [devel/pkgconf](https://freshports.org/devel/pkgconf) | bapt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pkgconf:pkgconf:1.8.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/pmd](https://freshports.org/devel/pmd) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pmd_project:pmd:6.42.0:*:*:*:*:freebsd13:x64:0` |
