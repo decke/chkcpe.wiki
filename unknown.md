@@ -1,4 +1,4 @@
-Date: Monday, 28-Mar-22 03:23:35 UTC
+Date: Tuesday, 29-Mar-22 03:20:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1051,6 +1051,7 @@ Date: Monday, 28-Mar-22 03:23:35 UTC
 | [audio/suil](https://freshports.org/audio/suil) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/supercollider](https://freshports.org/audio/supercollider) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/surge-synthesizer-lv2](https://freshports.org/audio/surge-synthesizer-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/surge-synthesizer-xt-lv2](https://freshports.org/audio/surge-synthesizer-xt-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sweep](https://freshports.org/audio/sweep) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/swh-lv2](https://freshports.org/audio/swh-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/swhplugins](https://freshports.org/audio/swhplugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 28-Mar-22 03:23:35 UTC
 | [converters/osm2pgsql](https://freshports.org/converters/osm2pgsql) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Bencode](https://freshports.org/converters/p5-Bencode) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Boulder](https://freshports.org/converters/p5-Boulder) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25304 more ports
+ 25305 more ports
