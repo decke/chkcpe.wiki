@@ -1,10 +1,11 @@
-Date: Tuesday, 29-Mar-22 03:20:22 UTC
+Date: Wednesday, 30-Mar-22 03:19:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [databases/timescaledb](https://freshports.org/databases/timescaledb) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:timescale:timescaledb:*:*:*:*:*:*:*:*` |
 | [devel/libjitterentropy](https://freshports.org/devel/libjitterentropy) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elektrobit:libjitterentropy:*:*:*:*:*:*:*:*` |
 | [lang/pfe](https://freshports.org/lang/pfe) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elektrobit:pfe:*:*:*:*:*:*:*:*` |
+| [math/R-cran-Amelia](https://freshports.org/math/R-cran-Amelia) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tms-outsource:amelia:*:*:*:*:*:*:*:*` |
 | [security/libxcrypt](https://freshports.org/security/libxcrypt) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elektrobit:libxcrypt:*:*:*:*:*:*:*:*` |
 | [www/openresty](https://freshports.org/www/openresty) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openresty:openresty:*:*:*:*:*:*:*:*` |
 | [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
