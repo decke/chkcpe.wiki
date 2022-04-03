@@ -1,6 +1,7 @@
-Date: Saturday, 02-Apr-22 03:21:01 UTC
+Date: Sunday, 03-Apr-22 03:19:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [net-mgmt/tcpreplay](https://freshports.org/net-mgmt/tcpreplay) | ehaupt@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet6](https://freshports.org/sysutils/puppet6) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet7](https://freshports.org/sysutils/puppet7) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
