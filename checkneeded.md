@@ -1,4 +1,4 @@
-Date: Wednesday, 06-Apr-22 03:20:17 UTC
+Date: Thursday, 07-Apr-22 03:18:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -10,4 +10,5 @@ Date: Wednesday, 06-Apr-22 03:20:17 UTC
 | [net/clash](https://freshports.org/net/clash) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clash_project:clash:*:*:*:*:*:*:*:*` |
 | [security/libxcrypt](https://freshports.org/security/libxcrypt) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elektrobit:libxcrypt:*:*:*:*:*:*:*:*` |
 | [www/openresty](https://freshports.org/www/openresty) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openresty:openresty:*:*:*:*:*:*:*:*` |
+| [www/rubygem-kubeclient](https://freshports.org/www/rubygem-kubeclient) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:kubeclient:*:*:*:*:*:*:*:*` |
 | [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
