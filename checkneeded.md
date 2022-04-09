@@ -1,4 +1,4 @@
-Date: Friday, 08-Apr-22 03:22:24 UTC
+Date: Saturday, 09-Apr-22 03:14:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -9,6 +9,7 @@ Date: Friday, 08-Apr-22 03:22:24 UTC
 | [math/R-cran-Amelia](https://freshports.org/math/R-cran-Amelia) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tms-outsource:amelia:*:*:*:*:*:*:*:*` |
 | [net/clash](https://freshports.org/net/clash) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clash_project:clash:*:*:*:*:*:*:*:*` |
 | [security/libxcrypt](https://freshports.org/security/libxcrypt) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elektrobit:libxcrypt:*:*:*:*:*:*:*:*` |
+| [sysutils/rubygem-smart_proxy_salt](https://freshports.org/sysutils/rubygem-smart_proxy_salt) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:theforeman:smart_proxy_salt:*:*:*:*:*:*:*:*` |
 | [www/openresty](https://freshports.org/www/openresty) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openresty:openresty:*:*:*:*:*:*:*:*` |
 | [www/rubygem-kubeclient](https://freshports.org/www/rubygem-kubeclient) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:kubeclient:*:*:*:*:*:*:*:*` |
 | [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
