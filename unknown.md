@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Apr-22 03:28:51 UTC
+Date: Thursday, 14-Apr-22 03:27:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -469,6 +469,7 @@ Date: Wednesday, 13-Apr-22 03:28:51 UTC
 | [audio/deadbeef-waveform-seekbar-plugin](https://freshports.org/audio/deadbeef-waveform-seekbar-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dekagen](https://freshports.org/audio/dekagen) | martin.kraft@fal.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/denemo](https://freshports.org/audio/denemo) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/dexed](https://freshports.org/audio/dexed) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/din](https://freshports.org/audio/din) | fox@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/discid](https://freshports.org/audio/discid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dmidiplayer](https://freshports.org/audio/dmidiplayer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 13-Apr-22 03:28:51 UTC
 | [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-ASN1](https://freshports.org/converters/p5-Convert-ASN1) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-BER](https://freshports.org/converters/p5-Convert-BER) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Base32](https://freshports.org/converters/p5-Convert-Base32) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25220 more ports
+ 25219 more ports

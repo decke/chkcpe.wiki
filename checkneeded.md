@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Apr-22 03:28:51 UTC
+Date: Thursday, 14-Apr-22 03:27:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -13,3 +13,5 @@ Date: Wednesday, 13-Apr-22 03:28:51 UTC
 | [www/openresty](https://freshports.org/www/openresty) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openresty:openresty:*:*:*:*:*:*:*:*` |
 | [www/rubygem-kubeclient](https://freshports.org/www/rubygem-kubeclient) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:kubeclient:*:*:*:*:*:*:*:*` |
 | [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
+| [x11/swaylock](https://freshports.org/x11/swaylock) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swayvm:swaylock:*:*:*:*:*:*:*:*` |
+| [x11/swaylock-effects](https://freshports.org/x11/swaylock-effects) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swayvm:swaylock:*:*:*:*:*:*:*:*` |
