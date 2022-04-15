@@ -1,9 +1,11 @@
-Date: Thursday, 14-Apr-22 03:27:29 UTC
+Date: Friday, 15-Apr-22 04:02:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [databases/timescaledb](https://freshports.org/databases/timescaledb) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:timescale:timescaledb:*:*:*:*:*:*:*:*` |
+| [deskutils/pinot](https://freshports.org/deskutils/pinot) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:pinot:*:*:*:*:*:*:*:*` |
 | [devel/libjitterentropy](https://freshports.org/devel/libjitterentropy) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elektrobit:libjitterentropy:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-async](https://freshports.org/devel/rubygem-async) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
 | [graphics/lux](https://freshports.org/graphics/lux) | fuz@fuz.su | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:luxcore:lux:*:*:*:*:*:*:*:*` |
 | [lang/pfe](https://freshports.org/lang/pfe) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elektrobit:pfe:*:*:*:*:*:*:*:*` |
 | [math/R-cran-Amelia](https://freshports.org/math/R-cran-Amelia) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tms-outsource:amelia:*:*:*:*:*:*:*:*` |
