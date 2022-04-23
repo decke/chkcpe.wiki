@@ -1,4 +1,4 @@
-Date: Saturday, 23-Apr-22 03:20:48 UTC
+Date: Saturday, 23-Apr-22 14:54:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -521,7 +521,7 @@ Date: Saturday, 23-Apr-22 03:20:48 UTC
 | [devel/godot-tools](https://freshports.org/devel/godot-tools) | FreeBSD@Shaneware.biz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:godotengine:godot:3.4.2:*:*:*:*:freebsd13:x64:4` |
 | [devel/godot2](https://freshports.org/devel/godot2) | FreeBSD@Shaneware.biz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:godotengine:godot:2.1.6:*:*:*:*:freebsd13:x64:4` |
 | [devel/godot2-tools](https://freshports.org/devel/godot2-tools) | FreeBSD@Shaneware.biz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:godotengine:godot:2.1.6:*:*:*:*:freebsd13:x64:4` |
-| [devel/gogs](https://freshports.org/devel/gogs) | dmgk@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gogs:gogs:0.12.3:*:*:*:*:freebsd13:x64:2` |
+| [devel/gogs](https://freshports.org/devel/gogs) | dmgk@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gogs:gogs:0.12.6:*:*:*:*:freebsd13:x64:0` |
 | [devel/gperf](https://freshports.org/devel/gperf) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gperftools_project:gperftools:3.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/gradle](https://freshports.org/devel/gradle) | ygy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gradle:gradle:7.4.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/gradle5](https://freshports.org/devel/gradle5) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gradle:gradle:5.0:*:*:*:*:freebsd13:x64:0` |
@@ -1948,7 +1948,7 @@ Date: Saturday, 23-Apr-22 03:20:48 UTC
 | [security/apache-xml-security-c](https://freshports.org/security/apache-xml-security-c) | girgen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:xml_security_for_c++:2.0.4:*:*:*:*:freebsd13:x64:0` |
 | [security/bcwipe](https://freshports.org/security/bcwipe) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetico:bcwipe:1.9.13:*:*:*:*:freebsd13:x64:0` |
 | [security/beecrypt](https://freshports.org/security/beecrypt) | mi@aldan.algebra.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:beecrypt_project:beecrypt:4.2.1:*:*:*:*:freebsd13:x64:2` |
-| [security/boringssl](https://freshports.org/security/boringssl) | osa@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:google:boringssl:0.0.0.0.2022.04.08.01:*:*:*:*:freebsd13:x64:0` |
+| [security/boringssl](https://freshports.org/security/boringssl) | osa@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:google:boringssl:0.0.0.0.2022.04.20.01:*:*:*:*:freebsd13:x64:0` |
 | [security/botan2](https://freshports.org/security/botan2) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:botan_project:botan:2.19.1:*:*:*:*:freebsd13:x64:0` |
 | [security/bzrtp](https://freshports.org/security/bzrtp) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bzrtp_project:bzrtp:1.0.6:*:*:*:*:freebsd13:x64:2` |
 | [security/calife](https://freshports.org/security/calife) | roberto@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:calife:calife:3.0.6:*:*:*:*:freebsd13:x64:1` |
