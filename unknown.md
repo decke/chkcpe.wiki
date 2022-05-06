@@ -1,4 +1,4 @@
-Date: Thursday, 05-May-22 03:49:24 UTC
+Date: Friday, 06-May-22 03:27:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -377,6 +377,7 @@ Date: Thursday, 05-May-22 03:49:24 UTC
 | [audio/abgate-lv2](https://freshports.org/audio/abgate-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/abx](https://freshports.org/audio/abx) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/adplay](https://freshports.org/audio/adplay) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/aeolus](https://freshports.org/audio/aeolus) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/afsp](https://freshports.org/audio/afsp) | ginga-freebsd@ginganet.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/aften](https://freshports.org/audio/aften) | Gabor@Zahemszky.HU | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alac](https://freshports.org/audio/alac) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 05-May-22 03:49:24 UTC
 | [converters/osm2mp](https://freshports.org/converters/osm2mp) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2pgrouting](https://freshports.org/converters/osm2pgrouting) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2pgsql](https://freshports.org/converters/osm2pgsql) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Bencode](https://freshports.org/converters/p5-Bencode) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  25318 more ports
