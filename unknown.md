@@ -1,4 +1,4 @@
-Date: Tuesday, 17-May-22 03:52:44 UTC
+Date: Wednesday, 18-May-22 03:43:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 17-May-22 03:52:44 UTC
 | [converters/osm2pgrouting](https://freshports.org/converters/osm2pgrouting) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2pgsql](https://freshports.org/converters/osm2pgsql) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25362 more ports
+ 25359 more ports
