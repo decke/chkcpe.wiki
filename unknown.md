@@ -1,4 +1,4 @@
-Date: Thursday, 19-May-22 03:58:33 UTC
+Date: Friday, 20-May-22 03:38:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -676,6 +676,7 @@ Date: Thursday, 19-May-22 03:58:33 UTC
 | [audio/libbpm](https://freshports.org/audio/libbpm) | i@levsha.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libbs2b](https://freshports.org/audio/libbs2b) | liangtai.s16@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra](https://freshports.org/audio/libcanberra) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libcanberra-gtk2](https://freshports.org/audio/libcanberra-gtk2) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gtk3](https://freshports.org/audio/libcanberra-gtk3) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcdaudio](https://freshports.org/audio/libcdaudio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcddb](https://freshports.org/audio/libcddb) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 19-May-22 03:58:33 UTC
 | [converters/ocaml-jsonm](https://freshports.org/converters/ocaml-jsonm) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2mp](https://freshports.org/converters/osm2mp) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2pgrouting](https://freshports.org/converters/osm2pgrouting) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/osm2pgsql](https://freshports.org/converters/osm2pgsql) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25360 more ports
+ 25365 more ports
