@@ -1,4 +1,4 @@
-Date: Saturday, 21-May-22 03:13:45 UTC
+Date: Sunday, 22-May-22 03:30:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1514,6 +1514,7 @@ Date: Saturday, 21-May-22 03:13:45 UTC
 | [cad/basicdsp](https://freshports.org/cad/basicdsp) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/calculix](https://freshports.org/cad/calculix) | rsmith@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/calculix-ccx](https://freshports.org/cad/calculix-ccx) | rsmith@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/camotics](https://freshports.org/cad/camotics) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/caneda](https://freshports.org/cad/caneda) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/cascade](https://freshports.org/cad/cascade) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/cascade-compiler](https://freshports.org/cad/cascade-compiler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 21-May-22 03:13:45 UTC
 | [converters/ocaml-base64](https://freshports.org/converters/ocaml-base64) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ocaml-jsonm](https://freshports.org/converters/ocaml-jsonm) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2mp](https://freshports.org/converters/osm2mp) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/osm2pgrouting](https://freshports.org/converters/osm2pgrouting) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25368 more ports
+ 25372 more ports
