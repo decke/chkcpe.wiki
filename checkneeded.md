@@ -1,4 +1,4 @@
-Date: Thursday, 26-May-22 03:50:34 UTC
+Date: Friday, 27-May-22 03:54:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -7,5 +7,6 @@ Date: Thursday, 26-May-22 03:50:34 UTC
 | [multimedia/gpac-mp4box](https://freshports.org/multimedia/gpac-mp4box) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac:mp4box:*:*:*:*:*:*:*:*` |
 | [net-im/jitsi-prosody-plugins](https://freshports.org/net-im/jitsi-prosody-plugins) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jitsi:jitsi:*:*:*:*:*:*:*:*` |
 | [net/charm](https://freshports.org/net/charm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:charm:charm:*:*:*:*:*:*:*:*` |
+| [security/tang](https://freshports.org/security/tang) | hdholm@alumni.iastate.edu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tang_project:tang:*:*:*:*:*:*:*:*` |
 | [sysutils/loki](https://freshports.org/sysutils/loki) | freebsd@funzi.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grafana:loki:*:*:*:*:*:*:*:*` |
 | [textproc/py-docutils](https://freshports.org/textproc/py-docutils) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nim-lang:docutils:*:*:*:*:*:*:*:*` |
