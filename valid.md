@@ -1,4 +1,4 @@
-Date: Saturday, 28-May-22 03:32:49 UTC
+Date: Saturday, 28-May-22 19:21:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -489,7 +489,7 @@ Date: Saturday, 28-May-22 03:32:49 UTC
 | [devel/doxygen](https://freshports.org/devel/doxygen) | fluffy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doxygen:doxygen:1.9.4:*:*:*:*:freebsd13:x64:0` |
 | [devel/dulwich](https://freshports.org/devel/dulwich) | marco.broeder@posteo.eu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:dulwich_project:dulwich:0.19.16:*:*:*:*:freebsd13:x64:0` |
 | [devel/electron13](https://freshports.org/devel/electron13) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:13.6.9:*:*:*:*:freebsd13:x64:2` |
-| [devel/electron17](https://freshports.org/devel/electron17) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:17.4.5:*:*:*:*:freebsd13:x64:0` |
+| [devel/electron17](https://freshports.org/devel/electron17) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:17.4.6:*:*:*:*:freebsd13:x64:0` |
 | [devel/elfutils](https://freshports.org/devel/elfutils) | cem@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:elfutils_project:elfutils:0.187:*:*:*:*:freebsd13:x64:0` |
 | [devel/etcd](https://freshports.org/devel/etcd) | robak@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:etcd:etcd:2.3.8:*:*:*:*:freebsd13:x64:7` |
 | [devel/etcd31](https://freshports.org/devel/etcd31) | olgeni@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:etcd:etcd:3.1.20:*:*:*:*:freebsd13:x64:5` |
@@ -1681,7 +1681,7 @@ Date: Saturday, 28-May-22 03:32:49 UTC
 | [net-p2p/mldonkey](https://freshports.org/net-p2p/mldonkey) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mldonkey:mldonkey:3.1.5:*:*:*:*:freebsd13:x64:4` |
 | [net-p2p/mldonkey-core](https://freshports.org/net-p2p/mldonkey-core) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mldonkey:mldonkey:3.1.5:*:*:*:*:freebsd13:x64:4` |
 | [net-p2p/mldonkey-gui](https://freshports.org/net-p2p/mldonkey-gui) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mldonkey:mldonkey:3.1.5:*:*:*:*:freebsd13:x64:4` |
-| [net-p2p/qbittorrent](https://freshports.org/net-p2p/qbittorrent) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qbittorrent:qbittorrent:4.4.2:*:*:*:*:freebsd13:x64:1` |
+| [net-p2p/qbittorrent](https://freshports.org/net-p2p/qbittorrent) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qbittorrent:qbittorrent:4.4.2:*:*:*:*:freebsd13:x64:2` |
 | [net-p2p/qtum](https://freshports.org/net-p2p/qtum) | vd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qtum:qtum:0.20.3:*:*:*:*:freebsd13:x64:3` |
 | [net-p2p/transmission-cli](https://freshports.org/net-p2p/transmission-cli) | rigoletto@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:transmissionbt:transmission:3.00:*:*:*:*:freebsd13:x64:5` |
 | [net-p2p/transmission-daemon](https://freshports.org/net-p2p/transmission-daemon) | rigoletto@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:transmissionbt:transmission:3.00:*:*:*:*:freebsd13:x64:4` |
