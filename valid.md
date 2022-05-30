@@ -1,4 +1,4 @@
-Date: Sunday, 29-May-22 03:57:23 UTC
+Date: Monday, 30-May-22 03:58:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1264,7 +1264,7 @@ Date: Sunday, 29-May-22 03:57:23 UTC
 | [japanese/mutt-devel](https://freshports.org/japanese/mutt-devel) | st@be.to | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mutt:mutt:1.5.21.j1:*:*:*:*:freebsd13:x64:10` |
 | [japanese/namazu](https://freshports.org/japanese/namazu) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:namazu:namazu:1.3.0.11:*:*:*:*:freebsd13:x64:1` |
 | [japanese/nethack34](https://freshports.org/japanese/nethack34) | CQG00620@nifty.ne.jp | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nethack:nethack:3.4.3:*:*:*:*:freebsd13:x64:7` |
-| [japanese/tdiary](https://freshports.org/japanese/tdiary) | yasu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tdiary:tdiary:5.2.1:*:*:*:*:freebsd13:x64:0` |
+| [japanese/tdiary](https://freshports.org/japanese/tdiary) | yasu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tdiary:tdiary:5.2.2:*:*:*:*:freebsd13:x64:0` |
 | [japanese/w3m](https://freshports.org/japanese/w3m) | nobutaka@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:w3m_project:w3m:0.5.3.20220429:*:*:*:*:freebsd13:x64:0` |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:w3m_project:w3m:0.5.3.20220429:*:*:*:*:freebsd13:x64:0` |
 | [japanese/wordpress](https://freshports.org/japanese/wordpress) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:wordpress:wordpress:5.9.3:*:*:ja:*:freebsd13:x64:0` |
