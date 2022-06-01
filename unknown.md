@@ -1,4 +1,4 @@
-Date: Tuesday, 31-May-22 10:11:28 UTC
+Date: Wednesday, 01-Jun-22 04:24:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1252,6 +1252,7 @@ Date: Tuesday, 31-May-22 10:11:28 UTC
 | [benchmarks/rubygem-railsbench](https://freshports.org/benchmarks/rubygem-railsbench) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/scimark2](https://freshports.org/benchmarks/scimark2) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/scimark2c](https://freshports.org/benchmarks/scimark2c) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/scimark4c](https://freshports.org/benchmarks/scimark4c) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/shellbench](https://freshports.org/benchmarks/shellbench) | se@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/siege](https://freshports.org/benchmarks/siege) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/sipp](https://freshports.org/benchmarks/sipp) | farrokhi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 31-May-22 10:11:28 UTC
 | [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ocaml-base64](https://freshports.org/converters/ocaml-base64) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ocaml-jsonm](https://freshports.org/converters/ocaml-jsonm) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/osm2mp](https://freshports.org/converters/osm2mp) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25390 more ports
+ 25396 more ports
