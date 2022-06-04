@@ -1,4 +1,4 @@
-Date: Friday, 03-Jun-22 03:38:33 UTC
+Date: Saturday, 04-Jun-22 03:34:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 03-Jun-22 03:38:33 UTC
 | [converters/ocaml-jsonm](https://freshports.org/converters/ocaml-jsonm) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2mp](https://freshports.org/converters/osm2mp) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25397 more ports
+ 25405 more ports
