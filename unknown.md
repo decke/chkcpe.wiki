@@ -1,4 +1,4 @@
-Date: Thursday, 09-Jun-22 03:45:33 UTC
+Date: Friday, 10-Jun-22 03:42:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1207,6 +1207,7 @@ Date: Thursday, 09-Jun-22 03:45:33 UTC
 | [benchmarks/linux-gputest](https://freshports.org/benchmarks/linux-gputest) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/linux-unigine-heaven](https://freshports.org/benchmarks/linux-unigine-heaven) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/linux-unigine-sanctuary](https://freshports.org/benchmarks/linux-unigine-sanctuary) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/linux-unigine-superposition](https://freshports.org/benchmarks/linux-unigine-superposition) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/linux-unigine-tropics](https://freshports.org/benchmarks/linux-unigine-tropics) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/linux-unigine-valley](https://freshports.org/benchmarks/linux-unigine-valley) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/linux-vdbench](https://freshports.org/benchmarks/linux-vdbench) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 09-Jun-22 03:45:33 UTC
 | [converters/mimelib](https://freshports.org/converters/mimelib) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/mmencode](https://freshports.org/converters/mmencode) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/nomyso](https://freshports.org/converters/nomyso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25412 more ports
+ 25423 more ports
