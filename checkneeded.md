@@ -1,4 +1,4 @@
-Date: Friday, 10-Jun-22 03:42:57 UTC
+Date: Saturday, 11-Jun-22 03:44:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -6,3 +6,4 @@ Date: Friday, 10-Jun-22 03:42:57 UTC
 | [devel/rubygem-json25](https://freshports.org/devel/rubygem-json25) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
 | [lang/go](https://freshports.org/lang/go) | go@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:go:*:*:*:*:*:*:*:*` |
 | [net/py-suds](https://freshports.org/net/py-suds) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jeff_ortel:suds:*:*:*:*:*:*:*:*` |
+| [x11/libinput](https://freshports.org/x11/libinput) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:libinput:*:*:*:*:*:*:*:*` |
