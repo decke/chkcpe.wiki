@@ -1,4 +1,4 @@
-Date: Sunday, 12-Jun-22 03:47:54 UTC
+Date: Monday, 13-Jun-22 04:00:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -351,7 +351,7 @@ Date: Sunday, 12-Jun-22 03:47:54 UTC
 | [astro/swe](https://freshports.org/astro/swe) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tclgeomap](https://freshports.org/astro/tclgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tkgeomap](https://freshports.org/astro/tkgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/wcslib](https://freshports.org/astro/wcslib) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/wcslib](https://freshports.org/astro/wcslib) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/weather](https://freshports.org/astro/weather) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmglobe](https://freshports.org/astro/wmglobe) | jd.fbsd@goneja.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmjupiter](https://freshports.org/astro/wmjupiter) | tkuiper@inxsoft.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -473,6 +473,7 @@ Date: Sunday, 12-Jun-22 03:47:54 UTC
 | [audio/dekagen](https://freshports.org/audio/dekagen) | martin.kraft@fal.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/denemo](https://freshports.org/audio/denemo) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dexed](https://freshports.org/audio/dexed) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/dgedit](https://freshports.org/audio/dgedit) | meka@tilda.center | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/din](https://freshports.org/audio/din) | fox@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/discid](https://freshports.org/audio/discid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dmidiplayer](https://freshports.org/audio/dmidiplayer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 12-Jun-22 03:47:54 UTC
 | [converters/lua-json](https://freshports.org/converters/lua-json) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/mimelib](https://freshports.org/converters/mimelib) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/mmencode](https://freshports.org/converters/mmencode) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/nomyso](https://freshports.org/converters/nomyso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25423 more ports
+ 25426 more ports
