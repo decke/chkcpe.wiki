@@ -1,4 +1,4 @@
-Date: Friday, 17-Jun-22 03:50:47 UTC
+Date: Friday, 17-Jun-22 08:09:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -285,7 +285,7 @@ Date: Friday, 17-Jun-22 03:50:47 UTC
 | [databases/mongodb40](https://freshports.org/databases/mongodb40) | dev.ashevchuk@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.0.28:*:*:*:*:freebsd13:x64:1` |
 | [databases/mongodb42](https://freshports.org/databases/mongodb42) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.2.19:*:*:*:*:freebsd13:x64:1` |
 | [databases/mongodb44](https://freshports.org/databases/mongodb44) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:4.4.13:*:*:*:*:freebsd13:x64:0` |
-| [databases/mongodb50](https://freshports.org/databases/mongodb50) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:5.0.7:*:*:*:*:freebsd13:x64:0` |
+| [databases/mongodb50](https://freshports.org/databases/mongodb50) | ronald-lists@klop.ws | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:5.0.9:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql-connector-java](https://freshports.org/databases/mysql-connector-java) | ultima@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql_connector_j:8.0.29:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql-connector-java51](https://freshports.org/databases/mysql-connector-java51) | ultima@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql_connector_j:5.1.49:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql55-client](https://freshports.org/databases/mysql55-client) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql:5.5.62:*:*:*:*:freebsd13:x64:3` |
@@ -2004,4 +2004,4 @@ Date: Friday, 17-Jun-22 03:50:47 UTC
 | [security/bzrtp](https://freshports.org/security/bzrtp) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bzrtp_project:bzrtp:5.1.32:*:*:*:*:freebsd13:x64:0` |
 | [security/calife](https://freshports.org/security/calife) | roberto@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:calife:calife:3.0.6:*:*:*:*:freebsd13:x64:1` |
 
- 946 more ports
+ 947 more ports
