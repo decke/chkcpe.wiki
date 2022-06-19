@@ -1,4 +1,4 @@
-Date: Sunday, 19-Jun-22 04:02:06 UTC
+Date: Sunday, 19-Jun-22 11:29:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1445,7 +1445,7 @@ Date: Sunday, 19-Jun-22 04:02:06 UTC
 | [mail/heirloom-mailx](https://freshports.org/mail/heirloom-mailx) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:heirloom:mailx:12.4:*:*:*:*:freebsd13:x64:10` |
 | [mail/horde-imp](https://freshports.org/mail/horde-imp) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:imp:6.2.27:*:*:*:*:freebsd13:x64:0` |
 | [mail/horde-ingo](https://freshports.org/mail/horde-ingo) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:ingo:3.2.16:*:*:*:*:freebsd13:x64:0` |
-| [mail/horde-turba](https://freshports.org/mail/horde-turba) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:turba:4.2.25:*:*:*:*:freebsd13:x64:0` |
+| [mail/horde-turba](https://freshports.org/mail/horde-turba) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:turba:4.2.29:*:*:*:*:freebsd13:x64:0` |
 | [mail/horde-webmail](https://freshports.org/mail/horde-webmail) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:groupware:5.2.22:*:webmail:*:*:freebsd13:x64:0` |
 | [mail/imapfilter](https://freshports.org/mail/imapfilter) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:imapfilter_project:imapfilter:2.7.5:*:*:*:*:freebsd13:x64:0` |
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gilles_lamiral:imapsync:2.178:*:*:*:*:freebsd13:x64:0` |
