@@ -1,4 +1,4 @@
-Date: Sunday, 26-Jun-22 04:01:18 UTC
+Date: Monday, 27-Jun-22 04:13:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 26-Jun-22 04:01:18 UTC
 | [converters/lua-iconv](https://freshports.org/converters/lua-iconv) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/lua-json](https://freshports.org/converters/lua-json) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25489 more ports
+ 25491 more ports
