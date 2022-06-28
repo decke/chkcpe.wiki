@@ -1,8 +1,8 @@
-Date: Tuesday, 28-Jun-22 11:34:50 UTC
+Date: Tuesday, 28-Jun-22 12:24:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [accessibility/caribou](https://freshports.org/accessibility/caribou) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:caribou:*:*:*:*:*:*:*:*` |
+| [accessibility/caribou](https://freshports.org/accessibility/caribou) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:caribou:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnome:caribou:*:*:*:*:*:*:*:*` |
 | [accessibility/qt5-speech](https://freshports.org/accessibility/qt5-speech) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [archivers/apache-commons-compress](https://freshports.org/archivers/apache-commons-compress) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:commons-compress:*:*:*:*:*:*:*:*` `cpe:2.3:a:apache:commons_compress:*:*:*:*:*:*:*:*` |
 | [archivers/cabextract](https://freshports.org/archivers/cabextract) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cabextract:cabextract:*:*:*:*:*:*:*:*` |
