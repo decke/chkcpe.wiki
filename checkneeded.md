@@ -1,4 +1,4 @@
-Date: Saturday, 02-Jul-22 04:08:47 UTC
+Date: Sunday, 03-Jul-22 04:00:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -676,6 +676,7 @@ Date: Saturday, 02-Jul-22 04:08:47 UTC
 | [net/smb4k](https://freshports.org/net/smb4k) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:smb4k:smb4k:*:*:*:*:*:*:*:*` |
 | [net/tintin++](https://freshports.org/net/tintin++) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tintin:tintin\\\+\\\+:*:*:*:*:*:*:*:*` `cpe:2.3:a:tintin\+\+_project:tintin\+\+:*:*:*:*:*:*:*:*` |
 | [net/turnserver](https://freshports.org/net/turnserver) | bhughes@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coturn_project:coturn:*:*:*:*:*:*:*:*` |
+| [net/vde2](https://freshports.org/net/vde2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vde_project:vde:*:*:*:*:*:*:*:*` |
 | [net/vinagre](https://freshports.org/net/vinagre) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:vinagre:*:*:*:*:*:*:*:*` |
 | [net/wpa_supplicant_gui](https://freshports.org/net/wpa_supplicant_gui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:*:*:*:*:*:*:*:*` |
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inn:inn:*:*:*:*:*:*:*:*` |
@@ -849,6 +850,7 @@ Date: Saturday, 02-Jul-22 04:08:47 UTC
 | [textproc/php82-xsl](https://freshports.org/textproc/php82-xsl) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [textproc/qt5-xml](https://freshports.org/textproc/qt5-xml) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [textproc/qt5-xmlpatterns](https://freshports.org/textproc/qt5-xmlpatterns) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [textproc/rubygem-diffy](https://freshports.org/textproc/rubygem-diffy) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diffy_project:diffy:*:*:*:*:*:*:*:*` |
 | [textproc/sphinxsearch](https://freshports.org/textproc/sphinxsearch) | matthew@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/unrtf](https://freshports.org/textproc/unrtf) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zack_smith:unrtf:*:*:*:*:*:*:*:*` |
 | [textproc/xerces-j](https://freshports.org/textproc/xerces-j) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xerces2_java:*:*:*:*:*:*:*:*` |
