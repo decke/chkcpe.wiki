@@ -1,4 +1,4 @@
-Date: Sunday, 03-Jul-22 04:00:33 UTC
+Date: Monday, 04-Jul-22 04:11:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -222,6 +222,7 @@ Date: Sunday, 03-Jul-22 04:00:33 UTC
 | [devel/linux-c7-sdl12](https://freshports.org/devel/linux-c7-sdl12) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |
 | [devel/linux-c7-sdl20](https://freshports.org/devel/linux-c7-sdl20) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |
 | [devel/mongo-c-driver](https://freshports.org/devel/mongo-c-driver) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:c_driver:*:*:*:*:*:*:*:*` |
+| [devel/nanopb](https://freshports.org/devel/nanopb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nanopb_project:nanopb:*:*:*:*:*:*:*:*` |
 | [devel/ncurses](https://freshports.org/devel/ncurses) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ncurses_project:ncurses:*:*:*:*:*:*:*:*` |
 | [devel/p5-App-cpanminus](https://freshports.org/devel/p5-App-cpanminus) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:app\:\:cpanminus_project:app\:\:cpanminus:*:*:*:*:*:*:*:*` |
 | [devel/p5-CPAN-Checksums](https://freshports.org/devel/p5-CPAN-Checksums) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cpan\:\:checksums_project:cpan\:\:checksums:*:*:*:*:*:*:*:*` |

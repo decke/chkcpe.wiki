@@ -1,4 +1,4 @@
-Date: Sunday, 03-Jul-22 04:00:34 UTC
+Date: Monday, 04-Jul-22 04:11:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 03-Jul-22 04:00:34 UTC
 | [converters/p5-JSON-Any](https://freshports.org/converters/p5-JSON-Any) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-JSON-DWIW](https://freshports.org/converters/p5-JSON-DWIW) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24891 more ports
+ 24897 more ports
