@@ -1,4 +1,4 @@
-Date: Monday, 04-Jul-22 04:11:27 UTC
+Date: Tuesday, 05-Jul-22 04:13:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -358,7 +358,7 @@ Date: Monday, 04-Jul-22 04:11:27 UTC
 | [astro/xmoontool](https://freshports.org/astro/xmoontool) | frank@dynamical-systems.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xphoon](https://freshports.org/astro/xphoon) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xplanet](https://freshports.org/astro/xplanet) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/xtide](https://freshports.org/astro/xtide) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/xtide](https://freshports.org/astro/xtide) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xworld](https://freshports.org/astro/xworld) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/GxSwitchlessWah-lv2](https://freshports.org/audio/GxSwitchlessWah-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/HVSC-Update](https://freshports.org/audio/HVSC-Update) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 04-Jul-22 04:11:27 UTC
 | [converters/p5-JSON-Any](https://freshports.org/converters/p5-JSON-Any) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-JSON-DWIW](https://freshports.org/converters/p5-JSON-DWIW) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24897 more ports
+ 24900 more ports
