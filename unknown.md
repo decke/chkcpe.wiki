@@ -1,4 +1,4 @@
-Date: Wednesday, 06-Jul-22 04:10:00 UTC
+Date: Thursday, 07-Jul-22 04:09:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -901,7 +901,7 @@ Date: Wednesday, 06-Jul-22 04:10:00 UTC
 | [audio/py-discid](https://freshports.org/audio/py-discid) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-discogs-client](https://freshports.org/audio/py-discogs-client) | stiginge@pvv.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-fmoo-audiotools](https://freshports.org/audio/py-fmoo-audiotools) | ryu0@ymail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/py-gtts](https://freshports.org/audio/py-gtts) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-gtts](https://freshports.org/audio/py-gtts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-hsaudiotag3k](https://freshports.org/audio/py-hsaudiotag3k) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-mpd](https://freshports.org/audio/py-mpd) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-music21](https://freshports.org/audio/py-music21) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 06-Jul-22 04:10:00 UTC
 | [converters/p5-JSON-Any](https://freshports.org/converters/p5-JSON-Any) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-JSON-DWIW](https://freshports.org/converters/p5-JSON-DWIW) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24901 more ports
+ 24902 more ports
