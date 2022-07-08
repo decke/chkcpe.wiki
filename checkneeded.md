@@ -1,4 +1,4 @@
-Date: Thursday, 07-Jul-22 04:09:19 UTC
+Date: Friday, 08-Jul-22 04:05:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -495,7 +495,7 @@ Date: Thursday, 07-Jul-22 04:09:19 UTC
 | [lang/erlang-runtime25](https://freshports.org/lang/erlang-runtime25) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
 | [lang/erlang-wx](https://freshports.org/lang/erlang-wx) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang\/otp:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
 | [lang/expect](https://freshports.org/lang/expect) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:don_libes:expect:*:*:*:*:*:*:*:*` |
-| [lang/gnu-cobol](https://freshports.org/lang/gnu-cobol) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` |
+| [lang/gnu-cobol](https://freshports.org/lang/gnu-cobol) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` |
 | [lang/jython](https://freshports.org/lang/jython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jython_project:jython:*:*:*:*:*:*:*:*` |
 | [lang/mono](https://freshports.org/lang/mono) | mono@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:mono:*:*:*:*:*:*:*:*` |
 | [lang/ocaml](https://freshports.org/lang/ocaml) | michipili@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
@@ -645,6 +645,7 @@ Date: Thursday, 07-Jul-22 04:09:19 UTC
 | [net/libexosip2](https://freshports.org/net/libexosip2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:exosip:*:*:*:*:*:*:*:*` |
 | [net/libosip2](https://freshports.org/net/libosip2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:osip:*:*:*:*:*:*:*:*` |
 | [net/libvncserver](https://freshports.org/net/libvncserver) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvnc_project:libvncserver:*:*:*:*:*:*:*:*` `cpe:2.3:a:libvncserver:libvncserver:*:*:*:*:*:*:*:*` |
+| [net/libyang2](https://freshports.org/net/libyang2) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cesnet:libyang:*:*:*:*:*:*:*:*` |
 | [net/libzmq2](https://freshports.org/net/libzmq2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |
 | [net/libzmq3](https://freshports.org/net/libzmq3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |
 | [net/libzmq4](https://freshports.org/net/libzmq4) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |

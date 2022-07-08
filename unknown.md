@@ -1,4 +1,4 @@
-Date: Thursday, 07-Jul-22 04:09:19 UTC
+Date: Friday, 08-Jul-22 04:05:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1943,6 +1943,9 @@ Date: Thursday, 07-Jul-22 04:09:19 UTC
 | [converters/gbase](https://freshports.org/converters/gbase) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/gbsdconv](https://freshports.org/converters/gbsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/hs-aeson-pretty](https://freshports.org/converters/hs-aeson-pretty) | haskell@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/hs-dhall-bash](https://freshports.org/converters/hs-dhall-bash) | malcolm.matalka@acsl.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/hs-dhall-json](https://freshports.org/converters/hs-dhall-json) | malcolm.matalka@acsl.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/hs-dhall-yaml](https://freshports.org/converters/hs-dhall-yaml) | malcolm.matalka@acsl.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/i18ntools](https://freshports.org/converters/i18ntools) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ical2html](https://freshports.org/converters/ical2html) | keiichi@iijlab.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/iconv](https://freshports.org/converters/iconv) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Thursday, 07-Jul-22 04:09:19 UTC
 | [converters/p5-Encoding-BER](https://freshports.org/converters/p5-Encoding-BER) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encoding-FixLatin](https://freshports.org/converters/p5-Encoding-FixLatin) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Format-Human-Bytes](https://freshports.org/converters/p5-Format-Human-Bytes) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-JSON](https://freshports.org/converters/p5-JSON) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-JSON-Any](https://freshports.org/converters/p5-JSON-Any) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-JSON-DWIW](https://freshports.org/converters/p5-JSON-DWIW) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24902 more ports
+ 24911 more ports
