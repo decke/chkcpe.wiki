@@ -1,4 +1,4 @@
-Date: Saturday, 09-Jul-22 03:40:13 UTC
+Date: Sunday, 10-Jul-22 04:06:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1574,6 +1574,7 @@ Date: Saturday, 09-Jul-22 03:40:13 UTC
 | [cad/qmls](https://freshports.org/cad/qmls) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qrouter](https://freshports.org/cad/qrouter) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qucs-s](https://freshports.org/cad/qucs-s) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/qucsator](https://freshports.org/cad/qucsator) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/repsnapper](https://freshports.org/cad/repsnapper) | martin.dieringer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/rubygem-gdsii](https://freshports.org/cad/rubygem-gdsii) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/scotch](https://freshports.org/cad/scotch) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1593,6 +1594,7 @@ Date: Saturday, 09-Jul-22 03:40:13 UTC
 | [cad/verilog-mode.el](https://freshports.org/cad/verilog-mode.el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/veroroute](https://freshports.org/cad/veroroute) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xcircuit](https://freshports.org/cad/xcircuit) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/xyce](https://freshports.org/cad/xyce) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys](https://freshports.org/cad/yosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/z88](https://freshports.org/cad/z88) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/zcad](https://freshports.org/cad/zcad) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1743,7 +1745,7 @@ Date: Saturday, 09-Jul-22 03:40:13 UTC
 | [comms/chu](https://freshports.org/comms/chu) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/comserv](https://freshports.org/comms/comserv) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/concordance](https://freshports.org/comms/concordance) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/conserver-com](https://freshports.org/comms/conserver-com) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/conserver-com](https://freshports.org/comms/conserver-com) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cqrlog](https://freshports.org/comms/cqrlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cubicsdr](https://freshports.org/comms/cubicsdr) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cutecom](https://freshports.org/comms/cutecom) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Saturday, 09-Jul-22 03:40:13 UTC
 | [converters/p5-Encode-IMAPUTF7](https://freshports.org/converters/p5-Encode-IMAPUTF7) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-JIS2K](https://freshports.org/converters/p5-Encode-JIS2K) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Locale](https://freshports.org/converters/p5-Encode-Locale) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode-Punycode](https://freshports.org/converters/p5-Encode-Punycode) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode-compat](https://freshports.org/converters/p5-Encode-compat) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24914 more ports
+ 24916 more ports
