@@ -1,4 +1,4 @@
-Date: Sunday, 10-Jul-22 04:06:18 UTC
+Date: Monday, 11-Jul-22 04:07:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 10-Jul-22 04:06:18 UTC
 | [converters/p5-Encode-JIS2K](https://freshports.org/converters/p5-Encode-JIS2K) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Locale](https://freshports.org/converters/p5-Encode-Locale) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24916 more ports
+ 24922 more ports
