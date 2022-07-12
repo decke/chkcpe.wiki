@@ -1,4 +1,4 @@
-Date: Monday, 11-Jul-22 04:07:34 UTC
+Date: Tuesday, 12-Jul-22 04:20:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1471,7 +1471,7 @@ Date: Monday, 11-Jul-22 04:07:34 UTC
 | [biology/wise](https://freshports.org/biology/wise) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/NASTRAN-95](https://freshports.org/cad/NASTRAN-95) | pfg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/abc](https://freshports.org/cad/abc) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/adms](https://freshports.org/cad/adms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/adms](https://freshports.org/cad/adms) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/alliance](https://freshports.org/cad/alliance) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/appcsxcad](https://freshports.org/cad/appcsxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/archimedes](https://freshports.org/cad/archimedes) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1904,7 +1904,7 @@ Date: Monday, 11-Jul-22 04:07:34 UTC
 | [comms/viewfax](https://freshports.org/comms/viewfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/vrflash](https://freshports.org/comms/vrflash) | dinoex@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/wsjtx](https://freshports.org/comms/wsjtx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/wsjtz](https://freshports.org/comms/wsjtz) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/wsjtz](https://freshports.org/comms/wsjtz) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/wwl](https://freshports.org/comms/wwl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/wy60](https://freshports.org/comms/wy60) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 11-Jul-22 04:07:34 UTC
 | [converters/p5-Encode-JIS2K](https://freshports.org/converters/p5-Encode-JIS2K) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Locale](https://freshports.org/converters/p5-Encode-Locale) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24922 more ports
+ 24926 more ports
