@@ -1,4 +1,4 @@
-Date: Tuesday, 12-Jul-22 04:20:59 UTC
+Date: Wednesday, 13-Jul-22 04:04:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -168,6 +168,7 @@ Date: Tuesday, 12-Jul-22 04:20:59 UTC
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [deskutils/kdeconnect-kde](https://freshports.org/deskutils/kdeconnect-kde) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kdeconnect:*:*:*:*:*:*:*:*` |
 | [deskutils/kmail](https://freshports.org/deskutils/kmail) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kmail:kmail:*:*:*:*:*:*:*:*` |
+| [deskutils/maliit-framework](https://freshports.org/deskutils/maliit-framework) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silverstripe:framework:*:*:*:*:*:*:*:*` |
 | [deskutils/nextcloudclient](https://freshports.org/deskutils/nextcloudclient) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:desktop:*:*:*:*:*:*:*:*` |
 | [devel/android-tools](https://freshports.org/devel/android-tools) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:android_debug_bridge:*:*:*:*:*:*:*:*` |
 | [devel/android-tools-simpleperf](https://freshports.org/devel/android-tools-simpleperf) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:android_debug_bridge:*:*:*:*:*:*:*:*` |

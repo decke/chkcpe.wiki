@@ -1,4 +1,4 @@
-Date: Tuesday, 12-Jul-22 04:20:59 UTC
+Date: Wednesday, 13-Jul-22 04:04:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1751,7 +1751,7 @@ Date: Tuesday, 12-Jul-22 04:20:59 UTC
 | [comms/cutecom](https://freshports.org/comms/cutecom) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cwdaemon](https://freshports.org/comms/cwdaemon) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cwstudio](https://freshports.org/comms/cwstudio) | luqqe@users.sourceforge.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/dcf77pi](https://freshports.org/comms/dcf77pi) | rene0@freedom.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/dcf77pi](https://freshports.org/comms/dcf77pi) | rene@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/deforaos-phone](https://freshports.org/comms/deforaos-phone) | olivier@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/dfu-programmer](https://freshports.org/comms/dfu-programmer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/dfu-util](https://freshports.org/comms/dfu-util) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 12-Jul-22 04:20:59 UTC
 | [converters/p5-Encode-JIS2K](https://freshports.org/converters/p5-Encode-JIS2K) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Locale](https://freshports.org/converters/p5-Encode-Locale) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24926 more ports
+ 24931 more ports
