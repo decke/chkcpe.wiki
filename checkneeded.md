@@ -1,4 +1,4 @@
-Date: Wednesday, 20-Jul-22 04:12:44 UTC
+Date: Thursday, 21-Jul-22 04:10:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -166,6 +166,8 @@ Date: Wednesday, 20-Jul-22 04:12:44 UTC
 | [databases/rubygem-activerecord-session_store](https://freshports.org/databases/rubygem-activerecord-session_store) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:active_record_session_store:*:*:*:*:*:*:*:*` |
 | [databases/sqlite3](https://freshports.org/databases/sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
+| [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
+| [deskutils/elementary-calendar](https://freshports.org/deskutils/elementary-calendar) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/kdeconnect-kde](https://freshports.org/deskutils/kdeconnect-kde) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kdeconnect:*:*:*:*:*:*:*:*` |
 | [deskutils/kmail](https://freshports.org/deskutils/kmail) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kmail:kmail:*:*:*:*:*:*:*:*` |
 | [deskutils/maliit-framework](https://freshports.org/deskutils/maliit-framework) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silverstripe:framework:*:*:*:*:*:*:*:*` |
@@ -225,6 +227,7 @@ Date: Wednesday, 20-Jul-22 04:12:44 UTC
 | [devel/mongo-c-driver](https://freshports.org/devel/mongo-c-driver) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:c_driver:*:*:*:*:*:*:*:*` |
 | [devel/nanopb](https://freshports.org/devel/nanopb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nanopb_project:nanopb:*:*:*:*:*:*:*:*` |
 | [devel/ncurses](https://freshports.org/devel/ncurses) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ncurses_project:ncurses:*:*:*:*:*:*:*:*` |
+| [devel/ocaml-calendar](https://freshports.org/devel/ocaml-calendar) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [devel/p5-App-cpanminus](https://freshports.org/devel/p5-App-cpanminus) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:app\:\:cpanminus_project:app\:\:cpanminus:*:*:*:*:*:*:*:*` |
 | [devel/p5-CPAN-Checksums](https://freshports.org/devel/p5-CPAN-Checksums) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cpan\:\:checksums_project:cpan\:\:checksums:*:*:*:*:*:*:*:*` |
 | [devel/p5-File-Path](https://freshports.org/devel/p5-File-Path) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file\:\:path_project:file\:\:path:*:*:*:*:*:*:*:*` |
@@ -284,6 +287,7 @@ Date: Wednesday, 20-Jul-22 04:12:44 UTC
 | [devel/py-jupyter-server](https://freshports.org/devel/py-jupyter-server) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyter_server:*:*:*:*:*:*:*:*` |
 | [devel/py-magic](https://freshports.org/devel/py-magic) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` |
 | [devel/py-pipenv](https://freshports.org/devel/py-pipenv) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypa:pipenv:*:*:*:*:*:*:*:*` |
+| [devel/py-schema](https://freshports.org/devel/py-schema) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schema_project:schema:*:*:*:*:*:*:*:*` |
 | [devel/py-subversion](https://freshports.org/devel/py-subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/py-typed-ast](https://freshports.org/devel/py-typed-ast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:typed_ast:*:*:*:*:*:*:*:*` |
 | [devel/py-ujson](https://freshports.org/devel/py-ujson) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ultrajson_project:ultrajson:*:*:*:*:*:*:*:*` |
@@ -549,6 +553,7 @@ Date: Wednesday, 20-Jul-22 04:12:44 UTC
 | [mail/php82-imap](https://freshports.org/mail/php82-imap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [mail/phplist](https://freshports.org/mail/phplist) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tincan:phplist:*:*:*:*:*:*:*:*` |
 | [mail/qmail](https://freshports.org/mail/qmail) | erdgeist@erdgeist.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frederik_vermeulen:netqmail:*:*:*:*:*:*:*:*` |
+| [mail/roundcube-calendar-kolab](https://freshports.org/mail/roundcube-calendar-kolab) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [mail/sendmail](https://freshports.org/mail/sendmail) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eric_allman:sendmail:*:*:*:*:*:*:*:*` |
 | [mail/spamassassin](https://freshports.org/mail/spamassassin) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spamassassin:spamassassin:*:*:*:*:*:*:*:*` |
 | [mail/ssmtp](https://freshports.org/mail/ssmtp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anibal_monsalve_salaz:ssmtp:*:*:*:*:*:*:*:*` `cpe:2.3:a:ssmtp:ssmtp:*:*:*:*:*:*:*:*` |
