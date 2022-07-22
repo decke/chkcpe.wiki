@@ -1,4 +1,4 @@
-Date: Thursday, 21-Jul-22 04:10:40 UTC
+Date: Friday, 22-Jul-22 04:26:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -441,10 +441,10 @@ Date: Thursday, 21-Jul-22 04:10:40 UTC
 | [devel/jansson](https://freshports.org/devel/jansson) | vanilla@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jansson_project:jansson:2.14:*:*:*:*:freebsd13:x64:0` |
 | [devel/jenkins](https://freshports.org/devel/jenkins) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:jenkins:2.360:*:*:*:*:freebsd13:x64:0` |
 | [devel/jenkins-lts](https://freshports.org/devel/jenkins-lts) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:jenkins:2.346.2:*:lts:*:*:freebsd13:x64:0` |
-| [devel/jetbrains-clion](https://freshports.org/devel/jetbrains-clion) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:clion:2022.1.2:*:*:*:*:freebsd13:x64:0` |
-| [devel/jetbrains-goland](https://freshports.org/devel/jetbrains-goland) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:goland:2022.1.2:*:*:*:*:freebsd13:x64:0` |
-| [devel/jetbrains-phpstorm](https://freshports.org/devel/jetbrains-phpstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:phpstorm:2022.1.2:*:*:*:*:freebsd13:x64:0` |
-| [devel/jetbrains-webstorm](https://freshports.org/devel/jetbrains-webstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:webstorm:2022.1.2:*:*:*:*:freebsd13:x64:0` |
+| [devel/jetbrains-clion](https://freshports.org/devel/jetbrains-clion) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:clion:2022.1.3:*:*:*:*:freebsd13:x64:0` |
+| [devel/jetbrains-goland](https://freshports.org/devel/jetbrains-goland) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:goland:2022.1.3:*:*:*:*:freebsd13:x64:0` |
+| [devel/jetbrains-phpstorm](https://freshports.org/devel/jetbrains-phpstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:phpstorm:2022.1.3:*:*:*:*:freebsd13:x64:0` |
+| [devel/jetbrains-webstorm](https://freshports.org/devel/jetbrains-webstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:webstorm:2022.1.3:*:*:*:*:freebsd13:x64:0` |
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:json-c_project:json-c:0.16:*:*:*:*:freebsd13:x64:0` |
 | [devel/jsoncpp](https://freshports.org/devel/jsoncpp) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jsoncpp_project:jsoncpp:1.9.5:*:*:*:*:freebsd13:x64:0` |
 | [devel/kf5-kauth](https://freshports.org/devel/kf5-kauth) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:kde:kauth:5.96.0:*:*:*:*:freebsd13:x64:0` |
@@ -967,7 +967,7 @@ Date: Thursday, 21-Jul-22 04:10:40 UTC
 | [graphics/svgalib](https://freshports.org/graphics/svgalib) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:svgalib:svgalib:1.4.3:*:*:*:*:freebsd13:x64:7` |
 | [graphics/swftools](https://freshports.org/graphics/swftools) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:swftools:swftools:0.9.2:*:*:*:*:freebsd13:x64:11` |
 | [graphics/synaesthesia](https://freshports.org/graphics/synaesthesia) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:synaesthesia:synaesthesia:2.4:*:*:*:*:freebsd13:x64:7` |
-| [graphics/tesseract](https://freshports.org/graphics/tesseract) | pkubaj@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tesseract_project:tesseract:5.2.0:*:*:*:*:freebsd13:x64:0` |
+| [graphics/tesseract](https://freshports.org/graphics/tesseract) | pkubaj@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tesseract_project:tesseract:5.2.0:*:*:*:*:freebsd13:x64:1` |
 | [graphics/wayland](https://freshports.org/graphics/wayland) | x11@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:wayland:wayland:1.21.0:*:*:*:*:freebsd13:x64:0` |
 | [graphics/xcftools](https://freshports.org/graphics/xcftools) | kalten@gmx.at | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xcftools_project:xcftools:1.0.8.20130212:*:*:*:*:freebsd13:x64:1` |
 | [graphics/xfig](https://freshports.org/graphics/xfig) | mjl@luckie.org.nz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xfig_project:xfig:3.2.8a:*:*:*:*:freebsd13:x64:0` |
@@ -1264,7 +1264,7 @@ Date: Thursday, 21-Jul-22 04:10:40 UTC
 | [multimedia/rtmpdump](https://freshports.org/multimedia/rtmpdump) | hrs@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rtmpdump_project:rtmpdump:2.4.20190330:*:*:*:*:freebsd13:x64:0` |
 | [multimedia/shotcut](https://freshports.org/multimedia/shotcut) | vishwin@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:meltytech:shotcut:21.03.21:*:*:*:*:freebsd13:x64:3` |
 | [multimedia/smplayer](https://freshports.org/multimedia/smplayer) | vvd@unislabs.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ricardo_villalba:smplayer:22.2.0:*:*:*:*:freebsd13:x64:0` |
-| [multimedia/tautulli](https://freshports.org/multimedia/tautulli) | christer.edwards@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tautulli:tautulli:2.9.7:*:*:*:*:freebsd13:x64:0` |
+| [multimedia/tautulli](https://freshports.org/multimedia/tautulli) | christer.edwards@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tautulli:tautulli:2.10.2:*:*:*:*:freebsd13:x64:0` |
 | [multimedia/tinyobjloader](https://freshports.org/multimedia/tinyobjloader) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tinyobjloader_project:tinyobjloader:2.0.0.r8.3:*:*:*:*:freebsd13:x64:0` |
 | [multimedia/vcdgear](https://freshports.org/multimedia/vcdgear) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:vcdgear:vcdgear:1.6d:*:*:*:*:freebsd13:x64:0` |
 | [multimedia/vdr](https://freshports.org/multimedia/vdr) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tvdr:vdr:1.7.29:*:*:*:*:freebsd13:x64:15` |
@@ -1302,7 +1302,7 @@ Date: Thursday, 21-Jul-22 04:10:40 UTC
 | [net-mgmt/nagstamon](https://freshports.org/net-mgmt/nagstamon) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:henri_wahl:nagstamon:3.8.0:*:*:*:*:freebsd13:x64:1` |
 | [net-mgmt/nagvis](https://freshports.org/net-mgmt/nagvis) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nagvis:nagvis:1.9.33:*:*:*:*:freebsd13:x64:0` |
 | [net-mgmt/net-snmp](https://freshports.org/net-mgmt/net-snmp) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:net-snmp:net-snmp:5.9.1:*:*:*:*:freebsd13:x64:1` |
-| [net-mgmt/netbox](https://freshports.org/net-mgmt/netbox) | kai@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:netbox_project:netbox:3.2.6:*:*:*:*:freebsd13:x64:0` |
+| [net-mgmt/netbox](https://freshports.org/net-mgmt/netbox) | kai@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:netbox_project:netbox:3.2.7:*:*:*:*:freebsd13:x64:0` |
 | [net-mgmt/netdata](https://freshports.org/net-mgmt/netdata) | nc@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:netdata:netdata:1.35.1:*:*:*:*:freebsd13:x64:0` |
 | [net-mgmt/netdisco](https://freshports.org/net-mgmt/netdisco) | dgeo@centrale-marseille.fr | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:netdisco:netdisco:2.047002:*:*:*:*:freebsd13:x64:0` |
 | [net-mgmt/nfdump](https://freshports.org/net-mgmt/nfdump) | pi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nfdump_project:nfdump:1.6.20:*:*:*:*:freebsd13:x64:1` |
@@ -1784,7 +1784,7 @@ Date: Thursday, 21-Jul-22 04:10:40 UTC
 | [sysutils/logrotate](https://freshports.org/sysutils/logrotate) | js@iksz.hu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:logrotate_project:logrotate:3.13.0:*:*:*:*:freebsd13:x64:1` |
 | [sysutils/logstash6](https://freshports.org/sysutils/logstash6) | elastic@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:elastic:logstash:6.8.16:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/logstash7](https://freshports.org/sysutils/logstash7) | elastic@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:elastic:logstash:7.17.3:*:*:*:*:freebsd13:x64:0` |
-| [sysutils/loki](https://freshports.org/sysutils/loki) | freebsd@funzi.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:grafana:loki:2.6.0:*:*:*:*:freebsd13:x64:0` |
+| [sysutils/loki](https://freshports.org/sysutils/loki) | freebsd@funzi.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:grafana:loki:2.6.1:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/lsof](https://freshports.org/sysutils/lsof) | ler@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:lsof_project:lsof:4.95.0:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/lxterminal](https://freshports.org/sysutils/lxterminal) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:lxterminal_project:lxterminal:0.4.0:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/mcollective](https://freshports.org/sysutils/mcollective) | puppet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:puppet:mcollective:2.12.5:*:*:*:*:freebsd13:x64:0` |
