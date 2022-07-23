@@ -1,4 +1,4 @@
-Date: Friday, 22-Jul-22 04:26:26 UTC
+Date: Saturday, 23-Jul-22 04:09:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -216,7 +216,7 @@ Date: Friday, 22-Jul-22 04:26:26 UTC
 | [archivers/v1541commander](https://freshports.org/archivers/v1541commander) | felix@palmen-it.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/vbz-compression](https://freshports.org/archivers/vbz-compression) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xarchive](https://freshports.org/archivers/xarchive) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/xarchiver](https://freshports.org/archivers/xarchiver) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/xarchiver](https://freshports.org/archivers/xarchiver) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xdms](https://freshports.org/archivers/xdms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xmill](https://freshports.org/archivers/xmill) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xpk](https://freshports.org/archivers/xpk) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 22-Jul-22 04:26:26 UTC
 | [converters/p5-Encode-IMAPUTF7](https://freshports.org/converters/p5-Encode-IMAPUTF7) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-JIS2K](https://freshports.org/converters/p5-Encode-JIS2K) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24934 more ports
+ 24935 more ports
