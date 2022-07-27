@@ -1,4 +1,4 @@
-Date: Tuesday, 26-Jul-22 04:41:00 UTC
+Date: Wednesday, 27-Jul-22 04:12:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -59,7 +59,7 @@ Date: Tuesday, 26-Jul-22 04:41:00 UTC
 | [archivers/gzrecover](https://freshports.org/archivers/gzrecover) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/ha](https://freshports.org/archivers/ha) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/hlextract](https://freshports.org/archivers/hlextract) | kpedersen@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/innoextract](https://freshports.org/archivers/innoextract) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/innoextract](https://freshports.org/archivers/innoextract) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/javatar](https://freshports.org/archivers/javatar) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/kf5-karchive](https://freshports.org/archivers/kf5-karchive) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/kzip](https://freshports.org/archivers/kzip) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 26-Jul-22 04:41:00 UTC
 | [converters/p5-Encode-IMAPUTF7](https://freshports.org/converters/p5-Encode-IMAPUTF7) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-JIS2K](https://freshports.org/converters/p5-Encode-JIS2K) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24938 more ports
+ 24942 more ports

@@ -1,4 +1,4 @@
-Date: Tuesday, 26-Jul-22 04:41:00 UTC
+Date: Wednesday, 27-Jul-22 04:12:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -621,10 +621,10 @@ Date: Tuesday, 26-Jul-22 04:41:00 UTC
 | [net-mgmt/zabbix4-frontend](https://freshports.org/net-mgmt/zabbix4-frontend) | pg@pakhom.spb.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix4-proxy](https://freshports.org/net-mgmt/zabbix4-proxy) | pg@pakhom.spb.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix4-server](https://freshports.org/net-mgmt/zabbix4-server) | pg@pakhom.spb.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
-| [net-mgmt/zabbix5-agent](https://freshports.org/net-mgmt/zabbix5-agent) | pg@pakhom.spb.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
-| [net-mgmt/zabbix5-frontend](https://freshports.org/net-mgmt/zabbix5-frontend) | pg@pakhom.spb.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
-| [net-mgmt/zabbix5-proxy](https://freshports.org/net-mgmt/zabbix5-proxy) | pg@pakhom.spb.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
-| [net-mgmt/zabbix5-server](https://freshports.org/net-mgmt/zabbix5-server) | pg@pakhom.spb.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
+| [net-mgmt/zabbix5-agent](https://freshports.org/net-mgmt/zabbix5-agent) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
+| [net-mgmt/zabbix5-frontend](https://freshports.org/net-mgmt/zabbix5-frontend) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
+| [net-mgmt/zabbix5-proxy](https://freshports.org/net-mgmt/zabbix5-proxy) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
+| [net-mgmt/zabbix5-server](https://freshports.org/net-mgmt/zabbix5-server) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix6-agent](https://freshports.org/net-mgmt/zabbix6-agent) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix6-frontend](https://freshports.org/net-mgmt/zabbix6-frontend) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix6-proxy](https://freshports.org/net-mgmt/zabbix6-proxy) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
