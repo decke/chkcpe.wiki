@@ -1,4 +1,4 @@
-Date: Wednesday, 27-Jul-22 04:12:03 UTC
+Date: Thursday, 28-Jul-22 04:09:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -586,6 +586,7 @@ Date: Wednesday, 27-Jul-22 04:12:03 UTC
 | [misc/qt5-doc](https://freshports.org/misc/qt5-doc) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [misc/qt5-examples](https://freshports.org/misc/qt5-examples) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [misc/qt5-l10n](https://freshports.org/misc/qt5-l10n) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [misc/team](https://freshports.org/misc/team) | joerg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpwax:team:*:*:*:*:*:*:*:*` |
 | [misc/thefuck](https://freshports.org/misc/thefuck) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_fuck_project:the_fuck:*:*:*:*:*:*:*:*` |
 | [multimedia/Bento4](https://freshports.org/multimedia/Bento4) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bento4:bento4:*:*:*:*:*:*:*:*` |
 | [multimedia/gpac-libgpac](https://freshports.org/multimedia/gpac-libgpac) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
