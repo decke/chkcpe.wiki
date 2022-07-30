@@ -1,4 +1,4 @@
-Date: Friday, 29-Jul-22 04:13:09 UTC
+Date: Saturday, 30-Jul-22 04:10:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1791,6 +1791,7 @@ Date: Friday, 29-Jul-22 04:13:09 UTC
 | [comms/hcidump](https://freshports.org/comms/hcidump) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hidapi](https://freshports.org/comms/hidapi) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ibp](https://freshports.org/comms/ibp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/iceoryx](https://freshports.org/comms/iceoryx) | flo@purplekraken.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/inspectrum](https://freshports.org/comms/inspectrum) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/iwmbt-firmware](https://freshports.org/comms/iwmbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/java-simple-serial-connector](https://freshports.org/comms/java-simple-serial-connector) | kevans@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 29-Jul-22 04:13:09 UTC
 | [converters/p5-Encode-Detect](https://freshports.org/converters/p5-Encode-Detect) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Detect-CJK](https://freshports.org/converters/p5-Encode-Detect-CJK) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-DoubleEncodedUTF8](https://freshports.org/converters/p5-Encode-DoubleEncodedUTF8) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode-IMAPUTF7](https://freshports.org/converters/p5-Encode-IMAPUTF7) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  24940 more ports
