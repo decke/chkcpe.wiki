@@ -1,4 +1,4 @@
-Date: Monday, 01-Aug-22 04:31:19 UTC
+Date: Tuesday, 02-Aug-22 04:28:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1239,6 +1239,7 @@ Date: Monday, 01-Aug-22 04:31:19 UTC
 | [benchmarks/ttcp](https://freshports.org/benchmarks/ttcp) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/typometer](https://freshports.org/benchmarks/typometer) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/ubench](https://freshports.org/benchmarks/ubench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/uica](https://freshports.org/benchmarks/uica) | fuz@fuz.su | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/unixbench](https://freshports.org/benchmarks/unixbench) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/uperf](https://freshports.org/benchmarks/uperf) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/vegeta](https://freshports.org/benchmarks/vegeta) | egypcio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1753,6 +1754,7 @@ Date: Monday, 01-Aug-22 04:31:19 UTC
 | [comms/cutecom](https://freshports.org/comms/cutecom) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cwdaemon](https://freshports.org/comms/cwdaemon) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cwstudio](https://freshports.org/comms/cwstudio) | luqqe@users.sourceforge.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/cyclonedds](https://freshports.org/comms/cyclonedds) | flo@purplekraken.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/dcf77pi](https://freshports.org/comms/dcf77pi) | rene@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/deforaos-phone](https://freshports.org/comms/deforaos-phone) | olivier@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/dfu-programmer](https://freshports.org/comms/dfu-programmer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Monday, 01-Aug-22 04:31:19 UTC
 | [converters/p5-Encode-Base32-GMP](https://freshports.org/converters/p5-Encode-Base32-GMP) | bokutin@bokut.in | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Base58-GMP](https://freshports.org/converters/p5-Encode-Base58-GMP) | bokutin@bokut.in | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Detect](https://freshports.org/converters/p5-Encode-Detect) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode-Detect-CJK](https://freshports.org/converters/p5-Encode-Detect-CJK) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode-DoubleEncodedUTF8](https://freshports.org/converters/p5-Encode-DoubleEncodedUTF8) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24944 more ports
+ 24946 more ports
