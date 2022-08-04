@@ -1,4 +1,4 @@
-Date: Wednesday, 03-Aug-22 04:17:00 UTC
+Date: Thursday, 04-Aug-22 03:54:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -68,7 +68,7 @@ Date: Wednesday, 03-Aug-22 04:17:00 UTC
 | [archivers/lbrate](https://freshports.org/archivers/lbrate) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lbzip2](https://freshports.org/archivers/lbzip2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lcab](https://freshports.org/archivers/lcab) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/lib1541img](https://freshports.org/archivers/lib1541img) | felix@palmen-it.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/lib1541img](https://freshports.org/archivers/lib1541img) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libarc](https://freshports.org/archivers/libarc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libarchive-qt](https://freshports.org/archivers/libarchive-qt) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libcabinet](https://freshports.org/archivers/libcabinet) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -213,7 +213,7 @@ Date: Wednesday, 03-Aug-22 04:17:00 UTC
 | [archivers/unrpa](https://freshports.org/archivers/unrpa) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/urbackup-client](https://freshports.org/archivers/urbackup-client) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/urbackup-server](https://freshports.org/archivers/urbackup-server) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/v1541commander](https://freshports.org/archivers/v1541commander) | felix@palmen-it.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/v1541commander](https://freshports.org/archivers/v1541commander) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/vbz-compression](https://freshports.org/archivers/vbz-compression) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xarchive](https://freshports.org/archivers/xarchive) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xarchiver](https://freshports.org/archivers/xarchiver) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1823,9 +1823,9 @@ Date: Wednesday, 03-Aug-22 04:17:00 UTC
 | [comms/ncid](https://freshports.org/comms/ncid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/nec2c](https://freshports.org/comms/nec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/obexapp](https://freshports.org/comms/obexapp) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/opencbm](https://freshports.org/comms/opencbm) | felix@palmen-it.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/opencbm-kmod](https://freshports.org/comms/opencbm-kmod) | felix@palmen-it.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/opencbm-plugin-xa1541](https://freshports.org/comms/opencbm-plugin-xa1541) | felix@palmen-it.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/opencbm](https://freshports.org/comms/opencbm) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/opencbm-kmod](https://freshports.org/comms/opencbm-kmod) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/opencbm-plugin-xa1541](https://freshports.org/comms/opencbm-plugin-xa1541) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/openzwave](https://freshports.org/comms/openzwave) | johan@stromnet.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/openzwave-devel](https://freshports.org/comms/openzwave-devel) | kiwi@oav.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/owfs](https://freshports.org/comms/owfs) | johan@stromnet.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 03-Aug-22 04:17:00 UTC
 | [converters/p5-Encode-Base58-GMP](https://freshports.org/converters/p5-Encode-Base58-GMP) | bokutin@bokut.in | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode-Detect](https://freshports.org/converters/p5-Encode-Detect) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24944 more ports
+ 24946 more ports
