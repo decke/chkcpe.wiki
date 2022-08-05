@@ -1,4 +1,4 @@
-Date: Thursday, 04-Aug-22 03:54:31 UTC
+Date: Friday, 05-Aug-22 04:07:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -341,6 +341,7 @@ Date: Thursday, 04-Aug-22 03:54:31 UTC
 | [dns/maradns](https://freshports.org/dns/maradns) | je3kmz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:maradns_project:maradns:*:*:*:*:*:*:*:*` |
 | [dns/powerdns](https://freshports.org/dns/powerdns) | tremere@cainites.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:powerdns:authoritative:*:*:*:*:*:*:*:*` `cpe:2.3:a:powerdns:pdns:*:*:*:*:*:*:*:*` |
 | [dns/powerdns-recursor](https://freshports.org/dns/powerdns-recursor) | tremere@cainites.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:powerdns:powerdns_recursor:*:*:*:*:*:*:*:*` |
+| [dns/totd](https://freshports.org/dns/totd) | ed@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:totd_project:totd:*:*:*:*:*:*:*:*` |
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
 | [editors/amp](https://freshports.org/editors/amp) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cubecoders:amp:*:*:*:*:*:*:*:*` |
 | [editors/nano](https://freshports.org/editors/nano) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` |
@@ -602,6 +603,7 @@ Date: Thursday, 04-Aug-22 03:54:31 UTC
 | [multimedia/libvdpau](https://freshports.org/multimedia/libvdpau) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvdpau_project:libvdpau:*:*:*:*:*:*:*:*` |
 | [multimedia/mencoder](https://freshports.org/multimedia/mencoder) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
 | [multimedia/mplayer](https://freshports.org/multimedia/mplayer) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
+| [multimedia/py-mat2](https://freshports.org/multimedia/py-mat2) | fuz@fuz.su | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*` |
 | [multimedia/qt5-multimedia](https://freshports.org/multimedia/qt5-multimedia) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [multimedia/vlc](https://freshports.org/multimedia/vlc) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:vlc_media_player:*:*:*:*:*:*:*:*` |
 | [multimedia/x265](https://freshports.org/multimedia/x265) | mi@aldan.algebra.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multicorewareinc:x265_high_efficiency_video_coding:*:*:*:*:*:*:*:*` |
