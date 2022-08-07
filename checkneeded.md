@@ -1,4 +1,4 @@
-Date: Saturday, 06-Aug-22 03:41:33 UTC
+Date: Sunday, 07-Aug-22 03:49:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -176,6 +176,7 @@ Date: Saturday, 06-Aug-22 03:41:33 UTC
 | [devel/android-tools-simpleperf](https://freshports.org/devel/android-tools-simpleperf) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:android_debug_bridge:*:*:*:*:*:*:*:*` |
 | [devel/apache-commons-configuration](https://freshports.org/devel/apache-commons-configuration) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:commons_configuration:*:*:*:*:*:*:*:*` |
 | [devel/apr1](https://freshports.org/devel/apr1) | apache@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:portable_runtime:*:*:*:*:*:*:*:*` |
+| [devel/atlantis](https://freshports.org/devel/atlantis) | 0xdutra@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:runatlantis:atlantis:*:*:*:*:*:*:*:*` |
 | [devel/boehm-gc](https://freshports.org/devel/boehm-gc) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bdwgc_project:bdwgc:*:*:*:*:*:*:*:*` |
 | [devel/boehm-gc-redirect](https://freshports.org/devel/boehm-gc-redirect) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bdwgc_project:bdwgc:*:*:*:*:*:*:*:*` |
 | [devel/boehm-gc-threaded](https://freshports.org/devel/boehm-gc-threaded) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bdwgc_project:bdwgc:*:*:*:*:*:*:*:*` |
