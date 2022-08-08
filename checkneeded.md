@@ -1,4 +1,4 @@
-Date: Sunday, 07-Aug-22 03:49:39 UTC
+Date: Monday, 08-Aug-22 04:03:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -163,6 +163,7 @@ Date: Sunday, 07-Aug-22 03:49:39 UTC
 | [databases/qt5-sqldrivers-sqlite3](https://freshports.org/databases/qt5-sqldrivers-sqlite3) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-tds](https://freshports.org/databases/qt5-sqldrivers-tds) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/redis](https://freshports.org/databases/redis) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
+| [databases/redis6](https://freshports.org/databases/redis6) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord-session_store](https://freshports.org/databases/rubygem-activerecord-session_store) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:active_record_session_store:*:*:*:*:*:*:*:*` |
 | [databases/sqlite3](https://freshports.org/databases/sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
