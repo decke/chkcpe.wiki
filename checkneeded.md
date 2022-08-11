@@ -1,4 +1,4 @@
-Date: Wednesday, 10-Aug-22 03:28:21 UTC
+Date: Thursday, 11-Aug-22 03:43:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -923,6 +923,7 @@ Date: Wednesday, 10-Aug-22 03:28:21 UTC
 | [www/onlyoffice-documentserver](https://freshports.org/www/onlyoffice-documentserver) | mikael@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:document_server:*:*:*:*:*:*:*:*` |
 | [www/osticket](https://freshports.org/www/osticket) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osticket:osticket:*:*:*:*:*:*:*:*` |
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:owncloud_server:*:*:*:*:*:*:*:*` |
+| [www/pear-HTTP_Request](https://freshports.org/www/pear-HTTP_Request) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:http_request:*:*:*:*:*:*:*:*` |
 | [www/php74-opcache](https://freshports.org/www/php74-opcache) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [www/php74-session](https://freshports.org/www/php74-session) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [www/php74-tidy](https://freshports.org/www/php74-tidy) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
