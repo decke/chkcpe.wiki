@@ -1,4 +1,4 @@
-Date: Thursday, 11-Aug-22 03:43:22 UTC
+Date: Friday, 12-Aug-22 04:02:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -44,6 +44,7 @@ Date: Thursday, 11-Aug-22 03:43:22 UTC
 | [archivers/bzip](https://freshports.org/archivers/bzip) | portmaster@bsdforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/c-blosc](https://freshports.org/archivers/c-blosc) | iblis.dif01@nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/c-blosc2](https://freshports.org/archivers/c-blosc2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/ccmix](https://freshports.org/archivers/ccmix) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/cmdpack](https://freshports.org/archivers/cmdpack) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/dact](https://freshports.org/archivers/dact) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/deb2targz](https://freshports.org/archivers/deb2targz) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 11-Aug-22 03:43:22 UTC
 | [converters/p5-Cstools](https://freshports.org/converters/p5-Cstools) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Data-AMF](https://freshports.org/converters/p5-Data-AMF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Encode](https://freshports.org/converters/p5-Encode) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode-Base32-Crockford](https://freshports.org/converters/p5-Encode-Base32-Crockford) | bokutin@bokut.in | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 24993 more ports
+ 24997 more ports
