@@ -1,4 +1,4 @@
-Date: Saturday, 13-Aug-22 03:47:20 UTC
+Date: Sunday, 14-Aug-22 03:57:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -983,6 +983,7 @@ Date: Saturday, 13-Aug-22 03:47:20 UTC
 | [www/webkit2-gtk3](https://freshports.org/www/webkit2-gtk3) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webkitgtk:webkitgtk\+:*:*:*:*:*:*:*:*` |
 | [x11-fm/konqueror](https://freshports.org/x11-fm/konqueror) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:konqueror:*:*:*:*:*:*:*:*` |
 | [x11-fm/nautilus](https://freshports.org/x11-fm/nautilus) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eazel:nautilus:*:*:*:*:*:*:*:*` |
+| [x11-fonts/hermit](https://freshports.org/x11-fonts/hermit) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hermit_project:hermit:*:*:*:*:*:*:*:*` |
 | [x11-fonts/libXfont2](https://freshports.org/x11-fonts/libXfont2) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:x:libxfont2:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/gtk20](https://freshports.org/x11-toolkits/gtk20) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/gtk30](https://freshports.org/x11-toolkits/gtk30) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
