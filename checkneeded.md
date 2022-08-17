@@ -1,4 +1,4 @@
-Date: Tuesday, 16-Aug-22 04:09:24 UTC
+Date: Wednesday, 17-Aug-22 04:18:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -614,7 +614,7 @@ Date: Tuesday, 16-Aug-22 04:09:24 UTC
 | [net-im/libpurple](https://freshports.org/net-im/libpurple) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:pidgin:*:*:*:*:*:*:*:*` |
 | [net-im/pidgin](https://freshports.org/net-im/pidgin) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:libpurple:*:*:*:*:*:*:*:*` |
 | [net-im/py-matrix-synapse](https://freshports.org/net-im/py-matrix-synapse) | ports@skyforge.at | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matrix:synapse:*:*:*:*:*:*:*:*` |
-| [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | glebius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
+| [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | m.muenz@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icinga2](https://freshports.org/net-mgmt/icinga2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga:*:*:*:*:*:*:*:*` |
