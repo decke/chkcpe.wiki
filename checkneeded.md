@@ -1,4 +1,4 @@
-Date: Wednesday, 17-Aug-22 04:18:19 UTC
+Date: Thursday, 18-Aug-22 04:28:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -361,6 +361,7 @@ Date: Wednesday, 17-Aug-22 04:18:19 UTC
 | [emulators/wine](https://freshports.org/emulators/wine) | gerald@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
 | [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | damjan.jov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
+| [finance/venice](https://freshports.org/finance/venice) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
 | [ftp/axel](https://freshports.org/ftp/axel) | prudhvi-krishna-bsd@surapaneni.in | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axel:axel:*:*:*:*:*:*:*:*` |
 | [ftp/bftpd](https://freshports.org/ftp/bftpd) | jsmith@resonatingmedia.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bftpd:bftpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:jesse_smith:bftpd:*:*:*:*:*:*:*:*` |
 | [ftp/curl](https://freshports.org/ftp/curl) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:curl:curl:*:*:*:*:*:*:*:*` `cpe:2.3:a:curl:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:haxx:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libcurl:libcurl:*:*:*:*:*:*:*:*` |
@@ -495,6 +496,7 @@ Date: Wednesday, 17-Aug-22 04:18:19 UTC
 | [java/wildfly25](https://freshports.org/java/wildfly25) | 1926646575@qq.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*` |
 | [java/wildfly26](https://freshports.org/java/wildfly26) | 1926646575@qq.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*` |
 | [java/wildfly90](https://freshports.org/java/wildfly90) | yerenkow@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*` |
+| [lang/cling](https://freshports.org/lang/cling) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cling_project:cling:*:*:*:*:*:*:*:*` |
 | [lang/duktape](https://freshports.org/lang/duktape) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:duktape_project:duktape:*:*:*:*:*:*:*:*` |
 | [lang/duktape-lib](https://freshports.org/lang/duktape-lib) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:duktape_project:duktape:*:*:*:*:*:*:*:*` |
 | [lang/erlang](https://freshports.org/lang/erlang) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
