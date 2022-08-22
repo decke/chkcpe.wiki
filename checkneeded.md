@@ -1,4 +1,4 @@
-Date: Sunday, 21-Aug-22 04:05:36 UTC
+Date: Monday, 22-Aug-22 04:25:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -321,6 +321,8 @@ Date: Sunday, 21-Aug-22 04:05:36 UTC
 | [devel/qt5-scxml](https://freshports.org/devel/qt5-scxml) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-testlib](https://freshports.org/devel/qt5-testlib) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-uitools](https://freshports.org/devel/qt5-uitools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [devel/qt6-base](https://freshports.org/devel/qt6-base) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
+| [devel/qt6-tools](https://freshports.org/devel/qt6-tools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:tools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vmware:tools:*:*:*:*:*:*:*:*` |
 | [devel/ruby-subversion](https://freshports.org/devel/ruby-subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-actionview4](https://freshports.org/devel/rubygem-actionview4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-actionview5](https://freshports.org/devel/rubygem-actionview5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
@@ -452,6 +454,8 @@ Date: Sunday, 21-Aug-22 04:05:36 UTC
 | [graphics/qt5-pixeltool](https://freshports.org/graphics/qt5-pixeltool) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [graphics/qt5-svg](https://freshports.org/graphics/qt5-svg) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [graphics/qt5-wayland](https://freshports.org/graphics/qt5-wayland) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [graphics/qt6-3d](https://freshports.org/graphics/qt6-3d) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:foxitsoftware:3d:*:*:*:*:*:*:*:*` |
+| [graphics/qt6-wayland](https://freshports.org/graphics/qt6-wayland) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wayland:wayland:*:*:*:*:*:*:*:*` |
 | [graphics/rubygem-image_processing](https://freshports.org/graphics/rubygem-image_processing) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:image_processing_project:image_processing:*:*:*:*:*:*:*:*` |
 | [graphics/sdl2_image](https://freshports.org/graphics/sdl2_image) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl2_image:*:*:*:*:*:*:*:*` |
 | [graphics/sdl2_ttf](https://freshports.org/graphics/sdl2_ttf) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` |

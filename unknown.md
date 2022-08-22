@@ -1,4 +1,4 @@
-Date: Sunday, 21-Aug-22 04:05:36 UTC
+Date: Monday, 22-Aug-22 04:25:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -226,6 +226,7 @@ Date: Sunday, 21-Aug-22 04:05:36 UTC
 | [archivers/zipper](https://freshports.org/archivers/zipper) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zlib-ng](https://freshports.org/archivers/zlib-ng) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zopfli](https://freshports.org/archivers/zopfli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/zpaqfranz](https://freshports.org/archivers/zpaqfranz) | franco@francocorbelli.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zstr](https://freshports.org/archivers/zstr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/R-cran-maptools](https://freshports.org/astro/R-cran-maptools) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/accrete](https://freshports.org/astro/accrete) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -863,6 +864,7 @@ Date: Sunday, 21-Aug-22 04:05:36 UTC
 | [audio/paman](https://freshports.org/audio/paman) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pamixer](https://freshports.org/audio/pamixer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paprefs](https://freshports.org/audio/paprefs) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/patchage](https://freshports.org/audio/patchage) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol](https://freshports.org/audio/pavucontrol) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol-qt](https://freshports.org/audio/pavucontrol-qt) | jsm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavumeter](https://freshports.org/audio/pavumeter) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Sunday, 21-Aug-22 04:05:36 UTC
 | [converters/p5-Cpanel-JSON-XS](https://freshports.org/converters/p5-Cpanel-JSON-XS) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Cstools](https://freshports.org/converters/p5-Cstools) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Data-AMF](https://freshports.org/converters/p5-Data-AMF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode](https://freshports.org/converters/p5-Encode) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Encode-Base32-Crockford](https://freshports.org/converters/p5-Encode-Base32-Crockford) | bokutin@bokut.in | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25034 more ports
+ 25045 more ports
