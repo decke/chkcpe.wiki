@@ -1,4 +1,4 @@
-Date: Monday, 22-Aug-22 04:25:04 UTC
+Date: Tuesday, 23-Aug-22 04:38:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1864,6 +1864,9 @@ Date: Monday, 22-Aug-22 04:25:04 UTC
 | [comms/qpage](https://freshports.org/comms/qpage) | rand@iteris.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qrq](https://freshports.org/comms/qrq) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qsstv](https://freshports.org/comms/qsstv) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/qt6-sensors](https://freshports.org/comms/qt6-sensors) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qtel](https://freshports.org/comms/qtel) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/redsea](https://freshports.org/comms/redsea) | morrand276@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/remserial](https://freshports.org/comms/remserial) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Monday, 22-Aug-22 04:25:04 UTC
 | [converters/p5-Convert-TNEF](https://freshports.org/converters/p5-Convert-TNEF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-UU](https://freshports.org/converters/p5-Convert-UU) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-UUlib](https://freshports.org/converters/p5-Convert-UUlib) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Cpanel-JSON-XS](https://freshports.org/converters/p5-Cpanel-JSON-XS) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Cstools](https://freshports.org/converters/p5-Cstools) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Data-AMF](https://freshports.org/converters/p5-Data-AMF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25045 more ports
+ 25065 more ports

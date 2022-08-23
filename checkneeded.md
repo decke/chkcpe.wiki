@@ -1,4 +1,4 @@
-Date: Monday, 22-Aug-22 04:25:04 UTC
+Date: Tuesday, 23-Aug-22 04:38:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -963,6 +963,7 @@ Date: Monday, 22-Aug-22 04:25:04 UTC
 | [www/qt5-websockets](https://freshports.org/www/qt5-websockets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [www/qt5-websockets-qml](https://freshports.org/www/qt5-websockets-qml) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [www/qt5-webview](https://freshports.org/www/qt5-webview) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [www/qt6-websockets](https://freshports.org/www/qt6-websockets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:websockets_project:websockets:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack4](https://freshports.org/www/rubygem-actionpack4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack5](https://freshports.org/www/rubygem-actionpack5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack50](https://freshports.org/www/rubygem-actionpack50) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
