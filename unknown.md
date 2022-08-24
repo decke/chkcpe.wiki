@@ -1,4 +1,4 @@
-Date: Tuesday, 23-Aug-22 04:38:52 UTC
+Date: Wednesday, 24-Aug-22 04:30:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 23-Aug-22 04:38:52 UTC
 | [converters/p5-Convert-UU](https://freshports.org/converters/p5-Convert-UU) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-UUlib](https://freshports.org/converters/p5-Convert-UUlib) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25065 more ports
+ 25066 more ports
