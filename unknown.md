@@ -1,4 +1,4 @@
-Date: Thursday, 25-Aug-22 04:39:08 UTC
+Date: Friday, 26-Aug-22 04:44:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -233,6 +233,7 @@ Date: Thursday, 25-Aug-22 04:39:08 UTC
 | [astro/astrometry](https://freshports.org/astro/astrometry) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia](https://freshports.org/astro/celestia) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia-gtk](https://freshports.org/astro/celestia-gtk) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/erfa](https://freshports.org/astro/erfa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/fowsr](https://freshports.org/astro/fowsr) | netchild@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/foxtrotgps](https://freshports.org/astro/foxtrotgps) | crwhipp@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/geographiclib](https://freshports.org/astro/geographiclib) | tatsuki_makino@hotmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -297,6 +298,7 @@ Date: Thursday, 25-Aug-22 04:39:08 UTC
 | [astro/p5-Net-GPSD3](https://freshports.org/astro/p5-Net-GPSD3) | bscott@bunyatech.com.au | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Starlink-AST](https://freshports.org/astro/p5-Starlink-AST) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Weather-Underground](https://freshports.org/astro/p5-Weather-Underground) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/pal](https://freshports.org/astro/pal) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/phd2](https://freshports.org/astro/phd2) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/phoon](https://freshports.org/astro/phoon) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/pp3](https://freshports.org/astro/pp3) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Thursday, 25-Aug-22 04:39:08 UTC
 | [converters/p5-Convert-PEM](https://freshports.org/converters/p5-Convert-PEM) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Recode](https://freshports.org/converters/p5-Convert-Recode) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-TNEF](https://freshports.org/converters/p5-Convert-TNEF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-UU](https://freshports.org/converters/p5-Convert-UU) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-UUlib](https://freshports.org/converters/p5-Convert-UUlib) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25070 more ports
+ 25072 more ports
