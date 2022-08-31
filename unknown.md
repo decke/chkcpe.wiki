@@ -1,4 +1,4 @@
-Date: Tuesday, 30-Aug-22 04:42:08 UTC
+Date: Wednesday, 31-Aug-22 05:04:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -393,8 +393,8 @@ Date: Tuesday, 30-Aug-22 04:42:08 UTC
 | [audio/artyfx-lv2](https://freshports.org/audio/artyfx-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/asmix](https://freshports.org/audio/asmix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/asmixer](https://freshports.org/audio/asmixer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/asterisk-espeak](https://freshports.org/audio/asterisk-espeak) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/asterisk-flite](https://freshports.org/audio/asterisk-flite) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/asterisk-espeak](https://freshports.org/audio/asterisk-espeak) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/asterisk-flite](https://freshports.org/audio/asterisk-flite) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/asunder](https://freshports.org/audio/asunder) | frase@frase.id.au | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/atunes](https://freshports.org/audio/atunes) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/audiere](https://freshports.org/audio/audiere) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 30-Aug-22 04:42:08 UTC
 | [converters/p5-Convert-Recode](https://freshports.org/converters/p5-Convert-Recode) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-TNEF](https://freshports.org/converters/p5-Convert-TNEF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25109 more ports
+ 25104 more ports
