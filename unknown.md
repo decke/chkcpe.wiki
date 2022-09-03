@@ -1,4 +1,4 @@
-Date: Friday, 02-Sep-22 04:38:45 UTC
+Date: Saturday, 03-Sep-22 04:26:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1002,6 +1002,8 @@ Date: Friday, 02-Sep-22 04:38:45 UTC
 | [audio/somafm-cli](https://freshports.org/audio/somafm-cli) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonata](https://freshports.org/audio/sonata) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonic-visualiser](https://freshports.org/audio/sonic-visualiser) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sonivox](https://freshports.org/audio/sonivox) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sonivox-eas](https://freshports.org/audio/sonivox-eas) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sorcer-lv2](https://freshports.org/audio/sorcer-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sound-juicer](https://freshports.org/audio/sound-juicer) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/soundgrab](https://freshports.org/audio/soundgrab) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Friday, 02-Sep-22 04:38:45 UTC
 | [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-PEM](https://freshports.org/converters/p5-Convert-PEM) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Recode](https://freshports.org/converters/p5-Convert-Recode) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-TNEF](https://freshports.org/converters/p5-Convert-TNEF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25124 more ports
+ 25126 more ports
