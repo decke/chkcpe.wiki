@@ -1,4 +1,4 @@
-Date: Saturday, 03-Sep-22 04:26:14 UTC
+Date: Sunday, 04-Sep-22 04:31:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -489,7 +489,6 @@ Date: Saturday, 03-Sep-22 04:26:14 UTC
 | [java/openjdk11](https://freshports.org/java/openjdk11) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/openjdk17](https://freshports.org/java/openjdk17) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/openjdk18](https://freshports.org/java/openjdk18) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
-| [java/openjdk7](https://freshports.org/java/openjdk7) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/openjdk8](https://freshports.org/java/openjdk8) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/springframework](https://freshports.org/java/springframework) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pivotal_software:spring_framework:*:*:*:*:*:*:*:*` |
 | [java/springframework31](https://freshports.org/java/springframework31) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pivotal_software:spring_framework:*:*:*:*:*:*:*:*` |
