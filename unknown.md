@@ -1,4 +1,4 @@
-Date: Friday, 09-Sep-22 04:28:51 UTC
+Date: Saturday, 10-Sep-22 04:37:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 09-Sep-22 04:28:51 UTC
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25146 more ports
+ 25150 more ports
