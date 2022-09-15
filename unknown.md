@@ -1,4 +1,4 @@
-Date: Wednesday, 14-Sep-22 04:45:48 UTC
+Date: Thursday, 15-Sep-22 04:46:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -876,7 +876,6 @@ Date: Wednesday, 14-Sep-22 04:45:48 UTC
 | [audio/pd](https://freshports.org/audio/pd) | brittlehaus@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pear-Text_Spell_Audio](https://freshports.org/audio/pear-Text_Spell_Audio) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/penguinsap](https://freshports.org/audio/penguinsap) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/phaserotate-lv2](https://freshports.org/audio/phaserotate-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pianobar](https://freshports.org/audio/pianobar) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pianobooster](https://freshports.org/audio/pianobooster) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pianod2](https://freshports.org/audio/pianod2) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 14-Sep-22 04:45:48 UTC
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/p5-Convert-NLS_DATE_FORMAT](https://freshports.org/converters/p5-Convert-NLS_DATE_FORMAT) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25150 more ports
+ 25156 more ports
