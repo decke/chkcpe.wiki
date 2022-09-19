@@ -1,4 +1,4 @@
-Date: Sunday, 18-Sep-22 04:37:21 UTC
+Date: Monday, 19-Sep-22 04:56:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1034,7 +1034,7 @@ Date: Sunday, 18-Sep-22 04:37:21 UTC
 | [audio/stk](https://freshports.org/audio/stk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stmp](https://freshports.org/audio/stmp) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stone-phaser-lv2](https://freshports.org/audio/stone-phaser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/strawberry](https://freshports.org/audio/strawberry) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/strawberry](https://freshports.org/audio/strawberry) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/streamtranscoder](https://freshports.org/audio/streamtranscoder) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/string-machine-lv2](https://freshports.org/audio/string-machine-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stymulator](https://freshports.org/audio/stymulator) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
