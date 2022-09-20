@@ -1,4 +1,4 @@
-Date: Monday, 19-Sep-22 04:56:18 UTC
+Date: Tuesday, 20-Sep-22 04:45:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -796,6 +796,7 @@ Date: Monday, 19-Sep-22 04:56:18 UTC
 | [security/wolfssh](https://freshports.org/security/wolfssh) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wolfssh:wolfssh:*:*:*:*:*:*:*:*` |
 | [security/xmlsec1](https://freshports.org/security/xmlsec1) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xmlsec_project:xmlsec:*:*:*:*:*:*:*:*` |
 | [shells/ast-ksh](https://freshports.org/shells/ast-ksh) | saper@saper.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
+| [shells/bosh](https://freshports.org/shells/bosh) | fuz@fuz.su | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloud_foundry:bosh:*:*:*:*:*:*:*:*` |
 | [shells/ksh](https://freshports.org/shells/ksh) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh-devel](https://freshports.org/shells/ksh-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh93](https://freshports.org/shells/ksh93) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
