@@ -1,4 +1,4 @@
-Date: Wednesday, 21-Sep-22 04:49:55 UTC
+Date: Thursday, 22-Sep-22 04:37:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1024,6 +1024,7 @@ Date: Wednesday, 21-Sep-22 04:49:55 UTC
 | [audio/spiralsynthmodular](https://freshports.org/audio/spiralsynthmodular) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/splay](https://freshports.org/audio/splay) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/splaytk](https://freshports.org/audio/splaytk) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/spotify-player](https://freshports.org/audio/spotify-player) | jfree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spotify-qt](https://freshports.org/audio/spotify-qt) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spotify-tui](https://freshports.org/audio/spotify-tui) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spotifyd](https://freshports.org/audio/spotifyd) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 21-Sep-22 04:49:55 UTC
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25162 more ports
+ 25158 more ports
