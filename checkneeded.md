@@ -1,4 +1,4 @@
-Date: Sunday, 25-Sep-22 04:32:19 UTC
+Date: Monday, 26-Sep-22 04:53:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -482,13 +482,14 @@ Date: Sunday, 25-Sep-22 04:32:19 UTC
 | [irc/eggdrop](https://freshports.org/irc/eggdrop) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eggheads:eggdrop:*:*:*:*:*:*:*:*` `cpe:2.3:a:eggheads:eggdrop_irc_bot:*:*:*:*:*:*:*:*` |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | fgsch@lodoss.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ngircd:ngircd:*:*:*:*:*:*:*:*` |
 | [irc/weechat](https://freshports.org/irc/weechat) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flashtux:weechat:*:*:*:*:*:*:*:*` |
+| [japanese/canna-lib](https://freshports.org/japanese/canna-lib) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
+| [japanese/canna-server](https://freshports.org/japanese/canna-server) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
 | [japanese/lynx](https://freshports.org/japanese/lynx) | CQG00620@nifty.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lynx_project:lynx:*:*:*:*:*:*:*:*` `cpe:2.3:a:university_of_kansas:lynx:*:*:*:*:*:*:*:*` |
 | [japanese/lynx-current](https://freshports.org/japanese/lynx-current) | CQG00620@nifty.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lynx_project:lynx:*:*:*:*:*:*:*:*` `cpe:2.3:a:university_of_kansas:lynx:*:*:*:*:*:*:*:*` |
 | [japanese/timidity++-slang](https://freshports.org/japanese/timidity++-slang) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:timidity\+\+_project:timidity\+\+:*:*:*:*:*:*:*:*` |
 | [japanese/w3m](https://freshports.org/japanese/w3m) | nobutaka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3m:w3m:*:*:*:*:*:*:*:*` |
 | [java/bootstrap-openjdk11](https://freshports.org/java/bootstrap-openjdk11) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:openjdk:*:*:*:*:*:*:*:*` `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/bootstrap-openjdk17](https://freshports.org/java/bootstrap-openjdk17) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:openjdk:*:*:*:*:*:*:*:*` `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
-| [java/bootstrap-openjdk6](https://freshports.org/java/bootstrap-openjdk6) | jkim@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:openjdk:*:*:*:*:*:*:*:*` `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/bootstrap-openjdk8](https://freshports.org/java/bootstrap-openjdk8) | jkim@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:openjdk:*:*:*:*:*:*:*:*` `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/intellij-ultimate](https://freshports.org/java/intellij-ultimate) | andoriyu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:intellij_idea:*:*:*:*:*:*:*:*` |
 | [java/java-subversion](https://freshports.org/java/java-subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
@@ -800,6 +801,9 @@ Date: Sunday, 25-Sep-22 04:32:19 UTC
 | [security/tor](https://freshports.org/security/tor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tor:tor:*:*:*:*:*:*:*:*` `cpe:2.3:a:tor_project:tor:*:*:*:*:*:*:*:*` |
 | [security/tor-devel](https://freshports.org/security/tor-devel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tor:tor:*:*:*:*:*:*:*:*` `cpe:2.3:a:tor_project:tor:*:*:*:*:*:*:*:*` |
 | [security/trousers](https://freshports.org/security/trousers) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trustedcomputinggroup:trousers:*:*:*:*:*:*:*:*` |
+| [security/wazuh-dashboard](https://freshports.org/security/wazuh-dashboard) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wazuh:wazuh:*:*:*:*:*:*:*:*` |
+| [security/wazuh-indexer](https://freshports.org/security/wazuh-indexer) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wazuh:wazuh:*:*:*:*:*:*:*:*` |
+| [security/wazuh-server](https://freshports.org/security/wazuh-server) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wazuh:wazuh:*:*:*:*:*:*:*:*` |
 | [security/wolfssh](https://freshports.org/security/wolfssh) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wolfssh:wolfssh:*:*:*:*:*:*:*:*` |
 | [security/xmlsec1](https://freshports.org/security/xmlsec1) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xmlsec_project:xmlsec:*:*:*:*:*:*:*:*` |
 | [shells/ast-ksh](https://freshports.org/shells/ast-ksh) | saper@saper.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
