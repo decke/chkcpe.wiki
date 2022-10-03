@@ -1,4 +1,4 @@
-Date: Sunday, 02-Oct-22 04:39:03 UTC
+Date: Monday, 03-Oct-22 04:04:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1797,7 +1797,7 @@ Date: Sunday, 02-Oct-22 04:39:03 UTC
 | [comms/gr-osmosdr](https://freshports.org/comms/gr-osmosdr) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/grig](https://freshports.org/comms/grig) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/gtkmmorse](https://freshports.org/comms/gtkmmorse) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/hackrf](https://freshports.org/comms/hackrf) | cederom@tlen.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/hackrf](https://freshports.org/comms/hackrf) | tomek@cedro.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hackrf-devel](https://freshports.org/comms/hackrf-devel) | mr@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hamlib](https://freshports.org/comms/hamlib) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hcidump](https://freshports.org/comms/hcidump) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 02-Oct-22 04:39:03 UTC
 | [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Morse](https://freshports.org/converters/p5-Convert-Morse) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25155 more ports
+ 25167 more ports
