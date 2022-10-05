@@ -1,4 +1,4 @@
-Date: Tuesday, 04-Oct-22 04:09:02 UTC
+Date: Wednesday, 05-Oct-22 04:09:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1431,6 +1431,7 @@ Date: Tuesday, 04-Oct-22 04:09:02 UTC
 | [biology/py-pywgsim](https://freshports.org/biology/py-pywgsim) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-resdk](https://freshports.org/biology/py-resdk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-scikit-bio](https://freshports.org/biology/py-scikit-bio) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-valerius](https://freshports.org/biology/py-valerius) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-xenaPython](https://freshports.org/biology/py-xenaPython) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pyfasta](https://freshports.org/biology/pyfasta) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/python-nexus](https://freshports.org/biology/python-nexus) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 04-Oct-22 04:09:02 UTC
 | [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-IBM390](https://freshports.org/converters/p5-Convert-IBM390) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Moji](https://freshports.org/converters/p5-Convert-Moji) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25184 more ports
+ 25189 more ports
