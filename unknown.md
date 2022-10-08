@@ -1,4 +1,4 @@
-Date: Friday, 07-Oct-22 04:12:57 UTC
+Date: Saturday, 08-Oct-22 03:59:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1001,6 +1001,7 @@ Date: Friday, 07-Oct-22 04:12:57 UTC
 | [audio/snd](https://freshports.org/audio/snd) | portmaster@bsdforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sndio](https://freshports.org/audio/sndio) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/so-synth-lv2](https://freshports.org/audio/so-synth-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/solfege](https://freshports.org/audio/solfege) | m.ne@gmx.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/somafm-cli](https://freshports.org/audio/somafm-cli) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonata](https://freshports.org/audio/sonata) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonic-visualiser](https://freshports.org/audio/sonic-visualiser) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 07-Oct-22 04:12:57 UTC
 | [converters/p5-Convert-Bencode](https://freshports.org/converters/p5-Convert-Bencode) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-Bencode_XS](https://freshports.org/converters/p5-Convert-Bencode_XS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-BinHex](https://freshports.org/converters/p5-Convert-BinHex) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Binary-C](https://freshports.org/converters/p5-Convert-Binary-C) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25193 more ports
+ 25194 more ports

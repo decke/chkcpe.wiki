@@ -1,4 +1,4 @@
-Date: Friday, 07-Oct-22 04:12:57 UTC
+Date: Saturday, 08-Oct-22 03:59:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -547,6 +547,7 @@ Date: Friday, 07-Oct-22 04:12:57 UTC
 | [lang/python37](https://freshports.org/lang/python37) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [lang/python38](https://freshports.org/lang/python38) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [lang/python39](https://freshports.org/lang/python39) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
+| [lang/squirrel](https://freshports.org/lang/squirrel) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squirrel-lang:squirrel:*:*:*:*:*:*:*:*` |
 | [mail/balsa](https://freshports.org/mail/balsa) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stuart_parmenter:balsa:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter](https://freshports.org/mail/bogofilter) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter-sqlite](https://freshports.org/mail/bogofilter-sqlite) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
