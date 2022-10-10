@@ -1,4 +1,4 @@
-Date: Sunday, 09-Oct-22 04:29:14 UTC
+Date: Monday, 10-Oct-22 04:39:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -84,6 +84,7 @@ Date: Sunday, 09-Oct-22 04:29:14 UTC
 | [converters/php82-iconv](https://freshports.org/converters/php82-iconv) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [converters/php82-mbstring](https://freshports.org/converters/php82-mbstring) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [converters/wkhtmltopdf](https://freshports.org/converters/wkhtmltopdf) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wkhtmltopdf:wkhtmltopdf:*:*:*:*:*:*:*:*` |
+| [databases/arrow-glib](https://freshports.org/databases/arrow-glib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:arrow:*:*:*:*:*:*:*:*` `cpe:2.3:a:arrow-kt:arrow:*:*:*:*:*:*:*:*` |
 | [databases/db](https://freshports.org/databases/db) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db18](https://freshports.org/databases/db18) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db5](https://freshports.org/databases/db5) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
@@ -173,6 +174,7 @@ Date: Sunday, 09-Oct-22 04:29:14 UTC
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/elementary-calendar](https://freshports.org/deskutils/elementary-calendar) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
+| [deskutils/health](https://freshports.org/deskutils/health) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:health:*:*:*:*:*:*:*:*` |
 | [deskutils/kdeconnect-kde](https://freshports.org/deskutils/kdeconnect-kde) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kdeconnect:*:*:*:*:*:*:*:*` |
 | [deskutils/kmail](https://freshports.org/deskutils/kmail) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kmail:kmail:*:*:*:*:*:*:*:*` |
 | [deskutils/maliit-framework](https://freshports.org/deskutils/maliit-framework) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silverstripe:framework:*:*:*:*:*:*:*:*` |
