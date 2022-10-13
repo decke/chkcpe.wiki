@@ -1,4 +1,4 @@
-Date: Wednesday, 12-Oct-22 04:33:34 UTC
+Date: Thursday, 13-Oct-22 04:39:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -302,6 +302,7 @@ Date: Wednesday, 12-Oct-22 04:33:34 UTC
 | [devel/py-magic](https://freshports.org/devel/py-magic) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` |
 | [devel/py-nbconvert](https://freshports.org/devel/py-nbconvert) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:*:*:*` |
 | [devel/py-pipenv](https://freshports.org/devel/py-pipenv) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypa:pipenv:*:*:*:*:*:*:*:*` |
+| [devel/py-pyxdg](https://freshports.org/devel/py-pyxdg) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:pyxdg:*:*:*:*:*:*:*:*` |
 | [devel/py-schema](https://freshports.org/devel/py-schema) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schema_project:schema:*:*:*:*:*:*:*:*` |
 | [devel/py-subversion](https://freshports.org/devel/py-subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/py-typed-ast](https://freshports.org/devel/py-typed-ast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:typed_ast:*:*:*:*:*:*:*:*` |
@@ -579,6 +580,7 @@ Date: Wednesday, 12-Oct-22 04:33:34 UTC
 | [mail/metamail](https://freshports.org/mail/metamail) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:metamail_corporation:metamail:*:*:*:*:*:*:*:*` |
 | [mail/nextcloud-mail](https://freshports.org/mail/nextcloud-mail) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:nextcloud_mail:*:*:*:*:*:*:*:*` |
 | [mail/opensmtpd](https://freshports.org/mail/opensmtpd) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensmtpd:opensmtpd:*:*:*:*:*:*:*:*` |
+| [mail/pear-Mail](https://freshports.org/mail/pear-Mail) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:htc:mail:*:*:*:*:*:*:*:*` |
 | [mail/php74-imap](https://freshports.org/mail/php74-imap) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [mail/php80-imap](https://freshports.org/mail/php80-imap) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [mail/php81-imap](https://freshports.org/mail/php81-imap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |

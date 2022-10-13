@@ -1,4 +1,4 @@
-Date: Wednesday, 12-Oct-22 04:33:34 UTC
+Date: Thursday, 13-Oct-22 04:39:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -898,8 +898,8 @@ Date: Wednesday, 12-Oct-22 04:33:34 UTC
 | [audio/praat](https://freshports.org/audio/praat) | adridg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pragha](https://freshports.org/audio/pragha) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/prelude-lv2](https://freshports.org/audio/prelude-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/protracker](https://freshports.org/audio/protracker) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/psindustrializer](https://freshports.org/audio/psindustrializer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pt2-clone](https://freshports.org/audio/pt2-clone) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-module-sndio](https://freshports.org/audio/pulseaudio-module-sndio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-module-xrdp](https://freshports.org/audio/pulseaudio-module-xrdp) | meta@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-qt](https://freshports.org/audio/pulseaudio-qt) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
