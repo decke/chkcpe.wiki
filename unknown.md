@@ -1,4 +1,4 @@
-Date: Thursday, 20-Oct-22 04:30:15 UTC
+Date: Friday, 21-Oct-22 04:20:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -923,6 +923,7 @@ Date: Thursday, 20-Oct-22 04:30:15 UTC
 | [audio/py-pulsectl](https://freshports.org/audio/py-pulsectl) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pyacoustid](https://freshports.org/audio/py-pyacoustid) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pyaudio](https://freshports.org/audio/py-pyaudio) | jaap@NLnetLabs.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-pyjacklib](https://freshports.org/audio/py-pyjacklib) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pylast](https://freshports.org/audio/py-pylast) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pyliblo](https://freshports.org/audio/py-pyliblo) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pymad](https://freshports.org/audio/py-pymad) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1532,7 +1533,7 @@ Date: Thursday, 20-Oct-22 04:30:15 UTC
 | [cad/gspiceui](https://freshports.org/cad/gspiceui) | kevinz5000@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gtkwave](https://freshports.org/cad/gtkwave) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/horizon-eda](https://freshports.org/cad/horizon-eda) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/ifcopenshell](https://freshports.org/cad/ifcopenshell) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/ifcopenshell](https://freshports.org/cad/ifcopenshell) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/impact](https://freshports.org/cad/impact) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/irsim](https://freshports.org/cad/irsim) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/iverilog](https://freshports.org/cad/iverilog) | kbowling@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 20-Oct-22 04:30:15 UTC
 | [converters/p5-Boulder](https://freshports.org/converters/p5-Boulder) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Convert-BER](https://freshports.org/converters/p5-Convert-BER) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-Base32](https://freshports.org/converters/p5-Convert-Base32) | pi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25214 more ports
+ 25217 more ports

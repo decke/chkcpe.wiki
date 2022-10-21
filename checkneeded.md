@@ -1,4 +1,4 @@
-Date: Thursday, 20-Oct-22 04:30:15 UTC
+Date: Friday, 21-Oct-22 04:20:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -804,6 +804,7 @@ Date: Thursday, 20-Oct-22 04:30:15 UTC
 | [security/py-openssl](https://freshports.org/security/py-openssl) | sbz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pyopenssl:pyopenssl:*:*:*:*:*:*:*:*` `cpe:2.3:a:pyopenssl_project:pyopenssl:*:*:*:*:*:*:*:*` |
 | [security/py-tuf](https://freshports.org/security/py-tuf) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:the_update_framework:*:*:*:*:*:*:*:*` |
 | [security/rhonabwy](https://freshports.org/security/rhonabwy) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rhonabwy_project:rhonabwy:*:*:*:*:*:*:*:*` |
+| [security/rubygem-gpgme](https://freshports.org/security/rubygem-gpgme) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpgme_project:gpgme:*:*:*:*:*:*:*:*` |
 | [security/snort](https://freshports.org/security/snort) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
 | [security/snort3](https://freshports.org/security/snort3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
 | [security/sssd](https://freshports.org/security/sssd) | lukas.slebodnik@intrak.sk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fedorahosted:sssd:*:*:*:*:*:*:*:*` `cpe:2.3:a:sssd:sssd:*:*:*:*:*:*:*:*` |
