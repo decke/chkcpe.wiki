@@ -1,4 +1,4 @@
-Date: Sunday, 23-Oct-22 04:32:20 UTC
+Date: Monday, 24-Oct-22 04:54:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -344,6 +344,7 @@ Date: Sunday, 23-Oct-22 04:32:20 UTC
 | [astro/sofa](https://freshports.org/astro/sofa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/sscalc](https://freshports.org/astro/sscalc) | brnrd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/stardates](https://freshports.org/astro/stardates) | freebsd-ports@henrik.synth.no | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/starfetch](https://freshports.org/astro/starfetch) | DtxdF@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/starplot](https://freshports.org/astro/starplot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/stars](https://freshports.org/astro/stars) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/stellarium](https://freshports.org/astro/stellarium) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 23-Oct-22 04:32:20 UTC
 | [converters/osm2pgsql](https://freshports.org/converters/osm2pgsql) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Bencode](https://freshports.org/converters/p5-Bencode) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Boulder](https://freshports.org/converters/p5-Boulder) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Convert-ASCII-Armour](https://freshports.org/converters/p5-Convert-ASCII-Armour) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25228 more ports
+ 25231 more ports
