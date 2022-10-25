@@ -1,4 +1,4 @@
-Date: Monday, 24-Oct-22 04:54:40 UTC
+Date: Tuesday, 25-Oct-22 04:49:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1874,6 +1874,7 @@ Date: Monday, 24-Oct-22 04:54:40 UTC
 | [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libscrc](https://freshports.org/comms/py-libscrc) | zarychtam@plan-b.pwste.edu.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-pyserial](https://freshports.org/comms/py-pyserial) | sbz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-pyserial-asyncio](https://freshports.org/comms/py-pyserial-asyncio) | chris@chrullrich.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-xmodem](https://freshports.org/comms/py-xmodem) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/pyla](https://freshports.org/comms/pyla) | mike@Reifenberger.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qico](https://freshports.org/comms/qico) | admin@5034.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 24-Oct-22 04:54:40 UTC
 | [converters/osm2pgrouting](https://freshports.org/converters/osm2pgrouting) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2pgsql](https://freshports.org/converters/osm2pgsql) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/p5-Bencode](https://freshports.org/converters/p5-Bencode) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/p5-Boulder](https://freshports.org/converters/p5-Boulder) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25231 more ports
+ 25232 more ports
