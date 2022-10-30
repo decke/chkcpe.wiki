@@ -1,4 +1,4 @@
-Date: Saturday, 29-Oct-22 04:02:30 UTC
+Date: Sunday, 30-Oct-22 04:22:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1822,6 +1822,7 @@ Date: Saturday, 29-Oct-22 04:02:30 UTC
 | [comms/kermit](https://freshports.org/comms/kermit) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/klog](https://freshports.org/comms/klog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libconcord](https://freshports.org/comms/libconcord) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/libdc](https://freshports.org/comms/libdc) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfap](https://freshports.org/comms/libfap) | akh@nobugware.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfec](https://freshports.org/comms/libfec) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libirman](https://freshports.org/comms/libirman) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 29-Oct-22 04:02:30 UTC
 | [converters/ocaml-base64](https://freshports.org/converters/ocaml-base64) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ocaml-jsonm](https://freshports.org/converters/ocaml-jsonm) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/osm2mp](https://freshports.org/converters/osm2mp) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/osm2pgrouting](https://freshports.org/converters/osm2pgrouting) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25249 more ports
+ 25252 more ports

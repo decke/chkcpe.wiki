@@ -1,4 +1,4 @@
-Date: Saturday, 29-Oct-22 04:02:30 UTC
+Date: Sunday, 30-Oct-22 04:22:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -690,7 +690,7 @@ Date: Saturday, 29-Oct-22 04:02:30 UTC
 | [net/asterisk18](https://freshports.org/net/asterisk18) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:asterisk:asterisk:*:*:*:*:*:*:*:*` `cpe:2.3:a:asterisk:open_source:*:*:*:*:*:*:*:*` `cpe:2.3:a:sangoma:asterisk:*:*:*:*:*:*:*:*` |
 | [net/boinc-client](https://freshports.org/net/boinc-client) | ler@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rom_walton:boinc:*:*:*:*:*:*:*:*` |
 | [net/ceph14](https://freshports.org/net/ceph14) | wjw@digiware.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ceph:ceph:*:*:*:*:*:*:*:*` `cpe:2.3:a:ceph_project:ceph:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ceph:*:*:*:*:*:*:*:*` |
-| [net/charm](https://freshports.org/net/charm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:charm:*:*:*:*:*:*:*:*` |
+| [net/charm](https://freshports.org/net/charm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jhu:charm:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:charm:*:*:*:*:*:*:*:*` |
 | [net/chrony](https://freshports.org/net/chrony) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chrony_project:chrony:*:*:*:*:*:*:*:*` |
 | [net/dhcpcd](https://freshports.org/net/dhcpcd) | driesm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:roy_marples:dhcpcd:*:*:*:*:*:*:*:*` |
 | [net/dpdk](https://freshports.org/net/dpdk) | bruce.richardson@intel.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dpdk:data_plane_development_kit:*:*:*:*:*:*:*:*` |
