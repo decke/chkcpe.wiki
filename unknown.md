@@ -1,4 +1,4 @@
-Date: Sunday, 30-Oct-22 04:22:01 UTC
+Date: Monday, 31-Oct-22 04:12:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -773,6 +773,7 @@ Date: Sunday, 30-Oct-22 04:22:01 UTC
 | [audio/moodbar](https://freshports.org/audio/moodbar) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/moony-lv2](https://freshports.org/audio/moony-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mous](https://freshports.org/audio/mous) | shen.elf@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/mousai-devel](https://freshports.org/audio/mousai-devel) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp-player](https://freshports.org/audio/mp-player) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3-archive-tools](https://freshports.org/audio/mp3-archive-tools) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3_check](https://freshports.org/audio/mp3_check) | ericb@thedeepsky.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 30-Oct-22 04:22:01 UTC
 | [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ocaml-base64](https://freshports.org/converters/ocaml-base64) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ocaml-jsonm](https://freshports.org/converters/ocaml-jsonm) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/osm2mp](https://freshports.org/converters/osm2mp) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25252 more ports
+ 25256 more ports
