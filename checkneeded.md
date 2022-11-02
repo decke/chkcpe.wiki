@@ -1,4 +1,4 @@
-Date: Tuesday, 01-Nov-22 04:34:48 UTC
+Date: Wednesday, 02-Nov-22 04:29:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -190,6 +190,7 @@ Date: Tuesday, 01-Nov-22 04:34:48 UTC
 | [devel/apache-commons-configuration](https://freshports.org/devel/apache-commons-configuration) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:commons_configuration:*:*:*:*:*:*:*:*` |
 | [devel/apr1](https://freshports.org/devel/apr1) | apache@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:portable_runtime:*:*:*:*:*:*:*:*` |
 | [devel/atlantis](https://freshports.org/devel/atlantis) | 0xdutra@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:runatlantis:atlantis:*:*:*:*:*:*:*:*` |
+| [devel/bennugd-core](https://freshports.org/devel/bennugd-core) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:core:*:*:*:*:*:*:*:*` |
 | [devel/boehm-gc](https://freshports.org/devel/boehm-gc) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bdwgc_project:bdwgc:*:*:*:*:*:*:*:*` |
 | [devel/boehm-gc-threaded](https://freshports.org/devel/boehm-gc-threaded) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bdwgc_project:bdwgc:*:*:*:*:*:*:*:*` |
 | [devel/boost-docs](https://freshports.org/devel/boost-docs) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
@@ -319,7 +320,7 @@ Date: Tuesday, 01-Nov-22 04:34:48 UTC
 | [devel/qt5-assistant](https://freshports.org/devel/qt5-assistant) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-buildtools](https://freshports.org/devel/qt5-buildtools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-concurrent](https://freshports.org/devel/qt5-concurrent) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
-| [devel/qt5-core](https://freshports.org/devel/qt5-core) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [devel/qt5-core](https://freshports.org/devel/qt5-core) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:core:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-dbus](https://freshports.org/devel/qt5-dbus) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-designer](https://freshports.org/devel/qt5-designer) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-help](https://freshports.org/devel/qt5-help) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
