@@ -1,4 +1,4 @@
-Date: Thursday, 03-Nov-22 04:06:55 UTC
+Date: Friday, 04-Nov-22 04:08:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1055,9 +1055,6 @@ Date: Thursday, 03-Nov-22 04:06:55 UTC
 | [www/tidy-html5](https://freshports.org/www/tidy-html5) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:htacg:tidy:*:*:*:*:*:*:*:*` |
 | [www/tinymce](https://freshports.org/www/tinymce) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tiny:tinymce:*:*:*:*:*:*:*:*` |
 | [www/tomcat-native](https://freshports.org/www/tomcat-native) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:tomcat_native:*:*:*:*:*:*:*:*` |
-| [www/tomcat10](https://freshports.org/www/tomcat10) | vvd@unislabs.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache_software_foundation:tomcat:*:*:*:*:*:*:*:*` |
-| [www/tomcat85](https://freshports.org/www/tomcat85) | vvd@unislabs.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache_software_foundation:tomcat:*:*:*:*:*:*:*:*` |
-| [www/tomcat9](https://freshports.org/www/tomcat9) | vvd@unislabs.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache_software_foundation:tomcat:*:*:*:*:*:*:*:*` |
 | [www/trac-devel](https://freshports.org/www/trac-devel) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:edgewall_software:trac:*:*:*:*:*:*:*:*` `cpe:2.3:a:trac:trac:*:*:*:*:*:*:*:*` |
 | [www/w3m](https://freshports.org/www/w3m) | nobutaka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3m:w3m:*:*:*:*:*:*:*:*` |
 | [www/webkit2-gtk3](https://freshports.org/www/webkit2-gtk3) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webkitgtk:webkitgtk\+:*:*:*:*:*:*:*:*` |

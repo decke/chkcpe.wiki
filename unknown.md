@@ -1,4 +1,4 @@
-Date: Thursday, 03-Nov-22 04:06:55 UTC
+Date: Friday, 04-Nov-22 04:08:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -632,6 +632,7 @@ Date: Thursday, 03-Nov-22 04:06:55 UTC
 | [audio/intersect-lv2](https://freshports.org/audio/intersect-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/invada-studio-plugins-lv2](https://freshports.org/audio/invada-studio-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ir-lv2](https://freshports.org/audio/ir-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/jack-capture](https://freshports.org/audio/jack-capture) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack-example-tools](https://freshports.org/audio/jack-example-tools) | dev@submerge.ch | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack-keyboard](https://freshports.org/audio/jack-keyboard) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack-smf-utils](https://freshports.org/audio/jack-smf-utils) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 03-Nov-22 04:06:55 UTC
 | [converters/nomyso](https://freshports.org/converters/nomyso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ocaml-base64](https://freshports.org/converters/ocaml-base64) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ocaml-jsonm](https://freshports.org/converters/ocaml-jsonm) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25262 more ports
+ 25264 more ports
