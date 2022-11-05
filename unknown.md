@@ -1,4 +1,4 @@
-Date: Friday, 04-Nov-22 04:08:35 UTC
+Date: Saturday, 05-Nov-22 03:53:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -945,6 +945,7 @@ Date: Friday, 04-Nov-22 04:08:35 UTC
 | [audio/py-zita-audiotools](https://freshports.org/audio/py-zita-audiotools) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-zita-jacktools](https://freshports.org/audio/py-zita-jacktools) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qaudiosonar](https://freshports.org/audio/qaudiosonar) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/qjackcapture](https://freshports.org/audio/qjackcapture) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qjackctl](https://freshports.org/audio/qjackctl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qmidiarp](https://freshports.org/audio/qmidiarp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qmidictl](https://freshports.org/audio/qmidictl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 04-Nov-22 04:08:35 UTC
 | [converters/mmencode](https://freshports.org/converters/mmencode) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/nomyso](https://freshports.org/converters/nomyso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ocaml-base64](https://freshports.org/converters/ocaml-base64) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25264 more ports
+ 25270 more ports
