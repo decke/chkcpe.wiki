@@ -1,4 +1,4 @@
-Date: Saturday, 05-Nov-22 03:53:16 UTC
+Date: Sunday, 06-Nov-22 03:53:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 05-Nov-22 03:53:16 UTC
 | [converters/nomyso](https://freshports.org/converters/nomyso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25270 more ports
+ 25269 more ports
