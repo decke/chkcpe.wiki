@@ -1,4 +1,4 @@
-Date: Sunday, 06-Nov-22 03:53:34 UTC
+Date: Monday, 07-Nov-22 04:03:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -216,8 +216,8 @@ Date: Sunday, 06-Nov-22 03:53:34 UTC
 | [archivers/unmakeself](https://freshports.org/archivers/unmakeself) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unmass](https://freshports.org/archivers/unmass) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unrpa](https://freshports.org/archivers/unrpa) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/urbackup-client](https://freshports.org/archivers/urbackup-client) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/urbackup-server](https://freshports.org/archivers/urbackup-server) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/urbackup-client](https://freshports.org/archivers/urbackup-client) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/urbackup-server](https://freshports.org/archivers/urbackup-server) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/v1541commander](https://freshports.org/archivers/v1541commander) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/vbz-compression](https://freshports.org/archivers/vbz-compression) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xarchive](https://freshports.org/archivers/xarchive) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 06-Nov-22 03:53:34 UTC
 | [converters/nomyso](https://freshports.org/converters/nomyso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25269 more ports
+ 25272 more ports

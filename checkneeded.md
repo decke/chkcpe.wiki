@@ -1,4 +1,4 @@
-Date: Sunday, 06-Nov-22 03:53:34 UTC
+Date: Monday, 07-Nov-22 04:03:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -818,7 +818,7 @@ Date: Sunday, 06-Nov-22 03:53:34 UTC
 | [security/subversion-gnome-keyring](https://freshports.org/security/subversion-gnome-keyring) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [security/sudo](https://freshports.org/security/sudo) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sudo:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:sudo_project:sudo:*:*:*:*:*:*:*:*` |
 | [security/suricata](https://freshports.org/security/suricata) | franco@opnsense.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oisf:suricata:*:*:*:*:*:*:*:*` |
-| [security/teleport](https://freshports.org/security/teleport) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goteleport:teleport:*:*:*:*:*:*:*:*` |
+| [security/teleport](https://freshports.org/security/teleport) | kraileth@elderlinux.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goteleport:teleport:*:*:*:*:*:*:*:*` |
 | [security/tor](https://freshports.org/security/tor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tor:tor:*:*:*:*:*:*:*:*` `cpe:2.3:a:tor_project:tor:*:*:*:*:*:*:*:*` |
 | [security/tor-devel](https://freshports.org/security/tor-devel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tor:tor:*:*:*:*:*:*:*:*` `cpe:2.3:a:tor_project:tor:*:*:*:*:*:*:*:*` |
 | [security/trousers](https://freshports.org/security/trousers) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trustedcomputinggroup:trousers:*:*:*:*:*:*:*:*` |
