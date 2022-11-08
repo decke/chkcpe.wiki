@@ -1,4 +1,4 @@
-Date: Monday, 07-Nov-22 04:03:07 UTC
+Date: Tuesday, 08-Nov-22 03:57:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -506,6 +506,7 @@ Date: Monday, 07-Nov-22 04:03:07 UTC
 | [audio/eq10q-lv2](https://freshports.org/audio/eq10q-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/espeak-ng](https://freshports.org/audio/espeak-ng) | se@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/espressivo-lv2](https://freshports.org/audio/espressivo-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/essentia](https://freshports.org/audio/essentia) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/etcd](https://freshports.org/audio/etcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/eteroj-lv2](https://freshports.org/audio/eteroj-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/etktab](https://freshports.org/audio/etktab) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 07-Nov-22 04:03:07 UTC
 | [converters/mimelib](https://freshports.org/converters/mimelib) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/mmencode](https://freshports.org/converters/mmencode) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/nomyso](https://freshports.org/converters/nomyso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/o3read](https://freshports.org/converters/o3read) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25272 more ports
+ 25279 more ports
