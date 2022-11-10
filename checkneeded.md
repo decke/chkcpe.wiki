@@ -1,4 +1,4 @@
-Date: Wednesday, 09-Nov-22 04:07:05 UTC
+Date: Thursday, 10-Nov-22 03:56:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -619,6 +619,7 @@ Date: Wednesday, 09-Nov-22 04:07:05 UTC
 | [math/php81-gmp](https://freshports.org/math/php81-gmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php82-bcmath](https://freshports.org/math/php82-bcmath) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php82-gmp](https://freshports.org/math/php82-gmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
+| [math/py-mpmath](https://freshports.org/math/py-mpmath) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpmath:mpmath:*:*:*:*:*:*:*:*` |
 | [math/readstat](https://freshports.org/math/readstat) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wizardmac:readstat:*:*:*:*:*:*:*:*` |
 | [math/vtk6](https://freshports.org/math/vtk6) | stephen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
 | [math/vtk8](https://freshports.org/math/vtk8) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
@@ -647,7 +648,7 @@ Date: Wednesday, 09-Nov-22 04:07:05 UTC
 | [multimedia/libmpeg2](https://freshports.org/multimedia/libmpeg2) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ittiam:libmpeg2:*:*:*:*:*:*:*:*` |
 | [multimedia/libvdpau](https://freshports.org/multimedia/libvdpau) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvdpau_project:libvdpau:*:*:*:*:*:*:*:*` |
 | [multimedia/mencoder](https://freshports.org/multimedia/mencoder) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
-| [multimedia/mplayer](https://freshports.org/multimedia/mplayer) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
+| [multimedia/mplayer](https://freshports.org/multimedia/mplayer) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayerhq:mplayer:*:*:*:*:*:*:*:*` `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
 | [multimedia/py-mat2](https://freshports.org/multimedia/py-mat2) | fuz@fuz.su | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*` |
 | [multimedia/qt5-multimedia](https://freshports.org/multimedia/qt5-multimedia) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [multimedia/vlc](https://freshports.org/multimedia/vlc) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:vlc_media_player:*:*:*:*:*:*:*:*` |
@@ -740,7 +741,7 @@ Date: Wednesday, 09-Nov-22 04:07:05 UTC
 | [net/rubygem-openid_connect](https://freshports.org/net/rubygem-openid_connect) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xwiki:openid_connect:*:*:*:*:*:*:*:*` |
 | [net/smb4k](https://freshports.org/net/smb4k) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:smb4k:smb4k:*:*:*:*:*:*:*:*` |
 | [net/tintin++](https://freshports.org/net/tintin++) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tintin:tintin\\\+\\\+:*:*:*:*:*:*:*:*` `cpe:2.3:a:tintin\+\+_project:tintin\+\+:*:*:*:*:*:*:*:*` |
-| [net/turnserver](https://freshports.org/net/turnserver) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coturn_project:coturn:*:*:*:*:*:*:*:*` |
+| [net/turnserver](https://freshports.org/net/turnserver) | portmaster@BSDforge.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coturn_project:coturn:*:*:*:*:*:*:*:*` |
 | [net/vde2](https://freshports.org/net/vde2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vde_project:vde:*:*:*:*:*:*:*:*` |
 | [net/vinagre](https://freshports.org/net/vinagre) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:vinagre:*:*:*:*:*:*:*:*` |
 | [net/wakeonlan](https://freshports.org/net/wakeonlan) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:emcosoftware:wakeonlan:*:*:*:*:*:*:*:*` |
