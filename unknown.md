@@ -1,4 +1,4 @@
-Date: Thursday, 10-Nov-22 03:56:50 UTC
+Date: Friday, 11-Nov-22 04:00:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -97,6 +97,7 @@ Date: Thursday, 10-Nov-22 03:56:50 UTC
 | [archivers/minizip-ng](https://freshports.org/archivers/minizip-ng) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/mscompress](https://freshports.org/archivers/mscompress) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/mtf](https://freshports.org/archivers/mtf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/nevada-toolset](https://freshports.org/archivers/nevada-toolset) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/nfpm](https://freshports.org/archivers/nfpm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/nomarch](https://freshports.org/archivers/nomarch) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/nwreckdum](https://freshports.org/archivers/nwreckdum) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 10-Nov-22 03:56:50 UTC
 | [converters/lua-iconv](https://freshports.org/converters/lua-iconv) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/lua-json](https://freshports.org/converters/lua-json) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/mimelib](https://freshports.org/converters/mimelib) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/mmencode](https://freshports.org/converters/mmencode) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  25289 more ports
