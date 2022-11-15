@@ -1,4 +1,4 @@
-Date: Monday, 14-Nov-22 04:04:23 UTC
+Date: Tuesday, 15-Nov-22 03:39:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Monday, 14-Nov-22 04:04:23 UTC
 | [converters/lua-json](https://freshports.org/converters/lua-json) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/mimelib](https://freshports.org/converters/mimelib) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25290 more ports
+ 25296 more ports
