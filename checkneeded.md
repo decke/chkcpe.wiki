@@ -1,4 +1,4 @@
-Date: Tuesday, 15-Nov-22 03:39:45 UTC
+Date: Wednesday, 16-Nov-22 03:47:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -662,6 +662,7 @@ Date: Tuesday, 15-Nov-22 03:39:45 UTC
 | [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | m.muenz@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
+| [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:server:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icinga2](https://freshports.org/net-mgmt/icinga2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icingaweb2](https://freshports.org/net-mgmt/icingaweb2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga_web_2:*:*:*:*:*:*:*:*` |
 | [net-mgmt/kapacitor](https://freshports.org/net-mgmt/kapacitor) | cheffo@freebsd-bg.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:influxdata:kapacitor:*:*:*:*:*:*:*:*` |
@@ -816,6 +817,7 @@ Date: Tuesday, 15-Nov-22 03:39:45 UTC
 | [security/py-tuf](https://freshports.org/security/py-tuf) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:the_update_framework:*:*:*:*:*:*:*:*` |
 | [security/rhonabwy](https://freshports.org/security/rhonabwy) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rhonabwy_project:rhonabwy:*:*:*:*:*:*:*:*` |
 | [security/rubygem-gpgme](https://freshports.org/security/rubygem-gpgme) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpgme_project:gpgme:*:*:*:*:*:*:*:*` |
+| [security/shibboleth-idp](https://freshports.org/security/shibboleth-idp) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shibboleth_project:shibboleth:*:*:*:*:*:*:*:*` |
 | [security/snort](https://freshports.org/security/snort) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
 | [security/snort3](https://freshports.org/security/snort3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
 | [security/sssd](https://freshports.org/security/sssd) | lukas.slebodnik@intrak.sk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fedorahosted:sssd:*:*:*:*:*:*:*:*` `cpe:2.3:a:sssd:sssd:*:*:*:*:*:*:*:*` |
@@ -1070,6 +1072,7 @@ Date: Tuesday, 15-Nov-22 03:39:45 UTC
 | [www/webkit2-gtk3](https://freshports.org/www/webkit2-gtk3) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webkitgtk:webkitgtk\+:*:*:*:*:*:*:*:*` |
 | [x11-fm/konqueror](https://freshports.org/x11-fm/konqueror) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:konqueror:*:*:*:*:*:*:*:*` |
 | [x11-fm/nautilus](https://freshports.org/x11-fm/nautilus) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eazel:nautilus:*:*:*:*:*:*:*:*` |
+| [x11-fm/worker](https://freshports.org/x11-fm/worker) | mp39590@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:worker:*:*:*:*:*:*:*:*` |
 | [x11-fonts/hermit](https://freshports.org/x11-fonts/hermit) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hermit_project:hermit:*:*:*:*:*:*:*:*` |
 | [x11-fonts/libXfont2](https://freshports.org/x11-fonts/libXfont2) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:x:libxfont2:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/gtk20](https://freshports.org/x11-toolkits/gtk20) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
