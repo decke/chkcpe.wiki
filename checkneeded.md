@@ -1,4 +1,4 @@
-Date: Thursday, 17-Nov-22 03:42:51 UTC
+Date: Friday, 18-Nov-22 03:48:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -197,6 +197,7 @@ Date: Thursday, 17-Nov-22 03:42:51 UTC
 | [devel/boost-jam](https://freshports.org/devel/boost-jam) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
 | [devel/boost-libs](https://freshports.org/devel/boost-libs) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
 | [devel/boost-python-libs](https://freshports.org/devel/boost-python-libs) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
+| [devel/cccc](https://freshports.org/devel/cccc) | pizzamig@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:cccc:*:*:*:*:*:*:*:*` |
 | [devel/cgit](https://freshports.org/devel/cgit) | mt@markoturk.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cgit_project:cgit:*:*:*:*:*:*:*:*` `cpe:2.3:a:jason_a_donenfeld:cgit:*:*:*:*:*:*:*:*` |
 | [devel/cmake-man](https://freshports.org/devel/cmake-man) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cmake_project:cmake:*:*:*:*:*:*:*:*` |
 | [devel/cvs](https://freshports.org/devel/cvs) | schaiba@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cvs:cvs:*:*:*:*:*:*:*:*` |
@@ -720,6 +721,8 @@ Date: Thursday, 17-Nov-22 03:42:51 UTC
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_server:*:*:*:*:*:*:*:*` |
 | [net/nats-streaming-server](https://freshports.org/net/nats-streaming-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_streaming_server:*:*:*:*:*:*:*:*` |
 | [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:network_block_device_project:network_block_device:*:*:*:*:*:*:*:*` |
+| [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
+| [net/pear-SOAP](https://freshports.org/net/pear-SOAP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
 | [net/php74-ldap](https://freshports.org/net/php74-ldap) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php74-soap](https://freshports.org/net/php74-soap) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php74-sockets](https://freshports.org/net/php74-sockets) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
