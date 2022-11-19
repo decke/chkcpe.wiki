@@ -1,10 +1,13 @@
-Date: Friday, 18-Nov-22 03:48:17 UTC
+Date: Saturday, 19-Nov-22 03:35:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/lrzip](https://freshports.org/archivers/lrzip) | delphij@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet6](https://freshports.org/sysutils/puppet6) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet7](https://freshports.org/sysutils/puppet7) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/dolibarr13](https://freshports.org/www/dolibarr13) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/dolibarr14](https://freshports.org/www/dolibarr14) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish4](https://freshports.org/www/varnish4) | feld@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish6](https://freshports.org/www/varnish6) | feld@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish7](https://freshports.org/www/varnish7) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
