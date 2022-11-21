@@ -1,4 +1,4 @@
-Date: Sunday, 20-Nov-22 03:45:55 UTC
+Date: Monday, 21-Nov-22 03:42:55 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1563,6 +1563,7 @@ Date: Sunday, 20-Nov-22 03:45:55 UTC
 | [cad/ldraw](https://freshports.org/cad/ldraw) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ldview](https://freshports.org/cad/ldview) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/lepton-eda](https://freshports.org/cad/lepton-eda) | graahnul.grom@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/libgdsii](https://freshports.org/cad/libgdsii) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/librepcb](https://freshports.org/cad/librepcb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/librnd](https://freshports.org/cad/librnd) | fuz@fuz.su | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/linux-eagle5](https://freshports.org/cad/linux-eagle5) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1645,6 +1646,7 @@ Date: Sunday, 20-Nov-22 03:45:55 UTC
 | [chinese/cconv](https://freshports.org/chinese/cconv) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/celvis](https://freshports.org/chinese/celvis) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/chiconv](https://freshports.org/chinese/chiconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/chinese-calendar](https://freshports.org/chinese/chinese-calendar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/cless](https://freshports.org/chinese/cless) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/cnprint](https://freshports.org/chinese/cnprint) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/dictd-database](https://freshports.org/chinese/dictd-database) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Sunday, 20-Nov-22 03:45:55 UTC
 | [converters/libticonv](https://freshports.org/converters/libticonv) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libutf-8](https://freshports.org/converters/libutf-8) | dgjohns@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/lua-iconv](https://freshports.org/converters/lua-iconv) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/lua-json](https://freshports.org/converters/lua-json) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/mimelib](https://freshports.org/converters/mimelib) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25320 more ports
+ 25324 more ports
