@@ -1,4 +1,4 @@
-Date: Monday, 21-Nov-22 03:42:55 UTC
+Date: Tuesday, 22-Nov-22 03:37:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Monday, 21-Nov-22 03:42:55 UTC
 | [converters/libutf-8](https://freshports.org/converters/libutf-8) | dgjohns@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/lua-iconv](https://freshports.org/converters/lua-iconv) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25324 more ports
+ 25328 more ports
