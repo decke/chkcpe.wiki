@@ -1,4 +1,4 @@
-Date: Tuesday, 22-Nov-22 03:37:19 UTC
+Date: Wednesday, 23-Nov-22 03:28:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1361,6 +1361,7 @@ Date: Tuesday, 22-Nov-22 03:37:19 UTC
 | [biology/linux-foldingathome](https://freshports.org/biology/linux-foldingathome) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mafft](https://freshports.org/biology/mafft) | cartwright@asu.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mapm3](https://freshports.org/biology/mapm3) | tphilipp@potion-studios.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/megahit](https://freshports.org/biology/megahit) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/migrate](https://freshports.org/biology/migrate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/minimap2](https://freshports.org/biology/minimap2) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mmseqs2](https://freshports.org/biology/mmseqs2) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 22-Nov-22 03:37:19 UTC
 | [converters/libiconv](https://freshports.org/converters/libiconv) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libticonv](https://freshports.org/converters/libticonv) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libutf-8](https://freshports.org/converters/libutf-8) | dgjohns@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/lua-iconv](https://freshports.org/converters/lua-iconv) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25328 more ports
+ 25336 more ports
