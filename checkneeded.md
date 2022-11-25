@@ -1,4 +1,4 @@
-Date: Thursday, 24-Nov-22 03:19:16 UTC
+Date: Friday, 25-Nov-22 03:28:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -389,6 +389,7 @@ Date: Thursday, 24-Nov-22 03:19:16 UTC
 | [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | damjan.jov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
 | [finance/venice](https://freshports.org/finance/venice) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
+| [ftp/axel](https://freshports.org/ftp/axel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` |
 | [ftp/bftpd](https://freshports.org/ftp/bftpd) | jsmith@resonatingmedia.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bftpd:bftpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:jesse_smith:bftpd:*:*:*:*:*:*:*:*` |
 | [ftp/curl](https://freshports.org/ftp/curl) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:curl:curl:*:*:*:*:*:*:*:*` `cpe:2.3:a:curl:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:haxx:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libcurl:libcurl:*:*:*:*:*:*:*:*` |
 | [ftp/filezilla](https://freshports.org/ftp/filezilla) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:filezilla:filezilla:*:*:*:*:*:*:*:*` |
