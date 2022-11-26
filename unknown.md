@@ -1,4 +1,4 @@
-Date: Friday, 25-Nov-22 03:28:09 UTC
+Date: Saturday, 26-Nov-22 03:14:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1275,10 +1275,12 @@ Date: Friday, 25-Nov-22 03:28:09 UTC
 | [biology/abyss](https://freshports.org/biology/abyss) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ad2vcf](https://freshports.org/biology/ad2vcf) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/artemis](https://freshports.org/biology/artemis) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/augustus](https://freshports.org/biology/augustus) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/avida](https://freshports.org/biology/avida) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/babel](https://freshports.org/biology/babel) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bamtools](https://freshports.org/biology/bamtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bamutil](https://freshports.org/biology/bamutil) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/barrnap](https://freshports.org/biology/barrnap) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bbmap](https://freshports.org/biology/bbmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bcftools](https://freshports.org/biology/bcftools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bedtools](https://freshports.org/biology/bedtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Friday, 25-Nov-22 03:28:09 UTC
 | [converters/ish](https://freshports.org/converters/ish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libb64](https://freshports.org/converters/libb64) | ismail.yenigul@surgate.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libiconv](https://freshports.org/converters/libiconv) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/libticonv](https://freshports.org/converters/libticonv) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/libutf-8](https://freshports.org/converters/libutf-8) | dgjohns@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25345 more ports
+ 25350 more ports
