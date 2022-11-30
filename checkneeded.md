@@ -1,4 +1,4 @@
-Date: Tuesday, 29-Nov-22 03:22:52 UTC
+Date: Wednesday, 30-Nov-22 03:16:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -183,6 +183,7 @@ Date: Tuesday, 29-Nov-22 03:22:52 UTC
 | [deskutils/maliit-framework](https://freshports.org/deskutils/maliit-framework) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silverstripe:framework:*:*:*:*:*:*:*:*` |
 | [deskutils/nextcloudclient](https://freshports.org/deskutils/nextcloudclient) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:desktop:*:*:*:*:*:*:*:*` |
 | [deskutils/notes](https://freshports.org/deskutils/notes) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hcltech:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:notes:*:*:*:*:*:*:*:*` |
+| [devel/R-cran-evaluate](https://freshports.org/devel/R-cran-evaluate) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evaluate_project:evaluate:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-hms](https://freshports.org/devel/R-cran-hms) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hms_project:hms:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-mockery](https://freshports.org/devel/R-cran-mockery) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mockery_project:mockery:*:*:*:*:*:*:*:*` |
 | [devel/android-tools](https://freshports.org/devel/android-tools) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:android_debug_bridge:*:*:*:*:*:*:*:*` |
