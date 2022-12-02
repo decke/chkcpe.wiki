@@ -1,4 +1,4 @@
-Date: Thursday, 01-Dec-22 03:34:22 UTC
+Date: Friday, 02-Dec-22 03:18:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -618,6 +618,7 @@ Date: Thursday, 01-Dec-22 03:34:22 UTC
 | [math/gnuplot](https://freshports.org/math/gnuplot) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot:gnuplot:*:*:*:*:*:*:*:*` |
 | [math/gnuplot-lite](https://freshports.org/math/gnuplot-lite) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot:gnuplot:*:*:*:*:*:*:*:*` |
 | [math/gnuplot-tex-extras](https://freshports.org/math/gnuplot-tex-extras) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot_project:gnuplot:*:*:*:*:*:*:*:*` |
+| [math/hydrogen](https://freshports.org/math/hydrogen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shopify:hydrogen:*:*:*:*:*:*:*:*` |
 | [math/libRmath](https://freshports.org/math/libRmath) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:r_project:r:*:*:*:*:*:*:*:*` |
 | [math/mingw32-libgmp](https://freshports.org/math/mingw32-libgmp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gmplib:gmp:*:*:*:*:*:*:*:*` |
 | [math/php74-bcmath](https://freshports.org/math/php74-bcmath) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
