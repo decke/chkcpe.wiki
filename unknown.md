@@ -1,4 +1,4 @@
-Date: Friday, 02-Dec-22 03:18:48 UTC
+Date: Saturday, 03-Dec-22 03:00:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 02-Dec-22 03:18:48 UTC
 | [converters/iconv-rfc1345](https://freshports.org/converters/iconv-rfc1345) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ish](https://freshports.org/converters/ish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25362 more ports
+ 25368 more ports
