@@ -1,4 +1,4 @@
-Date: Sunday, 04-Dec-22 03:08:45 UTC
+Date: Monday, 05-Dec-22 03:06:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -232,7 +232,7 @@ Date: Sunday, 04-Dec-22 03:08:45 UTC
 | [databases/mongodb50](https://freshports.org/databases/mongodb50) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:5.0.14:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb60](https://freshports.org/databases/mongodb60) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:6.0.2:*:*:*:*:freebsd13:x64:0` |
 | [databases/namazu2](https://freshports.org/databases/namazu2) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:namazu:namazu:2.0.21:*:*:*:*:freebsd13:x64:2` |
-| [databases/neo4j](https://freshports.org/databases/neo4j) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:neo4j:neo4j:4.4.14:*:*:*:*:freebsd13:x64:0` |
+| [databases/neo4j](https://freshports.org/databases/neo4j) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:neo4j:neo4j:4.4.15:*:*:*:*:freebsd13:x64:0` |
 | [databases/pear-Horde_Db](https://freshports.org/databases/pear-Horde_Db) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:horde_db:2.4.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/pear-Horde_HashTable](https://freshports.org/databases/pear-Horde_HashTable) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:horde_hashtable:1.2.6:*:*:*:*:freebsd13:x64:0` |
 | [databases/pear-Horde_Imsp](https://freshports.org/databases/pear-Horde_Imsp) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:horde_imsp:2.0.10:*:*:*:*:freebsd13:x64:0` |
@@ -330,7 +330,7 @@ Date: Sunday, 04-Dec-22 03:08:45 UTC
 | [databases/xtrabackup8](https://freshports.org/databases/xtrabackup8) | eugene@zhegan.in | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:percona:xtrabackup:8.0.14:*:*:*:*:freebsd13:x64:6` |
 | [deskutils/anydesk](https://freshports.org/deskutils/anydesk) | freebsd@sysctl.cz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:anydesk:anydesk:6.1.1:*:*:*:*:freebsd13:x64:1` |
 | [deskutils/freemind](https://freshports.org/deskutils/freemind) | sergey.v.brunov@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freemind:freemind:1.0.1:*:*:*:*:freebsd13:x64:1` |
-| [deskutils/freeplane](https://freshports.org/deskutils/freeplane) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freeplane:freeplane:1.10.3:*:*:*:*:freebsd13:x64:0` |
+| [deskutils/freeplane](https://freshports.org/deskutils/freeplane) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freeplane:freeplane:1.10.5:*:*:*:*:freebsd13:x64:0` |
 | [deskutils/horde-groupware](https://freshports.org/deskutils/horde-groupware) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:groupware:5.2.22:*:*:*:*:freebsd13:x64:0` |
 | [deskutils/horde-kronolith](https://freshports.org/deskutils/horde-kronolith) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:kronolith:4.2.29:*:*:*:*:freebsd13:x64:0` |
 | [deskutils/horde-mnemo](https://freshports.org/deskutils/horde-mnemo) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:mnemo:4.2.14:*:*:*:*:freebsd13:x64:1` |
