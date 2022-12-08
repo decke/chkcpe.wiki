@@ -1,4 +1,4 @@
-Date: Wednesday, 07-Dec-22 03:23:27 UTC
+Date: Thursday, 08-Dec-22 03:12:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 07-Dec-22 03:23:27 UTC
 | [converters/libiconv](https://freshports.org/converters/libiconv) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libticonv](https://freshports.org/converters/libticonv) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25360 more ports
+ 25364 more ports
