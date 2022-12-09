@@ -1,4 +1,4 @@
-Date: Thursday, 08-Dec-22 03:12:18 UTC
+Date: Friday, 09-Dec-22 03:12:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1898,6 +1898,7 @@ Date: Thursday, 08-Dec-22 03:12:18 UTC
 | [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qtel](https://freshports.org/comms/qtel) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/quisk](https://freshports.org/comms/quisk) | fbsd@thesoo.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/redsea](https://freshports.org/comms/redsea) | morrand276@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/remserial](https://freshports.org/comms/remserial) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rtl-sdr](https://freshports.org/comms/rtl-sdr) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 08-Dec-22 03:12:18 UTC
 | [converters/ish](https://freshports.org/converters/ish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libb64](https://freshports.org/converters/libb64) | ismail.yenigul@surgate.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/libiconv](https://freshports.org/converters/libiconv) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/libticonv](https://freshports.org/converters/libticonv) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25364 more ports
+ 25358 more ports
