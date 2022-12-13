@@ -1,4 +1,4 @@
-Date: Monday, 12-Dec-22 03:16:30 UTC
+Date: Tuesday, 13-Dec-22 03:22:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1312,6 +1312,7 @@ Date: Monday, 12-Dec-22 03:16:30 UTC
 | [biology/emboss](https://freshports.org/biology/emboss) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/erminej](https://freshports.org/biology/erminej) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/exonerate](https://freshports.org/biology/exonerate) | mzaki@niid.go.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/fasda](https://freshports.org/biology/fasda) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasta](https://freshports.org/biology/fasta) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasta3](https://freshports.org/biology/fasta3) | wendell@bsd.com.br | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastahack](https://freshports.org/biology/fastahack) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1458,6 +1459,7 @@ Date: Monday, 12-Dec-22 03:16:30 UTC
 | [biology/rampler](https://freshports.org/biology/rampler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/readseq](https://freshports.org/biology/readseq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/recombine](https://freshports.org/biology/recombine) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/rna-seq](https://freshports.org/biology/rna-seq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ruby-bio](https://freshports.org/biology/ruby-bio) | mauricio@arareko.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/rubygem-bio](https://freshports.org/biology/rubygem-bio) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/rubygem-bio-executables](https://freshports.org/biology/rubygem-bio-executables) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Monday, 12-Dec-22 03:16:30 UTC
 | [converters/iconv-extra](https://freshports.org/converters/iconv-extra) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/iconv-rfc1345](https://freshports.org/converters/iconv-rfc1345) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ish](https://freshports.org/converters/ish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/libb64](https://freshports.org/converters/libb64) | ismail.yenigul@surgate.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/libiconv](https://freshports.org/converters/libiconv) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25364 more ports
+ 25367 more ports
