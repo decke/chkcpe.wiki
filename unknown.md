@@ -1,4 +1,4 @@
-Date: Tuesday, 13-Dec-22 03:22:26 UTC
+Date: Wednesday, 14-Dec-22 03:23:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -590,7 +590,7 @@ Date: Tuesday, 13-Dec-22 03:22:26 UTC
 | [audio/gnustep-cdplayer](https://freshports.org/audio/gnustep-cdplayer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/goattracker](https://freshports.org/audio/goattracker) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gogglesmm](https://freshports.org/audio/gogglesmm) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/gonic](https://freshports.org/audio/gonic) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/gonic](https://freshports.org/audio/gonic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/goobox](https://freshports.org/audio/goobox) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gqradio](https://freshports.org/audio/gqradio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gradio](https://freshports.org/audio/gradio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 13-Dec-22 03:22:26 UTC
 | [converters/iconv-rfc1345](https://freshports.org/converters/iconv-rfc1345) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ish](https://freshports.org/converters/ish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25367 more ports
+ 25372 more ports
