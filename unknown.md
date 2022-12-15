@@ -1,4 +1,4 @@
-Date: Wednesday, 14-Dec-22 03:23:52 UTC
+Date: Thursday, 15-Dec-22 03:22:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -7,6 +7,7 @@ Date: Wednesday, 14-Dec-22 03:23:52 UTC
 | [accessibility/at-spi2-core](https://freshports.org/accessibility/at-spi2-core) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/atk](https://freshports.org/accessibility/atk) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/atkmm](https://freshports.org/accessibility/atkmm) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [accessibility/darkman](https://freshports.org/accessibility/darkman) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/eflite](https://freshports.org/accessibility/eflite) | David.K.Gerry@GMail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/feedbackd](https://freshports.org/accessibility/feedbackd) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/gammy](https://freshports.org/accessibility/gammy) | me@igalic.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 14-Dec-22 03:23:52 UTC
 | [converters/iconv](https://freshports.org/converters/iconv) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/iconv-extra](https://freshports.org/converters/iconv-extra) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/iconv-rfc1345](https://freshports.org/converters/iconv-rfc1345) | bland@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ish](https://freshports.org/converters/ish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25372 more ports
+ 25376 more ports
