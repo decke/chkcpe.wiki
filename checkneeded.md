@@ -1,4 +1,4 @@
-Date: Friday, 23-Dec-22 03:11:24 UTC
+Date: Saturday, 24-Dec-22 02:57:55 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -258,6 +258,7 @@ Date: Friday, 23-Dec-22 03:11:24 UTC
 | [devel/ncurses](https://freshports.org/devel/ncurses) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ncurses_project:ncurses:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-calendar](https://freshports.org/devel/ocaml-calendar) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [devel/open62541](https://freshports.org/devel/open62541) | nsonack@outlook.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:open62541:open62541:*:*:*:*:*:*:*:*` |
+| [devel/p4](https://freshports.org/devel/p4) | asomers@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:p4_project:p4:*:*:*:*:*:*:*:*` |
 | [devel/p5-App-cpanminus](https://freshports.org/devel/p5-App-cpanminus) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:app\:\:cpanminus_project:app\:\:cpanminus:*:*:*:*:*:*:*:*` |
 | [devel/p5-CPAN-Checksums](https://freshports.org/devel/p5-CPAN-Checksums) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cpan\:\:checksums_project:cpan\:\:checksums:*:*:*:*:*:*:*:*` |
 | [devel/p5-File-Path](https://freshports.org/devel/p5-File-Path) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file\:\:path_project:file\:\:path:*:*:*:*:*:*:*:*` |
