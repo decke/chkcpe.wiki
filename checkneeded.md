@@ -1,4 +1,4 @@
-Date: Saturday, 24-Dec-22 02:57:55 UTC
+Date: Sunday, 25-Dec-22 03:05:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -644,7 +644,6 @@ Date: Saturday, 24-Dec-22 02:57:55 UTC
 | [math/php82-gmp](https://freshports.org/math/php82-gmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/py-mpmath](https://freshports.org/math/py-mpmath) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpmath:mpmath:*:*:*:*:*:*:*:*` |
 | [math/readstat](https://freshports.org/math/readstat) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wizardmac:readstat:*:*:*:*:*:*:*:*` |
-| [math/vtk6](https://freshports.org/math/vtk6) | stephen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
 | [math/vtk8](https://freshports.org/math/vtk8) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
 | [math/vtk9](https://freshports.org/math/vtk9) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
 | [misc/e2fsprogs-libblkid](https://freshports.org/misc/e2fsprogs-libblkid) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ext2_filesystems_utilities:e2fsprogs:*:*:*:*:*:*:*:*` |
