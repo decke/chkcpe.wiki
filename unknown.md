@@ -1,4 +1,4 @@
-Date: Monday, 26-Dec-22 03:04:33 UTC
+Date: Tuesday, 27-Dec-22 03:01:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Monday, 26-Dec-22 03:04:33 UTC
 | [converters/hs-dhall-yaml](https://freshports.org/converters/hs-dhall-yaml) | malcolm.matalka@acsl.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/i18ntools](https://freshports.org/converters/i18ntools) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25405 more ports
+ 25424 more ports
