@@ -1,4 +1,4 @@
-Date: Thursday, 29-Dec-22 03:03:54 UTC
+Date: Friday, 30-Dec-22 03:04:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 29-Dec-22 03:03:54 UTC
 | [converters/hs-dhall-json](https://freshports.org/converters/hs-dhall-json) | malcolm.matalka@acsl.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/hs-dhall-yaml](https://freshports.org/converters/hs-dhall-yaml) | malcolm.matalka@acsl.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25444 more ports
+ 25440 more ports

@@ -1,4 +1,4 @@
-Date: Thursday, 29-Dec-22 03:03:53 UTC
+Date: Friday, 30-Dec-22 03:04:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -585,7 +585,7 @@ Date: Thursday, 29-Dec-22 03:03:53 UTC
 | [mail/qmail](https://freshports.org/mail/qmail) | erdgeist@erdgeist.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frederik_vermeulen:netqmail:*:*:*:*:*:*:*:*` |
 | [mail/roundcube-calendar-kolab](https://freshports.org/mail/roundcube-calendar-kolab) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [mail/sendmail](https://freshports.org/mail/sendmail) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eric_allman:sendmail:*:*:*:*:*:*:*:*` |
-| [mail/spamassassin](https://freshports.org/mail/spamassassin) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spamassassin:spamassassin:*:*:*:*:*:*:*:*` |
+| [mail/spamassassin](https://freshports.org/mail/spamassassin) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spamassassin:spamassassin:*:*:*:*:*:*:*:*` |
 | [mail/ssmtp](https://freshports.org/mail/ssmtp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anibal_monsalve_salaz:ssmtp:*:*:*:*:*:*:*:*` `cpe:2.3:a:ssmtp:ssmtp:*:*:*:*:*:*:*:*` |
 | [mail/sylpheed](https://freshports.org/mail/sylpheed) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sylpheed:sylpheed:*:*:*:*:*:*:*:*` |
 | [mail/trojita](https://freshports.org/mail/trojita) | marco.broeder@posteo.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:trojita:*:*:*:*:*:*:*:*` |
@@ -643,7 +643,7 @@ Date: Thursday, 29-Dec-22 03:03:53 UTC
 | [net-im/mastodon](https://freshports.org/net-im/mastodon) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joinmastodon:mastodon:*:*:*:*:*:*:*:*` |
 | [net-im/pidgin](https://freshports.org/net-im/pidgin) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:libpurple:*:*:*:*:*:*:*:*` |
 | [net-im/py-matrix-synapse](https://freshports.org/net-im/py-matrix-synapse) | ports@skyforge.at | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matrix:synapse:*:*:*:*:*:*:*:*` |
-| [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
+| [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | m.muenz@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
 | [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:server:*:*:*:*:*:*:*:*` |
