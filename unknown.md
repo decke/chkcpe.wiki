@@ -1,4 +1,4 @@
-Date: Thursday, 05-Jan-23 03:12:06 UTC
+Date: Friday, 06-Jan-23 03:16:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 05-Jan-23 03:12:06 UTC
 | [converters/fpc-iconvenc](https://freshports.org/converters/fpc-iconvenc) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/gbase](https://freshports.org/converters/gbase) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25509 more ports
+ 25519 more ports
