@@ -1,9 +1,9 @@
-Date: Friday, 06-Jan-23 03:16:18 UTC
+Date: Saturday, 07-Jan-23 03:03:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [databases/py-aiomcache](https://freshports.org/databases/py-aiomcache) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiomcache_project:aiomcache:0.7.0:*:*:*:*:freebsd13:x64:1` |
-| [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.5.0:*:*:*:*:freebsd13:x64:0` |
+| [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.7.9:*:*:*:*:freebsd13:x64:0` |
 | [devel/pyenv](https://freshports.org/devel/pyenv) | olgeni@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pyenv_project:pyenv:2.3.6:*:*:*:*:freebsd13:x64:0` |
 | [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cocoon:cocoon:1.2.15:*:*:*:*:freebsd13:x64:0` |

@@ -1,4 +1,4 @@
-Date: Friday, 06-Jan-23 03:16:18 UTC
+Date: Saturday, 07-Jan-23 03:03:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -652,7 +652,7 @@ Date: Friday, 06-Jan-23 03:16:18 UTC
 | [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | m.muenz@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
-| [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:server:*:*:*:*:*:*:*:*` |
+| [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:gotify:server:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icinga2](https://freshports.org/net-mgmt/icinga2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icingaweb2](https://freshports.org/net-mgmt/icingaweb2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga_web_2:*:*:*:*:*:*:*:*` |
 | [net-mgmt/kapacitor](https://freshports.org/net-mgmt/kapacitor) | cheffo@freebsd-bg.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:influxdata:kapacitor:*:*:*:*:*:*:*:*` |

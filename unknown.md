@@ -1,4 +1,4 @@
-Date: Friday, 06-Jan-23 03:16:18 UTC
+Date: Saturday, 07-Jan-23 03:03:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1633,6 +1633,7 @@ Date: Friday, 06-Jan-23 03:16:18 UTC
 | [cad/sumo](https://freshports.org/cad/sumo) | enriquefynn@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/surelog](https://freshports.org/cad/surelog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/svlint](https://freshports.org/cad/svlint) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/svls](https://freshports.org/cad/svls) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/sweethome3d](https://freshports.org/cad/sweethome3d) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/tkgate](https://freshports.org/cad/tkgate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/tochnog](https://freshports.org/cad/tochnog) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1641,6 +1642,7 @@ Date: Friday, 06-Jan-23 03:16:18 UTC
 | [cad/verilator](https://freshports.org/cad/verilator) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/verilog-mode.el](https://freshports.org/cad/verilog-mode.el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/veroroute](https://freshports.org/cad/veroroute) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/veryl](https://freshports.org/cad/veryl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xcircuit](https://freshports.org/cad/xcircuit) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xyce](https://freshports.org/cad/xyce) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys](https://freshports.org/cad/yosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Friday, 06-Jan-23 03:16:18 UTC
 | [converters/fconv](https://freshports.org/converters/fconv) | chris@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/fix-mime-charset](https://freshports.org/converters/fix-mime-charset) | chip-set@mail.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/fondu](https://freshports.org/converters/fondu) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/fpc-iconvenc](https://freshports.org/converters/fpc-iconvenc) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/gbase](https://freshports.org/converters/gbase) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25519 more ports
+ 25537 more ports
