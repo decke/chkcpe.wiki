@@ -1,4 +1,4 @@
-Date: Saturday, 07-Jan-23 03:03:48 UTC
+Date: Sunday, 08-Jan-23 03:13:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -363,6 +363,7 @@ Date: Saturday, 07-Jan-23 03:03:48 UTC
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
 | [editors/amp](https://freshports.org/editors/amp) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cubecoders:amp:*:*:*:*:*:*:*:*` |
 | [editors/nano](https://freshports.org/editors/nano) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` |
+| [editors/ox](https://freshports.org/editors/ox) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ox_project:ox:*:*:*:*:*:*:*:*` |
 | [editors/vim](https://freshports.org/editors/vim) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vim_development_group:vim:*:*:*:*:*:*:*:*` |
 | [emulators/mtools](https://freshports.org/emulators/mtools) | skreuzer@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mtools:mformat:*:*:*:*:*:*:*:*` |
 | [emulators/qemu](https://freshports.org/emulators/qemu) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabrice_bellard:qemu:*:*:*:*:*:*:*:*` |
@@ -1099,6 +1100,7 @@ Date: Saturday, 07-Jan-23 03:03:48 UTC
 | [x11/qt5-x11extras](https://freshports.org/x11/qt5-x11extras) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [x11/runner](https://freshports.org/x11/runner) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:github:runner:*:*:*:*:*:*:*:*` |
 | [x11/xdm](https://freshports.org/x11/xdm) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xfree86_project:xdm:*:*:*:*:*:*:*:*` |
+| [x11/xfce4-dashboard](https://freshports.org/x11/xfce4-dashboard) | xfce@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zenoss:dashboard:*:*:*:*:*:*:*:*` |
 | [x11/xlockmore](https://freshports.org/x11/xlockmore) | jgh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:david_bagley:xlockmore:*:*:*:*:*:*:*:*` |
 | [x11/xrdb](https://freshports.org/x11/xrdb) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matthias_hopf:xrdb:*:*:*:*:*:*:*:*` |
 | [x11/xscreensaver](https://freshports.org/x11/xscreensaver) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xscreensaver:xscreensaver:*:*:*:*:*:*:*:*` |
