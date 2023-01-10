@@ -1,4 +1,4 @@
-Date: Monday, 09-Jan-23 03:05:48 UTC
+Date: Tuesday, 10-Jan-23 03:18:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -468,6 +468,7 @@ Date: Monday, 09-Jan-23 03:05:48 UTC
 | [audio/cuetools](https://freshports.org/audio/cuetools) | novel@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cutmp3](https://freshports.org/audio/cutmp3) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cyanrip](https://freshports.org/audio/cyanrip) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/d11amp](https://freshports.org/audio/d11amp) | dettus@dettus.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dagrab](https://freshports.org/audio/dagrab) | clkao@CirX.ORG | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/darkice](https://freshports.org/audio/darkice) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dcd](https://freshports.org/audio/dcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 09-Jan-23 03:05:48 UTC
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25557 more ports
+ 25568 more ports
