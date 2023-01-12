@@ -1,4 +1,4 @@
-Date: Wednesday, 11-Jan-23 03:14:22 UTC
+Date: Thursday, 12-Jan-23 03:07:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -78,7 +78,6 @@ Date: Wednesday, 11-Jan-23 03:14:22 UTC
 | [archivers/libcomprex](https://freshports.org/archivers/libcomprex) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdeflate](https://freshports.org/archivers/libdeflate) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdynamite](https://freshports.org/archivers/libdynamite) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/liblzxcomp](https://freshports.org/archivers/liblzxcomp) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libpar2](https://freshports.org/archivers/libpar2) | toxic@doobie.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/librtfcomp](https://freshports.org/archivers/librtfcomp) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libunrar6](https://freshports.org/archivers/libunrar6) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1285,6 +1284,7 @@ Date: Wednesday, 11-Jan-23 03:14:22 UTC
 | [biology/abyss](https://freshports.org/biology/abyss) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ad2vcf](https://freshports.org/biology/ad2vcf) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/artemis](https://freshports.org/biology/artemis) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/atac-seq](https://freshports.org/biology/atac-seq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/augustus](https://freshports.org/biology/augustus) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/avida](https://freshports.org/biology/avida) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/babel](https://freshports.org/biology/babel) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 11-Jan-23 03:14:22 UTC
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25571 more ports
+ 25580 more ports

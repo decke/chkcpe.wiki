@@ -1,4 +1,4 @@
-Date: Wednesday, 11-Jan-23 03:14:22 UTC
+Date: Thursday, 12-Jan-23 03:07:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -307,7 +307,7 @@ Date: Wednesday, 11-Jan-23 03:14:22 UTC
 | [devel/py-xdg](https://freshports.org/devel/py-xdg) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:pyxdg:*:*:*:*:*:*:*:*` |
 | [devel/py-yaml](https://freshports.org/devel/py-yaml) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` `cpe:2.3:a:pyyaml:pyyaml:*:*:*:*:*:*:*:*` |
 | [devel/pycharm-ce](https://freshports.org/devel/pycharm-ce) | jonc@chen.org.nz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:pycharm:*:*:*:*:*:*:*:*` |
-| [devel/qt5-assistant](https://freshports.org/devel/qt5-assistant) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [devel/qt5-assistant](https://freshports.org/devel/qt5-assistant) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:uipath:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-buildtools](https://freshports.org/devel/qt5-buildtools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-concurrent](https://freshports.org/devel/qt5-concurrent) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-core](https://freshports.org/devel/qt5-core) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:core:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
