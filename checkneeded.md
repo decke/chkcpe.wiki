@@ -1,4 +1,4 @@
-Date: Thursday, 12-Jan-23 03:07:35 UTC
+Date: Saturday, 14-Jan-23 03:01:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -164,6 +164,7 @@ Date: Thursday, 12-Jan-23 03:07:35 UTC
 | [databases/rubygem-redis4](https://freshports.org/databases/rubygem-redis4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/sqlite3](https://freshports.org/databases/sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
+| [deskutils/baobab](https://freshports.org/deskutils/baobab) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:baobab_project:baobab:*:*:*:*:*:*:*:*` |
 | [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/elementary-calendar](https://freshports.org/deskutils/elementary-calendar) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/gnustep-wrapper](https://freshports.org/deskutils/gnustep-wrapper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |

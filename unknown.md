@@ -1,4 +1,4 @@
-Date: Thursday, 12-Jan-23 03:07:35 UTC
+Date: Saturday, 14-Jan-23 03:01:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -78,6 +78,7 @@ Date: Thursday, 12-Jan-23 03:07:35 UTC
 | [archivers/libcomprex](https://freshports.org/archivers/libcomprex) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdeflate](https://freshports.org/archivers/libdeflate) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdynamite](https://freshports.org/archivers/libdynamite) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/liblzxcomp](https://freshports.org/archivers/liblzxcomp) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libpar2](https://freshports.org/archivers/libpar2) | toxic@doobie.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/librtfcomp](https://freshports.org/archivers/librtfcomp) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libunrar6](https://freshports.org/archivers/libunrar6) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 12-Jan-23 03:07:35 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25580 more ports
+ 25590 more ports
