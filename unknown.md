@@ -1,4 +1,4 @@
-Date: Saturday, 14-Jan-23 03:01:18 UTC
+Date: Sunday, 15-Jan-23 03:11:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 14-Jan-23 03:01:18 UTC
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25590 more ports
+ 25589 more ports
