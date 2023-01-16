@@ -1,4 +1,4 @@
-Date: Sunday, 15-Jan-23 03:11:39 UTC
+Date: Monday, 16-Jan-23 03:14:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -579,6 +579,7 @@ Date: Sunday, 15-Jan-23 03:11:39 UTC
 | [audio/gbsplay](https://freshports.org/audio/gbsplay) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/geonkick-lv2](https://freshports.org/audio/geonkick-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gervill](https://freshports.org/audio/gervill) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/ggwave](https://freshports.org/audio/ggwave) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/giada](https://freshports.org/audio/giada) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/glurp](https://freshports.org/audio/glurp) | ports@mark.reidel.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmsynth-lv2](https://freshports.org/audio/gmsynth-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -925,7 +926,7 @@ Date: Sunday, 15-Jan-23 03:11:39 UTC
 | [audio/py-discogs-client](https://freshports.org/audio/py-discogs-client) | stiginge@pvv.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-essentia](https://freshports.org/audio/py-essentia) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-fmoo-audiotools](https://freshports.org/audio/py-fmoo-audiotools) | ryu0@ymail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/py-gtts](https://freshports.org/audio/py-gtts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-gtts](https://freshports.org/audio/py-gtts) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-hsaudiotag3k](https://freshports.org/audio/py-hsaudiotag3k) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-librosa](https://freshports.org/audio/py-librosa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-mpd](https://freshports.org/audio/py-mpd) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 15-Jan-23 03:11:39 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25589 more ports
+ 25594 more ports
