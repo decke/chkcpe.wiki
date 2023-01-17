@@ -1,4 +1,4 @@
-Date: Monday, 16-Jan-23 03:14:52 UTC
+Date: Tuesday, 17-Jan-23 03:06:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1522,6 +1522,7 @@ Date: Monday, 16-Jan-23 03:14:52 UTC
 | [cad/abc](https://freshports.org/cad/abc) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/adms](https://freshports.org/cad/adms) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/alliance](https://freshports.org/cad/alliance) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/antimony](https://freshports.org/cad/antimony) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/appcsxcad](https://freshports.org/cad/appcsxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/archimedes](https://freshports.org/cad/archimedes) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/astk-client](https://freshports.org/cad/astk-client) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 16-Jan-23 03:14:52 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25594 more ports
+ 25600 more ports
