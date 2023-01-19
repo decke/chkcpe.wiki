@@ -1,4 +1,4 @@
-Date: Wednesday, 18-Jan-23 03:12:46 UTC
+Date: Thursday, 19-Jan-23 03:13:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -449,7 +449,7 @@ Date: Wednesday, 18-Jan-23 03:12:46 UTC
 | [graphics/openexr](https://freshports.org/graphics/openexr) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ilm:openexr:*:*:*:*:*:*:*:*` |
 | [graphics/optipng](https://freshports.org/graphics/optipng) | tom@hur.st | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cosmin_truta:optipng:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Image-ExifTool](https://freshports.org/graphics/p5-Image-ExifTool) | devnull@apt322.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
-| [graphics/p5-Image-ExifTool-devel](https://freshports.org/graphics/p5-Image-ExifTool-devel) | linpct@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
+| [graphics/p5-Image-ExifTool-devel](https://freshports.org/graphics/p5-Image-ExifTool-devel) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
 | [graphics/php80-exif](https://freshports.org/graphics/php80-exif) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [graphics/php80-gd](https://freshports.org/graphics/php80-gd) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [graphics/php81-exif](https://freshports.org/graphics/php81-exif) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
@@ -982,6 +982,7 @@ Date: Wednesday, 18-Jan-23 03:12:46 UTC
 | [www/node](https://freshports.org/www/node) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nodejs:nodejs:*:*:*:*:*:*:*:*` |
 | [www/node14](https://freshports.org/www/node14) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nodejs:nodejs:*:*:*:*:*:*:*:*` |
 | [www/node16](https://freshports.org/www/node16) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nodejs:nodejs:*:*:*:*:*:*:*:*` |
+| [www/nostromo](https://freshports.org/www/nostromo) | loox@e-shell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nazgul:nostromo:*:*:*:*:*:*:*:*` |
 | [www/npm](https://freshports.org/www/npm) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cli_project:cli:*:*:*:*:*:*:*:*` |
 | [www/npm-node14](https://freshports.org/www/npm-node14) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cli_project:cli:*:*:*:*:*:*:*:*` |
 | [www/npm-node16](https://freshports.org/www/npm-node16) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cli_project:cli:*:*:*:*:*:*:*:*` |
