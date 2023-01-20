@@ -1,4 +1,4 @@
-Date: Thursday, 19-Jan-23 03:13:29 UTC
+Date: Friday, 20-Jan-23 03:14:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -83,6 +83,7 @@ Date: Thursday, 19-Jan-23 03:13:29 UTC
 | [databases/db](https://freshports.org/databases/db) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db18](https://freshports.org/databases/db18) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db5](https://freshports.org/databases/db5) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
+| [databases/diesel](https://freshports.org/databases/diesel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diesel:diesel:*:*:*:*:*:*:*:*` |
 | [databases/hiredis](https://freshports.org/databases/hiredis) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:hiredis:*:*:*:*:*:*:*:*` |
 | [databases/iowow](https://freshports.org/databases/iowow) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:softmotions:iowow:*:*:*:*:*:*:*:*` |
 | [databases/ldb15](https://freshports.org/databases/ldb15) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
@@ -958,6 +959,7 @@ Date: Thursday, 19-Jan-23 03:13:29 UTC
 | [www/gitlab-ce](https://freshports.org/www/gitlab-ce) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitlab:gitlab:*:*:*:*:*:*:*:*` |
 | [www/grails](https://freshports.org/www/grails) | mjs@bur.st | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grails:grails:*:*:*:*:*:*:*:*` |
 | [www/gtkhtml4](https://freshports.org/www/gtkhtml4) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gtkhtml:*:*:*:*:*:*:*:*` |
+| [www/hedgedoc](https://freshports.org/www/hedgedoc) | dch@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hedgedoc:hedgedoc:*:*:*:*:*:*:*:*` |
 | [www/htdigest](https://freshports.org/www/htdigest) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:apache_http_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*` |
 | [www/httpclient](https://freshports.org/www/httpclient) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:httpclient:*:*:*:*:*:*:*:*` |
 | [www/jetty8](https://freshports.org/www/jetty8) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetty:jetty:*:*:*:*:*:*:*:*` `cpe:2.3:a:mortbay:jetty:*:*:*:*:*:*:*:*` `cpe:2.3:a:mortbay_jetty:jetty:*:*:*:*:*:*:*:*` |
