@@ -1,4 +1,4 @@
-Date: Sunday, 22-Jan-23 03:15:58 UTC
+Date: Monday, 23-Jan-23 03:07:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -729,6 +729,7 @@ Date: Sunday, 22-Jan-23 03:15:58 UTC
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit](https://freshports.org/net/rubygem-octokit) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
 | [net/rubygem-openid_connect](https://freshports.org/net/rubygem-openid_connect) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xwiki:openid_connect:*:*:*:*:*:*:*:*` |
+| [net/slurm](https://freshports.org/net/slurm) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schedmd:slurm:*:*:*:*:*:*:*:*` |
 | [net/smb4k](https://freshports.org/net/smb4k) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:smb4k:smb4k:*:*:*:*:*:*:*:*` |
 | [net/tintin++](https://freshports.org/net/tintin++) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tintin:tintin\\\+\\\+:*:*:*:*:*:*:*:*` `cpe:2.3:a:tintin\+\+_project:tintin\+\+:*:*:*:*:*:*:*:*` |
 | [net/turnserver](https://freshports.org/net/turnserver) | portmaster@BSDforge.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coturn_project:coturn:*:*:*:*:*:*:*:*` |

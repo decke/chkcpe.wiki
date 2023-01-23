@@ -1,4 +1,4 @@
-Date: Sunday, 22-Jan-23 03:15:58 UTC
+Date: Monday, 23-Jan-23 03:07:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 22-Jan-23 03:15:58 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25619 more ports
+ 25618 more ports
