@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Jan-23 03:09:26 UTC
+Date: Thursday, 26-Jan-23 03:07:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1783,7 +1783,7 @@ Date: Wednesday, 25-Jan-23 03:09:26 UTC
 | [chinese/sourcehanserif-sc-otf](https://freshports.org/chinese/sourcehanserif-sc-otf) | hyun@caffeinated.codes | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/sourcehanserif-tc-otf](https://freshports.org/chinese/sourcehanserif-tc-otf) | hyun@caffeinated.codes | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/taipeisanstc](https://freshports.org/chinese/taipeisanstc) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/tin](https://freshports.org/chinese/tin) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/tin](https://freshports.org/chinese/tin) | kbowling@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ttf2pt1](https://freshports.org/chinese/ttf2pt1) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ttfm](https://freshports.org/chinese/ttfm) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ve](https://freshports.org/chinese/ve) | gaod@hychen.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
