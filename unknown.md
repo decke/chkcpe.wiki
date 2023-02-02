@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Feb-23 03:21:57 UTC
+Date: Thursday, 02-Feb-23 03:12:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -689,7 +689,6 @@ Date: Wednesday, 01-Feb-23 03:21:57 UTC
 | [audio/libg722](https://freshports.org/audio/libg722) | ports@sippysoft.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libgme](https://freshports.org/audio/libgme) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libgpod](https://freshports.org/audio/libgpod) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/libgpod-sharp](https://freshports.org/audio/libgpod-sharp) | mono@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libgroove](https://freshports.org/audio/libgroove) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libinstpatch](https://freshports.org/audio/libinstpatch) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkcddb](https://freshports.org/audio/libkcddb) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 01-Feb-23 03:21:57 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25683 more ports
+ 25680 more ports
