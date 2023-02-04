@@ -1,4 +1,4 @@
-Date: Friday, 03-Feb-23 03:16:14 UTC
+Date: Saturday, 04-Feb-23 03:10:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -629,11 +629,13 @@ Date: Friday, 03-Feb-23 03:16:14 UTC
 | [misc/lesspipe](https://freshports.org/misc/lesspipe) | slaven@rezic.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lesspipe_project:lesspipe:*:*:*:*:*:*:*:*` |
 | [misc/librepo](https://freshports.org/misc/librepo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm:librepo:*:*:*:*:*:*:*:*` |
 | [misc/mxnet](https://freshports.org/misc/mxnet) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:mxnet:*:*:*:*:*:*:*:*` |
+| [misc/onnx](https://freshports.org/misc/onnx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:onnx:*:*:*:*:*:*:*:*` |
 | [misc/php80-calendar](https://freshports.org/misc/php80-calendar) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [misc/php81-calendar](https://freshports.org/misc/php81-calendar) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [misc/php82-calendar](https://freshports.org/misc/php82-calendar) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [misc/py-halo](https://freshports.org/misc/py-halo) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fit2cloud:halo:*:*:*:*:*:*:*:*` |
 | [misc/py-mxnet](https://freshports.org/misc/py-mxnet) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:mxnet:*:*:*:*:*:*:*:*` |
+| [misc/py-onnx](https://freshports.org/misc/py-onnx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:onnx:*:*:*:*:*:*:*:*` |
 | [misc/pytorch](https://freshports.org/misc/pytorch) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:pytorch:*:*:*:*:*:*:*:*` |
 | [misc/qt5-doc](https://freshports.org/misc/qt5-doc) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [misc/qt5-examples](https://freshports.org/misc/qt5-examples) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
