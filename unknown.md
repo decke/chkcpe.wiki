@@ -1,4 +1,4 @@
-Date: Saturday, 04-Feb-23 03:10:08 UTC
+Date: Sunday, 05-Feb-23 03:16:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1610,6 +1610,7 @@ Date: Saturday, 04-Feb-23 03:10:08 UTC
 | [cad/pcb-rnd](https://freshports.org/cad/pcb-rnd) | fuz@fuz.su | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pdnmesh](https://freshports.org/cad/pdnmesh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cadquery](https://freshports.org/cad/py-cadquery) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-cocotb](https://freshports.org/cad/py-cocotb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cq-editor](https://freshports.org/cad/py-cq-editor) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-edalize](https://freshports.org/cad/py-edalize) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-ezdxf](https://freshports.org/cad/py-ezdxf) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 04-Feb-23 03:10:08 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25681 more ports
+ 25684 more ports
