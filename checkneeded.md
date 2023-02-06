@@ -1,4 +1,4 @@
-Date: Sunday, 05-Feb-23 03:16:29 UTC
+Date: Monday, 06-Feb-23 03:06:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -295,7 +295,9 @@ Date: Sunday, 05-Feb-23 03:16:29 UTC
 | [devel/py-buildbot-waterfall-view](https://freshports.org/devel/py-buildbot-waterfall-view) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
 | [devel/py-buildbot-worker](https://freshports.org/devel/py-buildbot-worker) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
 | [devel/py-buildbot-www](https://freshports.org/devel/py-buildbot-www) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
+| [devel/py-fields](https://freshports.org/devel/py-fields) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teclib-edition:fields:*:*:*:*:*:*:*:*` |
 | [devel/py-gitpython](https://freshports.org/devel/py-gitpython) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitpython_project:gitpython:*:*:*:*:*:*:*:*` |
+| [devel/py-hunter](https://freshports.org/devel/py-hunter) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:experian:hunter:*:*:*:*:*:*:*:*` |
 | [devel/py-janus](https://freshports.org/devel/py-janus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:meetecho:janus:*:*:*:*:*:*:*:*` |
 | [devel/py-json5](https://freshports.org/devel/py-json5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:json5:json5:*:*:*:*:*:*:*:*` |
 | [devel/py-jupyter-server](https://freshports.org/devel/py-jupyter-server) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyter_server:*:*:*:*:*:*:*:*` |
