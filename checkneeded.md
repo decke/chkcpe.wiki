@@ -1,4 +1,4 @@
-Date: Thursday, 09-Feb-23 03:21:15 UTC
+Date: Friday, 10-Feb-23 03:21:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -45,6 +45,7 @@ Date: Thursday, 09-Feb-23 03:21:15 UTC
 | [audio/mikmod](https://freshports.org/audio/mikmod) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miod_vallat:mikmod:*:*:*:*:*:*:*:*` |
 | [audio/mpg321](https://freshports.org/audio/mpg321) | naddy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpg321:mpg321:*:*:*:*:*:*:*:*` |
 | [audio/owntone](https://freshports.org/audio/owntone) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owntone_project:owntone:*:*:*:*:*:*:*:*` |
+| [audio/py-spotipy](https://freshports.org/audio/py-spotipy) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spotipy_project:spotipy:*:*:*:*:*:*:*:*` |
 | [audio/sox](https://freshports.org/audio/sox) | dnelson@allantgroup.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sox_project:sox:*:*:*:*:*:*:*:*` |
 | [audio/sphinx](https://freshports.org/audio/sphinx) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:sphinx:*:*:*:*:*:*:*:*` |
 | [audio/taglib](https://freshports.org/audio/taglib) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:scott_wheeler:taglib:*:*:*:*:*:*:*:*` |
@@ -897,6 +898,7 @@ Date: Thursday, 09-Feb-23 03:21:15 UTC
 | [sysutils/tmux](https://freshports.org/sysutils/tmux) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/tmux23](https://freshports.org/sysutils/tmux23) | 000.fbsd@quip.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/turbostat](https://freshports.org/sysutils/turbostat) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linux:linux_kernel:*:*:*:*:*:*:*:*` |
+| [sysutils/uptimed](https://freshports.org/sysutils/uptimed) | pkubaj@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:uptimed_project:uptimed:*:*:*:*:*:*:*:*` |
 | [sysutils/usermin](https://freshports.org/sysutils/usermin) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:usermin:usermin:*:*:*:*:*:*:*:*` |
 | [textproc/R-cran-yaml](https://freshports.org/textproc/R-cran-yaml) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
 | [textproc/comrak](https://freshports.org/textproc/comrak) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comrak_project:comrak:*:*:*:*:*:*:*:*` |
