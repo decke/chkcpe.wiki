@@ -1,4 +1,4 @@
-Date: Friday, 10-Feb-23 03:21:14 UTC
+Date: Saturday, 11-Feb-23 03:07:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -976,6 +976,7 @@ Date: Friday, 10-Feb-23 03:21:14 UTC
 | [www/firefox](https://freshports.org/www/firefox) | gecko@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:firefox_esr:*:*:*:*:*:*:*:*` |
 | [www/firefox-esr](https://freshports.org/www/firefox-esr) | gecko@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:firefox:*:*:*:*:*:*:*:*` |
 | [www/gitlab-ce](https://freshports.org/www/gitlab-ce) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitlab:gitlab:*:*:*:*:*:*:*:*` |
+| [www/glassfish](https://freshports.org/www/glassfish) | jmd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:glassfish:*:*:*:*:*:*:*:*` |
 | [www/grails](https://freshports.org/www/grails) | mjs@bur.st | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grails:grails:*:*:*:*:*:*:*:*` |
 | [www/gtkhtml4](https://freshports.org/www/gtkhtml4) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gtkhtml:*:*:*:*:*:*:*:*` |
 | [www/hedgedoc](https://freshports.org/www/hedgedoc) | dch@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hedgedoc:hedgedoc:*:*:*:*:*:*:*:*` |
