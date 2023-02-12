@@ -1,4 +1,4 @@
-Date: Saturday, 11-Feb-23 03:07:47 UTC
+Date: Sunday, 12-Feb-23 03:15:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -17,8 +17,8 @@ Date: Saturday, 11-Feb-23 03:07:47 UTC
 | [security/wpa_supplicant29](https://freshports.org/security/wpa_supplicant29) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:2.9:*:*:*:*:freebsd13:x64:11` |
 | [textproc/opensearch13](https://freshports.org/textproc/opensearch13) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:1.3.6:*:*:*:*:freebsd13:x64:0` |
 | [www/dolibarr15](https://freshports.org/www/dolibarr15) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr15:dolibarr15:15.0.3:*:*:*:*:freebsd13:x64:0` |
-| [www/librewolf](https://freshports.org/www/librewolf) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:librewolf:108.0.1.1:*:*:*:*:freebsd13:x64:0` |
+| [www/librewolf](https://freshports.org/www/librewolf) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:librewolf:108.0.1.1:*:*:*:*:freebsd13:x64:1` |
 | [www/onionshare-cli](https://freshports.org/www/onionshare-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:onionshare-cli:onionshare-cli:2.6:*:*:*:*:freebsd13:x64:0` |
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.4.0:*:*:*:*:freebsd13:x64:0` |
-| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:12.0.2:*:*:*:*:freebsd13:x64:1` |
+| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:12.0.2:*:*:*:*:freebsd13:x64:2` |
 | [x11/plasma5-plasma-bigscreen](https://freshports.org/x11/plasma5-plasma-bigscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:plasma-bigscreen:plasma-bigscreen:5.26.5:*:*:*:*:freebsd13:x64:0` |
