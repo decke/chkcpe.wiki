@@ -1,4 +1,4 @@
-Date: Tuesday, 14-Feb-23 03:15:59 UTC
+Date: Wednesday, 15-Feb-23 03:16:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -44,6 +44,7 @@ Date: Tuesday, 14-Feb-23 03:15:59 UTC
 | [audio/linux-c7-audiofile](https://freshports.org/audio/linux-c7-audiofile) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audio_file_library_project:audio_file_library:*:*:*:*:*:*:*:*` |
 | [audio/mikmod](https://freshports.org/audio/mikmod) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miod_vallat:mikmod:*:*:*:*:*:*:*:*` |
 | [audio/mpg321](https://freshports.org/audio/mpg321) | naddy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpg321:mpg321:*:*:*:*:*:*:*:*` |
+| [audio/opusfile](https://freshports.org/audio/opusfile) | liangtai.s16@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xiph:opusfile:*:*:*:*:*:*:*:*` |
 | [audio/owntone](https://freshports.org/audio/owntone) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owntone_project:owntone:*:*:*:*:*:*:*:*` |
 | [audio/py-spotipy](https://freshports.org/audio/py-spotipy) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spotipy_project:spotipy:*:*:*:*:*:*:*:*` |
 | [audio/sox](https://freshports.org/audio/sox) | dnelson@allantgroup.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sox_project:sox:*:*:*:*:*:*:*:*` |
