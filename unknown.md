@@ -1,4 +1,4 @@
-Date: Friday, 17-Feb-23 03:18:26 UTC
+Date: Saturday, 18-Feb-23 03:10:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1565,6 +1565,7 @@ Date: Friday, 17-Feb-23 03:18:26 UTC
 | [cad/gspiceui](https://freshports.org/cad/gspiceui) | kevinz5000@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gtkwave](https://freshports.org/cad/gtkwave) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/horizon-eda](https://freshports.org/cad/horizon-eda) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/hs-verismith](https://freshports.org/cad/hs-verismith) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ifcopenshell](https://freshports.org/cad/ifcopenshell) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/impact](https://freshports.org/cad/impact) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/irsim](https://freshports.org/cad/irsim) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 17-Feb-23 03:18:26 UTC
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25702 more ports
+ 25699 more ports
