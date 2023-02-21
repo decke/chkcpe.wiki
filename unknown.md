@@ -1,4 +1,4 @@
-Date: Monday, 20-Feb-23 03:18:12 UTC
+Date: Tuesday, 21-Feb-23 03:17:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -611,6 +611,7 @@ Date: Monday, 20-Feb-23 03:18:12 UTC
 | [audio/gtkguitune](https://freshports.org/audio/gtkguitune) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gtkpod](https://freshports.org/audio/gtkpod) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gtmixer](https://freshports.org/audio/gtmixer) | vagner@bsdway.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/gtultra](https://freshports.org/audio/gtultra) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/guidoar](https://freshports.org/audio/guidoar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/guidolib](https://freshports.org/audio/guidolib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/guitarix-lv2](https://freshports.org/audio/guitarix-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1562,7 +1563,7 @@ Date: Monday, 20-Feb-23 03:18:12 UTC
 | [cad/gplcver](https://freshports.org/cad/gplcver) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/graywolf](https://freshports.org/cad/graywolf) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gspiceui](https://freshports.org/cad/gspiceui) | kevinz5000@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/gtkwave](https://freshports.org/cad/gtkwave) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/gtkwave](https://freshports.org/cad/gtkwave) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/horizon-eda](https://freshports.org/cad/horizon-eda) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/hs-verismith](https://freshports.org/cad/hs-verismith) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ifcopenshell](https://freshports.org/cad/ifcopenshell) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 20-Feb-23 03:18:12 UTC
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25705 more ports
+ 25708 more ports
