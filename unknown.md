@@ -1,4 +1,4 @@
-Date: Saturday, 25-Feb-23 03:15:04 UTC
+Date: Sunday, 26-Feb-23 03:24:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1298,6 +1298,7 @@ Date: Saturday, 25-Feb-23 03:15:04 UTC
 | [biology/bamutil](https://freshports.org/biology/bamutil) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/barrnap](https://freshports.org/biology/barrnap) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bbmap](https://freshports.org/biology/bbmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/bcf-score](https://freshports.org/biology/bcf-score) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bcftools](https://freshports.org/biology/bcftools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bedtools](https://freshports.org/biology/bedtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bfc](https://freshports.org/biology/bfc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 25-Feb-23 03:15:04 UTC
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25733 more ports
+ 25739 more ports
