@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Mar-23 03:32:17 UTC
+Date: Thursday, 02-Mar-23 03:20:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -496,7 +496,8 @@ Date: Wednesday, 01-Mar-23 03:32:17 UTC
 | [graphics/qt5-wayland](https://freshports.org/graphics/qt5-wayland) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [graphics/qt6-3d](https://freshports.org/graphics/qt6-3d) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:foxitsoftware:3d:*:*:*:*:*:*:*:*` |
 | [graphics/qt6-wayland](https://freshports.org/graphics/qt6-wayland) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wayland:wayland:*:*:*:*:*:*:*:*` |
-| [graphics/rubygem-image_processing](https://freshports.org/graphics/rubygem-image_processing) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:image_processing_project:image_processing:*:*:*:*:*:*:*:*` |
+| [graphics/rubygem-dragonfly](https://freshports.org/graphics/rubygem-dragonfly) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hypera:dragonfly:*:*:*:*:*:*:*:*` |
+| [graphics/rubygem-image_processing](https://freshports.org/graphics/rubygem-image_processing) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:image_processing_project:image_processing:*:*:*:*:*:*:*:*` `cpe:2.3:a:image_processing_project:image_processing:*:*:*:*:*:*:*:*` |
 | [graphics/s2](https://freshports.org/graphics/s2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
 | [graphics/sdl2_image](https://freshports.org/graphics/sdl2_image) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl2_image:*:*:*:*:*:*:*:*` |
 | [graphics/sdl2_ttf](https://freshports.org/graphics/sdl2_ttf) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` |
