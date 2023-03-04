@@ -1,4 +1,4 @@
-Date: Friday, 03-Mar-23 04:37:09 UTC
+Date: Saturday, 04-Mar-23 03:12:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -312,6 +312,7 @@ Date: Friday, 03-Mar-23 04:37:09 UTC
 | [devel/py-fields](https://freshports.org/devel/py-fields) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teclib-edition:fields:*:*:*:*:*:*:*:*` |
 | [devel/py-gitpython](https://freshports.org/devel/py-gitpython) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitpython_project:gitpython:*:*:*:*:*:*:*:*` |
 | [devel/py-hunter](https://freshports.org/devel/py-hunter) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:experian:hunter:*:*:*:*:*:*:*:*` |
+| [devel/py-installer](https://freshports.org/devel/py-installer) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:modoboa:installer:*:*:*:*:*:*:*:*` |
 | [devel/py-janus](https://freshports.org/devel/py-janus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:meetecho:janus:*:*:*:*:*:*:*:*` |
 | [devel/py-joblib](https://freshports.org/devel/py-joblib) | skreuzer@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joblib_project:joblib:*:*:*:*:*:*:*:*` |
 | [devel/py-json5](https://freshports.org/devel/py-json5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:json5:json5:*:*:*:*:*:*:*:*` |
@@ -667,6 +668,7 @@ Date: Friday, 03-Mar-23 04:37:09 UTC
 | [multimedia/gpac-libgpac](https://freshports.org/multimedia/gpac-libgpac) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
 | [multimedia/gpac-mp4box](https://freshports.org/multimedia/gpac-mp4box) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*` `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
 | [multimedia/gstreamer1](https://freshports.org/multimedia/gstreamer1) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gstreamer:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer_project:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer_project:gstreamer:*:*:*:*:*:*:*:*` |
+| [multimedia/jellyfin](https://freshports.org/multimedia/jellyfin) | michiel@vanbaak.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jellyfin:jellyfin:*:*:*:*:*:*:*:*` |
 | [multimedia/libde265](https://freshports.org/multimedia/libde265) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libde265:libde265:*:*:*:*:*:*:*:*` |
 | [multimedia/libmpeg2](https://freshports.org/multimedia/libmpeg2) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ittiam:libmpeg2:*:*:*:*:*:*:*:*` |
 | [multimedia/libvdpau](https://freshports.org/multimedia/libvdpau) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvdpau_project:libvdpau:*:*:*:*:*:*:*:*` |
