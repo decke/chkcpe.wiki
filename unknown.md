@@ -1,4 +1,4 @@
-Date: Sunday, 05-Mar-23 03:27:47 UTC
+Date: Monday, 06-Mar-23 03:19:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1274,7 +1274,7 @@ Date: Sunday, 05-Mar-23 03:27:47 UTC
 | [benchmarks/sysbench](https://freshports.org/benchmarks/sysbench) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/tcpblast](https://freshports.org/benchmarks/tcpblast) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/thrulay](https://freshports.org/benchmarks/thrulay) | shalunov@shlang.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/tsung](https://freshports.org/benchmarks/tsung) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/tsung](https://freshports.org/benchmarks/tsung) | Clockwork6400@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/ttcp](https://freshports.org/benchmarks/ttcp) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/typometer](https://freshports.org/benchmarks/typometer) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/ubench](https://freshports.org/benchmarks/ubench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 05-Mar-23 03:27:47 UTC
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25764 more ports
+ 25765 more ports
