@@ -1,4 +1,4 @@
-Date: Monday, 06-Mar-23 03:19:23 UTC
+Date: Tuesday, 07-Mar-23 03:26:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -732,6 +732,7 @@ Date: Monday, 06-Mar-23 03:19:23 UTC
 | [net/kube-controller-manager](https://freshports.org/net/kube-controller-manager) | loic.blot@unix-experience.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |
 | [net/kube-scheduler](https://freshports.org/net/kube-scheduler) | loic.blot@unix-experience.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |
 | [net/libexosip2](https://freshports.org/net/libexosip2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:exosip:*:*:*:*:*:*:*:*` |
+| [net/libndp](https://freshports.org/net/libndp) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libndp:libndp:*:*:*:*:*:*:*:*` |
 | [net/libosip2](https://freshports.org/net/libosip2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:osip:*:*:*:*:*:*:*:*` |
 | [net/librest1](https://freshports.org/net/librest1) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:librest:*:*:*:*:*:*:*:*` |
 | [net/libvncserver](https://freshports.org/net/libvncserver) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvnc_project:libvncserver:*:*:*:*:*:*:*:*` `cpe:2.3:a:libvncserver:libvncserver:*:*:*:*:*:*:*:*` |
