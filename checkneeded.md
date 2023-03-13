@@ -1,4 +1,4 @@
-Date: Sunday, 12-Mar-23 03:13:40 UTC
+Date: Monday, 13-Mar-23 03:07:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -983,7 +983,7 @@ Date: Sunday, 12-Mar-23 03:13:40 UTC
 | [textproc/rubygem-terser](https://freshports.org/textproc/rubygem-terser) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-terser11](https://freshports.org/textproc/rubygem-terser11) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/sonic](https://freshports.org/textproc/sonic) | mikael@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonic_project:sonic:*:*:*:*:*:*:*:*` |
-| [textproc/sphinxsearch](https://freshports.org/textproc/sphinxsearch) | matthew@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
+| [textproc/sphinxsearch](https://freshports.org/textproc/sphinxsearch) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/unrtf](https://freshports.org/textproc/unrtf) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zack_smith:unrtf:*:*:*:*:*:*:*:*` |
 | [textproc/xerces-j](https://freshports.org/textproc/xerces-j) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xerces2_java:*:*:*:*:*:*:*:*` |
 | [www/analog](https://freshports.org/www/analog) | john@essenz.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stephen_turner:analog:*:*:*:*:*:*:*:*` |
