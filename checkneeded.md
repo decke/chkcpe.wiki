@@ -1,4 +1,4 @@
-Date: Monday, 13-Mar-23 03:07:43 UTC
+Date: Tuesday, 14-Mar-23 03:06:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -96,6 +96,7 @@ Date: Monday, 13-Mar-23 03:07:43 UTC
 | [databases/ldb20](https://freshports.org/databases/ldb20) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/ldb21](https://freshports.org/databases/ldb21) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/ldb22](https://freshports.org/databases/ldb22) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
+| [databases/libmongocrypt](https://freshports.org/databases/libmongocrypt) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:libmongocrypt:*:*:*:*:*:*:*:*` |
 | [databases/mantis](https://freshports.org/databases/mantis) | zab@zltech.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mantis:mantis:*:*:*:*:*:*:*:*` `cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*:*` |
 | [databases/mariadb-connector-c](https://freshports.org/databases/mariadb-connector-c) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mariadb:connector\/c:*:*:*:*:*:*:*:*` |
 | [databases/memcached](https://freshports.org/databases/memcached) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcachedb:memcached:*:*:*:*:*:*:*:*` |
