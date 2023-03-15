@@ -1,4 +1,4 @@
-Date: Tuesday, 14-Mar-23 03:06:06 UTC
+Date: Wednesday, 15-Mar-23 03:04:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -22,4 +22,4 @@ Date: Tuesday, 14-Mar-23 03:06:06 UTC
 | [www/onionshare-cli](https://freshports.org/www/onionshare-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:onionshare-cli:onionshare-cli:2.6:*:*:*:*:freebsd13:x64:0` |
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.4.0:*:*:*:*:freebsd13:x64:0` |
 | [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:12.0.2:*:*:*:*:freebsd13:x64:4` |
-| [x11/plasma5-plasma-bigscreen](https://freshports.org/x11/plasma5-plasma-bigscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:plasma-bigscreen:plasma-bigscreen:5.27.2:*:*:*:*:freebsd13:x64:0` |
+| [x11/plasma5-plasma-bigscreen](https://freshports.org/x11/plasma5-plasma-bigscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:plasma-bigscreen:plasma-bigscreen:5.27.3:*:*:*:*:freebsd13:x64:0` |
