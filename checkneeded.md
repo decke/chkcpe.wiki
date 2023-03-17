@@ -1,4 +1,4 @@
-Date: Thursday, 16-Mar-23 03:14:04 UTC
+Date: Friday, 17-Mar-23 03:09:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -259,7 +259,7 @@ Date: Thursday, 16-Mar-23 03:14:04 UTC
 | [devel/ncurses](https://freshports.org/devel/ncurses) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ncurses_project:ncurses:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-calendar](https://freshports.org/devel/ocaml-calendar) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [devel/open62541](https://freshports.org/devel/open62541) | nsonack@outlook.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:open62541:open62541:*:*:*:*:*:*:*:*` |
-| [devel/p4](https://freshports.org/devel/p4) | asomers@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:p4_project:p4:*:*:*:*:*:*:*:*` |
+| [devel/p4](https://freshports.org/devel/p4) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:p4_project:p4:*:*:*:*:*:*:*:*` |
 | [devel/p5-App-cpanminus](https://freshports.org/devel/p5-App-cpanminus) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:app\:\:cpanminus_project:app\:\:cpanminus:*:*:*:*:*:*:*:*` |
 | [devel/p5-Avro](https://freshports.org/devel/p5-Avro) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:avro:*:*:*:*:*:*:*:*` |
 | [devel/p5-CPAN-Checksums](https://freshports.org/devel/p5-CPAN-Checksums) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cpan\:\:checksums_project:cpan\:\:checksums:*:*:*:*:*:*:*:*` |
@@ -828,6 +828,7 @@ Date: Thursday, 16-Mar-23 03:14:04 UTC
 | [security/libksba](https://freshports.org/security/libksba) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libksba_library:libksba_library:*:*:*:*:*:*:*:*` |
 | [security/libmcrypt](https://freshports.org/security/libmcrypt) | john@essenz.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mcrypt:libmcrypt:*:*:*:*:*:*:*:*` |
 | [security/libtomcrypt](https://freshports.org/security/libtomcrypt) | gahr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtomcrypt:libtomcrypt:*:*:*:*:*:*:*:*` |
+| [security/linux-bitwarden-cli](https://freshports.org/security/linux-bitwarden-cli) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bitwarden:bitwarden:*:*:*:*:*:*:*:*` |
 | [security/linux-c7-cyrus-sasl2](https://freshports.org/security/linux-c7-cyrus-sasl2) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/linux-c7-gnutls](https://freshports.org/security/linux-c7-gnutls) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnutls:gnutls:*:*:*:*:*:*:*:*` |
 | [security/linux-c7-nss](https://freshports.org/security/linux-c7-nss) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:network_security_services:*:*:*:*:*:*:*:*` |
