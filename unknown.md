@@ -1,4 +1,4 @@
-Date: Sunday, 19-Mar-23 03:14:34 UTC
+Date: Monday, 20-Mar-23 03:13:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1523,7 +1523,6 @@ Date: Sunday, 19-Mar-23 03:14:34 UTC
 | [biology/vt](https://freshports.org/biology/vt) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/wfa2-lib](https://freshports.org/biology/wfa2-lib) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/wise](https://freshports.org/biology/wise) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/NASTRAN-95](https://freshports.org/cad/NASTRAN-95) | pfg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/abc](https://freshports.org/cad/abc) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/adms](https://freshports.org/cad/adms) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/alliance](https://freshports.org/cad/alliance) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1673,7 +1672,6 @@ Date: Sunday, 19-Mar-23 03:14:34 UTC
 | [chinese/auto-tw-l10n](https://freshports.org/chinese/auto-tw-l10n) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/autoconvert](https://freshports.org/chinese/autoconvert) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/big5width](https://freshports.org/chinese/big5width) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/brise](https://freshports.org/chinese/brise) | hiroto.kagotani@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/bsdconv-opencc](https://freshports.org/chinese/bsdconv-opencc) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/bug5](https://freshports.org/chinese/bug5) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/c2t](https://freshports.org/chinese/c2t) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Sunday, 19-Mar-23 03:14:34 UTC
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25781 more ports
+ 25774 more ports
