@@ -1,4 +1,4 @@
-Date: Saturday, 25-Mar-23 03:07:06 UTC
+Date: Sunday, 26-Mar-23 03:04:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1023,6 +1023,7 @@ Date: Saturday, 25-Mar-23 03:07:06 UTC
 | [www/lynx-current](https://freshports.org/www/lynx-current) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lynx_project:lynx:*:*:*:*:*:*:*:*` `cpe:2.3:a:university_of_kansas:lynx:*:*:*:*:*:*:*:*` |
 | [www/mattermost-server](https://freshports.org/www/mattermost-server) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mattermost:mattermost:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:mattermost_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:server:*:*:*:*:*:*:*:*` |
 | [www/mattermost-webapp](https://freshports.org/www/mattermost-webapp) | swills@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mattermost:mattermost:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:mattermost_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:server:*:*:*:*:*:*:*:*` |
+| [www/miniflux](https://freshports.org/www/miniflux) | krion@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniflux_project:miniflux:*:*:*:*:*:*:*:*` |
 | [www/mod_auth_openidc](https://freshports.org/www/mod_auth_openidc) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mod_auth_openidc_project:mod_auth_openidc:*:*:*:*:*:*:*:*` `cpe:2.3:a:zmartzone:mod_auth_openidc:*:*:*:*:*:*:*:*` |
 | [www/mod_dav_svn](https://freshports.org/www/mod_dav_svn) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:subversion:*:*:*:*:*:*:*:*` `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [www/mod_security](https://freshports.org/www/mod_security) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:modsecurity:modsecurity:*:*:*:*:*:*:*:*` `cpe:2.3:a:trustwave:modsecurity:*:*:*:*:*:*:*:*` |
