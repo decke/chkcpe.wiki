@@ -1,4 +1,4 @@
-Date: Monday, 27-Mar-23 03:02:22 UTC
+Date: Wednesday, 29-Mar-23 03:18:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -740,7 +740,7 @@ Date: Monday, 27-Mar-23 03:02:22 UTC
 | [audio/listener](https://freshports.org/audio/listener) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/littlefly-lv2](https://freshports.org/audio/littlefly-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lmms](https://freshports.org/audio/lmms) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/logitechmediaserver](https://freshports.org/audio/logitechmediaserver) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/logitechmediaserver](https://freshports.org/audio/logitechmediaserver) | trueos@norwegianrockcat.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/logitechmediaserver-dynamicplaylist](https://freshports.org/audio/logitechmediaserver-dynamicplaylist) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/logitechmediaserver-lazysearch](https://freshports.org/audio/logitechmediaserver-lazysearch) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/logitechmediaserver-sqlplaylist](https://freshports.org/audio/logitechmediaserver-sqlplaylist) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 27-Mar-23 03:02:22 UTC
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25793 more ports
+ 25800 more ports
