@@ -1,4 +1,4 @@
-Date: Wednesday, 29-Mar-23 03:18:10 UTC
+Date: Thursday, 30-Mar-23 03:09:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -782,7 +782,7 @@ Date: Wednesday, 29-Mar-23 03:18:10 UTC
 | [net/wpa_supplicant_gui](https://freshports.org/net/wpa_supplicant_gui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:*:*:*:*:*:*:*:*` |
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inn:inn:*:*:*:*:*:*:*:*` |
 | [polish/libgadu](https://freshports.org/polish/libgadu) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libgadu:libgadu:*:*:*:*:*:*:*:*` `cpe:2.3:a:wojtek_kaniewsk:libgadu:*:*:*:*:*:*:*:*` |
-| [print/a2ps](https://freshports.org/print/a2ps) | dirk.meyer@dinoex.sub.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:a2ps:*:*:*:*:*:*:*:*` |
+| [print/a2ps](https://freshports.org/print/a2ps) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:a2ps:*:*:*:*:*:*:*:*` |
 | [print/abcm2ps](https://freshports.org/print/abcm2ps) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:abcm2ps_project:abcm2ps:*:*:*:*:*:*:*:*` |
 | [print/cups](https://freshports.org/print/cups) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:cups:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
 | [print/fig2dev](https://freshports.org/print/fig2dev) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fig2dev_project:fig2dev:*:*:*:*:*:*:*:*` |
