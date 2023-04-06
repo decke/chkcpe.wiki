@@ -1,4 +1,4 @@
-Date: Wednesday, 05-Apr-23 02:54:46 UTC
+Date: Thursday, 06-Apr-23 03:02:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -479,6 +479,7 @@ Date: Wednesday, 05-Apr-23 02:54:46 UTC
 | [graphics/netpbm](https://freshports.org/graphics/netpbm) | leres@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netpbm:netpbm:*:*:*:*:*:*:*:*` |
 | [graphics/ocaml-cairo](https://freshports.org/graphics/ocaml-cairo) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
 | [graphics/openexr](https://freshports.org/graphics/openexr) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ilm:openexr:*:*:*:*:*:*:*:*` |
+| [graphics/openimageio](https://freshports.org/graphics/openimageio) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openimageio:openimageio:*:*:*:*:*:*:*:*` |
 | [graphics/optipng](https://freshports.org/graphics/optipng) | tom@hur.st | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cosmin_truta:optipng:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Image-ExifTool](https://freshports.org/graphics/p5-Image-ExifTool) | devnull@apt322.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Image-ExifTool-devel](https://freshports.org/graphics/p5-Image-ExifTool-devel) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
@@ -494,6 +495,7 @@ Date: Wednesday, 05-Apr-23 02:54:46 UTC
 | [graphics/poppler-qt5](https://freshports.org/graphics/poppler-qt5) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:poppler:poppler:*:*:*:*:*:*:*:*` |
 | [graphics/poppler-utils](https://freshports.org/graphics/poppler-utils) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:poppler:poppler:*:*:*:*:*:*:*:*` |
 | [graphics/py-gdal](https://freshports.org/graphics/py-gdal) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gdal:gdal:*:*:*:*:*:*:*:*` |
+| [graphics/py-openimageio](https://freshports.org/graphics/py-openimageio) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openimageio:openimageio:*:*:*:*:*:*:*:*` |
 | [graphics/py-s2](https://freshports.org/graphics/py-s2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
 | [graphics/qt5-3d](https://freshports.org/graphics/qt5-3d) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [graphics/qt5-graphicaleffects](https://freshports.org/graphics/qt5-graphicaleffects) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |

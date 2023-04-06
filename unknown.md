@@ -1,4 +1,4 @@
-Date: Wednesday, 05-Apr-23 02:54:46 UTC
+Date: Thursday, 06-Apr-23 03:02:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -95,7 +95,7 @@ Date: Wednesday, 05-Apr-23 02:54:46 UTC
 | [archivers/lzop](https://freshports.org/archivers/lzop) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/makeself](https://freshports.org/archivers/makeself) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/mar](https://freshports.org/archivers/mar) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/maxcso](https://freshports.org/archivers/maxcso) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/maxcso](https://freshports.org/archivers/maxcso) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/minizip-ng](https://freshports.org/archivers/minizip-ng) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/mscompress](https://freshports.org/archivers/mscompress) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/mtf](https://freshports.org/archivers/mtf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -168,6 +168,7 @@ Date: Wednesday, 05-Apr-23 02:54:46 UTC
 | [archivers/py-bup](https://freshports.org/archivers/py-bup) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-bz2file](https://freshports.org/archivers/py-bz2file) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-compressed-rtf](https://freshports.org/archivers/py-compressed-rtf) | DtxdF@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-cramjam](https://freshports.org/archivers/py-cramjam) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-libarchive-c](https://freshports.org/archivers/py-libarchive-c) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-lz4](https://freshports.org/archivers/py-lz4) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-lzma](https://freshports.org/archivers/py-lzma) | sbz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -179,6 +180,7 @@ Date: Wednesday, 05-Apr-23 02:54:46 UTC
 | [archivers/py-rarfile](https://freshports.org/archivers/py-rarfile) | ports@caomhin.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-rcssmin](https://freshports.org/archivers/py-rcssmin) | ultima@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-rjsmin](https://freshports.org/archivers/py-rjsmin) | ultima@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-sozipfile](https://freshports.org/archivers/py-sozipfile) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-warctools](https://freshports.org/archivers/py-warctools) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-xopen](https://freshports.org/archivers/py-xopen) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zopfli](https://freshports.org/archivers/py-zopfli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Wednesday, 05-Apr-23 02:54:46 UTC
 | [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/enca](https://freshports.org/converters/enca) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/fconv](https://freshports.org/converters/fconv) | chris@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/fix-mime-charset](https://freshports.org/converters/fix-mime-charset) | chip-set@mail.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/fondu](https://freshports.org/converters/fondu) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25778 more ports
+ 25800 more ports
