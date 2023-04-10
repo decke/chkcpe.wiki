@@ -1,4 +1,4 @@
-Date: Sunday, 09-Apr-23 02:58:54 UTC
+Date: Monday, 10-Apr-23 02:56:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -148,6 +148,7 @@ Date: Sunday, 09-Apr-23 02:58:54 UTC
 | [databases/php82-sqlite3](https://freshports.org/databases/php82-sqlite3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [databases/phppgadmin](https://freshports.org/databases/phppgadmin) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phppgadmin:phppgadmin:*:*:*:*:*:*:*:*` |
 | [databases/postgresql-jdbc](https://freshports.org/databases/postgresql-jdbc) | pgsql@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:postgresql:postgresql_jdbc_driver:*:*:*:*:*:*:*:*` |
+| [databases/py-redis3](https://freshports.org/databases/py-redis3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlite3](https://freshports.org/databases/py-sqlite3) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:python:*:*:*:*:*:*:*:*` `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlparse](https://freshports.org/databases/py-sqlparse) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sql](https://freshports.org/databases/qt5-sql) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
@@ -315,6 +316,7 @@ Date: Sunday, 09-Apr-23 02:58:54 UTC
 | [devel/py-buildbot-www](https://freshports.org/devel/py-buildbot-www) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
 | [devel/py-cleo](https://freshports.org/devel/py-cleo) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python-poetry:cleo:*:*:*:*:*:*:*:*` |
 | [devel/py-configobj](https://freshports.org/devel/py-configobj) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:configobj_project:configobj:*:*:*:*:*:*:*:*` |
+| [devel/py-datasette](https://freshports.org/devel/py-datasette) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:datasette:datasette:*:*:*:*:*:*:*:*` |
 | [devel/py-fields](https://freshports.org/devel/py-fields) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teclib-edition:fields:*:*:*:*:*:*:*:*` |
 | [devel/py-gitpython](https://freshports.org/devel/py-gitpython) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitpython_project:gitpython:*:*:*:*:*:*:*:*` |
 | [devel/py-hunter](https://freshports.org/devel/py-hunter) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:experian:hunter:*:*:*:*:*:*:*:*` |
