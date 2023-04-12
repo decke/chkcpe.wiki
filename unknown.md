@@ -1,4 +1,4 @@
-Date: Tuesday, 11-Apr-23 03:04:54 UTC
+Date: Wednesday, 12-Apr-23 02:58:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -359,7 +359,7 @@ Date: Tuesday, 11-Apr-23 03:04:54 UTC
 | [astro/stellarium](https://freshports.org/astro/stellarium) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/stellarsolver](https://freshports.org/astro/stellarsolver) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/sunclock](https://freshports.org/astro/sunclock) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/sunwait](https://freshports.org/astro/sunwait) | swills@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/sunwait](https://freshports.org/astro/sunwait) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/swe](https://freshports.org/astro/swe) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tclgeomap](https://freshports.org/astro/tclgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tkgeomap](https://freshports.org/astro/tkgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 11-Apr-23 03:04:54 UTC
 | [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/enca](https://freshports.org/converters/enca) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25804 more ports
+ 25805 more ports
