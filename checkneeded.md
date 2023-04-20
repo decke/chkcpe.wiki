@@ -1,4 +1,4 @@
-Date: Wednesday, 19-Apr-23 03:00:43 UTC
+Date: Thursday, 20-Apr-23 03:05:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1036,6 +1036,7 @@ Date: Wednesday, 19-Apr-23 03:00:43 UTC
 | [www/miniflux](https://freshports.org/www/miniflux) | krion@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniflux_project:miniflux:*:*:*:*:*:*:*:*` |
 | [www/mod_auth_openidc](https://freshports.org/www/mod_auth_openidc) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mod_auth_openidc_project:mod_auth_openidc:*:*:*:*:*:*:*:*` `cpe:2.3:a:zmartzone:mod_auth_openidc:*:*:*:*:*:*:*:*` |
 | [www/mod_dav_svn](https://freshports.org/www/mod_dav_svn) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:subversion:*:*:*:*:*:*:*:*` `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
+| [www/mod_jk](https://freshports.org/www/mod_jk) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:mod_jk:*:*:*:*:*:*:*:*` |
 | [www/mod_security](https://freshports.org/www/mod_security) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:modsecurity:modsecurity:*:*:*:*:*:*:*:*` `cpe:2.3:a:trustwave:modsecurity:*:*:*:*:*:*:*:*` |
 | [www/moinmoin](https://freshports.org/www/moinmoin) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:moinmoin:moinmoin:*:*:*:*:*:*:*:*` |
 | [www/neon](https://freshports.org/www/neon) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:neon:neon:*:*:*:*:*:*:*:*` |
