@@ -1,4 +1,4 @@
-Date: Sunday, 23-Apr-23 03:05:24 UTC
+Date: Monday, 24-Apr-23 03:01:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -344,6 +344,7 @@ Date: Sunday, 23-Apr-23 03:05:24 UTC
 | [astro/py-spacetrack](https://freshports.org/astro/py-spacetrack) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-spktype01](https://freshports.org/astro/py-spktype01) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-spktype21](https://freshports.org/astro/py-spktype21) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-sunpy](https://freshports.org/astro/py-sunpy) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/pykep](https://freshports.org/astro/pykep) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/pyweather](https://freshports.org/astro/pyweather) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/qmapshack](https://freshports.org/astro/qmapshack) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 23-Apr-23 03:05:24 UTC
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25852 more ports
+ 25855 more ports
