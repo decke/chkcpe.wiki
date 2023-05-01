@@ -1,4 +1,4 @@
-Date: Sunday, 30-Apr-23 02:59:59 UTC
+Date: Monday, 01-May-23 03:07:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -188,6 +188,7 @@ Date: Sunday, 30-Apr-23 02:59:59 UTC
 | [archivers/py-sozipfile](https://freshports.org/archivers/py-sozipfile) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-warctools](https://freshports.org/archivers/py-warctools) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-xopen](https://freshports.org/archivers/py-xopen) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-zipstream-ng](https://freshports.org/archivers/py-zipstream-ng) | DtxdF@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zopfli](https://freshports.org/archivers/py-zopfli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zstandard](https://freshports.org/archivers/py-zstandard) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zstd](https://freshports.org/archivers/py-zstd) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1102,6 +1103,7 @@ Date: Sunday, 30-Apr-23 02:59:59 UTC
 | [audio/vamp-plugin-sdk](https://freshports.org/audio/vamp-plugin-sdk) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vban](https://freshports.org/audio/vban) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vgmplay](https://freshports.org/audio/vgmplay) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/vgmtools](https://freshports.org/audio/vgmtools) | beyert@cs.ucr.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vimpc](https://freshports.org/audio/vimpc) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/virtual_oss](https://freshports.org/audio/virtual_oss) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/virtual_oss_ctl](https://freshports.org/audio/virtual_oss_ctl) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1260,7 +1262,6 @@ Date: Sunday, 30-Apr-23 02:59:59 UTC
 | [benchmarks/spp](https://freshports.org/benchmarks/spp) | lstewart@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/stream](https://freshports.org/benchmarks/stream) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/stress-ng](https://freshports.org/benchmarks/stress-ng) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/super-smack](https://freshports.org/benchmarks/super-smack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/sysbench](https://freshports.org/benchmarks/sysbench) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/tcpblast](https://freshports.org/benchmarks/tcpblast) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/thrulay](https://freshports.org/benchmarks/thrulay) | shalunov@shlang.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 30-Apr-23 02:59:59 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25909 more ports
+ 25920 more ports

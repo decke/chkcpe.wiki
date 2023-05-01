@@ -1,4 +1,4 @@
-Date: Sunday, 30-Apr-23 02:59:58 UTC
+Date: Monday, 01-May-23 03:07:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -452,6 +452,7 @@ Date: Sunday, 30-Apr-23 02:59:58 UTC
 | [games/wesnoth](https://freshports.org/games/wesnoth) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wesnoth:wesnoth:*:*:*:*:*:*:*:*` |
 | [graphics/GraphicsMagick](https://freshports.org/graphics/GraphicsMagick) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:imagemagick:graphicsmagick:*:*:*:*:*:*:*:*` |
 | [graphics/R-cran-s2](https://freshports.org/graphics/R-cran-s2) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
+| [graphics/asciinema-agg](https://freshports.org/graphics/asciinema-agg) | DtxdF@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:antigrain:agg:*:*:*:*:*:*:*:*` |
 | [graphics/cimg](https://freshports.org/graphics/cimg) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cimg:cimg:*:*:*:*:*:*:*:*` `cpe:2.3:a:cimg:the_cimg_library:*:*:*:*:*:*:*:*` |
 | [graphics/colord](https://freshports.org/graphics/colord) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colord_project:colord:*:*:*:*:*:*:*:*` |
 | [graphics/dcraw](https://freshports.org/graphics/dcraw) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dave_coffin:dcraw:*:*:*:*:*:*:*:*` |
