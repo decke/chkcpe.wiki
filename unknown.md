@@ -1,4 +1,4 @@
-Date: Monday, 01-May-23 03:07:17 UTC
+Date: Tuesday, 02-May-23 03:01:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -506,6 +506,7 @@ Date: Monday, 01-May-23 03:07:17 UTC
 | [audio/eawpats](https://freshports.org/audio/eawpats) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/eawplus](https://freshports.org/audio/eawplus) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ebumeter](https://freshports.org/audio/ebumeter) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/ebur128](https://freshports.org/audio/ebur128) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ecasound](https://freshports.org/audio/ecasound) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/elisa](https://freshports.org/audio/elisa) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/emms](https://freshports.org/audio/emms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 01-May-23 03:07:17 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25920 more ports
+ 25923 more ports
