@@ -1,4 +1,4 @@
-Date: Friday, 05-May-23 03:01:14 UTC
+Date: Saturday, 06-May-23 03:00:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -208,6 +208,7 @@ Date: Friday, 05-May-23 03:01:14 UTC
 | [devel/boost-jam](https://freshports.org/devel/boost-jam) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
 | [devel/boost-libs](https://freshports.org/devel/boost-libs) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
 | [devel/boost-python-libs](https://freshports.org/devel/boost-python-libs) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
+| [devel/cbang](https://freshports.org/devel/cbang) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cauldrondevelopment:cbang:*:*:*:*:*:*:*:*` |
 | [devel/cccc](https://freshports.org/devel/cccc) | pizzamig@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:cccc:*:*:*:*:*:*:*:*` |
 | [devel/cgit](https://freshports.org/devel/cgit) | mt@markoturk.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cgit_project:cgit:*:*:*:*:*:*:*:*` `cpe:2.3:a:jason_a_donenfeld:cgit:*:*:*:*:*:*:*:*` |
 | [devel/cli](https://freshports.org/devel/cli) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cli_project:cli:*:*:*:*:*:*:*:*` |
