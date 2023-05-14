@@ -1,4 +1,4 @@
-Date: Saturday, 13-May-23 02:57:29 UTC
+Date: Sunday, 14-May-23 03:01:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -191,7 +191,7 @@ Date: Saturday, 13-May-23 02:57:29 UTC
 | [deskutils/maliit-framework](https://freshports.org/deskutils/maliit-framework) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silverstripe:framework:*:*:*:*:*:*:*:*` |
 | [deskutils/nextcloudclient](https://freshports.org/deskutils/nextcloudclient) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:desktop:*:*:*:*:*:*:*:*` |
 | [deskutils/notes](https://freshports.org/deskutils/notes) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hcltech:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:notes:*:*:*:*:*:*:*:*` |
-| [devel/R-cran-evaluate](https://freshports.org/devel/R-cran-evaluate) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evaluate_project:evaluate:*:*:*:*:*:*:*:*` |
+| [devel/R-cran-evaluate](https://freshports.org/devel/R-cran-evaluate) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evaluate_project:evaluate:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-hms](https://freshports.org/devel/R-cran-hms) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hms_project:hms:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-mockery](https://freshports.org/devel/R-cran-mockery) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mockery_project:mockery:*:*:*:*:*:*:*:*` |
 | [devel/allegro](https://freshports.org/devel/allegro) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liballeg:allegro:*:*:*:*:*:*:*:*` |
