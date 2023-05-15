@@ -1,4 +1,4 @@
-Date: Sunday, 14-May-23 03:01:00 UTC
+Date: Monday, 15-May-23 03:02:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -229,7 +229,7 @@ Date: Sunday, 14-May-23 03:01:00 UTC
 | [devel/git-gui](https://freshports.org/devel/git-gui) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` |
 | [devel/git-lfs](https://freshports.org/devel/git-lfs) | egypcio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:git_large_file_storage_project:git_large_file_storage:*:*:*:*:*:*:*:*` |
 | [devel/git-svn](https://freshports.org/devel/git-svn) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` |
-| [devel/gitlab-runner](https://freshports.org/devel/gitlab-runner) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitlab:runner:*:*:*:*:*:*:*:*` |
+| [devel/gitlab-runner](https://freshports.org/devel/gitlab-runner) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitlab:runner:*:*:*:*:*:*:*:*` |
 | [devel/gnulib](https://freshports.org/devel/gnulib) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnulib:gnulib:*:*:*:*:*:*:*:*` |
 | [devel/go-wire](https://freshports.org/devel/go-wire) | drtr0jan@yandex.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:asynkron:wire:*:*:*:*:*:*:*:*` `cpe:2.3:a:wire:wire:*:*:*:*:*:*:*:*` |
 | [devel/godot](https://freshports.org/devel/godot) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
