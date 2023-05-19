@@ -1,4 +1,4 @@
-Date: Thursday, 18-May-23 02:59:20 UTC
+Date: Friday, 19-May-23 03:06:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 18-May-23 02:59:20 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25962 more ports
+ 25972 more ports
