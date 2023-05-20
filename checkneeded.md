@@ -1,4 +1,4 @@
-Date: Friday, 19-May-23 03:06:23 UTC
+Date: Saturday, 20-May-23 03:05:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -159,6 +159,7 @@ Date: Friday, 19-May-23 03:06:23 UTC
 | [databases/qt5-sqldrivers-sqlite2](https://freshports.org/databases/qt5-sqldrivers-sqlite2) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-sqlite3](https://freshports.org/databases/qt5-sqldrivers-sqlite3) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-tds](https://freshports.org/databases/qt5-sqldrivers-tds) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [databases/qt6-base_sqldriver](https://freshports.org/databases/qt6-base_sqldriver) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
 | [databases/redis](https://freshports.org/databases/redis) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
 | [databases/redis6](https://freshports.org/databases/redis6) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord-session_store](https://freshports.org/databases/rubygem-activerecord-session_store) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:active_record_session_store:*:*:*:*:*:*:*:*` |
@@ -881,7 +882,7 @@ Date: Friday, 19-May-23 03:06:23 UTC
 | [security/shibboleth-idp](https://freshports.org/security/shibboleth-idp) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shibboleth_project:shibboleth:*:*:*:*:*:*:*:*` |
 | [security/snort](https://freshports.org/security/snort) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
 | [security/snort3](https://freshports.org/security/snort3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
-| [security/sssd](https://freshports.org/security/sssd) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fedorahosted:sssd:*:*:*:*:*:*:*:*` `cpe:2.3:a:sssd:sssd:*:*:*:*:*:*:*:*` |
+| [security/sssd](https://freshports.org/security/sssd) | jhixson@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fedorahosted:sssd:*:*:*:*:*:*:*:*` `cpe:2.3:a:sssd:sssd:*:*:*:*:*:*:*:*` |
 | [security/subversion-gnome-keyring](https://freshports.org/security/subversion-gnome-keyring) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [security/sudo](https://freshports.org/security/sudo) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sudo:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:sudo_project:sudo:*:*:*:*:*:*:*:*` |
 | [security/suricata](https://freshports.org/security/suricata) | franco@opnsense.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oisf:suricata:*:*:*:*:*:*:*:*` |
