@@ -1,4 +1,4 @@
-Date: Saturday, 20-May-23 03:05:57 UTC
+Date: Sunday, 21-May-23 03:03:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1802,6 +1802,7 @@ Date: Saturday, 20-May-23 03:05:57 UTC
 | [comms/bluegps](https://freshports.org/comms/bluegps) | dirkx@webweaving.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/bluez-firmware](https://freshports.org/comms/bluez-firmware) | dirkx@webweaving.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/bpl+](https://freshports.org/comms/bpl+) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/chirp](https://freshports.org/comms/chirp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/chu](https://freshports.org/comms/chu) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/comserv](https://freshports.org/comms/comserv) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/concordance](https://freshports.org/comms/concordance) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 20-May-23 03:05:57 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25974 more ports
+ 25960 more ports
