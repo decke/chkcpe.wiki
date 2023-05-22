@@ -1,4 +1,4 @@
-Date: Sunday, 21-May-23 03:03:43 UTC
+Date: Monday, 22-May-23 03:04:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1343,7 +1343,7 @@ Date: Sunday, 21-May-23 03:03:43 UTC
 | [biology/gcta](https://freshports.org/biology/gcta) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/gemma](https://freshports.org/biology/gemma) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/generand](https://freshports.org/biology/generand) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/gff2ps](https://freshports.org/biology/gff2ps) | egypcio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/gff2ps](https://freshports.org/biology/gff2ps) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/gffread](https://freshports.org/biology/gffread) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/gmap](https://freshports.org/biology/gmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/gperiodic](https://freshports.org/biology/gperiodic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 21-May-23 03:03:43 UTC
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25960 more ports
+ 25961 more ports
