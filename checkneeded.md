@@ -1,4 +1,4 @@
-Date: Tuesday, 23-May-23 03:01:14 UTC
+Date: Wednesday, 24-May-23 03:06:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -493,6 +493,7 @@ Date: Tuesday, 23-May-23 03:01:14 UTC
 | [graphics/openexr](https://freshports.org/graphics/openexr) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ilm:openexr:*:*:*:*:*:*:*:*` |
 | [graphics/openimageio](https://freshports.org/graphics/openimageio) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openimageio:openimageio:*:*:*:*:*:*:*:*` |
 | [graphics/optipng](https://freshports.org/graphics/optipng) | tom@hur.st | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cosmin_truta:optipng:*:*:*:*:*:*:*:*` |
+| [graphics/ospray](https://freshports.org/graphics/ospray) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:ospray:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Image-ExifTool](https://freshports.org/graphics/p5-Image-ExifTool) | devnull@apt322.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Image-ExifTool-devel](https://freshports.org/graphics/p5-Image-ExifTool-devel) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
 | [graphics/php80-exif](https://freshports.org/graphics/php80-exif) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
@@ -691,6 +692,7 @@ Date: Tuesday, 23-May-23 03:01:14 UTC
 | [misc/team](https://freshports.org/misc/team) | joerg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpwax:team:*:*:*:*:*:*:*:*` |
 | [misc/thefuck](https://freshports.org/misc/thefuck) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_fuck_project:the_fuck:*:*:*:*:*:*:*:*` |
 | [multimedia/Bento4](https://freshports.org/multimedia/Bento4) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bento4:bento4:*:*:*:*:*:*:*:*` |
+| [multimedia/dav1d](https://freshports.org/multimedia/dav1d) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:dav1d:*:*:*:*:*:*:*:*` |
 | [multimedia/gpac-libgpac](https://freshports.org/multimedia/gpac-libgpac) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
 | [multimedia/gpac-mp4box](https://freshports.org/multimedia/gpac-mp4box) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*` `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
 | [multimedia/gstreamer1](https://freshports.org/multimedia/gstreamer1) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gstreamer:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer_project:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer_project:gstreamer:*:*:*:*:*:*:*:*` |
