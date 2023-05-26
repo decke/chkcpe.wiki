@@ -1,4 +1,4 @@
-Date: Thursday, 25-May-23 03:07:24 UTC
+Date: Friday, 26-May-23 03:01:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -825,6 +825,7 @@ Date: Thursday, 25-May-23 03:07:24 UTC
 | [print/linux-c7-cups-libs](https://freshports.org/print/linux-c7-cups-libs) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
 | [print/py-pypdf2](https://freshports.org/print/py-pypdf2) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf2_project:pypdf2:*:*:*:*:*:*:*:*` |
 | [print/qt5-printsupport](https://freshports.org/print/qt5-printsupport) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [print/tex-luatex](https://freshports.org/print/tex-luatex) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:luatex_project:luatex:*:*:*:*:*:*:*:*` |
 | [science/dssp](https://freshports.org/science/dssp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teradata:dssp:*:*:*:*:*:*:*:*` |
 | [science/hdf5](https://freshports.org/science/hdf5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` |
 | [science/libtensorflow1](https://freshports.org/science/libtensorflow1) | freebsd-ports@otoh.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*` |
@@ -900,6 +901,7 @@ Date: Thursday, 25-May-23 03:07:24 UTC
 | [security/xmlsec1](https://freshports.org/security/xmlsec1) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xmlsec_project:xmlsec:*:*:*:*:*:*:*:*` |
 | [shells/ast-ksh](https://freshports.org/shells/ast-ksh) | saper@saper.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/bosh](https://freshports.org/shells/bosh) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloud_foundry:bosh:*:*:*:*:*:*:*:*` |
+| [shells/ion](https://freshports.org/shells/ion) | mikael@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aedart:ion:*:*:*:*:*:*:*:*` |
 | [shells/ksh](https://freshports.org/shells/ksh) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh-devel](https://freshports.org/shells/ksh-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh93](https://freshports.org/shells/ksh93) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
