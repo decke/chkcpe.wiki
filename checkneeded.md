@@ -1,4 +1,4 @@
-Date: Saturday, 27-May-23 02:59:57 UTC
+Date: Sunday, 28-May-23 03:10:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -90,6 +90,7 @@ Date: Saturday, 27-May-23 02:59:57 UTC
 | [databases/db5](https://freshports.org/databases/db5) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/diesel](https://freshports.org/databases/diesel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diesel:diesel:*:*:*:*:*:*:*:*` |
 | [databases/hiredis](https://freshports.org/databases/hiredis) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:hiredis:*:*:*:*:*:*:*:*` |
+| [databases/immudb](https://freshports.org/databases/immudb) | ronald@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:codenotary:immudb:*:*:*:*:*:*:*:*` |
 | [databases/iowow](https://freshports.org/databases/iowow) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:softmotions:iowow:*:*:*:*:*:*:*:*` |
 | [databases/ldb15](https://freshports.org/databases/ldb15) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/ldb20](https://freshports.org/databases/ldb20) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
@@ -794,6 +795,7 @@ Date: Saturday, 27-May-23 02:59:57 UTC
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit](https://freshports.org/net/rubygem-octokit) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit4](https://freshports.org/net/rubygem-octokit4) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
+| [net/rubygem-octokit5](https://freshports.org/net/rubygem-octokit5) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
 | [net/rubygem-openid_connect](https://freshports.org/net/rubygem-openid_connect) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xwiki:openid_connect:*:*:*:*:*:*:*:*` |
 | [net/rubygem-uri](https://freshports.org/net/rubygem-uri) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gaiwan:uri:*:*:*:*:*:*:*:*` `cpe:2.3:a:ruby-lang:uri:*:*:*:*:*:*:*:*` |
 | [net/slurm](https://freshports.org/net/slurm) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schedmd:slurm:*:*:*:*:*:*:*:*` |
@@ -1015,6 +1017,7 @@ Date: Saturday, 27-May-23 02:59:57 UTC
 | [textproc/qt5-xmlpatterns](https://freshports.org/textproc/qt5-xmlpatterns) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [textproc/rtf2html](https://freshports.org/textproc/rtf2html) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rtf2html_project:rtf2html:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-diffy](https://freshports.org/textproc/rubygem-diffy) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diffy_project:diffy:*:*:*:*:*:*:*:*` |
+| [textproc/rubygem-elasticsearch7](https://freshports.org/textproc/rubygem-elasticsearch7) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-terser](https://freshports.org/textproc/rubygem-terser) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-terser11](https://freshports.org/textproc/rubygem-terser11) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/sonic](https://freshports.org/textproc/sonic) | mikael@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonic_project:sonic:*:*:*:*:*:*:*:*` |
@@ -1120,7 +1123,6 @@ Date: Saturday, 27-May-23 02:59:57 UTC
 | [www/rubygem-http](https://freshports.org/www/rubygem-http) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
 | [www/rubygem-http3](https://freshports.org/www/rubygem-http3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
 | [www/rubygem-http4](https://freshports.org/www/rubygem-http4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
-| [www/rubygem-jwt25](https://freshports.org/www/rubygem-jwt25) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jwt_project:jwt:*:*:*:*:*:*:*:*` |
 | [www/rubygem-rails4](https://freshports.org/www/rubygem-rails4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:rails:*:*:*:*:*:*:*:*` |
 | [www/rubygem-rails5](https://freshports.org/www/rubygem-rails5) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:rails:*:*:*:*:*:*:*:*` |
 | [www/rubygem-rails50](https://freshports.org/www/rubygem-rails50) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:rails:*:*:*:*:*:*:*:*` |
