@@ -1,4 +1,4 @@
-Date: Thursday, 01-Jun-23 03:38:21 UTC
+Date: Friday, 02-Jun-23 03:15:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -961,7 +961,7 @@ Date: Thursday, 01-Jun-23 03:38:21 UTC
 | [sysutils/turbostat](https://freshports.org/sysutils/turbostat) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linux:linux_kernel:*:*:*:*:*:*:*:*` |
 | [sysutils/uptimed](https://freshports.org/sysutils/uptimed) | pkubaj@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:uptimed_project:uptimed:*:*:*:*:*:*:*:*` |
 | [sysutils/usermin](https://freshports.org/sysutils/usermin) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:usermin:usermin:*:*:*:*:*:*:*:*` |
-| [textproc/R-cran-yaml](https://freshports.org/textproc/R-cran-yaml) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
+| [textproc/R-cran-yaml](https://freshports.org/textproc/R-cran-yaml) | uzsolt@uzsolt.hu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
 | [textproc/comrak](https://freshports.org/textproc/comrak) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comrak_project:comrak:*:*:*:*:*:*:*:*` |
 | [textproc/cy-hunspell](https://freshports.org/textproc/cy-hunspell) | ceri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hunspell_project:hunspell:*:*:*:*:*:*:*:*` |
 | [textproc/elasticsearch7](https://freshports.org/textproc/elasticsearch7) | elastic@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` |

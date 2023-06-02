@@ -1,4 +1,4 @@
-Date: Thursday, 01-Jun-23 03:38:21 UTC
+Date: Friday, 02-Jun-23 03:15:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1584,7 +1584,7 @@ Date: Thursday, 01-Jun-23 03:38:21 UTC
 | [cad/lepton-eda](https://freshports.org/cad/lepton-eda) | graahnul.grom@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/libgdsii](https://freshports.org/cad/libgdsii) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/librepcb](https://freshports.org/cad/librepcb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/librnd](https://freshports.org/cad/librnd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/librnd](https://freshports.org/cad/librnd) | hasdalcodes@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/logisim](https://freshports.org/cad/logisim) | javad.kouhi@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/magic](https://freshports.org/cad/magic) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/meshdev](https://freshports.org/cad/meshdev) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1993,7 +1993,7 @@ Date: Thursday, 01-Jun-23 03:38:21 UTC
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 01-Jun-23 03:38:21 UTC
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25973 more ports
+ 25966 more ports
