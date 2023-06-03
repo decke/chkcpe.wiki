@@ -1,4 +1,4 @@
-Date: Friday, 02-Jun-23 03:15:53 UTC
+Date: Saturday, 03-Jun-23 03:13:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 02-Jun-23 03:15:53 UTC
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25966 more ports
+ 25969 more ports
