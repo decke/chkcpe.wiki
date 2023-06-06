@@ -1,4 +1,4 @@
-Date: Monday, 05-Jun-23 03:18:28 UTC
+Date: Tuesday, 06-Jun-23 03:32:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -179,7 +179,6 @@ Date: Monday, 05-Jun-23 03:18:28 UTC
 | [databases/rubygem-globalid-rails60](https://freshports.org/databases/rubygem-globalid-rails60) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails61](https://freshports.org/databases/rubygem-globalid-rails61) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails70](https://freshports.org/databases/rubygem-globalid-rails70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
-| [databases/rubygem-pg14](https://freshports.org/databases/rubygem-pg14) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:node-postgres:pg:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-redis4](https://freshports.org/databases/rubygem-redis4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/sqlite3](https://freshports.org/databases/sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
@@ -307,7 +306,6 @@ Date: Monday, 05-Jun-23 03:18:28 UTC
 | [devel/php82-sysvsem](https://freshports.org/devel/php82-sysvsem) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [devel/php82-sysvshm](https://freshports.org/devel/php82-sysvshm) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [devel/php82-tokenizer](https://freshports.org/devel/php82-tokenizer) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
-| [devel/poetry](https://freshports.org/devel/poetry) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python-poetry:poetry:*:*:*:*:*:*:*:*` |
 | [devel/protobuf-java](https://freshports.org/devel/protobuf-java) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/py-Jinja2](https://freshports.org/devel/py-Jinja2) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:palletsprojects:jinja:*:*:*:*:*:*:*:*` |
 | [devel/py-aniso8601](https://freshports.org/devel/py-aniso8601) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aniso8601_project:aniso8601:*:*:*:*:*:*:*:*` |

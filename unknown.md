@@ -1,4 +1,4 @@
-Date: Monday, 05-Jun-23 03:18:28 UTC
+Date: Tuesday, 06-Jun-23 03:32:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -236,7 +236,7 @@ Date: Monday, 05-Jun-23 03:18:28 UTC
 | [archivers/xarchiver](https://freshports.org/archivers/xarchiver) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xdms](https://freshports.org/archivers/xdms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xmill](https://freshports.org/archivers/xmill) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/xpk](https://freshports.org/archivers/xpk) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/xpk](https://freshports.org/archivers/xpk) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zchunk](https://freshports.org/archivers/zchunk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zipmix](https://freshports.org/archivers/zipmix) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zipper](https://freshports.org/archivers/zipper) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 05-Jun-23 03:18:28 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25969 more ports
+ 25968 more ports
