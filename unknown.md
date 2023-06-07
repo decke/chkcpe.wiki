@@ -1,4 +1,4 @@
-Date: Tuesday, 06-Jun-23 03:32:32 UTC
+Date: Wednesday, 07-Jun-23 03:21:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1102,7 +1102,7 @@ Date: Tuesday, 06-Jun-23 03:32:32 UTC
 | [audio/uade](https://freshports.org/audio/uade) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/umix](https://freshports.org/audio/umix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/umodplayer](https://freshports.org/audio/umodplayer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/umurmur](https://freshports.org/audio/umurmur) | ayu@commun.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/umurmur](https://freshports.org/audio/umurmur) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vamp-plugin-sdk](https://freshports.org/audio/vamp-plugin-sdk) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vban](https://freshports.org/audio/vban) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vgmplay](https://freshports.org/audio/vgmplay) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1656,6 +1656,7 @@ Date: Tuesday, 06-Jun-23 03:32:32 UTC
 | [cad/xcircuit](https://freshports.org/cad/xcircuit) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xyce](https://freshports.org/cad/xyce) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys](https://freshports.org/cad/yosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/yosys-systemverilog](https://freshports.org/cad/yosys-systemverilog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/z88](https://freshports.org/cad/z88) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/zcad](https://freshports.org/cad/zcad) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/CJKUnifonts](https://freshports.org/chinese/CJKUnifonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 06-Jun-23 03:32:32 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25968 more ports
+ 25970 more ports
