@@ -1,4 +1,4 @@
-Date: Thursday, 08-Jun-23 03:20:15 UTC
+Date: Friday, 09-Jun-23 03:25:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -100,7 +100,6 @@ Date: Thursday, 08-Jun-23 03:20:15 UTC
 | [archivers/mscompress](https://freshports.org/archivers/mscompress) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/mtf](https://freshports.org/archivers/mtf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/nevada-toolset](https://freshports.org/archivers/nevada-toolset) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/nfpm](https://freshports.org/archivers/nfpm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/nomarch](https://freshports.org/archivers/nomarch) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/nwreckdum](https://freshports.org/archivers/nwreckdum) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/ocaml-bz2](https://freshports.org/archivers/ocaml-bz2) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1863,7 +1862,7 @@ Date: Thursday, 08-Jun-23 03:20:15 UTC
 | [comms/libfap](https://freshports.org/comms/libfap) | akh@nobugware.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfec](https://freshports.org/comms/libfec) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libirman](https://freshports.org/comms/libirman) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/librs232](https://freshports.org/comms/librs232) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/librs232](https://freshports.org/comms/librs232) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libsdr](https://freshports.org/comms/libsdr) | jeff@baitis.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libsdr-gui](https://freshports.org/comms/libsdr-gui) | jeff@baitis.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libticables2](https://freshports.org/comms/libticables2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 08-Jun-23 03:20:15 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25972 more ports
+ 25967 more ports
