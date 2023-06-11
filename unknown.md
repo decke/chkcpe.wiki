@@ -1,4 +1,4 @@
-Date: Saturday, 10-Jun-23 03:22:07 UTC
+Date: Sunday, 11-Jun-23 03:28:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -626,7 +626,6 @@ Date: Saturday, 10-Jun-23 03:22:07 UTC
 | [audio/hexter](https://freshports.org/audio/hexter) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hpsjam](https://freshports.org/audio/hpsjam) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hts_engine-API](https://freshports.org/audio/hts_engine-API) | tomason510@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/hvl2wav](https://freshports.org/audio/hvl2wav) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hydrogen](https://freshports.org/audio/hydrogen) | FreeBSD@ShaneWare.Biz | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/icecast-kh](https://freshports.org/audio/icecast-kh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/icegenerator](https://freshports.org/audio/icegenerator) | funkblaster@mail.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Saturday, 10-Jun-23 03:22:07 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25966 more ports
+ 25965 more ports
