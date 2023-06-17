@@ -1,4 +1,4 @@
-Date: Friday, 16-Jun-23 03:12:28 UTC
+Date: Saturday, 17-Jun-23 03:10:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -396,6 +396,7 @@ Date: Friday, 16-Jun-23 03:12:28 UTC
 | [devel/subversion](https://freshports.org/devel/subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/subversion-lts](https://freshports.org/devel/subversion-lts) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/wrangler](https://freshports.org/devel/wrangler) | antranigv@freebsd.am | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:suse:wrangler:*:*:*:*:*:*:*:*` |
+| [devel/yajl](https://freshports.org/devel/yajl) | gregf@hugops.pw | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yajl_project:yajl:*:*:*:*:*:*:*:*` |
 | [devel/yasm](https://freshports.org/devel/yasm) | johnson.peter@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yasm_project:yasm:*:*:*:*:*:*:*:*` |
 | [devel/zziplib](https://freshports.org/devel/zziplib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zziplib:zziplib:*:*:*:*:*:*:*:*` |
 | [dns/dnsmasq](https://freshports.org/dns/dnsmasq) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnsmasq:dnsmasq:*:*:*:*:*:*:*:*` `cpe:2.3:a:the_kelleys:dnsmasq:*:*:*:*:*:*:*:*` |
