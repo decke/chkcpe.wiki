@@ -1,4 +1,4 @@
-Date: Saturday, 17-Jun-23 03:10:13 UTC
+Date: Sunday, 18-Jun-23 03:26:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1606,7 +1606,7 @@ Date: Saturday, 17-Jun-23 03:10:13 UTC
 | [cad/p5-Verilog-Perl](https://freshports.org/cad/p5-Verilog-Perl) | otacilio.neto@bsd.com.br | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/padring](https://freshports.org/cad/padring) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pcb](https://freshports.org/cad/pcb) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/pcb-rnd](https://freshports.org/cad/pcb-rnd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/pcb-rnd](https://freshports.org/cad/pcb-rnd) | hasdalcodes@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pdnmesh](https://freshports.org/cad/pdnmesh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cadquery](https://freshports.org/cad/py-cadquery) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cocotb](https://freshports.org/cad/py-cocotb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 17-Jun-23 03:10:13 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25981 more ports
+ 25980 more ports
