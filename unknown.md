@@ -1,4 +1,4 @@
-Date: Wednesday, 21-Jun-23 03:04:01 UTC
+Date: Thursday, 22-Jun-23 03:09:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -81,7 +81,6 @@ Date: Wednesday, 21-Jun-23 03:04:01 UTC
 | [archivers/liblzxcomp](https://freshports.org/archivers/liblzxcomp) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libpar2](https://freshports.org/archivers/libpar2) | toxic@doobie.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/librtfcomp](https://freshports.org/archivers/librtfcomp) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/libunrar6](https://freshports.org/archivers/libunrar6) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libzippp](https://freshports.org/archivers/libzippp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lua-lzlib](https://freshports.org/archivers/lua-lzlib) | daniel@blodan.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lua-zlib](https://freshports.org/archivers/lua-zlib) | sirl33tname@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1629,6 +1628,7 @@ Date: Wednesday, 21-Jun-23 03:04:01 UTC
 | [cad/qflow](https://freshports.org/cad/qflow) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qmls](https://freshports.org/cad/qmls) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qrouter](https://freshports.org/cad/qrouter) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/qspeakers](https://freshports.org/cad/qspeakers) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qucs-s](https://freshports.org/cad/qucs-s) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qucsator](https://freshports.org/cad/qucsator) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/repsnapper](https://freshports.org/cad/repsnapper) | martin.dieringer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 21-Jun-23 03:04:01 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25983 more ports
+ 25986 more ports
