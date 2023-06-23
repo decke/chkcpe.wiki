@@ -1,4 +1,4 @@
-Date: Thursday, 22-Jun-23 03:09:09 UTC
+Date: Friday, 23-Jun-23 03:28:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1018,6 +1018,7 @@ Date: Thursday, 22-Jun-23 03:09:09 UTC
 | [audio/sidplay](https://freshports.org/audio/sidplay) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sidplay2](https://freshports.org/audio/sidplay2) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sidplayer](https://freshports.org/audio/sidplayer) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sidplayfp](https://freshports.org/audio/sidplayfp) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/simplemod](https://freshports.org/audio/simplemod) | xi@borderworlds.dk | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/siren](https://freshports.org/audio/siren) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/snack](https://freshports.org/audio/snack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 22-Jun-23 03:09:09 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25986 more ports
+ 25988 more ports
