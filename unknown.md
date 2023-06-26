@@ -1,4 +1,4 @@
-Date: Sunday, 25-Jun-23 03:44:06 UTC
+Date: Monday, 26-Jun-23 03:37:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1181,7 +1181,7 @@ Date: Sunday, 25-Jun-23 03:44:06 UTC
 | [benchmarks/cpipe](https://freshports.org/benchmarks/cpipe) | chris@uminac.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/dbench](https://freshports.org/benchmarks/dbench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/dbs](https://freshports.org/benchmarks/dbs) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/ddosify](https://freshports.org/benchmarks/ddosify) | 0xdutra@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/ddosify](https://freshports.org/benchmarks/ddosify) | nulldutra@proton.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/dkftpbench](https://freshports.org/benchmarks/dkftpbench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/fhourstones](https://freshports.org/benchmarks/fhourstones) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/filebench](https://freshports.org/benchmarks/filebench) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 25-Jun-23 03:44:06 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25986 more ports
+ 25991 more ports
