@@ -1,4 +1,4 @@
-Date: Thursday, 29-Jun-23 03:22:49 UTC
+Date: Friday, 30-Jun-23 03:26:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -105,8 +105,6 @@ Date: Thursday, 29-Jun-23 03:22:49 UTC
 | [databases/memcached](https://freshports.org/databases/memcached) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcachedb:memcached:*:*:*:*:*:*:*:*` |
 | [databases/mysql-connector-java](https://freshports.org/databases/mysql-connector-java) | ultima@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_connector\/j:*:*:*:*:*:*:*:*` |
 | [databases/mysql-connector-java51](https://freshports.org/databases/mysql-connector-java51) | ultima@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_connector\/j:*:*:*:*:*:*:*:*` |
-| [databases/mysql56-client](https://freshports.org/databases/mysql56-client) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
-| [databases/mysql56-server](https://freshports.org/databases/mysql56-server) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
 | [databases/mysql57-client](https://freshports.org/databases/mysql57-client) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
 | [databases/mysql57-server](https://freshports.org/databases/mysql57-server) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
 | [databases/mysql80-client](https://freshports.org/databases/mysql80-client) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
@@ -216,6 +214,7 @@ Date: Thursday, 29-Jun-23 03:22:49 UTC
 | [devel/cgit](https://freshports.org/devel/cgit) | mt@markoturk.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cgit_project:cgit:*:*:*:*:*:*:*:*` `cpe:2.3:a:jason_a_donenfeld:cgit:*:*:*:*:*:*:*:*` |
 | [devel/cli](https://freshports.org/devel/cli) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cli_project:cli:*:*:*:*:*:*:*:*` |
 | [devel/cmake-man](https://freshports.org/devel/cmake-man) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cmake_project:cmake:*:*:*:*:*:*:*:*` |
+| [devel/cppcheck](https://freshports.org/devel/cppcheck) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:cppcheck:*:*:*:*:*:*:*:*` |
 | [devel/cvs](https://freshports.org/devel/cvs) | schaiba@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cvs:cvs:*:*:*:*:*:*:*:*` |
 | [devel/cvs-devel](https://freshports.org/devel/cvs-devel) | bdheeman@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cvs:cvs:*:*:*:*:*:*:*:*` |
 | [devel/dbus](https://freshports.org/devel/dbus) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:dbus:*:*:*:*:*:*:*:*` |
