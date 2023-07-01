@@ -1,4 +1,4 @@
-Date: Friday, 30-Jun-23 03:26:25 UTC
+Date: Saturday, 01-Jul-23 03:36:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -578,12 +578,10 @@ Date: Friday, 30-Jun-23 03:26:25 UTC
 | [audio/ft2play](https://freshports.org/audio/ft2play) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/funktrackergold](https://freshports.org/audio/funktrackergold) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ganv](https://freshports.org/audio/ganv) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/gbemol](https://freshports.org/audio/gbemol) | tmh.public@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gbsplay](https://freshports.org/audio/gbsplay) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/geonkick-lv2](https://freshports.org/audio/geonkick-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ggwave](https://freshports.org/audio/ggwave) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/giada](https://freshports.org/audio/giada) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/glurp](https://freshports.org/audio/glurp) | ports@mark.reidel.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmsynth-lv2](https://freshports.org/audio/gmsynth-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmtp](https://freshports.org/audio/gmtp) | freebsd-ports-local@be-well.ilk.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmusicbrowser](https://freshports.org/audio/gmusicbrowser) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -688,7 +686,6 @@ Date: Friday, 30-Jun-23 03:26:25 UTC
 | [audio/libg722](https://freshports.org/audio/libg722) | ports@sippysoft.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libgme](https://freshports.org/audio/libgme) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libgpod](https://freshports.org/audio/libgpod) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/libgroove](https://freshports.org/audio/libgroove) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libinstpatch](https://freshports.org/audio/libinstpatch) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkcddb](https://freshports.org/audio/libkcddb) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkcompactdisc](https://freshports.org/audio/libkcompactdisc) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -709,6 +706,7 @@ Date: Friday, 30-Jun-23 03:26:25 UTC
 | [audio/libopenshot-audio](https://freshports.org/audio/libopenshot-audio) | tatsuki_makino@hotmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libopenspc](https://freshports.org/audio/libopenspc) | kwm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libopusenc](https://freshports.org/audio/libopusenc) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libremidi](https://freshports.org/audio/libremidi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libshairport](https://freshports.org/audio/libshairport) | manuel.creach@icloud.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libsidplay](https://freshports.org/audio/libsidplay) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libsidplay2](https://freshports.org/audio/libsidplay2) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -914,7 +912,6 @@ Date: Friday, 30-Jun-23 03:26:25 UTC
 | [audio/pulseaudio-module-sndio](https://freshports.org/audio/pulseaudio-module-sndio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-module-xrdp](https://freshports.org/audio/pulseaudio-module-xrdp) | meta@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-qt](https://freshports.org/audio/pulseaudio-qt) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/pulseeffects](https://freshports.org/audio/pulseeffects) | daniel@shafer.cc | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-SoundFile](https://freshports.org/audio/py-SoundFile) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-al](https://freshports.org/audio/py-al) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-apetag](https://freshports.org/audio/py-apetag) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2000,8 @@ Date: Friday, 30-Jun-23 03:26:25 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25991 more ports
+ 25929 more ports
