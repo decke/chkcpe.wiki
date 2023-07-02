@@ -1,4 +1,4 @@
-Date: Saturday, 01-Jul-23 03:36:45 UTC
+Date: Sunday, 02-Jul-23 03:36:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -928,6 +928,7 @@ Date: Saturday, 01-Jul-23 03:36:45 UTC
 | [audio/py-musicbrainzngs](https://freshports.org/audio/py-musicbrainzngs) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-mutagen](https://freshports.org/audio/py-mutagen) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-opuslib](https://freshports.org/audio/py-opuslib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-playsound](https://freshports.org/audio/py-playsound) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pocketsphinx](https://freshports.org/audio/py-pocketsphinx) | DtxdF@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pulsectl](https://freshports.org/audio/py-pulsectl) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pyacoustid](https://freshports.org/audio/py-pyacoustid) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 01-Jul-23 03:36:45 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  25929 more ports
