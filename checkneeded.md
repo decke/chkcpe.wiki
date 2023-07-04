@@ -1,4 +1,4 @@
-Date: Monday, 03-Jul-23 03:25:04 UTC
+Date: Tuesday, 04-Jul-23 03:28:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1204,6 +1204,7 @@ Date: Monday, 03-Jul-23 03:25:04 UTC
 | [x11/nvidia-driver-470](https://freshports.org/x11/nvidia-driver-470) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nvidia:binary_graphics_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:display_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:gpu_display_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:unix_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:unix_graphic_driver:*:*:*:*:*:*:*:*` |
 | [x11/qt5-qev](https://freshports.org/x11/qt5-qev) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [x11/qt5-x11extras](https://freshports.org/x11/qt5-x11extras) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [x11/rio](https://freshports.org/x11/rio) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rio_project:rio:*:*:*:*:*:*:*:*` |
 | [x11/runner](https://freshports.org/x11/runner) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:github:runner:*:*:*:*:*:*:*:*` |
 | [x11/vdesk](https://freshports.org/x11/vdesk) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liveboxcloud:vdesk:*:*:*:*:*:*:*:*` |
 | [x11/xdm](https://freshports.org/x11/xdm) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xfree86_project:xdm:*:*:*:*:*:*:*:*` |
