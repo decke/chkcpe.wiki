@@ -1,4 +1,4 @@
-Date: Thursday, 06-Jul-23 03:34:50 UTC
+Date: Friday, 07-Jul-23 03:32:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -149,6 +149,7 @@ Date: Thursday, 06-Jul-23 03:34:50 UTC
 | [databases/php82-sqlite3](https://freshports.org/databases/php82-sqlite3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [databases/phppgadmin](https://freshports.org/databases/phppgadmin) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phppgadmin:phppgadmin:*:*:*:*:*:*:*:*` |
 | [databases/postgresql-jdbc](https://freshports.org/databases/postgresql-jdbc) | pgsql@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:postgresql:postgresql_jdbc_driver:*:*:*:*:*:*:*:*` |
+| [databases/postgresql-semver](https://freshports.org/databases/postgresql-semver) | ports@xanderio.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:npmjs:semver:*:*:*:*:*:*:*:*` |
 | [databases/py-redis3](https://freshports.org/databases/py-redis3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlite3](https://freshports.org/databases/py-sqlite3) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:python:*:*:*:*:*:*:*:*` `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlparse](https://freshports.org/databases/py-sqlparse) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` |
@@ -340,6 +341,7 @@ Date: Thursday, 06-Jul-23 03:34:50 UTC
 | [devel/py-poetry](https://freshports.org/devel/py-poetry) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python-poetry:poetry:*:*:*:*:*:*:*:*` |
 | [devel/py-pyyaml5](https://freshports.org/devel/py-pyyaml5) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pyyaml:pyyaml:*:*:*:*:*:*:*:*` |
 | [devel/py-schema](https://freshports.org/devel/py-schema) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schema_project:schema:*:*:*:*:*:*:*:*` |
+| [devel/py-semver](https://freshports.org/devel/py-semver) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:npmjs:semver:*:*:*:*:*:*:*:*` |
 | [devel/py-shapely](https://freshports.org/devel/py-shapely) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colorlib:shapely:*:*:*:*:*:*:*:*` |
 | [devel/py-subversion](https://freshports.org/devel/py-subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/py-typed-ast](https://freshports.org/devel/py-typed-ast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:typed_ast:*:*:*:*:*:*:*:*` |
@@ -727,7 +729,7 @@ Date: Thursday, 06-Jul-23 03:34:50 UTC
 | [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | m.muenz@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
-| [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:gotify:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:onlyoffice:server:*:*:*:*:*:*:*:*` |
+| [net-mgmt/glpi-plugins-fusioninventory-server](https://freshports.org/net-mgmt/glpi-plugins-fusioninventory-server) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:4d:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:go-vela:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:gotify:server:*:*:*:*:*:*:*:*` `cpe:2.3:a:onlyoffice:server:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icinga2](https://freshports.org/net-mgmt/icinga2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icingaweb2](https://freshports.org/net-mgmt/icingaweb2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga_web_2:*:*:*:*:*:*:*:*` |
 | [net-mgmt/kapacitor](https://freshports.org/net-mgmt/kapacitor) | cheffo@freebsd-bg.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:influxdata:kapacitor:*:*:*:*:*:*:*:*` |
