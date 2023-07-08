@@ -1,4 +1,4 @@
-Date: Friday, 07-Jul-23 03:32:07 UTC
+Date: Saturday, 08-Jul-23 03:30:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -64,6 +64,7 @@ Date: Friday, 07-Jul-23 03:32:07 UTC
 | [benchmarks/kdiskmark](https://freshports.org/benchmarks/kdiskmark) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdiskmark_project:kdiskmark:*:*:*:*:*:*:*:*` |
 | [benchmarks/netperf](https://freshports.org/benchmarks/netperf) | marius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netperf:netperf:*:*:*:*:*:*:*:*` |
 | [benchmarks/plow](https://freshports.org/benchmarks/plow) | nulldutra@proton.me | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plow_project:plow:*:*:*:*:*:*:*:*` |
+| [biology/bifrost](https://freshports.org/biology/bifrost) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:arm:bifrost:*:*:*:*:*:*:*:*` `cpe:2.3:a:xbifrost:bifrost:*:*:*:*:*:*:*:*` |
 | [cad/admesh](https://freshports.org/cad/admesh) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` |
 | [cad/freecad](https://freshports.org/cad/freecad) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freecadweb:freecad:*:*:*:*:*:*:*:*` |
 | [cad/kicad](https://freshports.org/cad/kicad) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kicad:eda:*:*:*:*:*:*:*:*` |
@@ -837,12 +838,14 @@ Date: Friday, 07-Jul-23 03:32:07 UTC
 | [print/gv](https://freshports.org/print/gv) | mbeis@xs4all.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gv:gv:*:*:*:*:*:*:*:*` |
 | [print/hplip](https://freshports.org/print/hplip) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hp:linux_imaging_and_printing_project:*:*:*:*:*:*:*:*` |
 | [print/linux-c7-cups-libs](https://freshports.org/print/linux-c7-cups-libs) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
+| [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf_project:pypdf:*:*:*:*:*:*:*:*` |
 | [print/py-pypdf2](https://freshports.org/print/py-pypdf2) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf2_project:pypdf2:*:*:*:*:*:*:*:*` |
 | [print/qt5-printsupport](https://freshports.org/print/qt5-printsupport) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [print/tex-luatex](https://freshports.org/print/tex-luatex) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:luatex_project:luatex:*:*:*:*:*:*:*:*` |
 | [science/dssp](https://freshports.org/science/dssp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teradata:dssp:*:*:*:*:*:*:*:*` |
 | [science/hdf5](https://freshports.org/science/hdf5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` |
 | [science/libtensorflow1](https://freshports.org/science/libtensorflow1) | freebsd-ports@otoh.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*` |
+| [science/orthanc](https://freshports.org/science/orthanc) | maintainer.freebsd@xpoundit.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:orthanc-server:orthanc:*:*:*:*:*:*:*:*` |
 | [science/py-access](https://freshports.org/science/py-access) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vmware:access:*:*:*:*:*:*:*:*` |
 | [science/py-pymatgen](https://freshports.org/science/py-pymatgen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pymatgen:pymatgen:*:*:*:*:*:*:*:*` |
 | [science/py-tensorflow](https://freshports.org/science/py-tensorflow) | amzo1337@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*` |
