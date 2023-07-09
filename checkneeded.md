@@ -1,4 +1,4 @@
-Date: Saturday, 08-Jul-23 03:30:54 UTC
+Date: Sunday, 09-Jul-23 03:33:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -239,7 +239,6 @@ Date: Saturday, 08-Jul-23 03:30:54 UTC
 | [devel/godot](https://freshports.org/devel/godot) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
 | [devel/godot-tools](https://freshports.org/devel/godot-tools) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
 | [devel/godot2](https://freshports.org/devel/godot2) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
-| [devel/godot2-tools](https://freshports.org/devel/godot2-tools) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
 | [devel/gogs](https://freshports.org/devel/gogs) | dmgk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gogits:gogs:*:*:*:*:*:*:*:*` |
 | [devel/hotspot](https://freshports.org/devel/hotspot) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdab:hotspot:*:*:*:*:*:*:*:*` |
 | [devel/hs-hpack](https://freshports.org/devel/hs-hpack) | haskell@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:hpack:*:*:*:*:*:*:*:*` |
