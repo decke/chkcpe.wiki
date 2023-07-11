@@ -1,4 +1,4 @@
-Date: Monday, 10-Jul-23 03:28:49 UTC
+Date: Tuesday, 11-Jul-23 03:20:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1373,6 +1373,7 @@ Date: Monday, 10-Jul-23 03:28:49 UTC
 | [biology/linux-foldingathome](https://freshports.org/biology/linux-foldingathome) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mafft](https://freshports.org/biology/mafft) | cartwright@asu.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mapm3](https://freshports.org/biology/mapm3) | tphilipp@potion-studios.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/mashmap](https://freshports.org/biology/mashmap) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/megahit](https://freshports.org/biology/megahit) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/metaeuk](https://freshports.org/biology/metaeuk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/migrate](https://freshports.org/biology/migrate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 10-Jul-23 03:28:49 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25970 more ports
+ 25973 more ports
