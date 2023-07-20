@@ -1,4 +1,4 @@
-Date: Wednesday, 19-Jul-23 04:12:54 UTC
+Date: Thursday, 20-Jul-23 03:01:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -451,7 +451,7 @@ Date: Wednesday, 19-Jul-23 04:12:54 UTC
 | [audio/calf-lv2](https://freshports.org/audio/calf-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cam](https://freshports.org/audio/cam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/caps-lv2](https://freshports.org/audio/caps-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/caps-plugins](https://freshports.org/audio/caps-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/caps-plugins](https://freshports.org/audio/caps-plugins) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cardinal](https://freshports.org/audio/cardinal) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/carla](https://freshports.org/audio/carla) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cava](https://freshports.org/audio/cava) | vendion@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -797,7 +797,7 @@ Date: Wednesday, 19-Jul-23 04:12:54 UTC
 | [audio/mp3val](https://freshports.org/audio/mp3val) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3wrap](https://freshports.org/audio/mp3wrap) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mpdas](https://freshports.org/audio/mpdas) | henrik@affekt.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/mpdcon](https://freshports.org/audio/mpdcon) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/mpdcon](https://freshports.org/audio/mpdcon) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mpdscribble](https://freshports.org/audio/mpdscribble) | freebsdbugs@tungol.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mpg123.el](https://freshports.org/audio/mpg123.el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mps](https://freshports.org/audio/mps) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 19-Jul-23 04:12:54 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25978 more ports
+ 25982 more ports
