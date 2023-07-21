@@ -1,4 +1,4 @@
-Date: Thursday, 20-Jul-23 03:01:05 UTC
+Date: Friday, 21-Jul-23 03:03:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -12,5 +12,5 @@ Date: Thursday, 20-Jul-23 03:01:05 UTC
 | [www/mod_auth_openidc](https://freshports.org/www/mod_auth_openidc) | zi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo-activesync](https://freshports.org/www/sogo-activesync) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [www/varnish6](https://freshports.org/www/varnish6) | feld@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/varnish6](https://freshports.org/www/varnish6) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish7](https://freshports.org/www/varnish7) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |

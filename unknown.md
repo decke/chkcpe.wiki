@@ -1,4 +1,4 @@
-Date: Thursday, 20-Jul-23 03:01:05 UTC
+Date: Friday, 21-Jul-23 03:03:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -126,7 +126,7 @@ Date: Thursday, 20-Jul-23 03:01:05 UTC
 | [archivers/p5-Compress-Raw-Zlib](https://freshports.org/archivers/p5-Compress-Raw-Zlib) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Snappy](https://freshports.org/archivers/p5-Compress-Snappy) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Zstd](https://freshports.org/archivers/p5-Compress-Zstd) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/p5-Gzip-Faster](https://freshports.org/archivers/p5-Gzip-Faster) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/p5-Gzip-Faster](https://freshports.org/archivers/p5-Gzip-Faster) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress](https://freshports.org/archivers/p5-IO-Compress) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress-Brotli](https://freshports.org/archivers/p5-IO-Compress-Brotli) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress-Lzf](https://freshports.org/archivers/p5-IO-Compress-Lzf) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -802,8 +802,8 @@ Date: Thursday, 20-Jul-23 03:01:05 UTC
 | [audio/mpg123.el](https://freshports.org/audio/mpg123.el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mps](https://freshports.org/audio/mps) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mpz](https://freshports.org/audio/mpz) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/murmur](https://freshports.org/audio/murmur) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/murmur-cli](https://freshports.org/audio/murmur-cli) | feld@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/murmur](https://freshports.org/audio/murmur) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/murmur-cli](https://freshports.org/audio/murmur-cli) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/muse-sequencer](https://freshports.org/audio/muse-sequencer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musepack](https://freshports.org/audio/musepack) | shoesoft@gmx.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musescore](https://freshports.org/audio/musescore) | adridg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
