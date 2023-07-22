@@ -1,4 +1,4 @@
-Date: Friday, 21-Jul-23 03:03:42 UTC
+Date: Saturday, 22-Jul-23 03:07:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1305,6 +1305,7 @@ Date: Friday, 21-Jul-23 03:03:42 UTC
 | [biology/bolt-lmm](https://freshports.org/biology/bolt-lmm) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bowtie](https://freshports.org/biology/bowtie) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bowtie2](https://freshports.org/biology/bowtie2) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/btllib](https://freshports.org/biology/btllib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bwa](https://freshports.org/biology/bwa) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/canu](https://freshports.org/biology/canu) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/cd-hit](https://freshports.org/biology/cd-hit) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1478,6 +1479,7 @@ Date: Friday, 21-Jul-23 03:03:42 UTC
 | [biology/rubygem-bio-executables](https://freshports.org/biology/rubygem-bio-executables) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/rubygem-bio-old-biofetch-emulator](https://freshports.org/biology/rubygem-bio-old-biofetch-emulator) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/rubygem-bio-shell](https://freshports.org/biology/rubygem-bio-shell) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/salmon](https://freshports.org/biology/salmon) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sam2pairwise](https://freshports.org/biology/sam2pairwise) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/samtools](https://freshports.org/biology/samtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/scrm](https://freshports.org/biology/scrm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1489,6 +1491,7 @@ Date: Friday, 21-Jul-23 03:03:42 UTC
 | [biology/seqio](https://freshports.org/biology/seqio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqkit](https://freshports.org/biology/seqkit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqtk](https://freshports.org/biology/seqtk) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/seqwish](https://freshports.org/biology/seqwish) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sigviewer](https://freshports.org/biology/sigviewer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sim4](https://freshports.org/biology/sim4) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/slclust](https://freshports.org/biology/slclust) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Friday, 21-Jul-23 03:03:42 UTC
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25982 more ports
+ 25992 more ports
