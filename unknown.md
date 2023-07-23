@@ -1,4 +1,4 @@
-Date: Saturday, 22-Jul-23 03:07:58 UTC
+Date: Sunday, 23-Jul-23 03:10:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -386,7 +386,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/GxSwitchlessWah-lv2](https://freshports.org/audio/GxSwitchlessWah-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/HVSC-Update](https://freshports.org/audio/HVSC-Update) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/Maaate](https://freshports.org/audio/Maaate) | saper@saper.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/a2jmidid](https://freshports.org/audio/a2jmidid) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/a2jmidid](https://freshports.org/audio/a2jmidid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/aacgain](https://freshports.org/audio/aacgain) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/abcde](https://freshports.org/audio/abcde) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/abcselect](https://freshports.org/audio/abcselect) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -401,7 +401,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/alienwah](https://freshports.org/audio/alienwah) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alo-lv2](https://freshports.org/audio/alo-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-plugins](https://freshports.org/audio/alsa-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/alsa-seq-server](https://freshports.org/audio/alsa-seq-server) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/alsa-seq-server](https://freshports.org/audio/alsa-seq-server) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-sndio](https://freshports.org/audio/alsa-sndio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-utils](https://freshports.org/audio/alsa-utils) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alure](https://freshports.org/audio/alure) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -621,7 +621,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/harp](https://freshports.org/audio/harp) | heckendorfc@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/headsetcontrol](https://freshports.org/audio/headsetcontrol) | Alexander88207@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hexter](https://freshports.org/audio/hexter) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/hpsjam](https://freshports.org/audio/hpsjam) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/hpsjam](https://freshports.org/audio/hpsjam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hts_engine-API](https://freshports.org/audio/hts_engine-API) | tomason510@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hydrogen](https://freshports.org/audio/hydrogen) | FreeBSD@ShaneWare.Biz | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/icecast-kh](https://freshports.org/audio/icecast-kh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -638,10 +638,10 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/invada-studio-plugins-lv2](https://freshports.org/audio/invada-studio-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ir-lv2](https://freshports.org/audio/ir-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack-example-tools](https://freshports.org/audio/jack-example-tools) | dev@submerge.ch | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/jack-keyboard](https://freshports.org/audio/jack-keyboard) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/jack-keyboard](https://freshports.org/audio/jack-keyboard) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jack-smf-utils](https://freshports.org/audio/jack-smf-utils) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/jack_ghero](https://freshports.org/audio/jack_ghero) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/jack_umidi](https://freshports.org/audio/jack_umidi) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/jack_ghero](https://freshports.org/audio/jack_ghero) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/jack_umidi](https://freshports.org/audio/jack_umidi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jacktrip](https://freshports.org/audio/jacktrip) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jalv](https://freshports.org/audio/jalv) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jalv-select](https://freshports.org/audio/jalv-select) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -761,7 +761,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/midi-matrix-lv2](https://freshports.org/audio/midi-matrix-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/midifile](https://freshports.org/audio/midifile) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/midiomatic-lv2](https://freshports.org/audio/midiomatic-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/midipp](https://freshports.org/audio/midipp) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/midipp](https://freshports.org/audio/midipp) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/midisharelight](https://freshports.org/audio/midisharelight) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/minimp3](https://freshports.org/audio/minimp3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mio2jack](https://freshports.org/audio/mio2jack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -934,7 +934,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/py-pyacoustid](https://freshports.org/audio/py-pyacoustid) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pyaudio](https://freshports.org/audio/py-pyaudio) | jaap@NLnetLabs.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pydub](https://freshports.org/audio/py-pydub) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/py-pyjacklib](https://freshports.org/audio/py-pyjacklib) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-pyjacklib](https://freshports.org/audio/py-pyjacklib) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pylast](https://freshports.org/audio/py-pylast) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pyliblo](https://freshports.org/audio/py-pyliblo) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-pymad](https://freshports.org/audio/py-pymad) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -955,7 +955,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/py-webrtcvad](https://freshports.org/audio/py-webrtcvad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-zita-audiotools](https://freshports.org/audio/py-zita-audiotools) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-zita-jacktools](https://freshports.org/audio/py-zita-jacktools) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/qaudiosonar](https://freshports.org/audio/qaudiosonar) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/qaudiosonar](https://freshports.org/audio/qaudiosonar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qjackcapture](https://freshports.org/audio/qjackcapture) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qjackctl](https://freshports.org/audio/qjackctl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qmidiarp](https://freshports.org/audio/qmidiarp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1105,8 +1105,8 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/vgmplay](https://freshports.org/audio/vgmplay) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vgmtools](https://freshports.org/audio/vgmtools) | beyert@cs.ucr.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vimpc](https://freshports.org/audio/vimpc) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/virtual_oss](https://freshports.org/audio/virtual_oss) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/virtual_oss_ctl](https://freshports.org/audio/virtual_oss_ctl) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/virtual_oss](https://freshports.org/audio/virtual_oss) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/virtual_oss_ctl](https://freshports.org/audio/virtual_oss_ctl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/visp-go](https://freshports.org/audio/visp-go) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vitunes](https://freshports.org/audio/vitunes) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vm-lv2](https://freshports.org/audio/vm-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1167,7 +1167,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [audio/zmusic](https://freshports.org/audio/zmusic) | kevans@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/zplugins-lv2](https://freshports.org/audio/zplugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/zrythm](https://freshports.org/audio/zrythm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/zynaddsubfx](https://freshports.org/audio/zynaddsubfx) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/zynaddsubfx](https://freshports.org/audio/zynaddsubfx) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/ali](https://freshports.org/benchmarks/ali) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/apib](https://freshports.org/benchmarks/apib) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/autobench](https://freshports.org/benchmarks/autobench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1232,7 +1232,7 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [benchmarks/pathload](https://freshports.org/benchmarks/pathload) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/pathrate](https://freshports.org/benchmarks/pathrate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/pear-Benchmark](https://freshports.org/benchmarks/pear-Benchmark) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/perftest](https://freshports.org/benchmarks/perftest) | hselasky@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/perftest](https://freshports.org/benchmarks/perftest) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/phoronix-test-suite](https://freshports.org/benchmarks/phoronix-test-suite) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/pipebench](https://freshports.org/benchmarks/pipebench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/polygraph](https://freshports.org/benchmarks/polygraph) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 22-Jul-23 03:07:58 UTC
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25992 more ports
+ 25993 more ports
