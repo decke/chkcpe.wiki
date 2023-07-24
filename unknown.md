@@ -1,4 +1,4 @@
-Date: Sunday, 23-Jul-23 03:10:54 UTC
+Date: Monday, 24-Jul-23 03:09:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 23-Jul-23 03:10:54 UTC
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25993 more ports
+ 25997 more ports
