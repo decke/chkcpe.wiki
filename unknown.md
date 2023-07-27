@@ -1,4 +1,4 @@
-Date: Wednesday, 26-Jul-23 03:09:43 UTC
+Date: Thursday, 27-Jul-23 03:01:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -527,7 +527,6 @@ Date: Wednesday, 26-Jul-23 03:09:43 UTC
 | [audio/fasttracker2](https://freshports.org/audio/fasttracker2) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fatfrog-lv2](https://freshports.org/audio/fatfrog-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/faudio](https://freshports.org/audio/faudio) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/faust-lv2](https://freshports.org/audio/faust-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/faustlive](https://freshports.org/audio/faustlive) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fcplay](https://freshports.org/audio/fcplay) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fdk-aac](https://freshports.org/audio/fdk-aac) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 26-Jul-23 03:09:43 UTC
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 25997 more ports
+ 25999 more ports

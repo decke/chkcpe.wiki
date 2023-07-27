@@ -1,4 +1,4 @@
-Date: Wednesday, 26-Jul-23 03:09:43 UTC
+Date: Thursday, 27-Jul-23 03:01:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -32,7 +32,8 @@ Date: Wednesday, 26-Jul-23 03:09:43 UTC
 | [archivers/zstd](https://freshports.org/archivers/zstd) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facebook:zstandard:*:*:*:*:*:*:*:*` |
 | [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:csound:csound:*:*:*:*:*:*:*:*` |
 | [audio/faad](https://freshports.org/audio/faad) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audiocoding:faad2:*:*:*:*:*:*:*:*` `cpe:2.3:a:faad2_project:faad2:*:*:*:*:*:*:*:*` |
-| [audio/faust](https://freshports.org/audio/faust) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
+| [audio/faust](https://freshports.org/audio/faust) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
+| [audio/faust-lv2](https://freshports.org/audio/faust-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
 | [audio/furnace](https://freshports.org/audio/furnace) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildearrow:furnace:*:*:*:*:*:*:*:*` `cpe:2.3:a:tidearrow:furnace:*:*:*:*:*:*:*:*` |
 | [audio/gnome-metronome](https://freshports.org/audio/gnome-metronome) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lightwitch:metronome:*:*:*:*:*:*:*:*` |
 | [audio/icecast](https://freshports.org/audio/icecast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icecast:icecast:*:*:*:*:*:*:*:*` |
