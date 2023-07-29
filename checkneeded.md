@@ -1,4 +1,4 @@
-Date: Friday, 28-Jul-23 02:58:08 UTC
+Date: Saturday, 29-Jul-23 02:53:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -158,7 +158,7 @@ Date: Friday, 28-Jul-23 02:58:08 UTC
 | [databases/qt5-sql](https://freshports.org/databases/qt5-sql) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-ibase](https://freshports.org/databases/qt5-sqldrivers-ibase) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-mysql](https://freshports.org/databases/qt5-sqldrivers-mysql) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
-| [databases/qt5-sqldrivers-odbc](https://freshports.org/databases/qt5-sqldrivers-odbc) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [databases/qt5-sqldrivers-odbc](https://freshports.org/databases/qt5-sqldrivers-odbc) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:odbc:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-pgsql](https://freshports.org/databases/qt5-sqldrivers-pgsql) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-sqlite2](https://freshports.org/databases/qt5-sqldrivers-sqlite2) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-sqlite3](https://freshports.org/databases/qt5-sqldrivers-sqlite3) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
