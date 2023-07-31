@@ -1,4 +1,4 @@
-Date: Sunday, 30-Jul-23 03:03:26 UTC
+Date: Monday, 31-Jul-23 03:00:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -627,7 +627,7 @@ Date: Sunday, 30-Jul-23 03:03:26 UTC
 | [audio/icegenerator](https://freshports.org/audio/icegenerator) | funkblaster@mail.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ices](https://freshports.org/audio/ices) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/id3el](https://freshports.org/audio/id3el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/id3mtag](https://freshports.org/audio/id3mtag) | squell@alumina.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/id3mtag](https://freshports.org/audio/id3mtag) | info@squell.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/id3tool](https://freshports.org/audio/id3tool) | gavin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/id3v2](https://freshports.org/audio/id3v2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/iir1](https://freshports.org/audio/iir1) | makc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 30-Jul-23 03:03:26 UTC
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26007 more ports
+ 26006 more ports
