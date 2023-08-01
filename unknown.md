@@ -1,4 +1,4 @@
-Date: Monday, 31-Jul-23 03:00:49 UTC
+Date: Tuesday, 01-Aug-23 03:07:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -342,8 +342,6 @@ Date: Monday, 31-Jul-23 03:00:49 UTC
 | [astro/py-sgp4](https://freshports.org/astro/py-sgp4) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-skyfield](https://freshports.org/astro/py-skyfield) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-skyfield-data](https://freshports.org/astro/py-skyfield-data) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/py-spacetrack](https://freshports.org/astro/py-spacetrack) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/py-spktype01](https://freshports.org/astro/py-spktype01) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-spktype21](https://freshports.org/astro/py-spktype21) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-sunpy](https://freshports.org/astro/py-sunpy) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/pykep](https://freshports.org/astro/pykep) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -367,6 +365,7 @@ Date: Monday, 31-Jul-23 03:00:49 UTC
 | [astro/swe](https://freshports.org/astro/swe) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tclgeomap](https://freshports.org/astro/tclgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/tkgeomap](https://freshports.org/astro/tkgeomap) | tcltk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/viking](https://freshports.org/astro/viking) | lantw44@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wcslib](https://freshports.org/astro/wcslib) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/weather](https://freshports.org/astro/weather) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmglobe](https://freshports.org/astro/wmglobe) | jd.fbsd@goneja.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Monday, 31-Jul-23 03:00:49 UTC
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26006 more ports
+ 26012 more ports
