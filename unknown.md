@@ -1,4 +1,4 @@
-Date: Tuesday, 01-Aug-23 03:07:46 UTC
+Date: Wednesday, 02-Aug-23 02:55:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -342,6 +342,8 @@ Date: Tuesday, 01-Aug-23 03:07:46 UTC
 | [astro/py-sgp4](https://freshports.org/astro/py-sgp4) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-skyfield](https://freshports.org/astro/py-skyfield) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-skyfield-data](https://freshports.org/astro/py-skyfield-data) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-spacetrack](https://freshports.org/astro/py-spacetrack) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-spktype01](https://freshports.org/astro/py-spktype01) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-spktype21](https://freshports.org/astro/py-spktype21) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-sunpy](https://freshports.org/astro/py-sunpy) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/pykep](https://freshports.org/astro/pykep) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Tuesday, 01-Aug-23 03:07:46 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26012 more ports
+ 26018 more ports
