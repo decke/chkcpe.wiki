@@ -1,4 +1,4 @@
-Date: Friday, 04-Aug-23 03:07:29 UTC
+Date: Saturday, 05-Aug-23 03:01:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -793,6 +793,7 @@ Date: Friday, 04-Aug-23 03:07:29 UTC
 | [net/libzmq3](https://freshports.org/net/libzmq3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |
 | [net/libzmq4](https://freshports.org/net/libzmq4) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |
 | [net/liveMedia](https://freshports.org/net/liveMedia) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:live555:liblivemedia:*:*:*:*:*:*:*:*` `cpe:2.3:a:live555:live555:*:*:*:*:*:*:*:*` |
+| [net/mercury](https://freshports.org/net/mercury) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:accenture:mercury:*:*:*:*:*:*:*:*` |
 | [net/minidlna](https://freshports.org/net/minidlna) | glebius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:readymedia_project:readymedia:*:*:*:*:*:*:*:*` |
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_server:*:*:*:*:*:*:*:*` |
 | [net/nats-streaming-server](https://freshports.org/net/nats-streaming-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_streaming_server:*:*:*:*:*:*:*:*` |
