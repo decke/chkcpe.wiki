@@ -1,4 +1,4 @@
-Date: Saturday, 05-Aug-23 03:01:35 UTC
+Date: Sunday, 06-Aug-23 02:52:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -418,6 +418,7 @@ Date: Saturday, 05-Aug-23 03:01:35 UTC
 | [dns/totd](https://freshports.org/dns/totd) | ed@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:totd_project:totd:*:*:*:*:*:*:*:*` |
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
 | [editors/amp](https://freshports.org/editors/amp) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cubecoders:amp:*:*:*:*:*:*:*:*` |
+| [editors/helix](https://freshports.org/editors/helix) | ashish@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:helix:*:*:*:*:*:*:*:*` |
 | [editors/nano](https://freshports.org/editors/nano) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` |
 | [editors/ox](https://freshports.org/editors/ox) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ox_project:ox:*:*:*:*:*:*:*:*` |
 | [editors/py-editorconfig](https://freshports.org/editors/py-editorconfig) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:editorconfig:editorconfig:*:*:*:*:*:*:*:*` |
