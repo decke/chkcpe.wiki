@@ -1,4 +1,4 @@
-Date: Sunday, 06-Aug-23 02:52:31 UTC
+Date: Monday, 07-Aug-23 02:59:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -909,6 +909,7 @@ Date: Sunday, 06-Aug-23 02:52:31 UTC
 | [audio/prelude-lv2](https://freshports.org/audio/prelude-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/psindustrializer](https://freshports.org/audio/psindustrializer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pt2-clone](https://freshports.org/audio/pt2-clone) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/puddletag](https://freshports.org/audio/puddletag) | DtxdF@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-module-sndio](https://freshports.org/audio/pulseaudio-module-sndio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-module-xrdp](https://freshports.org/audio/pulseaudio-module-xrdp) | meta@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pulseaudio-qt](https://freshports.org/audio/pulseaudio-qt) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 06-Aug-23 02:52:31 UTC
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26022 more ports
+ 26026 more ports
