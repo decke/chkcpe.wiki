@@ -1,4 +1,4 @@
-Date: Tuesday, 08-Aug-23 02:59:17 UTC
+Date: Wednesday, 09-Aug-23 02:58:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -276,6 +276,7 @@ Date: Tuesday, 08-Aug-23 02:59:17 UTC
 | [devel/p5-App-cpanminus](https://freshports.org/devel/p5-App-cpanminus) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:app\:\:cpanminus_project:app\:\:cpanminus:*:*:*:*:*:*:*:*` |
 | [devel/p5-Avro](https://freshports.org/devel/p5-Avro) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:avro:*:*:*:*:*:*:*:*` `cpe:2.3:a:avro_project:avro:*:*:*:*:*:*:*:*` |
 | [devel/p5-CPAN-Checksums](https://freshports.org/devel/p5-CPAN-Checksums) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cpan\:\:checksums_project:cpan\:\:checksums:*:*:*:*:*:*:*:*` |
+| [devel/p5-Clone](https://freshports.org/devel/p5-Clone) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:backupbliss:clone:*:*:*:*:*:*:*:*` |
 | [devel/p5-File-Path](https://freshports.org/devel/p5-File-Path) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file\:\:path_project:file\:\:path:*:*:*:*:*:*:*:*` |
 | [devel/p5-GraphQL](https://freshports.org/devel/p5-GraphQL) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silverstripe:graphql:*:*:*:*:*:*:*:*` |
 | [devel/p5-subversion](https://freshports.org/devel/p5-subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
@@ -949,6 +950,7 @@ Date: Tuesday, 08-Aug-23 02:59:17 UTC
 | [sysutils/cdrtools](https://freshports.org/sysutils/cdrtools) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cdrtools:cdrtools:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine](https://freshports.org/sysutils/cfengine) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine-devel](https://freshports.org/sysutils/cfengine-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
+| [sysutils/clone](https://freshports.org/sysutils/clone) | cyclaero@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:backupbliss:clone:*:*:*:*:*:*:*:*` |
 | [sysutils/cluster-glue](https://freshports.org/sysutils/cluster-glue) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clusterlabs:cluster_glue:*:*:*:*:*:*:*:*` |
 | [sysutils/docker-registry](https://freshports.org/sysutils/docker-registry) | freebsd@yapsoft.it | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:docker:docker_registry:*:*:*:*:*:*:*:*` |
 | [sysutils/e2fsprogs](https://freshports.org/sysutils/e2fsprogs) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ext2_filesystems_utilities:e2fsprogs:*:*:*:*:*:*:*:*` |
