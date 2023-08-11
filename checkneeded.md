@@ -1,4 +1,4 @@
-Date: Thursday, 10-Aug-23 03:12:27 UTC
+Date: Friday, 11-Aug-23 02:52:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -608,7 +608,6 @@ Date: Thursday, 10-Aug-23 03:12:27 UTC
 | [lang/gnu-cobol](https://freshports.org/lang/gnu-cobol) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` |
 | [lang/guile](https://freshports.org/lang/guile) | andrew@tao11.riddles.org.uk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:guile:*:*:*:*:*:*:*:*` |
 | [lang/jython](https://freshports.org/lang/jython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jython_project:jython:*:*:*:*:*:*:*:*` |
-| [lang/mono](https://freshports.org/lang/mono) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:mono:*:*:*:*:*:*:*:*` |
 | [lang/ocaml](https://freshports.org/lang/ocaml) | michipili@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
 | [lang/ocaml-nox11](https://freshports.org/lang/ocaml-nox11) | michipili@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
 | [lang/perl5.32](https://freshports.org/lang/perl5.32) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:larry_wall:perl:*:*:*:*:*:*:*:*` |
@@ -894,6 +893,7 @@ Date: Thursday, 10-Aug-23 03:12:27 UTC
 | [security/mbedtls](https://freshports.org/security/mbedtls) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:arm:mbed_tls:*:*:*:*:*:*:*:*` `cpe:2.3:a:mbed:mbedtls:*:*:*:*:*:*:*:*` |
 | [security/medusa](https://freshports.org/security/medusa) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pymedusa:medusa:*:*:*:*:*:*:*:*` |
 | [security/nss](https://freshports.org/security/nss) | gecko@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:nss:*:*:*:*:*:*:*:*` |
+| [security/nuclei](https://freshports.org/security/nuclei) | nulldutra@proton.me | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:projectdiscovery:nuclei:*:*:*:*:*:*:*:*` |
 | [security/opencryptoki](https://freshports.org/security/opencryptoki) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opencryptoki_project:opencryptoki:*:*:*:*:*:*:*:*` |
 | [security/opensaml](https://freshports.org/security/opensaml) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:internet2:opensaml:*:*:*:*:*:*:*:*` |
 | [security/p5-Crypt-JWT](https://freshports.org/security/p5-Crypt-JWT) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl_crypt\:\:jwt_project:perl_crypt\:\:jwt:*:*:*:*:*:*:*:*` |

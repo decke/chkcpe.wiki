@@ -1,4 +1,4 @@
-Date: Thursday, 10-Aug-23 03:12:27 UTC
+Date: Friday, 11-Aug-23 02:52:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1500,6 +1500,7 @@ Date: Thursday, 10-Aug-23 03:12:27 UTC
 | [biology/smithwaterman](https://freshports.org/biology/smithwaterman) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/snpeff](https://freshports.org/biology/snpeff) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/spoa](https://freshports.org/biology/spoa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/sra-tools](https://freshports.org/biology/sra-tools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/stacks](https://freshports.org/biology/stacks) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/star](https://freshports.org/biology/star) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/stringtie](https://freshports.org/biology/stringtie) | mzaki@e-mail.ne.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 10-Aug-23 03:12:27 UTC
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26044 more ports
+ 26047 more ports
