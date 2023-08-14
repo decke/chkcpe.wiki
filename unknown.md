@@ -1,4 +1,4 @@
-Date: Sunday, 13-Aug-23 02:47:47 UTC
+Date: Monday, 14-Aug-23 02:54:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -283,6 +283,7 @@ Date: Sunday, 13-Aug-23 02:47:47 UTC
 | [astro/opencpn](https://freshports.org/astro/opencpn) | ml@netfence.it | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/openuniverse](https://freshports.org/astro/openuniverse) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/oskar](https://freshports.org/astro/oskar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/osmium-tool](https://freshports.org/astro/osmium-tool) | ianthetechie@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/osmosis](https://freshports.org/astro/osmosis) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro](https://freshports.org/astro/p5-Astro) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-ADS](https://freshports.org/astro/p5-Astro-ADS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 13-Aug-23 02:47:47 UTC
 | [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26040 more ports
+ 26044 more ports
