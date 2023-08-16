@@ -1,4 +1,4 @@
-Date: Monday, 14-Aug-23 02:54:07 UTC
+Date: Wednesday, 16-Aug-23 02:48:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -685,7 +685,7 @@ Date: Monday, 14-Aug-23 02:54:07 UTC
 | [audio/libfilteraudio](https://freshports.org/audio/libfilteraudio) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libfishsound](https://freshports.org/audio/libfishsound) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libg722](https://freshports.org/audio/libg722) | ports@sippysoft.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/libgme](https://freshports.org/audio/libgme) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libgme](https://freshports.org/audio/libgme) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libgpod](https://freshports.org/audio/libgpod) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libinstpatch](https://freshports.org/audio/libinstpatch) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkcddb](https://freshports.org/audio/libkcddb) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 14-Aug-23 02:54:07 UTC
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26044 more ports
+ 26043 more ports
