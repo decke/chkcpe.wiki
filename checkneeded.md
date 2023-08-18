@@ -1,4 +1,4 @@
-Date: Thursday, 17-Aug-23 02:51:39 UTC
+Date: Friday, 18-Aug-23 02:48:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -194,7 +194,7 @@ Date: Thursday, 17-Aug-23 02:51:39 UTC
 | [deskutils/kmail](https://freshports.org/deskutils/kmail) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kmail:kmail:*:*:*:*:*:*:*:*` |
 | [deskutils/maliit-framework](https://freshports.org/deskutils/maliit-framework) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxt:framework:*:*:*:*:*:*:*:*` `cpe:2.3:a:silverstripe:framework:*:*:*:*:*:*:*:*` |
 | [deskutils/nextcloudclient](https://freshports.org/deskutils/nextcloudclient) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:desktop:*:*:*:*:*:*:*:*` |
-| [deskutils/notes](https://freshports.org/deskutils/notes) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hcltech:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:notes:*:*:*:*:*:*:*:*` |
+| [deskutils/notes](https://freshports.org/deskutils/notes) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hcltech:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:notes:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-evaluate](https://freshports.org/devel/R-cran-evaluate) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evaluate_project:evaluate:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-hms](https://freshports.org/devel/R-cran-hms) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hms_project:hms:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-mockery](https://freshports.org/devel/R-cran-mockery) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mockery_project:mockery:*:*:*:*:*:*:*:*` |
@@ -669,6 +669,7 @@ Date: Thursday, 17-Aug-23 02:51:39 UTC
 | [mail/roundcube-calendar-kolab](https://freshports.org/mail/roundcube-calendar-kolab) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [mail/sendmail](https://freshports.org/mail/sendmail) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eric_allman:sendmail:*:*:*:*:*:*:*:*` |
 | [mail/spamassassin](https://freshports.org/mail/spamassassin) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spamassassin:spamassassin:*:*:*:*:*:*:*:*` |
+| [mail/squirrelmail-notes-plugin](https://freshports.org/mail/squirrelmail-notes-plugin) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` |
 | [mail/ssmtp](https://freshports.org/mail/ssmtp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anibal_monsalve_salaz:ssmtp:*:*:*:*:*:*:*:*` `cpe:2.3:a:ssmtp:ssmtp:*:*:*:*:*:*:*:*` |
 | [mail/sylpheed](https://freshports.org/mail/sylpheed) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sylpheed:sylpheed:*:*:*:*:*:*:*:*` |
 | [mail/trojita](https://freshports.org/mail/trojita) | marco.broeder@posteo.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:trojita:*:*:*:*:*:*:*:*` |
@@ -1108,6 +1109,7 @@ Date: Thursday, 17-Aug-23 02:51:39 UTC
 | [www/newsboat](https://freshports.org/www/newsboat) | mt-bugs@markoturk.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:newsbeuter:newsbeuter:*:*:*:*:*:*:*:*` |
 | [www/nextcloud](https://freshports.org/www/nextcloud) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:nextcloud_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:server:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-deck](https://freshports.org/www/nextcloud-deck) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:deck:*:*:*:*:*:*:*:*` |
+| [www/nextcloud-notes](https://freshports.org/www/nextcloud-notes) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-tasks](https://freshports.org/www/nextcloud-tasks) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tasks:tasks:*:*:*:*:*:*:*:*` |
 | [www/node16](https://freshports.org/www/node16) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nodejs:nodejs:*:*:*:*:*:*:*:*` |
 | [www/nostromo](https://freshports.org/www/nostromo) | loox@e-shell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nazgul:nostromo:*:*:*:*:*:*:*:*` |
