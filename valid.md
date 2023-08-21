@@ -1,4 +1,4 @@
-Date: Sunday, 20-Aug-23 02:47:36 UTC
+Date: Monday, 21-Aug-23 02:53:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -34,7 +34,7 @@ Date: Sunday, 20-Aug-23 02:47:36 UTC
 | [archivers/php83-phar](https://freshports.org/archivers/php83-phar) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.0.b2:*:*:*:*:freebsd13:x64:0` |
 | [archivers/php83-zip](https://freshports.org/archivers/php83-zip) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.0.b2:*:*:*:*:freebsd13:x64:0` |
 | [archivers/php83-zlib](https://freshports.org/archivers/php83-zlib) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.0.b2:*:*:*:*:freebsd13:x64:0` |
-| [archivers/pigz](https://freshports.org/archivers/pigz) | delphij@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:zlib:pigz:2.7:*:*:*:*:freebsd13:x64:0` |
+| [archivers/pigz](https://freshports.org/archivers/pigz) | delphij@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:zlib:pigz:2.8:*:*:*:*:freebsd13:x64:0` |
 | [archivers/ppmd](https://freshports.org/archivers/ppmd) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ppmd_project:ppmd:20050811:*:*:*:*:freebsd13:x64:0` |
 | [archivers/pxz](https://freshports.org/archivers/pxz) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pxz_project:pxz:0.20220509:*:*:*:*:freebsd13:x64:0` |
 | [archivers/py-brotli](https://freshports.org/archivers/py-brotli) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:google:brotli:1.0.9:*:*:*:*:freebsd13:x64:1` |
