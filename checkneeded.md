@@ -1,4 +1,4 @@
-Date: Monday, 21-Aug-23 02:53:29 UTC
+Date: Tuesday, 22-Aug-23 02:48:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -153,6 +153,7 @@ Date: Monday, 21-Aug-23 02:53:29 UTC
 | [databases/postgresql-jdbc](https://freshports.org/databases/postgresql-jdbc) | pgsql@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:postgresql:postgresql_jdbc_driver:*:*:*:*:*:*:*:*` |
 | [databases/postgresql-semver](https://freshports.org/databases/postgresql-semver) | ports@xanderio.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:npmjs:semver:*:*:*:*:*:*:*:*` |
 | [databases/py-redis3](https://freshports.org/databases/py-redis3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
+| [databases/py-redis4](https://freshports.org/databases/py-redis4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlite3](https://freshports.org/databases/py-sqlite3) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:python:*:*:*:*:*:*:*:*` `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlparse](https://freshports.org/databases/py-sqlparse) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sql](https://freshports.org/databases/qt5-sql) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
