@@ -1,4 +1,4 @@
-Date: Tuesday, 22-Aug-23 02:48:09 UTC
+Date: Wednesday, 23-Aug-23 02:53:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1197,6 +1197,7 @@ Date: Tuesday, 22-Aug-23 02:48:09 UTC
 | [www/tinymce](https://freshports.org/www/tinymce) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tiny:tinymce:*:*:*:*:*:*:*:*` |
 | [www/tomcat-native](https://freshports.org/www/tomcat-native) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:tomcat_native:*:*:*:*:*:*:*:*` |
 | [www/trac-devel](https://freshports.org/www/trac-devel) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:edgewall_software:trac:*:*:*:*:*:*:*:*` `cpe:2.3:a:trac:trac:*:*:*:*:*:*:*:*` |
+| [www/trunk](https://freshports.org/www/trunk) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ruby-lang:trunk:*:*:*:*:*:*:*:*` |
 | [www/w3m](https://freshports.org/www/w3m) | nobutaka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3m:w3m:*:*:*:*:*:*:*:*` |
 | [www/webbrowser](https://freshports.org/www/webbrowser) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webbrowser_project:webbrowser:*:*:*:*:*:*:*:*` |
 | [www/webkit2-gtk3](https://freshports.org/www/webkit2-gtk3) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webkitgtk:webkitgtk\+:*:*:*:*:*:*:*:*` |
