@@ -1,4 +1,4 @@
-Date: Sunday, 27-Aug-23 02:48:19 UTC
+Date: Monday, 28-Aug-23 02:49:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -105,7 +105,6 @@ Date: Sunday, 27-Aug-23 02:48:19 UTC
 | [databases/mantis](https://freshports.org/databases/mantis) | zab@zltech.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mantis:mantis:*:*:*:*:*:*:*:*` `cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*:*` |
 | [databases/mariadb-connector-c](https://freshports.org/databases/mariadb-connector-c) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mariadb:connector\/c:*:*:*:*:*:*:*:*` |
 | [databases/memcached](https://freshports.org/databases/memcached) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcachedb:memcached:*:*:*:*:*:*:*:*` |
-| [databases/mysql-connector-java](https://freshports.org/databases/mysql-connector-java) | ultima@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_connector\/j:*:*:*:*:*:*:*:*` |
 | [databases/mysql-connector-java51](https://freshports.org/databases/mysql-connector-java51) | ultima@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_connector\/j:*:*:*:*:*:*:*:*` |
 | [databases/mysql57-client](https://freshports.org/databases/mysql57-client) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
 | [databases/mysql57-server](https://freshports.org/databases/mysql57-server) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
