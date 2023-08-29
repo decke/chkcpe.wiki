@@ -1,4 +1,4 @@
-Date: Monday, 28-Aug-23 02:49:52 UTC
+Date: Tuesday, 29-Aug-23 03:17:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1559,6 +1559,7 @@ Date: Monday, 28-Aug-23 02:49:52 UTC
 | [cad/gds3d](https://freshports.org/cad/gds3d) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gdscpp](https://freshports.org/cad/gdscpp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gdsreader](https://freshports.org/cad/gdsreader) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/gdstk](https://freshports.org/cad/gdstk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gdt](https://freshports.org/cad/gdt) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/geda](https://freshports.org/cad/geda) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ghdl](https://freshports.org/cad/ghdl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1622,6 +1623,7 @@ Date: Monday, 28-Aug-23 02:49:52 UTC
 | [cad/py-edalize](https://freshports.org/cad/py-edalize) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-ezdxf](https://freshports.org/cad/py-ezdxf) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-gdspy](https://freshports.org/cad/py-gdspy) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-gdstk](https://freshports.org/cad/py-gdstk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-gmsh](https://freshports.org/cad/py-gmsh) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-lcapy](https://freshports.org/cad/py-lcapy) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-ocp](https://freshports.org/cad/py-ocp) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Monday, 28-Aug-23 02:49:52 UTC
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26039 more ports
+ 26042 more ports
