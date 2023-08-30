@@ -1,4 +1,4 @@
-Date: Tuesday, 29-Aug-23 03:17:30 UTC
+Date: Wednesday, 30-Aug-23 02:55:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 29-Aug-23 03:17:30 UTC
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26042 more ports
+ 26045 more ports
