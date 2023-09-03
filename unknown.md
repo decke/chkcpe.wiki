@@ -1,4 +1,4 @@
-Date: Saturday, 02-Sep-23 02:51:02 UTC
+Date: Sunday, 03-Sep-23 02:55:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 02-Sep-23 02:51:02 UTC
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26060 more ports
+ 26063 more ports

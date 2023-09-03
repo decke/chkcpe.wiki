@@ -1,4 +1,4 @@
-Date: Saturday, 02-Sep-23 02:51:02 UTC
+Date: Sunday, 03-Sep-23 02:55:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -236,6 +236,7 @@ Date: Saturday, 02-Sep-23 02:51:02 UTC
 | [devel/fbthrift](https://freshports.org/devel/fbthrift) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facebook:thrift:*:*:*:*:*:*:*:*` |
 | [devel/flatcc](https://freshports.org/devel/flatcc) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flatcc_project:flatcc:*:*:*:*:*:*:*:*` |
 | [devel/fossil](https://freshports.org/devel/fossil) | gahr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fossil_scm:fossil:*:*:*:*:*:*:*:*` |
+| [devel/fossology-nomos-standalone](https://freshports.org/devel/fossology-nomos-standalone) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:fossology:*:*:*:*:*:*:*:*` |
 | [devel/gconf2](https://freshports.org/devel/gconf2) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gconf:*:*:*:*:*:*:*:*` |
 | [devel/git](https://freshports.org/devel/git) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` |
 | [devel/git-gui](https://freshports.org/devel/git-gui) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` |
