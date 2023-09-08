@@ -1,4 +1,4 @@
-Date: Thursday, 07-Sep-23 02:54:51 UTC
+Date: Friday, 08-Sep-23 02:48:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1198,6 +1198,7 @@ Date: Thursday, 07-Sep-23 02:54:51 UTC
 | [www/sogo2](https://freshports.org/www/sogo2) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inverse:sogo:*:*:*:*:*:*:*:*` |
 | [www/sogo2-activesync](https://freshports.org/www/sogo2-activesync) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inverse:sogo:*:*:*:*:*:*:*:*` |
 | [www/squid](https://freshports.org/www/squid) | timp87@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squid:squid:*:*:*:*:*:*:*:*` |
+| [www/suitecrm](https://freshports.org/www/suitecrm) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:salesagility:suitecrm:*:*:*:*:*:*:*:*` |
 | [www/threejs](https://freshports.org/www/threejs) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:three_project:three:*:*:*:*:*:*:*:*` |
 | [www/thttpd](https://freshports.org/www/thttpd) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:acme_labs:thttpd:*:*:*:*:*:*:*:*` |
 | [www/tidy](https://freshports.org/www/tidy) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:htacg:tidy:*:*:*:*:*:*:*:*` |
