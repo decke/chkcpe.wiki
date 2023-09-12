@@ -1,4 +1,4 @@
-Date: Monday, 11-Sep-23 02:51:00 UTC
+Date: Tuesday, 12-Sep-23 02:54:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -13,7 +13,7 @@ Date: Monday, 11-Sep-23 02:51:00 UTC
 | [devel/pycharm-pro](https://freshports.org/devel/pycharm-pro) | rm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:jetbrains:pycharm-pro:2023.2.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/pyenv](https://freshports.org/devel/pyenv) | olgeni@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pyenv_project:pyenv:2.3.26:*:*:*:*:freebsd13:x64:0` |
 | [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cocoon:cocoon:1.2.15:*:*:*:*:freebsd13:x64:0` |
-| [devel/rubygem-kt-paperclip-rails61](https://freshports.org/devel/rubygem-kt-paperclip-rails61) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:thoughtbot:kt-paperclip:7.2.0:*:*:*:*:freebsd13:x64:0` |
+| [devel/rubygem-kt-paperclip-rails61](https://freshports.org/devel/rubygem-kt-paperclip-rails61) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:thoughtbot:kt-paperclip:7.2.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/zycore-c](https://freshports.org/devel/zycore-c) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zyantific:zycore-c:1.4.1:*:*:*:*:freebsd13:x64:0` |
 | [finance/frontaccounting24](https://freshports.org/finance/frontaccounting24) | james@elstone.net | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:frontaccounting24:frontaccounting24:2.4.11:*:*:*:*:freebsd13:x64:0` |
 | [graphics/gdk-pixbuf2-xlib](https://freshports.org/graphics/gdk-pixbuf2-xlib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-xlib:2.40.2:*:*:*:*:freebsd13:x64:1` |

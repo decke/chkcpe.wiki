@@ -1,4 +1,4 @@
-Date: Monday, 11-Sep-23 02:51:00 UTC
+Date: Tuesday, 12-Sep-23 02:54:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -522,7 +522,6 @@ Date: Monday, 11-Sep-23 02:51:00 UTC
 | [graphics/netpbm](https://freshports.org/graphics/netpbm) | leres@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netpbm:netpbm:*:*:*:*:*:*:*:*` |
 | [graphics/ocaml-cairo](https://freshports.org/graphics/ocaml-cairo) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
 | [graphics/openexr](https://freshports.org/graphics/openexr) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ilm:openexr:*:*:*:*:*:*:*:*` |
-| [graphics/openexr-website-docs](https://freshports.org/graphics/openexr-website-docs) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openexr:openexr:*:*:*:*:*:*:*:*` |
 | [graphics/openimageio](https://freshports.org/graphics/openimageio) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openimageio:openimageio:*:*:*:*:*:*:*:*` |
 | [graphics/optipng](https://freshports.org/graphics/optipng) | tom@hur.st | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cosmin_truta:optipng:*:*:*:*:*:*:*:*` |
 | [graphics/ospray](https://freshports.org/graphics/ospray) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:ospray:*:*:*:*:*:*:*:*` |
