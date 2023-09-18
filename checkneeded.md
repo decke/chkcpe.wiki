@@ -1,4 +1,4 @@
-Date: Sunday, 17-Sep-23 02:51:21 UTC
+Date: Monday, 18-Sep-23 02:51:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1092,6 +1092,7 @@ Date: Sunday, 17-Sep-23 02:51:21 UTC
 | [www/aria2](https://freshports.org/www/aria2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tatsuhiro_tsujikawa:aria2:*:*:*:*:*:*:*:*` |
 | [www/awstats](https://freshports.org/www/awstats) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awstats:awstats:*:*:*:*:*:*:*:*` |
 | [www/bolt](https://freshports.org/www/bolt) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bolt:bolt_cms:*:*:*:*:*:*:*:*` |
+| [www/dasherr](https://freshports.org/www/dasherr) | DtxdF@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dasherr_project:dasherr:*:*:*:*:*:*:*:*` |
 | [www/dojo](https://freshports.org/www/dojo) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dojotoolkit:dojo:*:*:*:*:*:*:*:*` |
 | [www/dokuwiki](https://freshports.org/www/dokuwiki) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wiki:dokuwiki:*:*:*:*:*:*:*:*` |
 | [www/drill](https://freshports.org/www/drill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:drill:*:*:*:*:*:*:*:*` |
