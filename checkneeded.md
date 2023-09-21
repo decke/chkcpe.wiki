@@ -1,4 +1,4 @@
-Date: Wednesday, 20-Sep-23 02:52:31 UTC
+Date: Thursday, 21-Sep-23 02:48:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -647,8 +647,6 @@ Date: Wednesday, 20-Sep-23 02:52:31 UTC
 | [mail/balsa](https://freshports.org/mail/balsa) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stuart_parmenter:balsa:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter](https://freshports.org/mail/bogofilter) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter-sqlite](https://freshports.org/mail/bogofilter-sqlite) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
-| [mail/cyrus-imapd23](https://freshports.org/mail/cyrus-imapd23) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
-| [mail/cyrus-imapd24](https://freshports.org/mail/cyrus-imapd24) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
 | [mail/cyrus-imapd25](https://freshports.org/mail/cyrus-imapd25) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
 | [mail/cyrus-imapd30](https://freshports.org/mail/cyrus-imapd30) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
 | [mail/cyrus-imapd32](https://freshports.org/mail/cyrus-imapd32) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
