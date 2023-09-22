@@ -1,4 +1,4 @@
-Date: Thursday, 21-Sep-23 02:48:46 UTC
+Date: Friday, 22-Sep-23 02:51:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -796,6 +796,7 @@ Date: Thursday, 21-Sep-23 02:48:46 UTC
 | [net/ceph14](https://freshports.org/net/ceph14) | wjw@digiware.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ceph:ceph:*:*:*:*:*:*:*:*` `cpe:2.3:a:ceph_project:ceph:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ceph:*:*:*:*:*:*:*:*` |
 | [net/charm](https://freshports.org/net/charm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jhu:charm:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:charm:*:*:*:*:*:*:*:*` |
 | [net/chrony](https://freshports.org/net/chrony) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chrony_project:chrony:*:*:*:*:*:*:*:*` |
+| [net/croc](https://freshports.org/net/croc) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schollz:croc:*:*:*:*:*:*:*:*` |
 | [net/dhcpcd](https://freshports.org/net/dhcpcd) | driesm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:roy_marples:dhcpcd:*:*:*:*:*:*:*:*` |
 | [net/dpdk](https://freshports.org/net/dpdk) | bruce.richardson@intel.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dpdk:data_plane_development_kit:*:*:*:*:*:*:*:*` |
 | [net/freeswitch](https://freshports.org/net/freeswitch) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:signalwire:freeswitch:*:*:*:*:*:*:*:*` |

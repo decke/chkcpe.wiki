@@ -1,4 +1,4 @@
-Date: Thursday, 21-Sep-23 02:48:46 UTC
+Date: Friday, 22-Sep-23 02:51:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 21-Sep-23 02:48:46 UTC
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26128 more ports
+ 26130 more ports
