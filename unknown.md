@@ -1,4 +1,4 @@
-Date: Saturday, 23-Sep-23 02:46:24 UTC
+Date: Sunday, 24-Sep-23 02:57:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -729,6 +729,7 @@ Date: Saturday, 23-Sep-23 02:46:24 UTC
 | [audio/linux-c7-sdl_mixer](https://freshports.org/audio/linux-c7-sdl_mixer) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linux-laudio](https://freshports.org/audio/linux-laudio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linuxsampler](https://freshports.org/audio/linuxsampler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/linuxwave](https://freshports.org/audio/linuxwave) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liquidsfz](https://freshports.org/audio/liquidsfz) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/listener](https://freshports.org/audio/listener) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/littlefly-lv2](https://freshports.org/audio/littlefly-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 23-Sep-23 02:46:24 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26144 more ports
+ 26142 more ports
