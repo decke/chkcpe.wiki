@@ -1,4 +1,4 @@
-Date: Tuesday, 26-Sep-23 02:58:10 UTC
+Date: Wednesday, 27-Sep-23 02:51:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -265,6 +265,7 @@ Date: Tuesday, 26-Sep-23 02:58:10 UTC
 | [devel/libgit2](https://freshports.org/devel/libgit2) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libgit2_project:libgit2:*:*:*:*:*:*:*:*` |
 | [devel/libgsf](https://freshports.org/devel/libgsf) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libgsf:libgsf:*:*:*:*:*:*:*:*` |
 | [devel/libkiwix](https://freshports.org/devel/libkiwix) | olce.freebsd.ports@certner.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kiwix:libkiwix:*:*:*:*:*:*:*:*` |
+| [devel/librest](https://freshports.org/devel/librest) | cmt@burggraben.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plone:rest:*:*:*:*:*:*:*:*` |
 | [devel/libtextstyle](https://freshports.org/devel/libtextstyle) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gettext:*:*:*:*:*:*:*:*` |
 | [devel/libuv](https://freshports.org/devel/libuv) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libuv_project:libuv:*:*:*:*:*:*:*:*` |
 | [devel/libvirt](https://freshports.org/devel/libvirt) | novel@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvirt:libvirt:*:*:*:*:*:*:*:*` |
@@ -902,6 +903,7 @@ Date: Tuesday, 26-Sep-23 02:58:10 UTC
 | [security/gnutls](https://freshports.org/security/gnutls) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnutls:gnutls:*:*:*:*:*:*:*:*` |
 | [security/gost-engine](https://freshports.org/security/gost-engine) | eugen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gost_engine_project:gost_engine:*:*:*:*:*:*:*:*` |
 | [security/heimdal](https://freshports.org/security/heimdal) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:h5l:heimdal:*:*:*:*:*:*:*:*` `cpe:2.3:a:heimdal:heimdal:*:*:*:*:*:*:*:*` `cpe:2.3:a:kth:heimdal:*:*:*:*:*:*:*:*` |
+| [security/hydra](https://freshports.org/security/hydra) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:iohk:hydra:*:*:*:*:*:*:*:*` |
 | [security/keepassxc](https://freshports.org/security/keepassxc) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keepassxc:keepassxc:*:*:*:*:*:*:*:*` |
 | [security/krb5](https://freshports.org/security/krb5) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mit:kerberos_5:*:*:*:*:*:*:*:*` |
 | [security/krb5-119](https://freshports.org/security/krb5-119) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mit:kerberos_5:*:*:*:*:*:*:*:*` |
