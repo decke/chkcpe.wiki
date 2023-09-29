@@ -1,4 +1,4 @@
-Date: Thursday, 28-Sep-23 02:49:13 UTC
+Date: Friday, 29-Sep-23 02:51:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -405,6 +405,7 @@ Date: Thursday, 28-Sep-23 02:49:13 UTC
 | [devel/rubygem-actionview70](https://freshports.org/devel/rubygem-actionview70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-bson](https://freshports.org/devel/rubygem-bson) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:bson:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-console](https://freshports.org/devel/rubygem-console) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:console_project:console:*:*:*:*:*:*:*:*` `cpe:2.3:a:minio:console:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-find](https://freshports.org/devel/rubygem-find) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:find_project:find:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-gems](https://freshports.org/devel/rubygem-gems) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubygems:rubygems:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-generator](https://freshports.org/devel/rubygem-generator) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:generator_project:generator:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-google-protobuf](https://freshports.org/devel/rubygem-google-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
@@ -1022,6 +1023,7 @@ Date: Thursday, 28-Sep-23 02:49:13 UTC
 | [sysutils/tmux](https://freshports.org/sysutils/tmux) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/tmux23](https://freshports.org/sysutils/tmux23) | 000.fbsd@quip.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/triton](https://freshports.org/sysutils/triton) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:triton_project:triton:*:*:*:*:*:*:*:*` |
+| [sysutils/ttyd](https://freshports.org/sysutils/ttyd) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ttyd_project:ttyd:*:*:*:*:*:*:*:*` |
 | [sysutils/turbostat](https://freshports.org/sysutils/turbostat) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linux:linux_kernel:*:*:*:*:*:*:*:*` |
 | [sysutils/uptimed](https://freshports.org/sysutils/uptimed) | pkubaj@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:uptimed_project:uptimed:*:*:*:*:*:*:*:*` |
 | [sysutils/usermin](https://freshports.org/sysutils/usermin) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:usermin:usermin:*:*:*:*:*:*:*:*` |
