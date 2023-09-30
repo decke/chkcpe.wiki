@@ -1,4 +1,4 @@
-Date: Friday, 29-Sep-23 02:51:23 UTC
+Date: Saturday, 30-Sep-23 02:54:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -447,7 +447,6 @@ Date: Friday, 29-Sep-23 02:51:23 UTC
 | [audio/bsequencer-lv2](https://freshports.org/audio/bsequencer-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bshapr-lv2](https://freshports.org/audio/bshapr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bslizr-lv2](https://freshports.org/audio/bslizr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/cadence](https://freshports.org/audio/cadence) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/calf-lv2](https://freshports.org/audio/calf-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cam](https://freshports.org/audio/cam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/caps-lv2](https://freshports.org/audio/caps-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Friday, 29-Sep-23 02:51:23 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26144 more ports
+ 26136 more ports
