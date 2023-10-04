@@ -1,4 +1,4 @@
-Date: Tuesday, 03-Oct-23 03:00:45 UTC
+Date: Wednesday, 04-Oct-23 02:59:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -983,7 +983,7 @@ Date: Tuesday, 03-Oct-23 03:00:45 UTC
 | [shells/zsh](https://freshports.org/shells/zsh) | bapt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zsh_project:zsh:*:*:*:*:*:*:*:*` |
 | [sysutils/afflib](https://freshports.org/sysutils/afflib) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:afflib:afflib:*:*:*:*:*:*:*:*` |
 | [sysutils/amazon-ssm-agent](https://freshports.org/sysutils/amazon-ssm-agent) | cperciva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:amazon:amazon_ssm_agent:*:*:*:*:*:*:*:*` |
-| [sysutils/ansible](https://freshports.org/sysutils/ansible) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
+| [sysutils/ansible](https://freshports.org/sysutils/ansible) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
 | [sysutils/apcupsd](https://freshports.org/sysutils/apcupsd) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apc:apcupsd:*:*:*:*:*:*:*:*` |
 | [sysutils/async](https://freshports.org/sysutils/async) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
 | [sysutils/bacula13-docs](https://freshports.org/sysutils/bacula13-docs) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bacula:bacula:*:*:*:*:*:*:*:*` |
@@ -1020,7 +1020,7 @@ Date: Tuesday, 03-Oct-23 03:00:45 UTC
 | [sysutils/php82-posix](https://freshports.org/sysutils/php82-posix) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [sysutils/podman](https://freshports.org/sysutils/podman) | dfr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:podman_project:podman:*:*:*:*:*:*:*:*` |
 | [sysutils/polkit](https://freshports.org/sysutils/polkit) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:polkit:*:*:*:*:*:*:*:*` |
-| [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
+| [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
 | [sysutils/py-director](https://freshports.org/sysutils/py-director) | DtxdF@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:bluecoat:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:enhydra:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:hp:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:macromedia:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:verodin:director:*:*:*:*:*:*:*:*` |
 | [sysutils/py-glances](https://freshports.org/sysutils/py-glances) | gasol.wu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:glances_project:glances:*:*:*:*:*:*:*:*` |
 | [sysutils/py-keep](https://freshports.org/sysutils/py-keep) | DtxdF@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keep_project:keep:*:*:*:*:*:*:*:*` |
