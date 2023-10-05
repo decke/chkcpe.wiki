@@ -1,4 +1,4 @@
-Date: Wednesday, 04-Oct-23 02:59:43 UTC
+Date: Thursday, 05-Oct-23 02:54:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1099,6 +1099,7 @@ Date: Wednesday, 04-Oct-23 02:59:43 UTC
 | [textproc/qt5-xmlpatterns](https://freshports.org/textproc/qt5-xmlpatterns) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-diffy](https://freshports.org/textproc/rubygem-diffy) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diffy_project:diffy:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-elasticsearch7](https://freshports.org/textproc/rubygem-elasticsearch7) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
+| [textproc/rubygem-prism](https://freshports.org/textproc/rubygem-prism) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prismjs:prism:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-terser](https://freshports.org/textproc/rubygem-terser) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-terser11](https://freshports.org/textproc/rubygem-terser11) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/sonic](https://freshports.org/textproc/sonic) | mikael@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonic_project:sonic:*:*:*:*:*:*:*:*` |
