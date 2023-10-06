@@ -1,4 +1,4 @@
-Date: Thursday, 05-Oct-23 02:54:19 UTC
+Date: Friday, 06-Oct-23 02:50:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -258,6 +258,7 @@ Date: Thursday, 05-Oct-23 02:54:19 UTC
 | [devel/hotspot](https://freshports.org/devel/hotspot) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdab:hotspot:*:*:*:*:*:*:*:*` |
 | [devel/hs-hpack](https://freshports.org/devel/hs-hpack) | haskell@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:hpack:*:*:*:*:*:*:*:*` |
 | [devel/hyperscan](https://freshports.org/devel/hyperscan) | vsevolod@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:hyperscan:*:*:*:*:*:*:*:*` |
+| [devel/immer](https://freshports.org/devel/immer) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:immer_project:immer:*:*:*:*:*:*:*:*` |
 | [devel/jech-dht](https://freshports.org/devel/jech-dht) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dht_project:dht:*:*:*:*:*:*:*:*` |
 | [devel/jetbrains-sqlite](https://freshports.org/devel/jetbrains-sqlite) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [devel/juce](https://freshports.org/devel/juce) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:juce:juce:*:*:*:*:*:*:*:*` |
@@ -814,7 +815,6 @@ Date: Thursday, 05-Oct-23 02:54:19 UTC
 | [net/dhcpcd](https://freshports.org/net/dhcpcd) | driesm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:roy_marples:dhcpcd:*:*:*:*:*:*:*:*` |
 | [net/dpdk](https://freshports.org/net/dpdk) | bruce.richardson@intel.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dpdk:data_plane_development_kit:*:*:*:*:*:*:*:*` |
 | [net/freeswitch](https://freshports.org/net/freeswitch) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:signalwire:freeswitch:*:*:*:*:*:*:*:*` |
-| [net/frr7](https://freshports.org/net/frr7) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frrouting:frrouting:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:free_range_routing:*:*:*:*:*:*:*:*` |
 | [net/gamenetworkingsockets](https://freshports.org/net/gamenetworkingsockets) | kpedersen@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:valvesoftware:game_networking_sockets:*:*:*:*:*:*:*:*` |
 | [net/keycloak](https://freshports.org/net/keycloak) | freebsd@rheinwolf.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keycloak:keycloak:*:*:*:*:*:*:*:*` |
 | [net/krill](https://freshports.org/net/krill) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nlnetlabs:krill:*:*:*:*:*:*:*:*` |
@@ -1248,6 +1248,9 @@ Date: Thursday, 05-Oct-23 02:54:19 UTC
 | [x11-themes/cursor-chameleon-white](https://freshports.org/x11-themes/cursor-chameleon-white) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chameleon_project:chameleon:*:*:*:*:*:*:*:*` |
 | [x11-themes/gnome-icons-iris](https://freshports.org/x11-themes/gnome-icons-iris) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dfir-iris:iris:*:*:*:*:*:*:*:*` |
 | [x11-themes/gtk-equinox-engine](https://freshports.org/x11-themes/gtk-equinox-engine) | grembo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:equinox:*:*:*:*:*:*:*:*` |
+| [x11-themes/gtk-oxygen-engine](https://freshports.org/x11-themes/gtk-oxygen-engine) | rakuco@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:soflyy:oxygen:*:*:*:*:*:*:*:*` |
+| [x11-themes/gtk3-oxygen-engine](https://freshports.org/x11-themes/gtk3-oxygen-engine) | rakuco@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:soflyy:oxygen:*:*:*:*:*:*:*:*` |
+| [x11-themes/plasma5-oxygen](https://freshports.org/x11-themes/plasma5-oxygen) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:soflyy:oxygen:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/gtk20](https://freshports.org/x11-toolkits/gtk20) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/gtk30](https://freshports.org/x11-toolkits/gtk30) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/gtk40](https://freshports.org/x11-toolkits/gtk40) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
