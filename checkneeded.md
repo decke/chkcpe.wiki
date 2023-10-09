@@ -1,4 +1,4 @@
-Date: Sunday, 08-Oct-23 02:52:32 UTC
+Date: Monday, 09-Oct-23 02:53:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -253,7 +253,6 @@ Date: Sunday, 08-Oct-23 02:52:32 UTC
 | [devel/go-wire](https://freshports.org/devel/go-wire) | drtr0jan@yandex.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:asynkron:wire:*:*:*:*:*:*:*:*` `cpe:2.3:a:wire:wire:*:*:*:*:*:*:*:*` |
 | [devel/godot](https://freshports.org/devel/godot) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
 | [devel/godot-tools](https://freshports.org/devel/godot-tools) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
-| [devel/godot2](https://freshports.org/devel/godot2) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:godotengine:godot_engine:*:*:*:*:*:*:*:*` |
 | [devel/gogs](https://freshports.org/devel/gogs) | dmgk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gogits:gogs:*:*:*:*:*:*:*:*` |
 | [devel/hotspot](https://freshports.org/devel/hotspot) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdab:hotspot:*:*:*:*:*:*:*:*` |
 | [devel/hs-hpack](https://freshports.org/devel/hs-hpack) | haskell@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:hpack:*:*:*:*:*:*:*:*` |
@@ -822,7 +821,7 @@ Date: Sunday, 08-Oct-23 02:52:32 UTC
 | [net/krill](https://freshports.org/net/krill) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nlnetlabs:krill:*:*:*:*:*:*:*:*` |
 | [net/kube-controller-manager](https://freshports.org/net/kube-controller-manager) | loic.blot@unix-experience.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |
 | [net/kube-scheduler](https://freshports.org/net/kube-scheduler) | loic.blot@unix-experience.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |
-| [net/libcoap](https://freshports.org/net/libcoap) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libcoap:libcoap:*:*:*:*:*:*:*:*` |
+| [net/libcoap](https://freshports.org/net/libcoap) | driesm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libcoap:libcoap:*:*:*:*:*:*:*:*` |
 | [net/libexosip2](https://freshports.org/net/libexosip2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:exosip:*:*:*:*:*:*:*:*` |
 | [net/libndp](https://freshports.org/net/libndp) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libndp:libndp:*:*:*:*:*:*:*:*` |
 | [net/libosip2](https://freshports.org/net/libosip2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:osip:*:*:*:*:*:*:*:*` |
