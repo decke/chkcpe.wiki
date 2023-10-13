@@ -1,4 +1,4 @@
-Date: Thursday, 12-Oct-23 02:58:05 UTC
+Date: Friday, 13-Oct-23 02:55:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -884,6 +884,7 @@ Date: Thursday, 12-Oct-23 02:58:05 UTC
 | [audio/pianod2](https://freshports.org/audio/pianod2) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/picard](https://freshports.org/audio/picard) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/picard-plugins](https://freshports.org/audio/picard-plugins) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pipewire-module-xrdp](https://freshports.org/audio/pipewire-module-xrdp) | meta@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pithos](https://freshports.org/audio/pithos) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma5-kpipewire](https://freshports.org/audio/plasma5-kpipewire) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma5-plasma-pa](https://freshports.org/audio/plasma5-plasma-pa) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -964,7 +965,6 @@ Date: Thursday, 12-Oct-23 02:58:05 UTC
 | [audio/rawrec](https://freshports.org/audio/rawrec) | antonfb@hesiod.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/re](https://freshports.org/audio/re) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rebot3](https://freshports.org/audio/rebot3) | crees@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/rem](https://freshports.org/audio/rem) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/resid](https://freshports.org/audio/resid) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rexima](https://freshports.org/audio/rexima) | jerry@freebsd.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rezound](https://freshports.org/audio/rezound) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
