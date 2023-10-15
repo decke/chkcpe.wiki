@@ -1,4 +1,4 @@
-Date: Saturday, 14-Oct-23 02:49:06 UTC
+Date: Sunday, 15-Oct-23 02:52:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -461,7 +461,7 @@ Date: Saturday, 14-Oct-23 02:49:06 UTC
 | [emulators/virtualbox-ose-kmod](https://freshports.org/emulators/virtualbox-ose-kmod) | vbox@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:virtualbox:*:*:*:*:*:*:*:*` |
 | [emulators/virtualbox-ose-nox11](https://freshports.org/emulators/virtualbox-ose-nox11) | vbox@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:virtualbox:*:*:*:*:*:*:*:*` |
 | [emulators/wine](https://freshports.org/emulators/wine) | gerald@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
-| [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | damjan.jov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
+| [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
 | [finance/venice](https://freshports.org/finance/venice) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
 | [ftp/axel](https://freshports.org/ftp/axel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` |
