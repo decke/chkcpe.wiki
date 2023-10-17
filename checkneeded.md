@@ -1,4 +1,4 @@
-Date: Monday, 16-Oct-23 02:59:09 UTC
+Date: Tuesday, 17-Oct-23 02:57:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -190,8 +190,10 @@ Date: Monday, 16-Oct-23 02:59:09 UTC
 | [databases/rubygem-globalid-rails61](https://freshports.org/databases/rubygem-globalid-rails61) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails70](https://freshports.org/databases/rubygem-globalid-rails70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-redis4](https://freshports.org/databases/rubygem-redis4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-trilogy](https://freshports.org/databases/rubygem-trilogy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trilogy_project:trilogy:*:*:*:*:*:*:*:*` |
 | [databases/sqlite3](https://freshports.org/databases/sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
+| [databases/trilogy](https://freshports.org/databases/trilogy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trilogy_project:trilogy:*:*:*:*:*:*:*:*` |
 | [deskutils/baobab](https://freshports.org/deskutils/baobab) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:baobab_project:baobab:*:*:*:*:*:*:*:*` |
 | [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/cherrytree](https://freshports.org/deskutils/cherrytree) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cherrytree_project:cherrytree:*:*:*:*:*:*:*:*` |
