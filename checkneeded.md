@@ -1,4 +1,4 @@
-Date: Tuesday, 17-Oct-23 02:57:35 UTC
+Date: Wednesday, 18-Oct-23 02:52:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -943,6 +943,7 @@ Date: Tuesday, 17-Oct-23 02:57:35 UTC
 | [security/p5-Crypt-JWT](https://freshports.org/security/p5-Crypt-JWT) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl_crypt\:\:jwt_project:perl_crypt\:\:jwt:*:*:*:*:*:*:*:*` |
 | [security/p5-Sudo](https://freshports.org/security/p5-Sudo) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memorysafety:sudo:*:*:*:*:*:*:*:*` |
 | [security/pdfcrack](https://freshports.org/security/pdfcrack) | mi@aldan.algebra.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pdfcrack_project:pdfcrack:*:*:*:*:*:*:*:*` |
+| [security/pear-Crypt_Blowfish](https://freshports.org/security/pear-Crypt_Blowfish) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openwall:crypt_blowfish:*:*:*:*:*:*:*:*` |
 | [security/pear-Crypt_GPG](https://freshports.org/security/pear-Crypt_GPG) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pear:crypt_gpg:*:*:*:*:*:*:*:*` |
 | [security/php80-filter](https://freshports.org/security/php80-filter) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [security/php80-sodium](https://freshports.org/security/php80-sodium) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
