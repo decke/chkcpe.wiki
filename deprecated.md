@@ -1,4 +1,4 @@
-Date: Wednesday, 18-Oct-23 02:52:43 UTC
+Date: Thursday, 19-Oct-23 02:52:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -17,3 +17,4 @@ Date: Wednesday, 18-Oct-23 02:52:43 UTC
 | [www/sogo-activesync](https://freshports.org/www/sogo-activesync) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish6](https://freshports.org/www/varnish6) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish7](https://freshports.org/www/varnish7) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [x11/libXpm](https://freshports.org/x11/libXpm) | x11@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |

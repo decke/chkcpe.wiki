@@ -1,4 +1,4 @@
-Date: Wednesday, 18-Oct-23 02:52:43 UTC
+Date: Thursday, 19-Oct-23 02:52:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -655,6 +655,7 @@ Date: Wednesday, 18-Oct-23 02:52:43 UTC
 | [lang/python38](https://freshports.org/lang/python38) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [lang/python39](https://freshports.org/lang/python39) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [lang/rexx-wrapper](https://freshports.org/lang/rexx-wrapper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
+| [lang/rizin](https://freshports.org/lang/rizin) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rizin:rizin:*:*:*:*:*:*:*:*` |
 | [lang/scm](https://freshports.org/lang/scm) | mi@aldan.algebra.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:scm_project:scm:*:*:*:*:*:*:*:*` |
 | [lang/squirrel](https://freshports.org/lang/squirrel) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squirrel-lang:squirrel:*:*:*:*:*:*:*:*` |
 | [lang/tcl-wrapper](https://freshports.org/lang/tcl-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
@@ -718,6 +719,7 @@ Date: Wednesday, 18-Oct-23 02:52:43 UTC
 | [math/gnuplot-tex-extras](https://freshports.org/math/gnuplot-tex-extras) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot_project:gnuplot:*:*:*:*:*:*:*:*` |
 | [math/hydrogen](https://freshports.org/math/hydrogen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shopify:hydrogen:*:*:*:*:*:*:*:*` |
 | [math/libRmath](https://freshports.org/math/libRmath) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:r_project:r:*:*:*:*:*:*:*:*` |
+| [math/libtommath](https://freshports.org/math/libtommath) | gahr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtom:libtommath:*:*:*:*:*:*:*:*` |
 | [math/mingw32-libgmp](https://freshports.org/math/mingw32-libgmp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gmplib:gmp:*:*:*:*:*:*:*:*` |
 | [math/php80-bcmath](https://freshports.org/math/php80-bcmath) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php80-gmp](https://freshports.org/math/php80-gmp) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
@@ -764,6 +766,7 @@ Date: Wednesday, 18-Oct-23 02:52:43 UTC
 | [multimedia/libde265](https://freshports.org/multimedia/libde265) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libde265:libde265:*:*:*:*:*:*:*:*` |
 | [multimedia/libmpeg2](https://freshports.org/multimedia/libmpeg2) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ittiam:libmpeg2:*:*:*:*:*:*:*:*` |
 | [multimedia/libvdpau](https://freshports.org/multimedia/libvdpau) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvdpau_project:libvdpau:*:*:*:*:*:*:*:*` |
+| [multimedia/linux-tsmuxer](https://freshports.org/multimedia/linux-tsmuxer) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:justdan96:tsmuxer:*:*:*:*:*:*:*:*` |
 | [multimedia/mencoder](https://freshports.org/multimedia/mencoder) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayerhq:mencoder:*:*:*:*:*:*:*:*` `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
 | [multimedia/mplayer](https://freshports.org/multimedia/mplayer) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayerhq:mplayer:*:*:*:*:*:*:*:*` `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
 | [multimedia/py-mat2](https://freshports.org/multimedia/py-mat2) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*` |
