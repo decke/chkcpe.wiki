@@ -1,4 +1,4 @@
-Date: Thursday, 19-Oct-23 02:52:57 UTC
+Date: Friday, 20-Oct-23 02:58:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1656,6 +1656,7 @@ Date: Thursday, 19-Oct-23 02:52:57 UTC
 | [cad/xcircuit](https://freshports.org/cad/xcircuit) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xyce](https://freshports.org/cad/xyce) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys](https://freshports.org/cad/yosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/yosys-ghdl-plugin](https://freshports.org/cad/yosys-ghdl-plugin) | nsonack@outlook.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys-systemverilog](https://freshports.org/cad/yosys-systemverilog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/z88](https://freshports.org/cad/z88) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/zcad](https://freshports.org/cad/zcad) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 19-Oct-23 02:52:57 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26118 more ports
+ 26117 more ports
