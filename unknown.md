@@ -1,4 +1,4 @@
-Date: Sunday, 22-Oct-23 02:56:02 UTC
+Date: Monday, 23-Oct-23 02:58:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -400,7 +400,7 @@ Date: Sunday, 22-Oct-23 02:56:02 UTC
 | [audio/alsa-plugins](https://freshports.org/audio/alsa-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-seq-server](https://freshports.org/audio/alsa-seq-server) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-sndio](https://freshports.org/audio/alsa-sndio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/alsa-utils](https://freshports.org/audio/alsa-utils) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/alsa-utils](https://freshports.org/audio/alsa-utils) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alure](https://freshports.org/audio/alure) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/amb-plugins](https://freshports.org/audio/amb-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/amberol](https://freshports.org/audio/amberol) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -911,6 +911,7 @@ Date: Sunday, 22-Oct-23 02:56:02 UTC
 | [audio/py-al](https://freshports.org/audio/py-al) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-apetag](https://freshports.org/audio/py-apetag) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-audioread](https://freshports.org/audio/py-audioread) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-auditok](https://freshports.org/audio/py-auditok) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-discid](https://freshports.org/audio/py-discid) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-discogs-client](https://freshports.org/audio/py-discogs-client) | stiginge@pvv.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-essentia](https://freshports.org/audio/py-essentia) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 22-Oct-23 02:56:02 UTC
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26125 more ports
+ 26137 more ports

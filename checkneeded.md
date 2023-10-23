@@ -1,4 +1,4 @@
-Date: Sunday, 22-Oct-23 02:56:02 UTC
+Date: Monday, 23-Oct-23 02:58:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1303,4 +1303,4 @@ Date: Sunday, 22-Oct-23 02:56:02 UTC
 | [x11/xfce4-dashboard](https://freshports.org/x11/xfce4-dashboard) | xfce@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:open-falcon:dashboard:*:*:*:*:*:*:*:*` `cpe:2.3:a:zenoss:dashboard:*:*:*:*:*:*:*:*` |
 | [x11/xlockmore](https://freshports.org/x11/xlockmore) | jgh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:david_bagley:xlockmore:*:*:*:*:*:*:*:*` |
 | [x11/xrdb](https://freshports.org/x11/xrdb) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matthias_hopf:xrdb:*:*:*:*:*:*:*:*` |
-| [x11/xscreensaver](https://freshports.org/x11/xscreensaver) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xscreensaver:xscreensaver:*:*:*:*:*:*:*:*` |
+| [x11/xscreensaver](https://freshports.org/x11/xscreensaver) | zirias@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xscreensaver:xscreensaver:*:*:*:*:*:*:*:*` |
