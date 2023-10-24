@@ -1,4 +1,4 @@
-Date: Monday, 23-Oct-23 02:58:59 UTC
+Date: Tuesday, 24-Oct-23 02:53:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -486,6 +486,7 @@ Date: Monday, 23-Oct-23 02:58:59 UTC
 | [games/doomsday](https://freshports.org/games/doomsday) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:doomsday:doomsday:*:*:*:*:*:*:*:*` |
 | [games/gtkradiant](https://freshports.org/games/gtkradiant) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtkradiant_project:gtkradiant:*:*:*:*:*:*:*:*` |
 | [games/lbreakout2](https://freshports.org/games/lbreakout2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lgames:lbreakout2:*:*:*:*:*:*:*:*` |
+| [games/moonlight-qt](https://freshports.org/games/moonlight-qt) | lisp_25689@163.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:moonlight-stream:moonlight:*:*:*:*:*:*:*:*` |
 | [games/multimc](https://freshports.org/games/multimc) | me@tsundoku.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multimc:multimc:*:*:*:*:*:*:*:*` |
 | [games/nethack32](https://freshports.org/games/nethack32) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nethack:nethack:*:*:*:*:*:*:*:*` |
 | [games/nethack33](https://freshports.org/games/nethack33) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nethack:nethack:*:*:*:*:*:*:*:*` |
