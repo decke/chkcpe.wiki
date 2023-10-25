@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Oct-23 02:53:46 UTC
+Date: Wednesday, 25-Oct-23 02:56:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -215,7 +215,6 @@ Date: Tuesday, 24-Oct-23 02:53:46 UTC
 | [archivers/torrentzip](https://freshports.org/archivers/torrentzip) | swhetzel@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/ucl](https://freshports.org/archivers/ucl) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unarchiver](https://freshports.org/archivers/unarchiver) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/unarj](https://freshports.org/archivers/unarj) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unarr](https://freshports.org/archivers/unarr) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/undms](https://freshports.org/archivers/undms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unfoo](https://freshports.org/archivers/unfoo) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -643,6 +642,7 @@ Date: Tuesday, 24-Oct-23 02:53:46 UTC
 | [audio/jconvolver](https://freshports.org/audio/jconvolver) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jid3lib](https://freshports.org/audio/jid3lib) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/jmatconvol](https://freshports.org/audio/jmatconvol) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/jnoisemeter](https://freshports.org/audio/jnoisemeter) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/juk](https://freshports.org/audio/juk) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/juke](https://freshports.org/audio/juke) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/julius](https://freshports.org/audio/julius) | numisemis@yahoo.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 24-Oct-23 02:53:46 UTC
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26143 more ports
+ 26147 more ports
