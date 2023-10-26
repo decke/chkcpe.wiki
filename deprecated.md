@@ -1,10 +1,11 @@
-Date: Wednesday, 25-Oct-23 02:56:06 UTC
+Date: Thursday, 26-Oct-23 03:00:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/lrzip](https://freshports.org/archivers/lrzip) | delphij@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/hub](https://freshports.org/devel/hub) | egypcio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [graphics/gifsicle](https://freshports.org/graphics/gifsicle) | tagattie@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/netatalk3](https://freshports.org/net/netatalk3) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/xml-security](https://freshports.org/security/xml-security) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
