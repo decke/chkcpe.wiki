@@ -1,4 +1,4 @@
-Date: Tuesday, 31-Oct-23 02:52:57 UTC
+Date: Wednesday, 01-Nov-23 02:56:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -845,7 +845,7 @@ Date: Tuesday, 31-Oct-23 02:52:57 UTC
 | [audio/p5-CDDB-File](https://freshports.org/audio/p5-CDDB-File) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-CDDB_get](https://freshports.org/audio/p5-CDDB_get) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Filesys-Virtual-DAAP](https://freshports.org/audio/p5-Filesys-Virtual-DAAP) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/p5-MIDI](https://freshports.org/audio/p5-MIDI) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/p5-MIDI-Perl](https://freshports.org/audio/p5-MIDI-Perl) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-MP3-Find](https://freshports.org/audio/p5-MP3-Find) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-MP3-ID3v1Tag](https://freshports.org/audio/p5-MP3-ID3v1Tag) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-MP3-Info](https://freshports.org/audio/p5-MP3-Info) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -865,6 +865,7 @@ Date: Tuesday, 31-Oct-23 02:52:57 UTC
 | [audio/p5-Test-Corpus-Audio-MPD](https://freshports.org/audio/p5-Test-Corpus-Audio-MPD) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-libvorbis](https://freshports.org/audio/p5-libvorbis) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-tagged](https://freshports.org/audio/p5-tagged) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pa-applet](https://freshports.org/audio/pa-applet) | glowiak1111@yandex.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pacpl](https://freshports.org/audio/pacpl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/padthv1-lv2](https://freshports.org/audio/padthv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paman](https://freshports.org/audio/paman) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 31-Oct-23 02:52:57 UTC
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26152 more ports
+ 26157 more ports
