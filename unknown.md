@@ -1,4 +1,4 @@
-Date: Monday, 06-Nov-23 02:47:39 UTC
+Date: Tuesday, 07-Nov-23 02:45:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -757,6 +757,7 @@ Date: Monday, 06-Nov-23 02:47:39 UTC
 | [audio/midiomatic-lv2](https://freshports.org/audio/midiomatic-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/midipp](https://freshports.org/audio/midipp) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/midisharelight](https://freshports.org/audio/midisharelight) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/midivisualizer](https://freshports.org/audio/midivisualizer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/minimp3](https://freshports.org/audio/minimp3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mio2jack](https://freshports.org/audio/mio2jack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mixer.app](https://freshports.org/audio/mixer.app) | mbeis@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 06-Nov-23 02:47:39 UTC
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26188 more ports
+ 26195 more ports

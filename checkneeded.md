@@ -1,4 +1,4 @@
-Date: Monday, 06-Nov-23 02:47:39 UTC
+Date: Tuesday, 07-Nov-23 02:45:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -519,6 +519,7 @@ Date: Monday, 06-Nov-23 02:47:39 UTC
 | [graphics/dcraw](https://freshports.org/graphics/dcraw) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dave_coffin:dcraw:*:*:*:*:*:*:*:*` |
 | [graphics/dia](https://freshports.org/graphics/dia) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dia:dia:*:*:*:*:*:*:*:*` |
 | [graphics/diplib](https://freshports.org/graphics/diplib) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diplib:diplib:*:*:*:*:*:*:*:*` |
+| [graphics/drawio](https://freshports.org/graphics/drawio) | 636808@mail.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diagrams:drawio:*:*:*:*:*:*:*:*` |
 | [graphics/elastix](https://freshports.org/graphics/elastix) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:palosanto:elastix:*:*:*:*:*:*:*:*` |
 | [graphics/eog](https://freshports.org/graphics/eog) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:eog:*:*:*:*:*:*:*:*` |
 | [graphics/exif](https://freshports.org/graphics/exif) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libexif_project:exif:*:*:*:*:*:*:*:*` |
