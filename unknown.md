@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Nov-23 02:55:26 UTC
+Date: Thursday, 09-Nov-23 03:03:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1709,6 +1709,7 @@ Date: Wednesday, 08-Nov-23 02:55:26 UTC
 | [chinese/gcin-qt5](https://freshports.org/chinese/gcin-qt5) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/gydict](https://freshports.org/chinese/gydict) | chihhsin@cs.nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/hc](https://freshports.org/chinese/hc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/ibus-array](https://freshports.org/chinese/ibus-array) | jiashiun@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-cangjie](https://freshports.org/chinese/ibus-cangjie) | hello@blubee.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-chewing](https://freshports.org/chinese/ibus-chewing) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-libpinyin](https://freshports.org/chinese/ibus-libpinyin) | henry.hu.sh@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 08-Nov-23 02:55:26 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26194 more ports
+ 26198 more ports
