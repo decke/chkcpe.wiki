@@ -1,4 +1,4 @@
-Date: Monday, 13-Nov-23 02:47:18 UTC
+Date: Tuesday, 14-Nov-23 02:46:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1015,8 +1015,8 @@ Date: Monday, 13-Nov-23 02:47:18 UTC
 | [sysutils/cfengine-devel](https://freshports.org/sysutils/cfengine-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
 | [sysutils/clone](https://freshports.org/sysutils/clone) | cyclaero@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:backupbliss:clone:*:*:*:*:*:*:*:*` |
 | [sysutils/cluster-glue](https://freshports.org/sysutils/cluster-glue) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clusterlabs:cluster_glue:*:*:*:*:*:*:*:*` |
-| [sysutils/cpu-microcode-amd](https://freshports.org/sysutils/cpu-microcode-amd) | sbruno@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:microcode:*:*:*:*:*:*:*:*` |
-| [sysutils/cpu-microcode-rc](https://freshports.org/sysutils/cpu-microcode-rc) | sbruno@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:microcode:*:*:*:*:*:*:*:*` |
+| [sysutils/cpu-microcode-amd](https://freshports.org/sysutils/cpu-microcode-amd) | jrm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:microcode:*:*:*:*:*:*:*:*` |
+| [sysutils/cpu-microcode-rc](https://freshports.org/sysutils/cpu-microcode-rc) | jrm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:microcode:*:*:*:*:*:*:*:*` |
 | [sysutils/docker-registry](https://freshports.org/sysutils/docker-registry) | freebsd@yapsoft.it | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:docker:docker_registry:*:*:*:*:*:*:*:*` |
 | [sysutils/e2fsprogs](https://freshports.org/sysutils/e2fsprogs) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ext2_filesystems_utilities:e2fsprogs:*:*:*:*:*:*:*:*` |
 | [sysutils/exfat-utils](https://freshports.org/sysutils/exfat-utils) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exfat_prokect:exfat:*:*:*:*:*:*:*:*` |

@@ -1,4 +1,4 @@
-Date: Monday, 13-Nov-23 02:47:18 UTC
+Date: Tuesday, 14-Nov-23 02:46:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1046,7 +1046,7 @@ Date: Monday, 13-Nov-23 02:47:18 UTC
 | [audio/ssr-lv2](https://freshports.org/audio/ssr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stegosaurus-lv2](https://freshports.org/audio/stegosaurus-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stk](https://freshports.org/audio/stk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/stmp](https://freshports.org/audio/stmp) | bapt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/stmp](https://freshports.org/audio/stmp) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stone-phaser-lv2](https://freshports.org/audio/stone-phaser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/strawberry](https://freshports.org/audio/strawberry) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/streamtranscoder](https://freshports.org/audio/streamtranscoder) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 13-Nov-23 02:47:18 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26112 more ports
+ 26118 more ports
