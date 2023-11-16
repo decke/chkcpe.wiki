@@ -1,4 +1,4 @@
-Date: Wednesday, 15-Nov-23 02:48:22 UTC
+Date: Thursday, 16-Nov-23 02:49:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -727,6 +727,7 @@ Date: Wednesday, 15-Nov-23 02:48:22 UTC
 | [audio/logitechmediaserver-sqlplaylist](https://freshports.org/audio/logitechmediaserver-sqlplaylist) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/logitechmediaserver-trackstat](https://freshports.org/audio/logitechmediaserver-trackstat) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lollypop](https://freshports.org/audio/lollypop) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/lpcnet](https://freshports.org/audio/lpcnet) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lsp-plugins-lv2](https://freshports.org/audio/lsp-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lua-mpd](https://freshports.org/audio/lua-mpd) | demelier.david@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/luppp](https://freshports.org/audio/luppp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 15-Nov-23 02:48:22 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26129 more ports
+ 26130 more ports
