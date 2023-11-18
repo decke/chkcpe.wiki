@@ -1,4 +1,4 @@
-Date: Friday, 17-Nov-23 02:49:01 UTC
+Date: Saturday, 18-Nov-23 02:46:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1118,7 +1118,6 @@ Date: Friday, 17-Nov-23 02:49:01 UTC
 | [audio/webrtc-audio-processing0](https://freshports.org/audio/webrtc-audio-processing0) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/welle.io](https://freshports.org/audio/welle.io) | nsonack@outlook.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/whysynth](https://freshports.org/audio/whysynth) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/wmix](https://freshports.org/audio/wmix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wmmp](https://freshports.org/audio/wmmp) | nicolasherry@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wmsmixer](https://freshports.org/audio/wmsmixer) | blackend@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wolf-shaper-lv2](https://freshports.org/audio/wolf-shaper-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1908,7 +1907,6 @@ Date: Friday, 17-Nov-23 02:49:01 UTC
 | [comms/predict](https://freshports.org/comms/predict) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-adafruit-ampy](https://freshports.org/comms/py-adafruit-ampy) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-elelabs-zigbee-ezsp-utility](https://freshports.org/comms/py-elelabs-zigbee-ezsp-utility) | rozhuk.im@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/py-esptool](https://freshports.org/comms/py-esptool) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-fritzconnection](https://freshports.org/comms/py-fritzconnection) | freebsd@michael-bueker.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-hid](https://freshports.org/comms/py-hid) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Friday, 17-Nov-23 02:49:01 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26130 more ports
+ 26132 more ports
