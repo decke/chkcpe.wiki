@@ -1,4 +1,4 @@
-Date: Saturday, 18-Nov-23 02:46:38 UTC
+Date: Sunday, 19-Nov-23 02:50:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1118,6 +1118,7 @@ Date: Saturday, 18-Nov-23 02:46:38 UTC
 | [audio/webrtc-audio-processing0](https://freshports.org/audio/webrtc-audio-processing0) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/welle.io](https://freshports.org/audio/welle.io) | nsonack@outlook.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/whysynth](https://freshports.org/audio/whysynth) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/wmix](https://freshports.org/audio/wmix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wmmp](https://freshports.org/audio/wmmp) | nicolasherry@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wmsmixer](https://freshports.org/audio/wmsmixer) | blackend@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wolf-shaper-lv2](https://freshports.org/audio/wolf-shaper-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 18-Nov-23 02:46:38 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26132 more ports
+ 26136 more ports
