@@ -1,4 +1,4 @@
-Date: Sunday, 19-Nov-23 02:50:33 UTC
+Date: Monday, 20-Nov-23 02:49:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -806,6 +806,7 @@ Date: Sunday, 19-Nov-23 02:50:33 UTC
 | [net-mgmt/nagios4](https://freshports.org/net-mgmt/nagios4) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:nagios_core:*:*:*:*:*:*:*:*` |
 | [net-mgmt/php80-snmp](https://freshports.org/net-mgmt/php80-snmp) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net-mgmt/php81-snmp](https://freshports.org/net-mgmt/php81-snmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
+| [net-mgmt/php82-snmp](https://freshports.org/net-mgmt/php82-snmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net-mgmt/seafile-server](https://freshports.org/net-mgmt/seafile-server) | ultima@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:seafile:seafile_server:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix4-agent](https://freshports.org/net-mgmt/zabbix4-agent) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix4-proxy](https://freshports.org/net-mgmt/zabbix4-proxy) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
@@ -1012,7 +1013,6 @@ Date: Sunday, 19-Nov-23 02:50:33 UTC
 | [sysutils/buildah](https://freshports.org/sysutils/buildah) | dfr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildah_project:buildah:*:*:*:*:*:*:*:*` |
 | [sysutils/busybox](https://freshports.org/sysutils/busybox) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rob_landley:busybox:*:*:*:*:*:*:*:*` |
 | [sysutils/cdrdao](https://freshports.org/sysutils/cdrdao) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andreas_mueller:cdrdao:*:*:*:*:*:*:*:*` |
-| [sysutils/cdrtools](https://freshports.org/sysutils/cdrtools) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cdrtools:cdrtools:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine](https://freshports.org/sysutils/cfengine) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine-devel](https://freshports.org/sysutils/cfengine-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
 | [sysutils/clone](https://freshports.org/sysutils/clone) | cyclaero@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:backupbliss:clone:*:*:*:*:*:*:*:*` |
