@@ -1,4 +1,4 @@
-Date: Monday, 20-Nov-23 02:49:56 UTC
+Date: Tuesday, 21-Nov-23 02:52:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1013,6 +1013,7 @@ Date: Monday, 20-Nov-23 02:49:56 UTC
 | [sysutils/buildah](https://freshports.org/sysutils/buildah) | dfr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildah_project:buildah:*:*:*:*:*:*:*:*` |
 | [sysutils/busybox](https://freshports.org/sysutils/busybox) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rob_landley:busybox:*:*:*:*:*:*:*:*` |
 | [sysutils/cdrdao](https://freshports.org/sysutils/cdrdao) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andreas_mueller:cdrdao:*:*:*:*:*:*:*:*` |
+| [sysutils/cdrtools](https://freshports.org/sysutils/cdrtools) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cdrtools:cdrtools:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine](https://freshports.org/sysutils/cfengine) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine-devel](https://freshports.org/sysutils/cfengine-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
 | [sysutils/clone](https://freshports.org/sysutils/clone) | cyclaero@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:backupbliss:clone:*:*:*:*:*:*:*:*` |
