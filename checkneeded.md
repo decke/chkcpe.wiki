@@ -1,4 +1,4 @@
-Date: Tuesday, 21-Nov-23 02:52:16 UTC
+Date: Wednesday, 22-Nov-23 02:51:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -734,7 +734,6 @@ Date: Tuesday, 21-Nov-23 02:52:16 UTC
 | [math/hydrogen](https://freshports.org/math/hydrogen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shopify:hydrogen:*:*:*:*:*:*:*:*` |
 | [math/libRmath](https://freshports.org/math/libRmath) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:r_project:r:*:*:*:*:*:*:*:*` |
 | [math/libtommath](https://freshports.org/math/libtommath) | gahr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtom:libtommath:*:*:*:*:*:*:*:*` |
-| [math/mingw32-libgmp](https://freshports.org/math/mingw32-libgmp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gmplib:gmp:*:*:*:*:*:*:*:*` |
 | [math/php80-bcmath](https://freshports.org/math/php80-bcmath) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php80-gmp](https://freshports.org/math/php80-gmp) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php81-bcmath](https://freshports.org/math/php81-bcmath) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
