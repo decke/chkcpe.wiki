@@ -1,4 +1,4 @@
-Date: Thursday, 23-Nov-23 02:48:38 UTC
+Date: Friday, 24-Nov-23 02:47:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1182,6 +1182,7 @@ Date: Thursday, 23-Nov-23 02:48:38 UTC
 | [www/osticket](https://freshports.org/www/osticket) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osticket:osticket:*:*:*:*:*:*:*:*` |
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:owncloud_server:*:*:*:*:*:*:*:*` |
 | [www/pacparser](https://freshports.org/www/pacparser) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pacparser_project:pacparser:*:*:*:*:*:*:*:*` |
+| [www/payara](https://freshports.org/www/payara) | dmytro@posteo.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:payara:payara:*:*:*:*:*:*:*:*` |
 | [www/pear-HTTP](https://freshports.org/www/pear-HTTP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
 | [www/pear-HTTP_Request](https://freshports.org/www/pear-HTTP_Request) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:http_request:*:*:*:*:*:*:*:*` |
 | [www/pear-HTTP_Server](https://freshports.org/www/pear-HTTP_Server) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dart:http_server:*:*:*:*:*:*:*:*` |

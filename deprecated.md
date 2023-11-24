@@ -1,4 +1,4 @@
-Date: Thursday, 23-Nov-23 02:48:38 UTC
+Date: Friday, 24-Nov-23 02:47:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -14,6 +14,7 @@ Date: Thursday, 23-Nov-23 02:48:38 UTC
 | [textproc/flex](https://freshports.org/textproc/flex) | mandree@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/mod_auth_openidc](https://freshports.org/www/mod_auth_openidc) | zi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/py-aiohttp](https://freshports.org/www/py-aiohttp) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo-activesync](https://freshports.org/www/sogo-activesync) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish6](https://freshports.org/www/varnish6) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
