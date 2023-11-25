@@ -1,4 +1,4 @@
-Date: Friday, 24-Nov-23 02:47:02 UTC
+Date: Saturday, 25-Nov-23 02:44:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -411,6 +411,7 @@ Date: Friday, 24-Nov-23 02:47:02 UTC
 | [audio/asterisk-espeak](https://freshports.org/audio/asterisk-espeak) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/asterisk-flite](https://freshports.org/audio/asterisk-flite) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/asunder](https://freshports.org/audio/asunder) | frase@frase.id.au | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/atracdenc](https://freshports.org/audio/atracdenc) | pkgsup@mastervirt.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/atunes](https://freshports.org/audio/atunes) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/audiere](https://freshports.org/audio/audiere) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/audiocd-kio](https://freshports.org/audio/audiocd-kio) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 24-Nov-23 02:47:02 UTC
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26144 more ports
+ 26152 more ports
