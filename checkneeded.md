@@ -1,4 +1,4 @@
-Date: Wednesday, 29-Nov-23 02:48:45 UTC
+Date: Thursday, 30-Nov-23 02:49:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -873,11 +873,14 @@ Date: Wednesday, 29-Nov-23 02:48:45 UTC
 | [net/pjsip](https://freshports.org/net/pjsip) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pjsip:pjsip:*:*:*:*:*:*:*:*` |
 | [net/py-bonsai](https://freshports.org/net/py-bonsai) | meka@tilda.center | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:bonsai:*:*:*:*:*:*:*:*` |
 | [net/py-impacket](https://freshports.org/net/py-impacket) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:secureauth:impacket:*:*:*:*:*:*:*:*` |
+| [net/py-oauth2](https://freshports.org/net/py-oauth2) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
 | [net/py-twitter-tools](https://freshports.org/net/py-twitter-tools) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bestwebsoft:twitter:*:*:*:*:*:*:*:*` |
 | [net/qt5-network](https://freshports.org/net/qt5-network) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [net/qt5-networkauth](https://freshports.org/net/qt5-networkauth) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [net/radvd](https://freshports.org/net/radvd) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litech:router_advertisement_daemon:*:*:*:*:*:*:*:*` |
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
+| [net/rubygem-oauth2](https://freshports.org/net/rubygem-oauth2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
+| [net/rubygem-oauth21](https://freshports.org/net/rubygem-oauth21) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit](https://freshports.org/net/rubygem-octokit) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit4](https://freshports.org/net/rubygem-octokit4) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit6](https://freshports.org/net/rubygem-octokit6) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
