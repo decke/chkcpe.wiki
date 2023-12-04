@@ -1,4 +1,4 @@
-Date: Sunday, 03-Dec-23 02:49:15 UTC
+Date: Monday, 04-Dec-23 02:50:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 03-Dec-23 02:49:15 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26228 more ports
+ 26235 more ports
