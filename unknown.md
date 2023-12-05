@@ -1,4 +1,4 @@
-Date: Monday, 04-Dec-23 02:50:33 UTC
+Date: Tuesday, 05-Dec-23 02:50:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -526,7 +526,6 @@ Date: Monday, 04-Dec-23 02:50:33 UTC
 | [audio/festlex-cmu](https://freshports.org/audio/festlex-cmu) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-czech](https://freshports.org/audio/festlex-czech) | valtri@civ.zcu.cz | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-oald](https://freshports.org/audio/festlex-oald) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/festlex-ogi](https://freshports.org/audio/festlex-ogi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-poslex](https://freshports.org/audio/festlex-poslex) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festvox-cmu_us_awb_arctic](https://freshports.org/audio/festvox-cmu_us_awb_arctic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festvox-cmu_us_bdl_arctic](https://freshports.org/audio/festvox-cmu_us_bdl_arctic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Monday, 04-Dec-23 02:50:33 UTC
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26235 more ports
+ 26232 more ports
