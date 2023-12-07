@@ -1,4 +1,4 @@
-Date: Wednesday, 06-Dec-23 02:50:07 UTC
+Date: Thursday, 07-Dec-23 02:50:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 06-Dec-23 02:50:07 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26229 more ports
+ 26225 more ports
