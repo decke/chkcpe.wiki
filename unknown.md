@@ -1,4 +1,4 @@
-Date: Thursday, 07-Dec-23 02:50:04 UTC
+Date: Friday, 08-Dec-23 02:50:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1108,6 +1108,7 @@ Date: Thursday, 07-Dec-23 02:50:04 UTC
 | [audio/vsound](https://freshports.org/audio/vsound) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vst3sdk](https://freshports.org/audio/vst3sdk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/waon](https://freshports.org/audio/waon) | kichiki@users.sourceforge.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/wasabi](https://freshports.org/audio/wasabi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wavbreaker](https://freshports.org/audio/wavbreaker) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wavegain](https://freshports.org/audio/wavegain) | darcsis@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wavetral](https://freshports.org/audio/wavetral) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 07-Dec-23 02:50:04 UTC
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26225 more ports
+ 26230 more ports
