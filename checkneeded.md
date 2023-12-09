@@ -1,4 +1,4 @@
-Date: Friday, 08-Dec-23 02:50:16 UTC
+Date: Saturday, 09-Dec-23 02:46:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -649,6 +649,7 @@ Date: Friday, 08-Dec-23 02:50:16 UTC
 | [lang/erlang-wx](https://freshports.org/lang/erlang-wx) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang\/otp:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
 | [lang/expect](https://freshports.org/lang/expect) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:don_libes:expect:*:*:*:*:*:*:*:*` |
 | [lang/gnu-cobol](https://freshports.org/lang/gnu-cobol) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` |
+| [lang/go](https://freshports.org/lang/go) | go@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ecies:go:*:*:*:*:*:*:*:*` |
 | [lang/guile](https://freshports.org/lang/guile) | andrew@tao11.riddles.org.uk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:guile:*:*:*:*:*:*:*:*` |
 | [lang/jython](https://freshports.org/lang/jython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jython_project:jython:*:*:*:*:*:*:*:*` |
 | [lang/ocaml](https://freshports.org/lang/ocaml) | michipili@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
