@@ -1,4 +1,4 @@
-Date: Saturday, 09-Dec-23 02:46:45 UTC
+Date: Sunday, 10-Dec-23 02:51:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -978,7 +978,6 @@ Date: Saturday, 09-Dec-23 02:46:45 UTC
 | [audio/rtaudio](https://freshports.org/audio/rtaudio) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rtmidi](https://freshports.org/audio/rtmidi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rubberband](https://freshports.org/audio/rubberband) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/ruby-smf](https://freshports.org/audio/ruby-smf) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ruby-taglib](https://freshports.org/audio/ruby-taglib) | t.hiroaki.209@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rubygem-librmpd](https://freshports.org/audio/rubygem-librmpd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rubygem-ruby-mp3info](https://freshports.org/audio/rubygem-ruby-mp3info) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Saturday, 09-Dec-23 02:46:45 UTC
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26234 more ports
+ 26230 more ports
