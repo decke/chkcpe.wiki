@@ -1,4 +1,4 @@
-Date: Tuesday, 12-Dec-23 02:50:41 UTC
+Date: Wednesday, 13-Dec-23 02:50:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -660,6 +660,7 @@ Date: Tuesday, 12-Dec-23 02:50:41 UTC
 | [lang/go](https://freshports.org/lang/go) | go@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ecies:go:*:*:*:*:*:*:*:*` |
 | [lang/guile](https://freshports.org/lang/guile) | andrew@tao11.riddles.org.uk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:guile:*:*:*:*:*:*:*:*` |
 | [lang/jython](https://freshports.org/lang/jython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jython_project:jython:*:*:*:*:*:*:*:*` |
+| [lang/kotlin](https://freshports.org/lang/kotlin) | mizhka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pubnub:kotlin:*:*:*:*:*:*:*:*` |
 | [lang/ocaml](https://freshports.org/lang/ocaml) | michipili@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
 | [lang/ocaml-nox11](https://freshports.org/lang/ocaml-nox11) | michipili@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
 | [lang/perl5.34](https://freshports.org/lang/perl5.34) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:larry_wall:perl:*:*:*:*:*:*:*:*` |
@@ -739,6 +740,7 @@ Date: Tuesday, 12-Dec-23 02:50:41 UTC
 | [math/hydrogen](https://freshports.org/math/hydrogen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shopify:hydrogen:*:*:*:*:*:*:*:*` |
 | [math/libRmath](https://freshports.org/math/libRmath) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:r_project:r:*:*:*:*:*:*:*:*` |
 | [math/libtommath](https://freshports.org/math/libtommath) | gahr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtom:libtommath:*:*:*:*:*:*:*:*` |
+| [math/p5-Graph](https://freshports.org/math/p5-Graph) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:graph:*:*:*:*:*:*:*:*` |
 | [math/php80-bcmath](https://freshports.org/math/php80-bcmath) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php80-gmp](https://freshports.org/math/php80-gmp) | tz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php81-bcmath](https://freshports.org/math/php81-bcmath) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
