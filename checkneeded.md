@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Dec-23 02:50:01 UTC
+Date: Thursday, 14-Dec-23 02:49:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -70,7 +70,7 @@ Date: Wednesday, 13-Dec-23 02:50:01 UTC
 | [audio/timidity++-xaw](https://freshports.org/audio/timidity++-xaw) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:timidity\+\+_project:timidity\+\+:*:*:*:*:*:*:*:*` |
 | [audio/timidity++-xskin](https://freshports.org/audio/timidity++-xskin) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:timidity\+\+_project:timidity\+\+:*:*:*:*:*:*:*:*` |
 | [audio/wavpack](https://freshports.org/audio/wavpack) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wavpack_project:wavpack:*:*:*:*:*:*:*:*` |
-| [benchmarks/dhrystone](https://freshports.org/benchmarks/dhrystone) | hsn@sendmail.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dhrystone_project:dhrystone:*:*:*:*:*:*:*:*` |
+| [benchmarks/dhrystone](https://freshports.org/benchmarks/dhrystone) | hsn@sendmail.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dhrystone_project:dhrystone:*:*:*:*:*:*:*:*` `cpe:2.3:a:dhrystone_project:dhrystone:*:*:*:*:*:*:*:*` |
 | [benchmarks/kdiskmark](https://freshports.org/benchmarks/kdiskmark) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdiskmark_project:kdiskmark:*:*:*:*:*:*:*:*` |
 | [benchmarks/netperf](https://freshports.org/benchmarks/netperf) | marius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netperf:netperf:*:*:*:*:*:*:*:*` |
 | [benchmarks/plow](https://freshports.org/benchmarks/plow) | nulldutra@proton.me | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plow_project:plow:*:*:*:*:*:*:*:*` |

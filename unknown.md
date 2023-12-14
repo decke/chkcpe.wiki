@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Dec-23 02:50:01 UTC
+Date: Thursday, 14-Dec-23 02:49:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -943,6 +943,7 @@ Date: Wednesday, 13-Dec-23 02:50:01 UTC
 | [audio/py-soxr](https://freshports.org/audio/py-soxr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-speechrecognition](https://freshports.org/audio/py-speechrecognition) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-tagpy](https://freshports.org/audio/py-tagpy) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-torchaudio](https://freshports.org/audio/py-torchaudio) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-wavio](https://freshports.org/audio/py-wavio) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-webrtcvad](https://freshports.org/audio/py-webrtcvad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-zita-audiotools](https://freshports.org/audio/py-zita-audiotools) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 13-Dec-23 02:50:01 UTC
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26228 more ports
+ 26229 more ports
