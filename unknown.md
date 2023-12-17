@@ -1,4 +1,4 @@
-Date: Saturday, 16-Dec-23 02:47:48 UTC
+Date: Sunday, 17-Dec-23 02:51:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -635,6 +635,7 @@ Date: Saturday, 16-Dec-23 02:47:48 UTC
 | [audio/juk](https://freshports.org/audio/juk) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/juke](https://freshports.org/audio/juke) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/julius](https://freshports.org/audio/julius) | numisemis@yahoo.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/kaldi](https://freshports.org/audio/kaldi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/kapitonov-plugins-pack-lv2](https://freshports.org/audio/kapitonov-plugins-pack-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/kid3](https://freshports.org/audio/kid3) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/klystrack](https://freshports.org/audio/klystrack) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 16-Dec-23 02:47:48 UTC
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | dreibh@iem.uni-due.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26250 more ports
+ 26241 more ports
