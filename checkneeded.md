@@ -1,4 +1,4 @@
-Date: Sunday, 17-Dec-23 02:51:26 UTC
+Date: Monday, 18-Dec-23 02:50:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -81,7 +81,7 @@ Date: Sunday, 17-Dec-23 02:51:26 UTC
 | [cad/kicad-devel](https://freshports.org/cad/kicad-devel) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kicad:eda:*:*:*:*:*:*:*:*` |
 | [chinese/bitchx](https://freshports.org/chinese/bitchx) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colten_edwards:bitchx:*:*:*:*:*:*:*:*` |
 | [chinese/tintin++](https://freshports.org/chinese/tintin++) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tintin:tintin\\\+\\\+:*:*:*:*:*:*:*:*` `cpe:2.3:a:tintin\+\+_project:tintin\+\+:*:*:*:*:*:*:*:*` |
-| [comms/deforaos-phone](https://freshports.org/comms/deforaos-phone) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:phone:*:*:*:*:*:*:*:*` |
+| [comms/deforaos-phone](https://freshports.org/comms/deforaos-phone) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:phone:*:*:*:*:*:*:*:*` |
 | [comms/mgetty+sendfax](https://freshports.org/comms/mgetty+sendfax) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gert_doering:mgetty:*:*:*:*:*:*:*:*` |
 | [comms/minicom](https://freshports.org/comms/minicom) | jailbird@fdf.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:minicom:minicom:*:*:*:*:*:*:*:*` |
 | [comms/py-esptool](https://freshports.org/comms/py-esptool) | loader@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:espressif:esptool:*:*:*:*:*:*:*:*` |
@@ -951,7 +951,6 @@ Date: Sunday, 17-Dec-23 02:51:26 UTC
 | [security/clamav-lts](https://freshports.org/security/clamav-lts) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:clam_antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:cisco:clamav:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2](https://freshports.org/security/cyrus-sasl2) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2-gssapi](https://freshports.org/security/cyrus-sasl2-gssapi) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
-| [security/cyrus-sasl2-ldapdb](https://freshports.org/security/cyrus-sasl2-ldapdb) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2-saslauthd](https://freshports.org/security/cyrus-sasl2-saslauthd) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2-sql](https://freshports.org/security/cyrus-sasl2-sql) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2-srp](https://freshports.org/security/cyrus-sasl2-srp) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |

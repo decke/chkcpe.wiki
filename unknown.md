@@ -1,4 +1,4 @@
-Date: Sunday, 17-Dec-23 02:51:26 UTC
+Date: Monday, 18-Dec-23 02:50:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -652,7 +652,7 @@ Date: Sunday, 17-Dec-23 02:51:26 UTC
 | [audio/libamrwb](https://freshports.org/audio/libamrwb) | tatsuki_makino@hotmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libaudec](https://freshports.org/audio/libaudec) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libbpm](https://freshports.org/audio/libbpm) | i@levsha.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/libbs2b](https://freshports.org/audio/libbs2b) | liangtai.s16@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libbs2b](https://freshports.org/audio/libbs2b) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra](https://freshports.org/audio/libcanberra) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gtk2](https://freshports.org/audio/libcanberra-gtk2) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gtk3](https://freshports.org/audio/libcanberra-gtk3) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 17-Dec-23 02:51:26 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26241 more ports
+ 26240 more ports
