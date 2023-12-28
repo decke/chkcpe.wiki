@@ -1,4 +1,4 @@
-Date: Wednesday, 27-Dec-23 02:46:34 UTC
+Date: Thursday, 28-Dec-23 02:46:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -645,6 +645,7 @@ Date: Wednesday, 27-Dec-23 02:46:34 UTC
 | [java/openjdk8](https://freshports.org/java/openjdk8) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/springframework](https://freshports.org/java/springframework) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pivotal_software:spring_framework:*:*:*:*:*:*:*:*` |
 | [java/springframework31](https://freshports.org/java/springframework31) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pivotal_software:spring_framework:*:*:*:*:*:*:*:*` |
+| [java/wildfly](https://freshports.org/java/wildfly) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*` |
 | [java/wildfly10](https://freshports.org/java/wildfly10) | yerenkow@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*` |
 | [lang/cairo](https://freshports.org/lang/cairo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
 | [lang/cling](https://freshports.org/lang/cling) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cling_project:cling:*:*:*:*:*:*:*:*` |
