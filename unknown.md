@@ -1,4 +1,4 @@
-Date: Thursday, 28-Dec-23 02:46:14 UTC
+Date: Friday, 29-Dec-23 02:43:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -280,7 +280,6 @@ Date: Thursday, 28-Dec-23 02:46:14 UTC
 | [astro/oskar](https://freshports.org/astro/oskar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/osmium-tool](https://freshports.org/astro/osmium-tool) | ianthetechie@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/osmosis](https://freshports.org/astro/osmosis) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/p5-Astro](https://freshports.org/astro/p5-Astro) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-ADS](https://freshports.org/astro/p5-Astro-ADS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-App-Satpass2](https://freshports.org/astro/p5-Astro-App-Satpass2) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-Catalog](https://freshports.org/astro/p5-Astro-Catalog) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1895,7 +1894,6 @@ Date: Thursday, 28-Dec-23 02:46:14 UTC
 | [comms/opencbm-kmod](https://freshports.org/comms/opencbm-kmod) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/opencbm-plugin-xa1541](https://freshports.org/comms/opencbm-plugin-xa1541) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/openzwave](https://freshports.org/comms/openzwave) | johan@stromnet.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/openzwave-devel](https://freshports.org/comms/openzwave-devel) | kiwi@oav.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/owfs](https://freshports.org/comms/owfs) | johan@stromnet.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-Cisco-UCS](https://freshports.org/comms/p5-Cisco-UCS) | snowfly@yuntech.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-Device-Gsm](https://freshports.org/comms/p5-Device-Gsm) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Thursday, 28-Dec-23 02:46:14 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@uzsolt.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26275 more ports
+ 26273 more ports
