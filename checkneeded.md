@@ -1,4 +1,4 @@
-Date: Sunday, 31-Dec-23 02:50:25 UTC
+Date: Monday, 01-Jan-24 02:54:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1086,6 +1086,7 @@ Date: Sunday, 31-Dec-23 02:50:25 UTC
 | [textproc/php82-xmlwriter](https://freshports.org/textproc/php82-xmlwriter) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [textproc/php82-xsl](https://freshports.org/textproc/php82-xsl) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [textproc/popup-stacks](https://freshports.org/textproc/popup-stacks) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zyrex:popup:*:*:*:*:*:*:*:*` |
+| [textproc/py-TatSu](https://freshports.org/textproc/py-TatSu) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:brandexponents:tatsu:*:*:*:*:*:*:*:*` |
 | [textproc/py-ansi2html](https://freshports.org/textproc/py-ansi2html) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansi2html_project:ansi2html:*:*:*:*:*:*:*:*` |
 | [textproc/py-chameleon](https://freshports.org/textproc/py-chameleon) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chameleon_project:chameleon:*:*:*:*:*:*:*:*` |
 | [textproc/py-jq](https://freshports.org/textproc/py-jq) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jqlang:jq:*:*:*:*:*:*:*:*` |
