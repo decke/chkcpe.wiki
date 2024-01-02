@@ -1,4 +1,4 @@
-Date: Monday, 01-Jan-24 02:54:46 UTC
+Date: Tuesday, 02-Jan-24 02:50:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -804,7 +804,7 @@ Date: Monday, 01-Jan-24 02:54:46 UTC
 | [audio/noise-repellent-lv2](https://freshports.org/audio/noise-repellent-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/noise-suppression-for-voice-lv2](https://freshports.org/audio/noise-suppression-for-voice-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/normalize](https://freshports.org/audio/normalize) | alex@fafula.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/noson-app](https://freshports.org/audio/noson-app) | tcberner@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/noson-app](https://freshports.org/audio/noson-app) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/nyquist](https://freshports.org/audio/nyquist) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/oaml](https://freshports.org/audio/oaml) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ocp](https://freshports.org/audio/ocp) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 01-Jan-24 02:54:46 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26192 more ports
+ 26206 more ports
