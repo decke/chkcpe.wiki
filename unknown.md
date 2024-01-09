@@ -1,4 +1,4 @@
-Date: Monday, 08-Jan-24 02:51:07 UTC
+Date: Tuesday, 09-Jan-24 02:51:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -186,6 +186,7 @@ Date: Monday, 08-Jan-24 02:51:07 UTC
 | [archivers/py-warctools](https://freshports.org/archivers/py-warctools) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-xopen](https://freshports.org/archivers/py-xopen) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zipstream-ng](https://freshports.org/archivers/py-zipstream-ng) | DtxdF@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-zlib-ng](https://freshports.org/archivers/py-zlib-ng) | osidorkin@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zopfli](https://freshports.org/archivers/py-zopfli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zstandard](https://freshports.org/archivers/py-zstandard) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zstd](https://freshports.org/archivers/py-zstd) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 08-Jan-24 02:51:07 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26234 more ports
+ 26237 more ports
