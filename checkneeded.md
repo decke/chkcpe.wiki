@@ -1,4 +1,4 @@
-Date: Wednesday, 10-Jan-24 02:50:21 UTC
+Date: Thursday, 11-Jan-24 02:51:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -13,6 +13,7 @@ Date: Wednesday, 10-Jan-24 02:50:21 UTC
 | [archivers/libmspack](https://freshports.org/archivers/libmspack) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cabextract:libmspack:*:*:*:*:*:*:*:*` `cpe:2.3:a:kyzer:libmspack:*:*:*:*:*:*:*:*` |
 | [archivers/libunrar](https://freshports.org/archivers/libunrar) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rarlab:unrar:*:*:*:*:*:*:*:*` |
 | [archivers/libzip](https://freshports.org/archivers/libzip) | rakuco@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libzip:libzip:*:*:*:*:*:*:*:*` |
+| [archivers/lua-zlib](https://freshports.org/archivers/lua-zlib) | sirl33tname@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:zlib:*:*:*:*:*:*:*:*` |
 | [archivers/lzo2](https://freshports.org/archivers/lzo2) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lzo_project:lzo:*:*:*:*:*:*:*:*` |
 | [archivers/minizip](https://freshports.org/archivers/minizip) | lbartoletti@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zlib:zlib:*:*:*:*:*:*:*:*` |
 | [archivers/nfpm](https://freshports.org/archivers/nfpm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goreleaser:nfpm:*:*:*:*:*:*:*:*` |
@@ -419,6 +420,7 @@ Date: Wednesday, 10-Jan-24 02:50:21 UTC
 | [devel/rubygem-time](https://freshports.org/devel/rubygem-time) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ruby-lang:time:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-tzinfo](https://freshports.org/devel/rubygem-tzinfo) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tzinfo_project:tzinfo:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-tzinfo1](https://freshports.org/devel/rubygem-tzinfo1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tzinfo_project:tzinfo:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-zlib](https://freshports.org/devel/rubygem-zlib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:zlib:*:*:*:*:*:*:*:*` |
 | [devel/sdl12](https://freshports.org/devel/sdl12) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` |
 | [devel/sdl20](https://freshports.org/devel/sdl20) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |
 | [devel/shapelib](https://freshports.org/devel/shapelib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osgeo:shapelib:*:*:*:*:*:*:*:*` |
@@ -982,7 +984,7 @@ Date: Wednesday, 10-Jan-24 02:50:21 UTC
 | [security/xmlsec1](https://freshports.org/security/xmlsec1) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xmlsec_project:xmlsec:*:*:*:*:*:*:*:*` |
 | [shells/ast-ksh](https://freshports.org/shells/ast-ksh) | saper@saper.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/bosh](https://freshports.org/shells/bosh) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloud_foundry:bosh:*:*:*:*:*:*:*:*` |
-| [shells/ion](https://freshports.org/shells/ion) | mikael@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aedart:ion:*:*:*:*:*:*:*:*` |
+| [shells/ion](https://freshports.org/shells/ion) | mikael@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aedart:ion:*:*:*:*:*:*:*:*` `cpe:2.3:a:amazon:ion:*:*:*:*:*:*:*:*` |
 | [shells/ksh](https://freshports.org/shells/ksh) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh-devel](https://freshports.org/shells/ksh-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh93](https://freshports.org/shells/ksh93) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
