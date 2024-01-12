@@ -1,4 +1,4 @@
-Date: Thursday, 11-Jan-24 02:51:34 UTC
+Date: Friday, 12-Jan-24 02:51:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -420,6 +420,7 @@ Date: Thursday, 11-Jan-24 02:51:34 UTC
 | [devel/rubygem-time](https://freshports.org/devel/rubygem-time) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ruby-lang:time:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-tzinfo](https://freshports.org/devel/rubygem-tzinfo) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tzinfo_project:tzinfo:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-tzinfo1](https://freshports.org/devel/rubygem-tzinfo1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tzinfo_project:tzinfo:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-view_component-rails70](https://freshports.org/devel/rubygem-view_component-rails70) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:viewcomponent:view_component:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-zlib](https://freshports.org/devel/rubygem-zlib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:zlib:*:*:*:*:*:*:*:*` |
 | [devel/sdl12](https://freshports.org/devel/sdl12) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` |
 | [devel/sdl20](https://freshports.org/devel/sdl20) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |

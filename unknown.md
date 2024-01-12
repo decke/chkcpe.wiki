@@ -1,4 +1,4 @@
-Date: Thursday, 11-Jan-24 02:51:34 UTC
+Date: Friday, 12-Jan-24 02:51:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1650,6 +1650,7 @@ Date: Thursday, 11-Jan-24 02:51:34 UTC
 | [cad/svlint](https://freshports.org/cad/svlint) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/svls](https://freshports.org/cad/svls) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/sweethome3d](https://freshports.org/cad/sweethome3d) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/symbiyosys](https://freshports.org/cad/symbiyosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/tkgate](https://freshports.org/cad/tkgate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/tochnog](https://freshports.org/cad/tochnog) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/uhdm](https://freshports.org/cad/uhdm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 11-Jan-24 02:51:34 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26245 more ports
+ 26241 more ports
