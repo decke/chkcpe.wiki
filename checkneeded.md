@@ -1,4 +1,4 @@
-Date: Friday, 12-Jan-24 02:51:47 UTC
+Date: Saturday, 13-Jan-24 02:49:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -333,6 +333,7 @@ Date: Friday, 12-Jan-24 02:51:47 UTC
 | [devel/py-buildbot-waterfall-view](https://freshports.org/devel/py-buildbot-waterfall-view) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
 | [devel/py-buildbot-worker](https://freshports.org/devel/py-buildbot-worker) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
 | [devel/py-buildbot-www](https://freshports.org/devel/py-buildbot-www) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
+| [devel/py-cbor](https://freshports.org/devel/py-cbor) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:peteroupc:cbor:*:*:*:*:*:*:*:*` |
 | [devel/py-cleo](https://freshports.org/devel/py-cleo) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python-poetry:cleo:*:*:*:*:*:*:*:*` |
 | [devel/py-configobj](https://freshports.org/devel/py-configobj) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:configobj_project:configobj:*:*:*:*:*:*:*:*` |
 | [devel/py-datasette](https://freshports.org/devel/py-datasette) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:datasette:datasette:*:*:*:*:*:*:*:*` |
@@ -405,6 +406,7 @@ Date: Friday, 12-Jan-24 02:51:47 UTC
 | [devel/rubygem-actionview61](https://freshports.org/devel/rubygem-actionview61) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-actionview70](https://freshports.org/devel/rubygem-actionview70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-bson](https://freshports.org/devel/rubygem-bson) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:bson:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-cbor](https://freshports.org/devel/rubygem-cbor) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:peteroupc:cbor:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-console](https://freshports.org/devel/rubygem-console) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:console_project:console:*:*:*:*:*:*:*:*` `cpe:2.3:a:minio:console:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-find](https://freshports.org/devel/rubygem-find) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:find_project:find:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-gems](https://freshports.org/devel/rubygem-gems) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubygems:rubygems:*:*:*:*:*:*:*:*` |
@@ -1102,6 +1104,7 @@ Date: Friday, 12-Jan-24 02:51:47 UTC
 | [textproc/py-untangle](https://freshports.org/textproc/py-untangle) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:untangle_project:untangle:*:*:*:*:*:*:*:*` |
 | [textproc/qt5-xml](https://freshports.org/textproc/qt5-xml) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [textproc/qt5-xmlpatterns](https://freshports.org/textproc/qt5-xmlpatterns) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [textproc/rubygem-commonmarker](https://freshports.org/textproc/rubygem-commonmarker) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gjtorikian:commonmarker:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-diffy](https://freshports.org/textproc/rubygem-diffy) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diffy_project:diffy:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-elasticsearch7](https://freshports.org/textproc/rubygem-elasticsearch7) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-phone](https://freshports.org/textproc/rubygem-phone) | douglas@douglasthrift.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:phone:*:*:*:*:*:*:*:*` |
