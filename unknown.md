@@ -1,4 +1,4 @@
-Date: Wednesday, 17-Jan-24 02:51:09 UTC
+Date: Thursday, 18-Jan-24 02:51:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1678,7 +1678,6 @@ Date: Wednesday, 17-Jan-24 02:51:09 UTC
 | [chinese/bug5](https://freshports.org/chinese/bug5) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/c2t](https://freshports.org/chinese/c2t) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/cconv](https://freshports.org/chinese/cconv) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/celvis](https://freshports.org/chinese/celvis) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/chiconv](https://freshports.org/chinese/chiconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/chinese-calendar](https://freshports.org/chinese/chinese-calendar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/cless](https://freshports.org/chinese/cless) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 17-Jan-24 02:51:09 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26247 more ports
+ 26237 more ports
