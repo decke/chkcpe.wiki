@@ -1,4 +1,4 @@
-Date: Thursday, 18-Jan-24 02:51:41 UTC
+Date: Friday, 19-Jan-24 02:52:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1471,7 +1471,6 @@ Date: Thursday, 18-Jan-24 02:51:41 UTC
 | [biology/rainbow](https://freshports.org/biology/rainbow) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/rampler](https://freshports.org/biology/rampler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/readseq](https://freshports.org/biology/readseq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/recombine](https://freshports.org/biology/recombine) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/rna-seq](https://freshports.org/biology/rna-seq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ruby-bio](https://freshports.org/biology/ruby-bio) | mauricio@arareko.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/rubygem-bio](https://freshports.org/biology/rubygem-bio) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1487,12 +1486,10 @@ Date: Thursday, 18-Jan-24 02:51:41 UTC
 | [biology/seqan-apps](https://freshports.org/biology/seqan-apps) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan1](https://freshports.org/biology/seqan1) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan3](https://freshports.org/biology/seqan3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/seqio](https://freshports.org/biology/seqio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqkit](https://freshports.org/biology/seqkit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqtk](https://freshports.org/biology/seqtk) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqwish](https://freshports.org/biology/seqwish) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sigviewer](https://freshports.org/biology/sigviewer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/sim4](https://freshports.org/biology/sim4) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/slclust](https://freshports.org/biology/slclust) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/smithwaterman](https://freshports.org/biology/smithwaterman) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/snpeff](https://freshports.org/biology/snpeff) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2000,8 @@ Date: Thursday, 18-Jan-24 02:51:41 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26237 more ports
+ 26228 more ports
