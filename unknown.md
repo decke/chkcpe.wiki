@@ -1,4 +1,4 @@
-Date: Friday, 19-Jan-24 02:52:21 UTC
+Date: Saturday, 20-Jan-24 02:49:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -787,7 +787,7 @@ Date: Friday, 19-Jan-24 02:52:21 UTC
 | [audio/mpg123.el](https://freshports.org/audio/mpg123.el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mps](https://freshports.org/audio/mps) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mpz](https://freshports.org/audio/mpz) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/murmur](https://freshports.org/audio/murmur) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/murmur](https://freshports.org/audio/murmur) | vvd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/murmur-cli](https://freshports.org/audio/murmur-cli) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/muse-sequencer](https://freshports.org/audio/muse-sequencer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musepack](https://freshports.org/audio/musepack) | shoesoft@gmx.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1170,7 +1170,7 @@ Date: Friday, 19-Jan-24 02:52:21 UTC
 | [benchmarks/clpeak](https://freshports.org/benchmarks/clpeak) | jmd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/cpipe](https://freshports.org/benchmarks/cpipe) | chris@uminac.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/dbench](https://freshports.org/benchmarks/dbench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/ddosify](https://freshports.org/benchmarks/ddosify) | nulldutra@proton.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/ddosify](https://freshports.org/benchmarks/ddosify) | dutra@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/dkftpbench](https://freshports.org/benchmarks/dkftpbench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/fhourstones](https://freshports.org/benchmarks/fhourstones) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/filebench](https://freshports.org/benchmarks/filebench) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 19-Jan-24 02:52:21 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26228 more ports
+ 26230 more ports
