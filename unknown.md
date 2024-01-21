@@ -1,4 +1,4 @@
-Date: Saturday, 20-Jan-24 02:49:12 UTC
+Date: Sunday, 21-Jan-24 02:54:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -896,7 +896,6 @@ Date: Saturday, 20-Jan-24 02:49:12 UTC
 | [audio/poly-lv2](https://freshports.org/audio/poly-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/polyphone](https://freshports.org/audio/polyphone) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/portmidi](https://freshports.org/audio/portmidi) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/praat](https://freshports.org/audio/praat) | adridg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pragha](https://freshports.org/audio/pragha) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/prelude-lv2](https://freshports.org/audio/prelude-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/psindustrializer](https://freshports.org/audio/psindustrializer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1014,7 +1013,6 @@ Date: Saturday, 20-Jan-24 02:49:12 UTC
 | [audio/siren](https://freshports.org/audio/siren) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/snack](https://freshports.org/audio/snack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/snd](https://freshports.org/audio/snd) | portmaster@bsdforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/sndio](https://freshports.org/audio/sndio) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/solfege](https://freshports.org/audio/solfege) | m.ne@gmx.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/somafm-cli](https://freshports.org/audio/somafm-cli) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonata](https://freshports.org/audio/sonata) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Saturday, 20-Jan-24 02:49:12 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26230 more ports
+ 26227 more ports
