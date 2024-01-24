@@ -1,4 +1,4 @@
-Date: Tuesday, 23-Jan-24 02:52:57 UTC
+Date: Wednesday, 24-Jan-24 02:52:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -13,7 +13,6 @@ Date: Tuesday, 23-Jan-24 02:52:57 UTC
 | [security/py-pycryptodome](https://freshports.org/security/py-pycryptodome) | john@saltant.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-pycryptodomex](https://freshports.org/security/py-pycryptodomex) | john@saltant.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/xml-security](https://freshports.org/security/xml-security) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [sysutils/puppet7](https://freshports.org/sysutils/puppet7) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet8](https://freshports.org/sysutils/puppet8) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [textproc/flex](https://freshports.org/textproc/flex) | mandree@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
