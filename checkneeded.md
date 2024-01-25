@@ -1,4 +1,4 @@
-Date: Wednesday, 24-Jan-24 02:52:44 UTC
+Date: Thursday, 25-Jan-24 02:52:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -353,6 +353,7 @@ Date: Wednesday, 24-Jan-24 02:52:44 UTC
 | [devel/py-jupyterlab](https://freshports.org/devel/py-jupyterlab) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyterlab:*:*:*:*:*:*:*:*` |
 | [devel/py-lief](https://freshports.org/devel/py-lief) | ports@nicandneal.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lief-project:lief:*:*:*:*:*:*:*:*` |
 | [devel/py-magic](https://freshports.org/devel/py-magic) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` |
+| [devel/py-mock](https://freshports.org/devel/py-mock) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm-software-management:mock:*:*:*:*:*:*:*:*` |
 | [devel/py-multipart](https://freshports.org/devel/py-multipart) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:konghq:multipart:*:*:*:*:*:*:*:*` |
 | [devel/py-nbconvert](https://freshports.org/devel/py-nbconvert) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:*:*:*` |
 | [devel/py-pdm](https://freshports.org/devel/py-pdm) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frostming:pdm:*:*:*:*:*:*:*:*` |
