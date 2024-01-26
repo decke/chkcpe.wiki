@@ -1,4 +1,4 @@
-Date: Thursday, 25-Jan-24 02:52:54 UTC
+Date: Friday, 26-Jan-24 02:44:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -58,7 +58,6 @@ Date: Thursday, 25-Jan-24 02:52:54 UTC
 | [audio/ruby-smf](https://freshports.org/audio/ruby-smf) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:free5gc:smf:*:*:*:*:*:*:*:*` |
 | [audio/shuriken](https://freshports.org/audio/shuriken) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:justsystems:shuriken:*:*:*:*:*:*:*:*` |
 | [audio/sox](https://freshports.org/audio/sox) | dnelson@allantgroup.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sox_project:sox:*:*:*:*:*:*:*:*` |
-| [audio/sphinx](https://freshports.org/audio/sphinx) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:sphinx:*:*:*:*:*:*:*:*` |
 | [audio/taglib](https://freshports.org/audio/taglib) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:scott_wheeler:taglib:*:*:*:*:*:*:*:*` |
 | [audio/timidity++](https://freshports.org/audio/timidity++) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:timidity\+\+_project:timidity\+\+:*:*:*:*:*:*:*:*` |
 | [audio/timidity++-emacs](https://freshports.org/audio/timidity++-emacs) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:timidity\+\+_project:timidity\+\+:*:*:*:*:*:*:*:*` |
