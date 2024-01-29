@@ -1,4 +1,4 @@
-Date: Sunday, 28-Jan-24 02:43:15 UTC
+Date: Monday, 29-Jan-24 02:42:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -518,7 +518,7 @@ Date: Sunday, 28-Jan-24 02:43:15 UTC
 | [graphics/atril-lite](https://freshports.org/graphics/atril-lite) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mate-desktop:atril:*:*:*:*:*:*:*:*` |
 | [graphics/catimg](https://freshports.org/graphics/catimg) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:catimg_project:catimg:*:*:*:*:*:*:*:*` |
 | [graphics/cimg](https://freshports.org/graphics/cimg) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cimg:cimg:*:*:*:*:*:*:*:*` `cpe:2.3:a:cimg:the_cimg_library:*:*:*:*:*:*:*:*` |
-| [graphics/colord](https://freshports.org/graphics/colord) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colord_project:colord:*:*:*:*:*:*:*:*` |
+| [graphics/colord](https://freshports.org/graphics/colord) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colord_project:colord:*:*:*:*:*:*:*:*` |
 | [graphics/dcraw](https://freshports.org/graphics/dcraw) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dave_coffin:dcraw:*:*:*:*:*:*:*:*` |
 | [graphics/dia](https://freshports.org/graphics/dia) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dia:dia:*:*:*:*:*:*:*:*` |
 | [graphics/diplib](https://freshports.org/graphics/diplib) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diplib:diplib:*:*:*:*:*:*:*:*` |
