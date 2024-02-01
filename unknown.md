@@ -1,4 +1,4 @@
-Date: Wednesday, 31-Jan-24 02:42:17 UTC
+Date: Thursday, 01-Feb-24 02:46:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -268,7 +268,6 @@ Date: Wednesday, 31-Jan-24 02:42:17 UTC
 | [astro/libosmpbf](https://freshports.org/astro/libosmpbf) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/luna](https://freshports.org/astro/luna) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/marble](https://freshports.org/astro/marble) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/match](https://freshports.org/astro/match) | a.andersson.thn@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/mepo](https://freshports.org/astro/mepo) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/merkaartor](https://freshports.org/astro/merkaartor) | dev2@heesakkers.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/mkgmap](https://freshports.org/astro/mkgmap) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 31-Jan-24 02:42:17 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26242 more ports
+ 26237 more ports
