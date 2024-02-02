@@ -1,4 +1,4 @@
-Date: Thursday, 01-Feb-24 02:46:22 UTC
+Date: Friday, 02-Feb-24 02:41:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -296,6 +296,7 @@ Date: Thursday, 01-Feb-24 02:46:22 UTC
 | [devel/p5-Cvs](https://freshports.org/devel/p5-Cvs) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:distrotech:cvs:*:*:*:*:*:*:*:*` |
 | [devel/p5-File-Path](https://freshports.org/devel/p5-File-Path) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file\:\:path_project:file\:\:path:*:*:*:*:*:*:*:*` |
 | [devel/p5-GraphQL](https://freshports.org/devel/p5-GraphQL) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:graphql:graphql:*:*:*:*:*:*:*:*` `cpe:2.3:a:silverstripe:graphql:*:*:*:*:*:*:*:*` |
+| [devel/p5-Spoon](https://freshports.org/devel/p5-Spoon) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spooncast:spoon:*:*:*:*:*:*:*:*` |
 | [devel/p5-subversion](https://freshports.org/devel/p5-subversion) | lev@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/pcre](https://freshports.org/devel/pcre) | krion@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl:pcre:*:*:*:*:*:*:*:*` |
 | [devel/pcre2](https://freshports.org/devel/pcre2) | krion@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pcre:pcre:*:*:*:*:*:*:*:*` |
