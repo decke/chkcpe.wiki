@@ -1,4 +1,4 @@
-Date: Friday, 02-Feb-24 02:41:35 UTC
+Date: Saturday, 03-Feb-24 02:40:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -450,6 +450,7 @@ Date: Friday, 02-Feb-24 02:41:35 UTC
 | [dns/maradns](https://freshports.org/dns/maradns) | je3kmz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:maradns_project:maradns:*:*:*:*:*:*:*:*` |
 | [dns/powerdns](https://freshports.org/dns/powerdns) | tremere@cainites.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:powerdns:authoritative:*:*:*:*:*:*:*:*` `cpe:2.3:a:powerdns:pdns:*:*:*:*:*:*:*:*` |
 | [dns/powerdns-recursor](https://freshports.org/dns/powerdns-recursor) | tremere@cainites.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:powerdns:powerdns_recursor:*:*:*:*:*:*:*:*` |
+| [dns/py-cloudflare](https://freshports.org/dns/py-cloudflare) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
 | [dns/totd](https://freshports.org/dns/totd) | ed@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:totd_project:totd:*:*:*:*:*:*:*:*` |
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
 | [editors/amp](https://freshports.org/editors/amp) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cubecoders:amp:*:*:*:*:*:*:*:*` |
@@ -868,6 +869,7 @@ Date: Friday, 02-Feb-24 02:41:35 UTC
 | [net/quiche](https://freshports.org/net/quiche) | junho.choi@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:quiche:*:*:*:*:*:*:*:*` |
 | [net/radvd](https://freshports.org/net/radvd) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litech:router_advertisement_daemon:*:*:*:*:*:*:*:*` |
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
+| [net/rubygem-cloudflare](https://freshports.org/net/rubygem-cloudflare) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth2](https://freshports.org/net/rubygem-oauth2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth21](https://freshports.org/net/rubygem-oauth21) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit](https://freshports.org/net/rubygem-octokit) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit:octokit:*:*:*:*:*:*:*:*` `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
@@ -912,6 +914,7 @@ Date: Friday, 02-Feb-24 02:41:35 UTC
 | [science/dssp](https://freshports.org/science/dssp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teradata:dssp:*:*:*:*:*:*:*:*` |
 | [science/hdf5](https://freshports.org/science/hdf5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` |
 | [science/nest](https://freshports.org/science/nest) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nestjs:nest:*:*:*:*:*:*:*:*` |
+| [science/octopus](https://freshports.org/science/octopus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hongmaple:octopus:*:*:*:*:*:*:*:*` |
 | [science/orthanc](https://freshports.org/science/orthanc) | maintainer.freebsd@xpoundit.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:orthanc-server:orthanc:*:*:*:*:*:*:*:*` |
 | [science/py-access](https://freshports.org/science/py-access) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vmware:access:*:*:*:*:*:*:*:*` |
 | [science/py-pymatgen](https://freshports.org/science/py-pymatgen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pymatgen:pymatgen:*:*:*:*:*:*:*:*` |

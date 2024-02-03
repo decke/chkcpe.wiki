@@ -1,4 +1,4 @@
-Date: Friday, 02-Feb-24 02:41:35 UTC
+Date: Saturday, 03-Feb-24 02:40:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -12,6 +12,7 @@ Date: Friday, 02-Feb-24 02:41:35 UTC
 | [accessibility/gammy](https://freshports.org/accessibility/gammy) | freebsd@igalic.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kdeaccessibility](https://freshports.org/accessibility/kdeaccessibility) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kmag](https://freshports.org/accessibility/kmag) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [accessibility/kmousetool](https://freshports.org/accessibility/kmousetool) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kmouth](https://freshports.org/accessibility/kmouth) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/libqaccessibilityclient](https://freshports.org/accessibility/libqaccessibilityclient) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/linux-c7-at-spi2-core](https://freshports.org/accessibility/linux-c7-at-spi2-core) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -201,6 +202,7 @@ Date: Friday, 02-Feb-24 02:41:35 UTC
 | [archivers/rubygem-ruby-xz](https://freshports.org/archivers/rubygem-ruby-xz) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rvm](https://freshports.org/archivers/rvm) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/sectar](https://freshports.org/archivers/sectar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/snzip](https://freshports.org/archivers/snzip) | mizhka@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/squsq](https://freshports.org/archivers/squsq) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/star](https://freshports.org/archivers/star) | fuz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/stormlib](https://freshports.org/archivers/stormlib) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1446,6 +1448,7 @@ Date: Friday, 02-Feb-24 02:41:35 UTC
 | [biology/py-macs3](https://freshports.org/biology/py-macs3) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-mrcfile](https://freshports.org/biology/py-mrcfile) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-multiqc](https://freshports.org/biology/py-multiqc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-newick](https://freshports.org/biology/py-newick) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-ont-fast5-api](https://freshports.org/biology/py-ont-fast5-api) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-orange3-bioinformatics](https://freshports.org/biology/py-orange3-bioinformatics) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-orange3-single-cell](https://freshports.org/biology/py-orange3-single-cell) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Friday, 02-Feb-24 02:41:35 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26234 more ports
+ 26237 more ports
