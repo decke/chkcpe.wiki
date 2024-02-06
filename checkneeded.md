@@ -1,4 +1,4 @@
-Date: Monday, 05-Feb-24 02:49:25 UTC
+Date: Tuesday, 06-Feb-24 02:42:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -489,6 +489,7 @@ Date: Monday, 05-Feb-24 02:49:25 UTC
 | [ftp/gnustep-ftp](https://freshports.org/ftp/gnustep-ftp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ftp_project:ftp:*:*:*:*:*:*:*:*` |
 | [ftp/linux-c7-curl](https://freshports.org/ftp/linux-c7-curl) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:curl:curl:*:*:*:*:*:*:*:*` `cpe:2.3:a:curl:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:haxx:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libcurl:libcurl:*:*:*:*:*:*:*:*` |
 | [ftp/ncftp3](https://freshports.org/ftp/ncftp3) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ncftp_software:ncftp:*:*:*:*:*:*:*:*` |
+| [ftp/php81-curl](https://freshports.org/ftp/php81-curl) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [ftp/php81-ftp](https://freshports.org/ftp/php81-ftp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [ftp/php82-curl](https://freshports.org/ftp/php82-curl) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [ftp/php82-ftp](https://freshports.org/ftp/php82-ftp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
