@@ -1,4 +1,4 @@
-Date: Wednesday, 07-Feb-24 02:42:05 UTC
+Date: Thursday, 08-Feb-24 02:41:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -504,7 +504,6 @@ Date: Wednesday, 07-Feb-24 02:42:05 UTC
 | [games/abuse_sdl](https://freshports.org/games/abuse_sdl) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:abuse:abuse:*:*:*:*:*:*:*:*` |
 | [games/doomsday](https://freshports.org/games/doomsday) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:doomsday:doomsday:*:*:*:*:*:*:*:*` |
 | [games/gtkradiant](https://freshports.org/games/gtkradiant) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtkradiant_project:gtkradiant:*:*:*:*:*:*:*:*` |
-| [games/lbreakout2](https://freshports.org/games/lbreakout2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lgames:lbreakout2:*:*:*:*:*:*:*:*` |
 | [games/moonlight-qt](https://freshports.org/games/moonlight-qt) | lisp_25689@163.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:moonlight-stream:moonlight:*:*:*:*:*:*:*:*` |
 | [games/multimc](https://freshports.org/games/multimc) | me@tsundoku.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multimc:multimc:*:*:*:*:*:*:*:*` |
 | [games/nethack32](https://freshports.org/games/nethack32) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nethack:nethack:*:*:*:*:*:*:*:*` |
@@ -859,6 +858,7 @@ Date: Wednesday, 07-Feb-24 02:42:05 UTC
 | [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
 | [net/p5-URI](https://freshports.org/net/p5-URI) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gaiwan:uri:*:*:*:*:*:*:*:*` `cpe:2.3:a:ruby-lang:uri:*:*:*:*:*:*:*:*` |
 | [net/pear-SOAP](https://freshports.org/net/pear-SOAP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
+| [net/pear-XML_RPC](https://freshports.org/net/pear-XML_RPC) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php:xml_rpc:*:*:*:*:*:*:*:*` |
 | [net/pecl-radius](https://freshports.org/net/pecl-radius) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:systematica:radius:*:*:*:*:*:*:*:*` |
 | [net/php81-ldap](https://freshports.org/net/php81-ldap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php81-soap](https://freshports.org/net/php81-soap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
