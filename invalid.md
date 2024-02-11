@@ -1,4 +1,4 @@
-Date: Saturday, 10-Feb-24 02:40:19 UTC
+Date: Sunday, 11-Feb-24 02:44:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -26,10 +26,10 @@ Date: Saturday, 10-Feb-24 02:40:19 UTC
 | [graphics/gdk-pixbuf2-xlib](https://freshports.org/graphics/gdk-pixbuf2-xlib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-xlib:2.40.2:*:*:*:*:freebsd13:x64:1` |
 | [graphics/okular-devel](https://freshports.org/graphics/okular-devel) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:okular:okular:24.01.90:*:*:*:*:freebsd13:x64:2` |
 | [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd13:x64:0` |
-| [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.5:*:*:*:*:freebsd13:x64:1` |
-| [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.5:*:*:*:*:freebsd13:x64:1` |
-| [net-p2p/bitmark-daemon](https://freshports.org/net-p2p/bitmark-daemon) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.5:*:*:*:*:freebsd13:x64:1` |
-| [net-p2p/bitmark-recorder](https://freshports.org/net-p2p/bitmark-recorder) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.5:*:*:*:*:freebsd13:x64:1` |
+| [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:0` |
+| [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:0` |
+| [net-p2p/bitmark-daemon](https://freshports.org/net-p2p/bitmark-daemon) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:0` |
+| [net-p2p/bitmark-recorder](https://freshports.org/net-p2p/bitmark-recorder) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:0` |
 | [net/eturnal](https://freshports.org/net/eturnal) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:process-one:eturnal:1.12.0:*:*:*:*:freebsd13:x64:0` |
 | [net/keama](https://freshports.org/net/keama) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:isc:keama:4.4.3p1:*:*:*:*:freebsd13:x64:1` |
 | [ports-mgmt/packagekit-qt](https://freshports.org/ports-mgmt/packagekit-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:packagekit_project:packagekit-qt:1.1.1:*:*:*:*:freebsd13:x64:1` |
