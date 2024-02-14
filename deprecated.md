@@ -1,4 +1,4 @@
-Date: Tuesday, 13-Feb-24 02:41:46 UTC
+Date: Wednesday, 14-Feb-24 02:42:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -21,6 +21,7 @@ Date: Tuesday, 13-Feb-24 02:41:46 UTC
 | [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/mod_auth_openidc](https://freshports.org/www/mod_auth_openidc) | zi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-aiohttp](https://freshports.org/www/py-aiohttp) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/py-fastapi](https://freshports.org/www/py-fastapi) | wen@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo-activesync](https://freshports.org/www/sogo-activesync) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish7](https://freshports.org/www/varnish7) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
