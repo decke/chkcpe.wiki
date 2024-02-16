@@ -1,4 +1,4 @@
-Date: Thursday, 15-Feb-24 02:44:37 UTC
+Date: Friday, 16-Feb-24 02:42:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -12,7 +12,6 @@ Date: Thursday, 15-Feb-24 02:44:37 UTC
 | [net-mgmt/netbox](https://freshports.org/net-mgmt/netbox) | kai@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/netatalk3](https://freshports.org/net/netatalk3) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-pycryptodome](https://freshports.org/security/py-pycryptodome) | john@saltant.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [security/py-pycryptodomex](https://freshports.org/security/py-pycryptodomex) | john@saltant.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/xml-security](https://freshports.org/security/xml-security) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet7](https://freshports.org/sysutils/puppet7) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet8](https://freshports.org/sysutils/puppet8) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |

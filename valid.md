@@ -1,4 +1,4 @@
-Date: Thursday, 15-Feb-24 02:44:37 UTC
+Date: Friday, 16-Feb-24 02:42:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -321,7 +321,7 @@ Date: Thursday, 15-Feb-24 02:44:37 UTC
 | [databases/sqliteodbc](https://freshports.org/databases/sqliteodbc) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sqliteodbc_project:sqliteodbc:0.99991:*:*:*:*:freebsd13:x64:0` |
 | [databases/tarantool](https://freshports.org/databases/tarantool) | balaev@tarantool.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tarantool:tarantool:3.0.0:*:*:*:*:freebsd13:x64:0` |
 | [databases/tarantool2](https://freshports.org/databases/tarantool2) | balaev@tarantool.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tarantool:tarantool:2.11.2:*:*:*:*:freebsd13:x64:0` |
-| [databases/timescaledb](https://freshports.org/databases/timescaledb) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:timescale:timescaledb:2.14.0:*:*:*:*:freebsd13:x64:0` |
+| [databases/timescaledb](https://freshports.org/databases/timescaledb) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:timescale:timescaledb:2.14.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/unixODBC](https://freshports.org/databases/unixODBC) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:unixodbc:unixodbc:2.3.12:*:*:*:*:freebsd13:x64:1` |
 | [databases/vfront](https://freshports.org/databases/vfront) | crees@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:vfront:vfront:0.96.c:*:*:*:*:freebsd13:x64:2` |
 | [databases/xrootd](https://freshports.org/databases/xrootd) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xrootd:xrootd:4.10.0:*:*:*:*:freebsd13:x64:3` |
@@ -1673,7 +1673,7 @@ Date: Thursday, 15-Feb-24 02:44:37 UTC
 | [security/rubygem-doorkeeper](https://freshports.org/security/rubygem-doorkeeper) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doorkeeper_project:doorkeeper:5.6.8:*:*:*:*:freebsd13:x64:0` |
 | [security/rubygem-doorkeeper-rails5](https://freshports.org/security/rubygem-doorkeeper-rails5) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doorkeeper_project:doorkeeper:5.6.8:*:*:*:*:freebsd13:x64:0` |
 | [security/rubygem-doorkeeper-rails50](https://freshports.org/security/rubygem-doorkeeper-rails50) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doorkeeper_project:doorkeeper:5.6.8:*:*:*:*:freebsd13:x64:0` |
-| [security/rubygem-doorkeeper-rails61](https://freshports.org/security/rubygem-doorkeeper-rails61) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doorkeeper_project:doorkeeper:5.6.8:*:*:*:*:freebsd13:x64:0` |
+| [security/rubygem-doorkeeper-rails61](https://freshports.org/security/rubygem-doorkeeper-rails61) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doorkeeper_project:doorkeeper:5.6.9:*:*:*:*:freebsd13:x64:0` |
 | [security/rubygem-doorkeeper-rails70](https://freshports.org/security/rubygem-doorkeeper-rails70) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doorkeeper_project:doorkeeper:5.6.8:*:*:*:*:freebsd13:x64:0` |
 | [security/rubygem-omniauth](https://freshports.org/security/rubygem-omniauth) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:omniauth:omniauth:2.1.2:*:*:*:*:freebsd13:x64:0` |
 | [security/rubygem-omniauth1](https://freshports.org/security/rubygem-omniauth1) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:omniauth:omniauth:1.9.2:*:*:*:*:freebsd13:x64:1` |
@@ -1723,7 +1723,6 @@ Date: Thursday, 15-Feb-24 02:44:37 UTC
 | [sysutils/bacula13-client-static](https://freshports.org/sysutils/bacula13-client-static) | dvl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bacula:bacula:13.0.4:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/bacula13-server](https://freshports.org/sysutils/bacula13-server) | dvl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bacula:bacula:13.0.4:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/bacula9-client](https://freshports.org/sysutils/bacula9-client) | dvl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bacula:bacula:9.6.7:*:*:*:*:freebsd13:x64:3` |
-| [sysutils/bacula9-client-static](https://freshports.org/sysutils/bacula9-client-static) | dvl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bacula:bacula:9.6.7:*:*:*:*:freebsd13:x64:3` |
 | [sysutils/bacula9-server](https://freshports.org/sysutils/bacula9-server) | dvl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bacula:bacula:9.6.7:*:*:*:*:freebsd13:x64:3` |
 | [sysutils/bareos-client](https://freshports.org/sysutils/bareos-client) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bareos:bareos:23.0.1:*:*:*:*:freebsd13:x64:1` |
 | [sysutils/bareos-server](https://freshports.org/sysutils/bareos-server) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bareos:bareos:23.0.1:*:*:*:*:freebsd13:x64:1` |
@@ -2003,5 +2002,6 @@ Date: Thursday, 15-Feb-24 02:44:37 UTC
 | [www/gitea](https://freshports.org/www/gitea) | stb@lassitu.de | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitea:gitea:1.21.3:*:*:*:*:freebsd13:x64:1` |
 | [www/glassfish4](https://freshports.org/www/glassfish4) | jmd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:glassfish:4.1:*:*:*:*:freebsd13:x64:0` |
 | [www/glewlwyd](https://freshports.org/www/glewlwyd) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:glewlwyd_project:glewlwyd:2.7.4:*:*:*:*:freebsd13:x64:1` |
+| [www/glpi](https://freshports.org/www/glpi) | mathias@monnerville.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:glpi-project:glpi:10.0.10:*:*:*:*:freebsd13:x64:0` |
 
- 337 more ports
+ 336 more ports
