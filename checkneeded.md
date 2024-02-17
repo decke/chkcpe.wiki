@@ -1,4 +1,4 @@
-Date: Friday, 16-Feb-24 02:42:18 UTC
+Date: Saturday, 17-Feb-24 02:40:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -908,6 +908,8 @@ Date: Friday, 16-Feb-24 02:42:18 UTC
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inn:inn:*:*:*:*:*:*:*:*` |
 | [news/sabnzbd](https://freshports.org/news/sabnzbd) | james@french.id.au | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sabnzbd:sabnzbd:*:*:*:*:*:*:*:*` |
 | [polish/libgadu](https://freshports.org/polish/libgadu) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libgadu:libgadu:*:*:*:*:*:*:*:*` `cpe:2.3:a:wojtek_kaniewsk:libgadu:*:*:*:*:*:*:*:*` |
+| [ports-mgmt/pkg](https://freshports.org/ports-mgmt/pkg) | pkg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vercel:pkg:*:*:*:*:*:*:*:*` |
+| [ports-mgmt/pkg-devel](https://freshports.org/ports-mgmt/pkg-devel) | pkg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vercel:pkg:*:*:*:*:*:*:*:*` |
 | [print/a2ps](https://freshports.org/print/a2ps) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:a2ps:*:*:*:*:*:*:*:*` |
 | [print/abcm2ps](https://freshports.org/print/abcm2ps) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:abcm2ps_project:abcm2ps:*:*:*:*:*:*:*:*` |
 | [print/cups](https://freshports.org/print/cups) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:cups:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
