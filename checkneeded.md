@@ -1,4 +1,4 @@
-Date: Saturday, 17-Feb-24 02:40:46 UTC
+Date: Sunday, 18-Feb-24 02:44:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -936,6 +936,7 @@ Date: Saturday, 17-Feb-24 02:40:46 UTC
 | [security/authenticator](https://freshports.org/security/authenticator) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sap:authenticator:*:*:*:*:*:*:*:*` |
 | [security/binwalk](https://freshports.org/security/binwalk) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:binwalk:*:*:*:*:*:*:*:*` |
 | [security/caldera](https://freshports.org/security/caldera) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:caldera:caldera:*:*:*:*:*:*:*:*` `cpe:2.3:a:mitre:caldera:*:*:*:*:*:*:*:*` |
+| [security/caldera4](https://freshports.org/security/caldera4) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:caldera:caldera:*:*:*:*:*:*:*:*` `cpe:2.3:a:mitre:caldera:*:*:*:*:*:*:*:*` |
 | [security/clamav](https://freshports.org/security/clamav) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:clam_antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:cisco:clamav:*:*:*:*:*:*:*:*` |
 | [security/clamav-lts](https://freshports.org/security/clamav-lts) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:clam_antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:cisco:clamav:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2](https://freshports.org/security/cyrus-sasl2) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
