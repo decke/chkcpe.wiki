@@ -1,4 +1,4 @@
-Date: Monday, 19-Feb-24 02:43:17 UTC
+Date: Tuesday, 20-Feb-24 02:41:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -783,6 +783,7 @@ Date: Monday, 19-Feb-24 02:43:17 UTC
 | [multimedia/libde265](https://freshports.org/multimedia/libde265) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libde265:libde265:*:*:*:*:*:*:*:*` |
 | [multimedia/libmpeg2](https://freshports.org/multimedia/libmpeg2) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ittiam:libmpeg2:*:*:*:*:*:*:*:*` |
 | [multimedia/libvdpau](https://freshports.org/multimedia/libvdpau) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvdpau_project:libvdpau:*:*:*:*:*:*:*:*` |
+| [multimedia/libwebm](https://freshports.org/multimedia/libwebm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webmproject:libwebm:*:*:*:*:*:*:*:*` |
 | [multimedia/linux-tsmuxer](https://freshports.org/multimedia/linux-tsmuxer) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:justdan96:tsmuxer:*:*:*:*:*:*:*:*` |
 | [multimedia/mencoder](https://freshports.org/multimedia/mencoder) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayerhq:mencoder:*:*:*:*:*:*:*:*` `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
 | [multimedia/mplayer](https://freshports.org/multimedia/mplayer) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayerhq:mplayer:*:*:*:*:*:*:*:*` `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
@@ -867,6 +868,8 @@ Date: Monday, 19-Feb-24 02:43:17 UTC
 | [net/php81-soap](https://freshports.org/net/php81-soap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php81-sockets](https://freshports.org/net/php81-sockets) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php82-ldap](https://freshports.org/net/php82-ldap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
+| [net/php82-soap](https://freshports.org/net/php82-soap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
+| [net/php82-sockets](https://freshports.org/net/php82-sockets) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/phpldapadmin](https://freshports.org/net/phpldapadmin) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phpldapadmin:phpldapadmin:*:*:*:*:*:*:*:*` |
 | [net/pjsip](https://freshports.org/net/pjsip) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pjsip:pjsip:*:*:*:*:*:*:*:*` |
 | [net/py-bonsai](https://freshports.org/net/py-bonsai) | meka@tilda.center | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:bonsai:*:*:*:*:*:*:*:*` |
