@@ -1,4 +1,4 @@
-Date: Sunday, 25-Feb-24 02:44:05 UTC
+Date: Monday, 26-Feb-24 02:45:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -643,7 +643,6 @@ Date: Sunday, 25-Feb-24 02:44:05 UTC
 | [lang/clojure](https://freshports.org/lang/clojure) | freebsd-ports@jan0sch.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clojure:clojure:*:*:*:*:*:*:*:*` |
 | [lang/crumb](https://freshports.org/lang/crumb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hapijs:crumb:*:*:*:*:*:*:*:*` |
 | [lang/duktape](https://freshports.org/lang/duktape) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:duktape_project:duktape:*:*:*:*:*:*:*:*` `cpe:2.3:a:duktape_project:duktape:*:*:*:*:*:*:*:*` |
-| [lang/duktape-lib](https://freshports.org/lang/duktape-lib) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:duktape_project:duktape:*:*:*:*:*:*:*:*` `cpe:2.3:a:duktape_project:duktape:*:*:*:*:*:*:*:*` |
 | [lang/erlang](https://freshports.org/lang/erlang) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` |
 | [lang/erlang-doc](https://freshports.org/lang/erlang-doc) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:erlang\/otp:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
 | [lang/erlang-man](https://freshports.org/lang/erlang-man) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:erlang\/otp:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
