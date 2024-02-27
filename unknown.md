@@ -1,4 +1,4 @@
-Date: Monday, 26-Feb-24 02:45:48 UTC
+Date: Tuesday, 27-Feb-24 02:41:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1858,6 +1858,7 @@ Date: Monday, 26-Feb-24 02:45:48 UTC
 | [comms/libconcord](https://freshports.org/comms/libconcord) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libdc](https://freshports.org/comms/libdc) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfap](https://freshports.org/comms/libfap) | akh@nobugware.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/libfec](https://freshports.org/comms/libfec) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libirman](https://freshports.org/comms/libirman) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/librs232](https://freshports.org/comms/librs232) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libsdr](https://freshports.org/comms/libsdr) | jeff@baitis.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 26-Feb-24 02:45:48 UTC
 | [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26343 more ports
+ 26346 more ports
