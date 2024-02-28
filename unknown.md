@@ -1,4 +1,4 @@
-Date: Tuesday, 27-Feb-24 02:41:49 UTC
+Date: Wednesday, 28-Feb-24 02:42:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -791,6 +791,7 @@ Date: Tuesday, 27-Feb-24 02:41:49 UTC
 | [audio/muse-sequencer](https://freshports.org/audio/muse-sequencer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musepack](https://freshports.org/audio/musepack) | shoesoft@gmx.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musescore](https://freshports.org/audio/musescore) | adridg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/musescore3](https://freshports.org/audio/musescore3) | adridg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musiccontrol](https://freshports.org/audio/musiccontrol) | xi@borderworlds.dk | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musicpc](https://freshports.org/audio/musicpc) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/musicpd](https://freshports.org/audio/musicpd) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 27-Feb-24 02:41:49 UTC
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26346 more ports
+ 26348 more ports
