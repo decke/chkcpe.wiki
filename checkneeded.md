@@ -1,4 +1,4 @@
-Date: Thursday, 29-Feb-24 02:41:02 UTC
+Date: Friday, 01-Mar-24 02:46:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1210,7 +1210,6 @@ Date: Thursday, 29-Feb-24 02:41:02 UTC
 | [www/php82-opcache](https://freshports.org/www/php82-opcache) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [www/php82-session](https://freshports.org/www/php82-session) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [www/php82-tidy](https://freshports.org/www/php82-tidy) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
-| [www/phpbb](https://freshports.org/www/phpbb) | liukang@cn.freebsd.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phpbb_group:phpbb:*:*:*:*:*:*:*:*` |
 | [www/phpbb3](https://freshports.org/www/phpbb3) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phpbb_group:phpbb:*:*:*:*:*:*:*:*` |
 | [www/phpmustache](https://freshports.org/www/phpmustache) | marc@bumblingdork.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mustache_project:mustache:*:*:*:*:*:*:*:*` |
 | [www/proxygen](https://freshports.org/www/proxygen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxygen_project:proxygen:*:*:*:*:*:*:*:*` |
