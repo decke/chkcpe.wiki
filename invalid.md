@@ -1,4 +1,4 @@
-Date: Friday, 01-Mar-24 02:46:39 UTC
+Date: Saturday, 02-Mar-24 02:40:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -26,8 +26,8 @@ Date: Friday, 01-Mar-24 02:46:39 UTC
 | [finance/frontaccounting24](https://freshports.org/finance/frontaccounting24) | james@elstone.net | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:frontaccounting24:frontaccounting24:2.4.12:*:*:*:*:freebsd13:x64:0` |
 | [games/openbor7144](https://freshports.org/games/openbor7144) | jbeich@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openbor:openbor:7144:*:*:*:*:freebsd13:x64:1` |
 | [graphics/gdk-pixbuf2-xlib](https://freshports.org/graphics/gdk-pixbuf2-xlib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-xlib:2.40.2:*:*:*:*:freebsd13:x64:1` |
-| [graphics/okular-devel](https://freshports.org/graphics/okular-devel) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:okular:okular:24.01.90:*:*:*:*:freebsd13:x64:2` |
-| [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd13:x64:0` |
+| [graphics/okular-devel](https://freshports.org/graphics/okular-devel) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:okular:okular:24.01.90:*:*:*:*:freebsd13:x64:3` |
+| [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd13:x64:1` |
 | [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:1` |
 | [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:1` |
 | [net-p2p/bitmark-daemon](https://freshports.org/net-p2p/bitmark-daemon) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:1` |
