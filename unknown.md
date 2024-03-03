@@ -1,4 +1,4 @@
-Date: Saturday, 02-Mar-24 02:40:43 UTC
+Date: Sunday, 03-Mar-24 02:43:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -700,7 +700,7 @@ Date: Saturday, 02-Mar-24 02:40:43 UTC
 | [audio/libvgm](https://freshports.org/audio/libvgm) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libxmp](https://freshports.org/audio/libxmp) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lilv](https://freshports.org/audio/lilv) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/lingot](https://freshports.org/audio/lingot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/lingot](https://freshports.org/audio/lingot) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linux-c7-alsa-lib](https://freshports.org/audio/linux-c7-alsa-lib) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linux-c7-alsa-lib-devel](https://freshports.org/audio/linux-c7-alsa-lib-devel) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linux-c7-alsa-plugins-oss](https://freshports.org/audio/linux-c7-alsa-plugins-oss) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 02-Mar-24 02:40:43 UTC
 | [converters/fondu](https://freshports.org/converters/fondu) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/gbase](https://freshports.org/converters/gbase) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26325 more ports
+ 26321 more ports
