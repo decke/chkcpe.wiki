@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Mar-24 02:44:17 UTC
+Date: Thursday, 14-Mar-24 02:42:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1995,6 +1995,7 @@ Date: Wednesday, 13-Mar-24 02:44:17 UTC
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/dos2ansi](https://freshports.org/converters/dos2ansi) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/drg2sbg](https://freshports.org/converters/drg2sbg) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 13-Mar-24 02:44:17 UTC
 | [converters/enca](https://freshports.org/converters/enca) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/fconv](https://freshports.org/converters/fconv) | chris@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/fix-mime-charset](https://freshports.org/converters/fix-mime-charset) | chip-set@mail.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/fondu](https://freshports.org/converters/fondu) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26361 more ports
+ 26365 more ports
