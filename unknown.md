@@ -1,4 +1,4 @@
-Date: Friday, 15-Mar-24 02:43:01 UTC
+Date: Saturday, 16-Mar-24 02:41:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -660,6 +660,7 @@ Date: Friday, 15-Mar-24 02:43:01 UTC
 | [audio/libconvolve](https://freshports.org/audio/libconvolve) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcoverart](https://freshports.org/audio/libcoverart) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libdiscid](https://freshports.org/audio/libdiscid) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libdjinterop](https://freshports.org/audio/libdjinterop) | vishwin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libdssialsacompat](https://freshports.org/audio/libdssialsacompat) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libebur128](https://freshports.org/audio/libebur128) | krion@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libechonest](https://freshports.org/audio/libechonest) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 15-Mar-24 02:43:01 UTC
 | [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/enca](https://freshports.org/converters/enca) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/fconv](https://freshports.org/converters/fconv) | chris@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/fix-mime-charset](https://freshports.org/converters/fix-mime-charset) | chip-set@mail.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26369 more ports
+ 26372 more ports
