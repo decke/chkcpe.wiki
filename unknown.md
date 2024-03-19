@@ -1,4 +1,4 @@
-Date: Monday, 18-Mar-24 02:43:05 UTC
+Date: Tuesday, 19-Mar-24 02:42:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1970,7 +1970,7 @@ Date: Monday, 18-Mar-24 02:43:05 UTC
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xlog](https://freshports.org/comms/xlog) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 18-Mar-24 02:43:05 UTC
 | [converters/enca](https://freshports.org/converters/enca) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/fconv](https://freshports.org/converters/fconv) | chris@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26369 more ports
+ 26372 more ports
