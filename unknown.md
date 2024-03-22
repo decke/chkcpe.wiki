@@ -1,4 +1,4 @@
-Date: Thursday, 21-Mar-24 02:44:20 UTC
+Date: Friday, 22-Mar-24 02:42:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -860,6 +860,7 @@ Date: Thursday, 21-Mar-24 02:44:20 UTC
 | [audio/paman](https://freshports.org/audio/paman) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pamixer](https://freshports.org/audio/pamixer) | fluffy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paprefs](https://freshports.org/audio/paprefs) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pasystray](https://freshports.org/audio/pasystray) | julien+freebsdports@delhaye.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/patchage](https://freshports.org/audio/patchage) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol](https://freshports.org/audio/pavucontrol) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol-qt](https://freshports.org/audio/pavucontrol-qt) | jsm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 21-Mar-24 02:44:20 UTC
 | [converters/drg2sbg](https://freshports.org/converters/drg2sbg) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/enca](https://freshports.org/converters/enca) | never@nevermind.kiev.ua | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/fconv](https://freshports.org/converters/fconv) | chris@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26372 more ports
+ 26375 more ports
