@@ -1,4 +1,4 @@
-Date: Saturday, 23-Mar-24 02:41:46 UTC
+Date: Sunday, 24-Mar-24 02:46:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -547,6 +547,7 @@ Date: Saturday, 23-Mar-24 02:41:46 UTC
 | [graphics/gdk-pixbuf2](https://freshports.org/graphics/gdk-pixbuf2) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gdkpixbuf:*:*:*:*:*:*:*:*` |
 | [graphics/geoserver](https://freshports.org/graphics/geoserver) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*` |
 | [graphics/gimp-app](https://freshports.org/graphics/gimp-app) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_gimp_team:gimp:*:*:*:*:*:*:*:*` |
+| [graphics/gimp-jxl-plugin](https://freshports.org/graphics/gimp-jxl-plugin) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jpeg:jpeg_xl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libjxl_project:libjxl:*:*:*:*:*:*:*:*` |
 | [graphics/gtk-update-icon-cache](https://freshports.org/graphics/gtk-update-icon-cache) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gtk:*:*:*:*:*:*:*:*` `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
 | [graphics/kf5-kimageformats](https://freshports.org/graphics/kf5-kimageformats) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kimageformats:*:*:*:*:*:*:*:*` |
 | [graphics/lcms](https://freshports.org/graphics/lcms) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:littlecms:lcms:*:*:*:*:*:*:*:*` `cpe:2.3:a:littlecms:little_cms:*:*:*:*:*:*:*:*` |
@@ -1324,6 +1325,7 @@ Date: Saturday, 23-Mar-24 02:41:46 UTC
 | [x11-toolkits/tk-wrapper](https://freshports.org/x11-toolkits/tk-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/wxgtk30](https://freshports.org/x11-toolkits/wxgtk30) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wxwidgets:wxwidgets:*:*:*:*:*:*:*:*` |
 | [x11/elementary-terminal](https://freshports.org/x11/elementary-terminal) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:terminal:*:*:*:*:*:*:*:*` |
+| [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
 | [x11/libXrender](https://freshports.org/x11/libXrender) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:x:libxrender:*:*:*:*:*:*:*:*` |
 | [x11/lightdm](https://freshports.org/x11/lightdm) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:robert_ancell:lightdm:*:*:*:*:*:*:*:*` |
 | [x11/linux-nvidia-libs](https://freshports.org/x11/linux-nvidia-libs) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nvidia:binary_graphics_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:display_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:gpu_display_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:unix_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:unix_graphic_driver:*:*:*:*:*:*:*:*` |
