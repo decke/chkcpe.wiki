@@ -1,4 +1,4 @@
-Date: Sunday, 24-Mar-24 02:46:59 UTC
+Date: Monday, 25-Mar-24 02:45:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -315,6 +315,8 @@ Date: Sunday, 24-Mar-24 02:46:59 UTC
 | [devel/pear-I18N](https://freshports.org/devel/pear-I18N) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-macaron:i18n:*:*:*:*:*:*:*:*` |
 | [devel/pear-Symfony_Component_Console](https://freshports.org/devel/pear-Symfony_Component_Console) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:console_project:console:*:*:*:*:*:*:*:*` `cpe:2.3:a:minio:console:*:*:*:*:*:*:*:*` |
 | [devel/pecl-protobuf](https://freshports.org/devel/pecl-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:protobuf:protobuf:*:*:*:*:*:*:*:*` |
+| [devel/phorgeit-arcanist](https://freshports.org/devel/phorgeit-arcanist) | grembo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hujiang:arcanist:*:*:*:*:*:*:*:*` |
+| [devel/phorgeit-arcanist-lib](https://freshports.org/devel/phorgeit-arcanist-lib) | grembo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hujiang:arcanist:*:*:*:*:*:*:*:*` |
 | [devel/php-libawl](https://freshports.org/devel/php-libawl) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:davical:andrew\'s_web_libraries:*:*:*:*:*:*:*:*` |
 | [devel/php81-ffi](https://freshports.org/devel/php81-ffi) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [devel/php81-gettext](https://freshports.org/devel/php81-gettext) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
