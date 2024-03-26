@@ -1,4 +1,4 @@
-Date: Monday, 25-Mar-24 02:45:31 UTC
+Date: Tuesday, 26-Mar-24 02:45:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -923,9 +923,9 @@ Date: Monday, 25-Mar-24 02:45:31 UTC
 | [print/cups](https://freshports.org/print/cups) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:cups:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
 | [print/fig2dev](https://freshports.org/print/fig2dev) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fig2dev_project:fig2dev:*:*:*:*:*:*:*:*` |
 | [print/fontforge](https://freshports.org/print/fontforge) | cyberbotx@cyberbotx.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alexej_kryukov:fontforge:*:*:*:*:*:*:*:*` |
-| [print/gv](https://freshports.org/print/gv) | mbeis@xs4all.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gv:gv:*:*:*:*:*:*:*:*` |
+| [print/gv](https://freshports.org/print/gv) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gv:gv:*:*:*:*:*:*:*:*` |
 | [print/hplip](https://freshports.org/print/hplip) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hp:linux_imaging_and_printing_project:*:*:*:*:*:*:*:*` |
-| [print/linux-c7-cups-libs](https://freshports.org/print/linux-c7-cups-libs) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
+| [print/linux-c7-cups-libs](https://freshports.org/print/linux-c7-cups-libs) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:cups:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
 | [print/py-fonttools](https://freshports.org/print/py-fonttools) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fonttools:fonttools:*:*:*:*:*:*:*:*` |
 | [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf_project:pypdf:*:*:*:*:*:*:*:*` |
 | [print/py-pypdf2](https://freshports.org/print/py-pypdf2) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf2_project:pypdf2:*:*:*:*:*:*:*:*` |
