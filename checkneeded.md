@@ -1,4 +1,4 @@
-Date: Friday, 29-Mar-24 02:43:09 UTC
+Date: Saturday, 30-Mar-24 02:41:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -192,6 +192,7 @@ Date: Friday, 29-Mar-24 02:43:09 UTC
 | [deskutils/baobab](https://freshports.org/deskutils/baobab) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:baobab_project:baobab:*:*:*:*:*:*:*:*` |
 | [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/cherrytree](https://freshports.org/deskutils/cherrytree) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cherrytree_project:cherrytree:*:*:*:*:*:*:*:*` |
+| [deskutils/elementary-calendar](https://freshports.org/deskutils/elementary-calendar) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/gnustep-wrapper](https://freshports.org/deskutils/gnustep-wrapper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [deskutils/health](https://freshports.org/deskutils/health) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:health:*:*:*:*:*:*:*:*` |
 | [deskutils/kdeconnect-kde](https://freshports.org/deskutils/kdeconnect-kde) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kdeconnect:*:*:*:*:*:*:*:*` |
