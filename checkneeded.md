@@ -1,4 +1,4 @@
-Date: Sunday, 31-Mar-24 02:47:26 UTC
+Date: Monday, 01-Apr-24 02:51:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -31,6 +31,7 @@ Date: Sunday, 31-Mar-24 02:47:26 UTC
 | [archivers/php82-zlib](https://freshports.org/archivers/php82-zlib) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [archivers/rubygem-snappy](https://freshports.org/archivers/rubygem-snappy) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:knplabs:snappy:*:*:*:*:*:*:*:*` |
 | [archivers/snappy-java](https://freshports.org/archivers/snappy-java) | language.devel@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:knplabs:snappy:*:*:*:*:*:*:*:*` |
+| [archivers/unarj](https://freshports.org/archivers/unarj) | ak@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:arjsoftware:unarj:*:*:*:*:*:*:*:*` |
 | [archivers/unzip](https://freshports.org/archivers/unzip) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unzip_project:unzip:*:*:*:*:*:*:*:*` |
 | [archivers/zchunk](https://freshports.org/archivers/zchunk) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zchunk:zchunk:*:*:*:*:*:*:*:*` |
 | [archivers/zipper](https://freshports.org/archivers/zipper) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:zipper:*:*:*:*:*:*:*:*` |
