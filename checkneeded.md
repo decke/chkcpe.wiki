@@ -1,4 +1,4 @@
-Date: Monday, 01-Apr-24 02:51:26 UTC
+Date: Tuesday, 02-Apr-24 02:47:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -622,7 +622,6 @@ Date: Monday, 01-Apr-24 02:51:26 UTC
 | [irc/bitchx](https://freshports.org/irc/bitchx) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colten_edwards:bitchx:*:*:*:*:*:*:*:*` |
 | [irc/eggdrop](https://freshports.org/irc/eggdrop) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eggheads:eggdrop:*:*:*:*:*:*:*:*` `cpe:2.3:a:eggheads:eggdrop_irc_bot:*:*:*:*:*:*:*:*` |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | fgsch@lodoss.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ngircd:ngircd:*:*:*:*:*:*:*:*` |
-| [irc/ninja](https://freshports.org/irc/ninja) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:itrsgroup:ninja:*:*:*:*:*:*:*:*` |
 | [irc/weechat](https://freshports.org/irc/weechat) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flashtux:weechat:*:*:*:*:*:*:*:*` |
 | [japanese/canna-lib](https://freshports.org/japanese/canna-lib) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
 | [japanese/canna-server](https://freshports.org/japanese/canna-server) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
@@ -856,7 +855,6 @@ Date: Monday, 01-Apr-24 02:51:26 UTC
 | [net/librest1](https://freshports.org/net/librest1) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:librest:*:*:*:*:*:*:*:*` |
 | [net/libvncserver](https://freshports.org/net/libvncserver) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvnc_project:libvncserver:*:*:*:*:*:*:*:*` `cpe:2.3:a:libvncserver:libvncserver:*:*:*:*:*:*:*:*` |
 | [net/libyang2](https://freshports.org/net/libyang2) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cesnet:libyang:*:*:*:*:*:*:*:*` |
-| [net/libzmq2](https://freshports.org/net/libzmq2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |
 | [net/libzmq3](https://freshports.org/net/libzmq3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |
 | [net/libzmq4](https://freshports.org/net/libzmq4) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zeromq:libzmq:*:*:*:*:*:*:*:*` `cpe:2.3:a:zeromq:zeromq:*:*:*:*:*:*:*:*` |
 | [net/liveMedia](https://freshports.org/net/liveMedia) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:live555:liblivemedia:*:*:*:*:*:*:*:*` `cpe:2.3:a:live555:live555:*:*:*:*:*:*:*:*` |
