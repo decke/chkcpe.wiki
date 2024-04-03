@@ -1,4 +1,4 @@
-Date: Tuesday, 02-Apr-24 02:47:11 UTC
+Date: Wednesday, 03-Apr-24 02:45:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -7,6 +7,7 @@ Date: Tuesday, 02-Apr-24 02:47:11 UTC
 | [databases/mysql-connector-c++](https://freshports.org/databases/mysql-connector-c++) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:oracle:mysql-connector-c++:8.0.33:*:*:*:*:freebsd13:x64:1` |
 | [databases/py-aiomcache](https://freshports.org/databases/py-aiomcache) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiomcache_project:aiomcache:0.7.0:*:*:*:*:freebsd13:x64:1` |
 | [databases/xtrabackup80](https://freshports.org/databases/xtrabackup80) | eugene@zhegan.in | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup80:8.0.35:*:*:*:*:freebsd13:x64:0` |
+| [databases/xtrabackup81](https://freshports.org/databases/xtrabackup81) | eugene@zhegan.in | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup81:8.1.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/jetbrains-rustrover](https://freshports.org/devel/jetbrains-rustrover) | dmitry.wagin@ya.ru | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:jetbrains:rustrover:2023.3.eap.13:*:*:*:*:freebsd13:x64:0` |
 | [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.8.3:*:*:*:*:freebsd13:x64:0` |

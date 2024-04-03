@@ -1,4 +1,4 @@
-Date: Tuesday, 02-Apr-24 02:47:11 UTC
+Date: Wednesday, 03-Apr-24 02:45:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -708,6 +708,7 @@ Date: Tuesday, 02-Apr-24 02:47:11 UTC
 | [mail/gmime26](https://freshports.org/mail/gmime26) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gmime:*:*:*:*:*:*:*:*` |
 | [mail/gmime26-sharp](https://freshports.org/mail/gmime26-sharp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gmime:*:*:*:*:*:*:*:*` |
 | [mail/gmime30](https://freshports.org/mail/gmime30) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gmime:*:*:*:*:*:*:*:*` |
+| [mail/lens](https://freshports.org/mail/lens) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:poly:lens:*:*:*:*:*:*:*:*` |
 | [mail/libmilter](https://freshports.org/mail/libmilter) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eric_allman:sendmail:*:*:*:*:*:*:*:*` `cpe:2.3:a:sendmail:sendmail:*:*:*:*:*:*:*:*` |
 | [mail/libspf2](https://freshports.org/mail/libspf2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libspf2_project:libspf2:*:*:*:*:*:*:*:*` |
 | [mail/metamail](https://freshports.org/mail/metamail) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:metamail_corporation:metamail:*:*:*:*:*:*:*:*` |
