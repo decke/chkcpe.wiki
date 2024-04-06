@@ -1,4 +1,4 @@
-Date: Friday, 05-Apr-24 02:44:32 UTC
+Date: Saturday, 06-Apr-24 02:42:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -182,7 +182,7 @@ Date: Friday, 05-Apr-24 02:44:32 UTC
 | [archivers/py-rjsmin](https://freshports.org/archivers/py-rjsmin) | ultima@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-sozipfile](https://freshports.org/archivers/py-sozipfile) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-warctools](https://freshports.org/archivers/py-warctools) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/py-xopen](https://freshports.org/archivers/py-xopen) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-xopen](https://freshports.org/archivers/py-xopen) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zipstream-ng](https://freshports.org/archivers/py-zipstream-ng) | DtxdF@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zlib-ng](https://freshports.org/archivers/py-zlib-ng) | osidorkin@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-zopfli](https://freshports.org/archivers/py-zopfli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1089,7 +1089,7 @@ Date: Friday, 05-Apr-24 02:44:32 UTC
 | [audio/vgmplay](https://freshports.org/audio/vgmplay) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vgmtools](https://freshports.org/audio/vgmtools) | beyert@cs.ucr.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vimpc](https://freshports.org/audio/vimpc) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/virtual_oss](https://freshports.org/audio/virtual_oss) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/virtual_oss](https://freshports.org/audio/virtual_oss) | christos@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/virtual_oss_ctl](https://freshports.org/audio/virtual_oss_ctl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/visp-go](https://freshports.org/audio/visp-go) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vitunes](https://freshports.org/audio/vitunes) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1400,7 +1400,7 @@ Date: Friday, 05-Apr-24 02:44:32 UTC
 | [biology/p5-Bio-Variation](https://freshports.org/biology/p5-Bio-Variation) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-BioPerl](https://freshports.org/biology/p5-BioPerl) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-BioPerl-Run](https://freshports.org/biology/p5-BioPerl-Run) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/p5-TrimGalore](https://freshports.org/biology/p5-TrimGalore) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/p5-TrimGalore](https://freshports.org/biology/p5-TrimGalore) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-transdecoder](https://freshports.org/biology/p5-transdecoder) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/paml](https://freshports.org/biology/paml) | jrm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pbbam](https://freshports.org/biology/pbbam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1425,7 +1425,7 @@ Date: Friday, 05-Apr-24 02:44:32 UTC
 | [biology/py-biosig](https://freshports.org/biology/py-biosig) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-bx-python](https://freshports.org/biology/py-bx-python) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-crossmap](https://freshports.org/biology/py-crossmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/py-cutadapt](https://freshports.org/biology/py-cutadapt) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-cutadapt](https://freshports.org/biology/py-cutadapt) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-deeptools](https://freshports.org/biology/py-deeptools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-deeptoolsintervals](https://freshports.org/biology/py-deeptoolsintervals) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-dna-features-viewer](https://freshports.org/biology/py-dna-features-viewer) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1498,7 +1498,7 @@ Date: Friday, 05-Apr-24 02:44:32 UTC
 | [biology/treekin](https://freshports.org/biology/treekin) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/treepuzzle](https://freshports.org/biology/treepuzzle) | jan.lentfer@web.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/trimadap](https://freshports.org/biology/trimadap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/trimmomatic](https://freshports.org/biology/trimmomatic) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/trimmomatic](https://freshports.org/biology/trimmomatic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ucsc-userapps](https://freshports.org/biology/ucsc-userapps) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ugene](https://freshports.org/biology/ugene) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/unikmer](https://freshports.org/biology/unikmer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 05-Apr-24 02:44:32 UTC
 | [converters/drg2sbg](https://freshports.org/converters/drg2sbg) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26408 more ports
+ 26411 more ports
