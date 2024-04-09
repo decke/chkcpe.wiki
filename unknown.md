@@ -1,4 +1,4 @@
-Date: Monday, 08-Apr-24 02:47:08 UTC
+Date: Tuesday, 09-Apr-24 02:44:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -562,6 +562,7 @@ Date: Monday, 08-Apr-24 02:47:08 UTC
 | [audio/geonkick-lv2](https://freshports.org/audio/geonkick-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ggwave](https://freshports.org/audio/ggwave) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/giada](https://freshports.org/audio/giada) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/gigedit](https://freshports.org/audio/gigedit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmsynth-lv2](https://freshports.org/audio/gmsynth-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmtp](https://freshports.org/audio/gmtp) | freebsd-ports-local@be-well.ilk.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmusicbrowser](https://freshports.org/audio/gmusicbrowser) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 08-Apr-24 02:47:08 UTC
 | [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/drg2sbg](https://freshports.org/converters/drg2sbg) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26427 more ports
+ 26431 more ports
