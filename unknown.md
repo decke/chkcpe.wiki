@@ -1,4 +1,4 @@
-Date: Thursday, 18-Apr-24 02:46:27 UTC
+Date: Friday, 19-Apr-24 02:48:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -569,7 +569,6 @@ Date: Thursday, 18-Apr-24 02:46:27 UTC
 | [audio/gnaural](https://freshports.org/audio/gnaural) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnome-music](https://freshports.org/audio/gnome-music) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnome-podcasts](https://freshports.org/audio/gnome-podcasts) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/gnuitar](https://freshports.org/audio/gnuitar) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnupod](https://freshports.org/audio/gnupod) | steve.roome@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnuspeechsa](https://freshports.org/audio/gnuspeechsa) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnustep-cdplayer](https://freshports.org/audio/gnustep-cdplayer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 18-Apr-24 02:46:27 UTC
 | [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/drg2sbg](https://freshports.org/converters/drg2sbg) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26419 more ports
+ 26413 more ports
