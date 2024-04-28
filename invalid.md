@@ -1,4 +1,4 @@
-Date: Saturday, 27-Apr-24 02:47:09 UTC
+Date: Sunday, 28-Apr-24 02:51:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -29,7 +29,7 @@ Date: Saturday, 27-Apr-24 02:47:09 UTC
 | [finance/frontaccounting24](https://freshports.org/finance/frontaccounting24) | james@elstone.net | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:frontaccounting24:frontaccounting24:2.4.12:*:*:*:*:freebsd13:x64:0` |
 | [games/openbor7144](https://freshports.org/games/openbor7144) | jbeich@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openbor:openbor:7144:*:*:*:*:freebsd13:x64:1` |
 | [graphics/gdk-pixbuf2-xlib](https://freshports.org/graphics/gdk-pixbuf2-xlib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-xlib:2.40.2:*:*:*:*:freebsd13:x64:1` |
-| [graphics/okular-devel](https://freshports.org/graphics/okular-devel) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:okular:okular:24.01.90:*:*:*:*:freebsd13:x64:3` |
+| [graphics/okular-devel](https://freshports.org/graphics/okular-devel) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:okular:okular:24.01.90:*:*:*:*:freebsd13:x64:4` |
 | [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd13:x64:1` |
 | [multimedia/libudfread](https://freshports.org/multimedia/libudfread) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:videolan:libudfread:1.1.2:*:*:*:*:freebsd13:x64:0` |
 | [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.15.6:*:*:*:*:freebsd13:x64:3` |

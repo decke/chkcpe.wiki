@@ -1,4 +1,4 @@
-Date: Saturday, 27-Apr-24 02:47:09 UTC
+Date: Sunday, 28-Apr-24 02:51:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -614,6 +614,7 @@ Date: Saturday, 27-Apr-24 02:47:09 UTC
 | [graphics/sdl_image](https://freshports.org/graphics/sdl_image) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sdl:sdl_image:*:*:*:*:*:*:*:*` |
 | [graphics/sdl_ttf](https://freshports.org/graphics/sdl_ttf) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` |
 | [graphics/swfmill](https://freshports.org/graphics/swfmill) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swfmill:swfmill:*:*:*:*:*:*:*:*` |
+| [graphics/tiff](https://freshports.org/graphics/tiff) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:remotesensing:libtiff:*:*:*:*:*:*:*:*` `cpe:2.3:a:simplesystems:libtiff:*:*:*:*:*:*:*:*` |
 | [graphics/timg](https://freshports.org/graphics/timg) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hzeller:timg:*:*:*:*:*:*:*:*` |
 | [graphics/webp](https://freshports.org/graphics/webp) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webmproject:libwebp:*:*:*:*:*:*:*:*` |
 | [graphics/xmlgraphics-commons](https://freshports.org/graphics/xmlgraphics-commons) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xmlgraphics_commons:*:*:*:*:*:*:*:*` |

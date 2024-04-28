@@ -1,4 +1,4 @@
-Date: Saturday, 27-Apr-24 02:47:09 UTC
+Date: Sunday, 28-Apr-24 02:51:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1113,7 +1113,7 @@ Date: Saturday, 27-Apr-24 02:47:09 UTC
 | [audio/welle.io](https://freshports.org/audio/welle.io) | nsonack@outlook.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/whysynth](https://freshports.org/audio/whysynth) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wmix](https://freshports.org/audio/wmix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/wmmp](https://freshports.org/audio/wmmp) | nicolasherry@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/wmmp](https://freshports.org/audio/wmmp) | beastieboy@beastieboy.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wmsmixer](https://freshports.org/audio/wmsmixer) | blackend@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wolf-shaper-lv2](https://freshports.org/audio/wolf-shaper-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wxguitar](https://freshports.org/audio/wxguitar) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
