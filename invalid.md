@@ -1,4 +1,4 @@
-Date: Tuesday, 30-Apr-24 02:47:09 UTC
+Date: Wednesday, 01-May-24 02:52:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -10,7 +10,7 @@ Date: Tuesday, 30-Apr-24 02:47:09 UTC
 | [databases/xtrabackup81](https://freshports.org/databases/xtrabackup81) | eugene@zhegan.in | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup81:8.1.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/jetbrains-rustrover](https://freshports.org/devel/jetbrains-rustrover) | dmitry.wagin@ya.ru | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:jetbrains:rustrover:2023.3.eap.13:*:*:*:*:freebsd13:x64:0` |
-| [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.8.3:*:*:*:*:freebsd13:x64:0` |
+| [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.8.4:*:*:*:*:freebsd13:x64:0` |
 | [devel/libwasmtime](https://freshports.org/devel/libwasmtime) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bytecodealliance:libwasmtime:20.0.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/linux-c7-systemd-libs](https://freshports.org/devel/linux-c7-systemd-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:systemd_project:systemd-libs:219:*:*:*:*:freebsd13:x64:13` |
 | [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | rodrigo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:0.7.0:*:*:*:*:freebsd13:x64:1` |
