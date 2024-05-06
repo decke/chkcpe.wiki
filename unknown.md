@@ -1,4 +1,4 @@
-Date: Sunday, 05-May-24 02:50:06 UTC
+Date: Monday, 06-May-24 02:52:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1279,6 +1279,7 @@ Date: Sunday, 05-May-24 02:50:06 UTC
 | [biology/barrnap](https://freshports.org/biology/barrnap) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bbmap](https://freshports.org/biology/bbmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bcf-score](https://freshports.org/biology/bcf-score) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/bcftools](https://freshports.org/biology/bcftools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bedtools](https://freshports.org/biology/bedtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bfc](https://freshports.org/biology/bfc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bio-mocha](https://freshports.org/biology/bio-mocha) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1403,7 +1404,6 @@ Date: Sunday, 05-May-24 02:50:06 UTC
 | [biology/p5-transdecoder](https://freshports.org/biology/p5-transdecoder) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/paml](https://freshports.org/biology/paml) | jrm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pbbam](https://freshports.org/biology/pbbam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/pbseqan](https://freshports.org/biology/pbseqan) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/peak-classifier](https://freshports.org/biology/peak-classifier) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pear-merger](https://freshports.org/biology/pear-merger) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/phrap](https://freshports.org/biology/phrap) | mzaki@m.u-tokyo.ac.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 05-May-24 02:50:06 UTC
 | [converters/drg2sbg](https://freshports.org/converters/drg2sbg) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dumpasn1](https://freshports.org/converters/dumpasn1) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26417 more ports
+ 26422 more ports
