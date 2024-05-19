@@ -1,4 +1,4 @@
-Date: Saturday, 18-May-24 02:49:35 UTC
+Date: Sunday, 19-May-24 02:52:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -83,7 +83,7 @@ Date: Saturday, 18-May-24 02:49:35 UTC
 | [archivers/libzippp](https://freshports.org/archivers/libzippp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lua-lzlib](https://freshports.org/archivers/lua-lzlib) | daniel@blodan.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lxqt-archiver](https://freshports.org/archivers/lxqt-archiver) | jsm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/lz4json](https://freshports.org/archivers/lz4json) | mi@aldan.algebra.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/lz4json](https://freshports.org/archivers/lz4json) | ports@virtual-estates.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzfse](https://freshports.org/archivers/lzfse) | skreuzer@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzip](https://freshports.org/archivers/lzip) | gerald@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lziprecover](https://freshports.org/archivers/lziprecover) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -518,7 +518,7 @@ Date: Saturday, 18-May-24 02:49:35 UTC
 | [audio/fcplay](https://freshports.org/audio/fcplay) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fdk-aac](https://freshports.org/audio/fdk-aac) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fdmf](https://freshports.org/audio/fdmf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/festival](https://freshports.org/audio/festival) | mi@aldan.algebra.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/festival](https://freshports.org/audio/festival) | ports@virtual-estates.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festival-freebsoft-utils](https://freshports.org/audio/festival-freebsoft-utils) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-cmu](https://freshports.org/audio/festlex-cmu) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-czech](https://freshports.org/audio/festlex-czech) | valtri@civ.zcu.cz | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 18-May-24 02:49:35 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26494 more ports
+ 26504 more ports
