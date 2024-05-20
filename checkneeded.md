@@ -1,4 +1,4 @@
-Date: Sunday, 19-May-24 02:52:42 UTC
+Date: Monday, 20-May-24 02:53:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -900,6 +900,7 @@ Date: Sunday, 19-May-24 02:52:42 UTC
 | [net/radvd](https://freshports.org/net/radvd) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litech:router_advertisement_daemon:*:*:*:*:*:*:*:*` |
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
 | [net/rubygem-cloudflare](https://freshports.org/net/rubygem-cloudflare) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
+| [net/rubygem-oauth0](https://freshports.org/net/rubygem-oauth0) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atlassian:oauth:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth2](https://freshports.org/net/rubygem-oauth2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth21](https://freshports.org/net/rubygem-oauth21) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
 | [net/rubygem-octokit](https://freshports.org/net/rubygem-octokit) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:octokit:octokit:*:*:*:*:*:*:*:*` `cpe:2.3:a:octokit_project:octokit:*:*:*:*:*:*:*:*` |
@@ -1269,6 +1270,7 @@ Date: Sunday, 19-May-24 02:52:42 UTC
 | [www/rubygem-actionpack61](https://freshports.org/www/rubygem-actionpack61) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actionpack_project:actionpack:*:*:*:*:*:*:*:*` `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack70](https://freshports.org/www/rubygem-actionpack70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actionpack_project:actionpack:*:*:*:*:*:*:*:*` `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack71](https://freshports.org/www/rubygem-actionpack71) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actionpack_project:actionpack:*:*:*:*:*:*:*:*` |
+| [www/rubygem-browser5](https://freshports.org/www/rubygem-browser5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aol:browser:*:*:*:*:*:*:*:*` `cpe:2.3:a:brave:browser:*:*:*:*:*:*:*:*` `cpe:2.3:a:die-netzmacher:browser:*:*:*:*:*:*:*:*` `cpe:2.3:a:parity:browser:*:*:*:*:*:*:*:*` |
 | [www/rubygem-cookiejar](https://freshports.org/www/rubygem-cookiejar) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cookiejar_project:cookiejar:*:*:*:*:*:*:*:*` |
 | [www/rubygem-http](https://freshports.org/www/rubygem-http) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
 | [www/rubygem-http3](https://freshports.org/www/rubygem-http3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
