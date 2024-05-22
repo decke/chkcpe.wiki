@@ -1,4 +1,4 @@
-Date: Tuesday, 21-May-24 02:51:52 UTC
+Date: Wednesday, 22-May-24 02:51:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -927,6 +927,7 @@ Date: Tuesday, 21-May-24 02:51:52 UTC
 | [net/wakeonlan](https://freshports.org/net/wakeonlan) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:emcosoftware:wakeonlan:*:*:*:*:*:*:*:*` |
 | [net/wpa_supplicant_gui](https://freshports.org/net/wpa_supplicant_gui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:*:*:*:*:*:*:*:*` |
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inn:inn:*:*:*:*:*:*:*:*` |
+| [news/nzbget](https://freshports.org/news/nzbget) | alexis.praga@free.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nzbget:nzbget:*:*:*:*:*:*:*:*` |
 | [news/sabnzbd](https://freshports.org/news/sabnzbd) | james@french.id.au | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sabnzbd:sabnzbd:*:*:*:*:*:*:*:*` |
 | [polish/libgadu](https://freshports.org/polish/libgadu) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libgadu:libgadu:*:*:*:*:*:*:*:*` `cpe:2.3:a:wojtek_kaniewsk:libgadu:*:*:*:*:*:*:*:*` |
 | [ports-mgmt/pkg](https://freshports.org/ports-mgmt/pkg) | pkg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vercel:pkg:*:*:*:*:*:*:*:*` |
