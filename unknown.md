@@ -1,4 +1,4 @@
-Date: Friday, 24-May-24 02:51:49 UTC
+Date: Saturday, 25-May-24 02:49:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2001,7 +2001,7 @@ Date: Friday, 24-May-24 02:51:49 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cocot](https://freshports.org/converters/cocot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26583 more ports
+ 26579 more ports
