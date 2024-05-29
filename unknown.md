@@ -1,4 +1,4 @@
-Date: Tuesday, 28-May-24 02:52:51 UTC
+Date: Wednesday, 29-May-24 02:54:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1432,7 +1432,7 @@ Date: Tuesday, 28-May-24 02:52:51 UTC
 | [biology/py-biosig](https://freshports.org/biology/py-biosig) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-bx-python](https://freshports.org/biology/py-bx-python) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-crossmap](https://freshports.org/biology/py-crossmap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/py-cutadapt](https://freshports.org/biology/py-cutadapt) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-cutadapt](https://freshports.org/biology/py-cutadapt) | jadawin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-deeptools](https://freshports.org/biology/py-deeptools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-deeptoolsintervals](https://freshports.org/biology/py-deeptoolsintervals) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-dna-features-viewer](https://freshports.org/biology/py-dna-features-viewer) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 28-May-24 02:52:51 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26591 more ports
+ 26582 more ports
