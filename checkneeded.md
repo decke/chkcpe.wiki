@@ -1,4 +1,4 @@
-Date: Tuesday, 04-Jun-24 02:53:30 UTC
+Date: Wednesday, 05-Jun-24 02:54:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -901,6 +901,7 @@ Date: Tuesday, 04-Jun-24 02:53:30 UTC
 | [net/qt5-networkauth](https://freshports.org/net/qt5-networkauth) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [net/quiche](https://freshports.org/net/quiche) | junho.choi@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:quiche:*:*:*:*:*:*:*:*` |
 | [net/radvd](https://freshports.org/net/radvd) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litech:router_advertisement_daemon:*:*:*:*:*:*:*:*` |
+| [net/redpanda-connect](https://freshports.org/net/redpanda-connect) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:1password:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:adobe:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:epson:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:fortinet:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:garmin:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:jamasoftware:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:mitreid:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:openvpn:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:rstudio:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:saphira:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:sencha:connect:*:*:*:*:*:*:*:*` |
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
 | [net/rubygem-cloudflare](https://freshports.org/net/rubygem-cloudflare) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth0](https://freshports.org/net/rubygem-oauth0) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atlassian:oauth:*:*:*:*:*:*:*:*` |
