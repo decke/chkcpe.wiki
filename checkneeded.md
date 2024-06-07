@@ -1,4 +1,4 @@
-Date: Thursday, 06-Jun-24 02:53:20 UTC
+Date: Friday, 07-Jun-24 02:55:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -834,6 +834,7 @@ Date: Thursday, 06-Jun-24 02:53:20 UTC
 | [net-mgmt/nagios4](https://freshports.org/net-mgmt/nagios4) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:nagios_core:*:*:*:*:*:*:*:*` |
 | [net-mgmt/php81-snmp](https://freshports.org/net-mgmt/php81-snmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net-mgmt/php82-snmp](https://freshports.org/net-mgmt/php82-snmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
+| [net-mgmt/realmd](https://freshports.org/net-mgmt/realmd) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:realmd_project:realmd:*:*:*:*:*:*:*:*` |
 | [net-mgmt/seafile-server](https://freshports.org/net-mgmt/seafile-server) | ultima@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:seafile:seafile_server:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix5-agent](https://freshports.org/net-mgmt/zabbix5-agent) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
 | [net-mgmt/zabbix5-proxy](https://freshports.org/net-mgmt/zabbix5-proxy) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*:*` |
@@ -893,7 +894,7 @@ Date: Thursday, 06-Jun-24 02:53:20 UTC
 | [net/php82-soap](https://freshports.org/net/php82-soap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php82-sockets](https://freshports.org/net/php82-sockets) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/phpldapadmin](https://freshports.org/net/phpldapadmin) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phpldapadmin:phpldapadmin:*:*:*:*:*:*:*:*` |
-| [net/pjsip](https://freshports.org/net/pjsip) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pjsip:pjsip:*:*:*:*:*:*:*:*` |
+| [net/pjsip](https://freshports.org/net/pjsip) | oliver.epper@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pjsip:pjsip:*:*:*:*:*:*:*:*` |
 | [net/py-bonsai](https://freshports.org/net/py-bonsai) | meka@tilda.center | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:bonsai:*:*:*:*:*:*:*:*` |
 | [net/py-impacket](https://freshports.org/net/py-impacket) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:secureauth:impacket:*:*:*:*:*:*:*:*` |
 | [net/py-oauth2](https://freshports.org/net/py-oauth2) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
