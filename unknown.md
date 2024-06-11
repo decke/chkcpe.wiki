@@ -1,4 +1,4 @@
-Date: Tuesday, 11-Jun-24 12:42:37 UTC
+Date: Tuesday, 11-Jun-24 16:12:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -779,7 +779,6 @@ Date: Tuesday, 11-Jun-24 12:42:37 UTC
 | [audio/mp3guessenc](https://freshports.org/audio/mp3guessenc) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3lint](https://freshports.org/audio/mp3lint) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3mover](https://freshports.org/audio/mp3mover) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/mp3plot](https://freshports.org/audio/mp3plot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3riot](https://freshports.org/audio/mp3riot) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3stat](https://freshports.org/audio/mp3stat) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3unicode](https://freshports.org/audio/mp3unicode) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 11-Jun-24 12:42:37 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26598 more ports
+ 26592 more ports
