@@ -1,4 +1,4 @@
-Date: Friday, 07-Jun-24 02:55:51 UTC
+Date: Tuesday, 11-Jun-24 12:42:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -186,7 +186,6 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [databases/rubygem-globalid-rails70](https://freshports.org/databases/rubygem-globalid-rails70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails71](https://freshports.org/databases/rubygem-globalid-rails71) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-redis4](https://freshports.org/databases/rubygem-redis4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
-| [databases/rubygem-redis50](https://freshports.org/databases/rubygem-redis50) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-sqlite31](https://freshports.org/databases/rubygem-sqlite31) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ghost:sqlite3:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-trilogy](https://freshports.org/databases/rubygem-trilogy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trilogy_project:trilogy:*:*:*:*:*:*:*:*` |
 | [databases/sqlite3](https://freshports.org/databases/sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
@@ -624,6 +623,7 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [graphics/sdl2_ttf](https://freshports.org/graphics/sdl2_ttf) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` |
 | [graphics/sdl_image](https://freshports.org/graphics/sdl_image) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sdl:sdl_image:*:*:*:*:*:*:*:*` |
 | [graphics/sdl_ttf](https://freshports.org/graphics/sdl_ttf) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` |
+| [graphics/svgpp](https://freshports.org/graphics/svgpp) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:svgpp:svgpp:*:*:*:*:*:*:*:*` |
 | [graphics/swfmill](https://freshports.org/graphics/swfmill) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swfmill:swfmill:*:*:*:*:*:*:*:*` |
 | [graphics/tiff](https://freshports.org/graphics/tiff) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:remotesensing:libtiff:*:*:*:*:*:*:*:*` `cpe:2.3:a:simplesystems:libtiff:*:*:*:*:*:*:*:*` |
 | [graphics/timg](https://freshports.org/graphics/timg) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hzeller:timg:*:*:*:*:*:*:*:*` |
@@ -781,7 +781,7 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [misc/pastebinit](https://freshports.org/misc/pastebinit) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pastebinit_project:pastebinit:*:*:*:*:*:*:*:*` |
 | [misc/php81-calendar](https://freshports.org/misc/php81-calendar) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [misc/php82-calendar](https://freshports.org/misc/php82-calendar) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
-| [misc/py-emoji](https://freshports.org/misc/py-emoji) | kevans@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:denosaurs:emoji:*:*:*:*:*:*:*:*` |
+| [misc/py-emoji](https://freshports.org/misc/py-emoji) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:denosaurs:emoji:*:*:*:*:*:*:*:*` |
 | [misc/py-halo](https://freshports.org/misc/py-halo) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fit2cloud:halo:*:*:*:*:*:*:*:*` |
 | [misc/py-mxnet](https://freshports.org/misc/py-mxnet) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:mxnet:*:*:*:*:*:*:*:*` |
 | [misc/py-onnx](https://freshports.org/misc/py-onnx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:onnx:*:*:*:*:*:*:*:*` |
@@ -1001,6 +1001,7 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [security/nss](https://freshports.org/security/nss) | gecko@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:nss:*:*:*:*:*:*:*:*` |
 | [security/nuclei](https://freshports.org/security/nuclei) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:projectdiscovery:nuclei:*:*:*:*:*:*:*:*` |
 | [security/opencryptoki](https://freshports.org/security/opencryptoki) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opencryptoki_project:opencryptoki:*:*:*:*:*:*:*:*` |
+| [security/opendoas](https://freshports.org/security/opendoas) | fierceinbattle@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opendoas_project:opendoas:*:*:*:*:*:*:*:*` |
 | [security/opensaml](https://freshports.org/security/opensaml) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:internet2:opensaml:*:*:*:*:*:*:*:*` |
 | [security/osslsigncode](https://freshports.org/security/osslsigncode) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osslsigncode_project:osslsigncode:*:*:*:*:*:*:*:*` |
 | [security/p5-Crypt-JWT](https://freshports.org/security/p5-Crypt-JWT) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl_crypt\:\:jwt_project:perl_crypt\:\:jwt:*:*:*:*:*:*:*:*` |
@@ -1015,6 +1016,7 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [security/plasma6-kscreenlocker](https://freshports.org/security/plasma6-kscreenlocker) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kscreenlocker:*:*:*:*:*:*:*:*` |
 | [security/please](https://freshports.org/security/please) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:edneville:please:*:*:*:*:*:*:*:*` |
 | [security/py-RestrictedPython](https://freshports.org/security/py-RestrictedPython) | zope@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zope:restrictedpython:*:*:*:*:*:*:*:*` |
+| [security/py-authlib](https://freshports.org/security/py-authlib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:authlib:authlib:*:*:*:*:*:*:*:*` |
 | [security/py-certifi](https://freshports.org/security/py-certifi) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kennethreitz:certifi:*:*:*:*:*:*:*:*` |
 | [security/py-ecdsa](https://freshports.org/security/py-ecdsa) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tlsfuzzer:ecdsa:*:*:*:*:*:*:*:*` |
 | [security/py-jwcrypto](https://freshports.org/security/py-jwcrypto) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jwcrypto_project:jwcrypto:*:*:*:*:*:*:*:*` |

@@ -1,4 +1,4 @@
-Date: Friday, 07-Jun-24 02:55:51 UTC
+Date: Tuesday, 11-Jun-24 12:42:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -224,7 +224,7 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [archivers/unmakeself](https://freshports.org/archivers/unmakeself) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unmass](https://freshports.org/archivers/unmass) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unrpa](https://freshports.org/archivers/unrpa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/urbackup-client](https://freshports.org/archivers/urbackup-client) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/urbackup-client](https://freshports.org/archivers/urbackup-client) | ek@purplehat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/urbackup-server](https://freshports.org/archivers/urbackup-server) | ek@purplehat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/v1541commander](https://freshports.org/archivers/v1541commander) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/vbz-compression](https://freshports.org/archivers/vbz-compression) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -371,7 +371,7 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [astro/xearth](https://freshports.org/astro/xearth) | ler@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xephem](https://freshports.org/astro/xephem) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xmoontool](https://freshports.org/astro/xmoontool) | frank@dynamical-systems.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/xphoon](https://freshports.org/astro/xphoon) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/xphoon](https://freshports.org/astro/xphoon) | cy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xplanet](https://freshports.org/astro/xplanet) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xtide](https://freshports.org/astro/xtide) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/xworld](https://freshports.org/astro/xworld) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -867,6 +867,7 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [audio/padthv1-lv2](https://freshports.org/audio/padthv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paman](https://freshports.org/audio/paman) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pamixer](https://freshports.org/audio/pamixer) | fluffy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pandaresampler](https://freshports.org/audio/pandaresampler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/paprefs](https://freshports.org/audio/paprefs) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pasystray](https://freshports.org/audio/pasystray) | julien+freebsdports@delhaye.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/patchage](https://freshports.org/audio/patchage) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 07-Jun-24 02:55:51 UTC
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26589 more ports
+ 26598 more ports
