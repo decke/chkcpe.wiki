@@ -1,4 +1,4 @@
-Date: Tuesday, 11-Jun-24 16:12:58 UTC
+Date: Wednesday, 12-Jun-24 02:55:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -16,7 +16,7 @@ Date: Tuesday, 11-Jun-24 16:12:58 UTC
 | [archivers/libzip](https://freshports.org/archivers/libzip) | rakuco@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libzip:libzip:*:*:*:*:*:*:*:*` |
 | [archivers/lua-zlib](https://freshports.org/archivers/lua-zlib) | sirl33tname@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:zlib:*:*:*:*:*:*:*:*` |
 | [archivers/lzo2](https://freshports.org/archivers/lzo2) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lzo_project:lzo:*:*:*:*:*:*:*:*` |
-| [archivers/minizip](https://freshports.org/archivers/minizip) | lbartoletti@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zlib:zlib:*:*:*:*:*:*:*:*` |
+| [archivers/minizip](https://freshports.org/archivers/minizip) | vvd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zlib:zlib:*:*:*:*:*:*:*:*` |
 | [archivers/nfpm](https://freshports.org/archivers/nfpm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goreleaser:nfpm:*:*:*:*:*:*:*:*` |
 | [archivers/ocaml-zip](https://freshports.org/archivers/ocaml-zip) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:marmelroy:zip:*:*:*:*:*:*:*:*` |
 | [archivers/p5-Archive-Tar](https://freshports.org/archivers/p5-Archive-Tar) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:archive\:\:tar_project:archive\:\:tar:*:*:*:*:*:*:*:*` |
