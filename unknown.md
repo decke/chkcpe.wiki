@@ -1,4 +1,4 @@
-Date: Wednesday, 12-Jun-24 02:55:13 UTC
+Date: Thursday, 13-Jun-24 02:54:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -82,7 +82,7 @@ Date: Wednesday, 12-Jun-24 02:55:13 UTC
 | [archivers/librtfcomp](https://freshports.org/archivers/librtfcomp) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libzippp](https://freshports.org/archivers/libzippp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lua-lzlib](https://freshports.org/archivers/lua-lzlib) | daniel@blodan.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/lxqt-archiver](https://freshports.org/archivers/lxqt-archiver) | jsm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/lxqt-archiver](https://freshports.org/archivers/lxqt-archiver) | lxqt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lz4json](https://freshports.org/archivers/lz4json) | ports@virtual-estates.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzfse](https://freshports.org/archivers/lzfse) | skreuzer@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzip](https://freshports.org/archivers/lzip) | gerald@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -871,7 +871,7 @@ Date: Wednesday, 12-Jun-24 02:55:13 UTC
 | [audio/pasystray](https://freshports.org/audio/pasystray) | julien+freebsdports@delhaye.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/patchage](https://freshports.org/audio/patchage) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavucontrol](https://freshports.org/audio/pavucontrol) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/pavucontrol-qt](https://freshports.org/audio/pavucontrol-qt) | jsm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pavucontrol-qt](https://freshports.org/audio/pavucontrol-qt) | lxqt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pavumeter](https://freshports.org/audio/pavumeter) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pc-mixer](https://freshports.org/audio/pc-mixer) | jmaloney@ixsystems.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pcaudiolib](https://freshports.org/audio/pcaudiolib) | se@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 12-Jun-24 02:55:13 UTC
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26575 more ports
+ 26587 more ports
