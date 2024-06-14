@@ -1,4 +1,4 @@
-Date: Thursday, 13-Jun-24 02:54:32 UTC
+Date: Friday, 14-Jun-24 02:55:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -11,7 +11,6 @@ Date: Thursday, 13-Jun-24 02:54:32 UTC
 | [databases/xtrabackup80](https://freshports.org/databases/xtrabackup80) | eugene@zhegan.in | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup80:8.0.35:*:*:*:*:freebsd13:x64:0` |
 | [databases/xtrabackup81](https://freshports.org/databases/xtrabackup81) | eugene@zhegan.in | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup81:8.1.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.2:*:*:*:*:freebsd13:x64:0` |
-| [devel/jetbrains-rustrover](https://freshports.org/devel/jetbrains-rustrover) | dmitry.wagin@ya.ru | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:jetbrains:rustrover:2024.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.8.4:*:*:*:*:freebsd13:x64:0` |
 | [devel/libwasmtime](https://freshports.org/devel/libwasmtime) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bytecodealliance:libwasmtime:21.0.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/linux-c7-systemd-libs](https://freshports.org/devel/linux-c7-systemd-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:systemd_project:systemd-libs:219:*:*:*:*:freebsd13:x64:13` |
@@ -68,5 +67,5 @@ Date: Thursday, 13-Jun-24 02:54:32 UTC
 | [www/openemr](https://freshports.org/www/openemr) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openemr:openemr:7.0.2:*:*:*:*:freebsd13:x64:0` |
 | [www/py-aiohttp-jinja2](https://freshports.org/www/py-aiohttp-jinja2) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiohttp-jinja2_project:aiohttp-jinja2:1.5.1:*:*:*:*:freebsd13:x64:0` |
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.6.0:*:*:*:*:freebsd13:x64:0` |
-| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:13.5.a8:*:*:*:*:freebsd13:x64:0` |
+| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:13.5.a9:*:*:*:*:freebsd13:x64:0` |
 | [x11/plasma5-plasma-bigscreen](https://freshports.org/x11/plasma5-plasma-bigscreen) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:plasma-bigscreen:plasma-bigscreen:5.27.11:*:*:*:*:freebsd13:x64:0` |

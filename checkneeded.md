@@ -1,4 +1,4 @@
-Date: Thursday, 13-Jun-24 02:54:32 UTC
+Date: Friday, 14-Jun-24 02:55:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -109,6 +109,7 @@ Date: Thursday, 13-Jun-24 02:54:32 UTC
 | [databases/hiredis](https://freshports.org/databases/hiredis) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:hiredis:*:*:*:*:*:*:*:*` |
 | [databases/immudb](https://freshports.org/databases/immudb) | ronald@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:codenotary:immudb:*:*:*:*:*:*:*:*` |
 | [databases/iowow](https://freshports.org/databases/iowow) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:softmotions:iowow:*:*:*:*:*:*:*:*` |
+| [databases/jetbrains-datagrip](https://freshports.org/databases/jetbrains-datagrip) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:datagrip:*:*:*:*:*:*:*:*` |
 | [databases/ldb15](https://freshports.org/databases/ldb15) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/ldb20](https://freshports.org/databases/ldb20) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/ldb21](https://freshports.org/databases/ldb21) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
