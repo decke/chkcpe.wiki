@@ -1,4 +1,4 @@
-Date: Saturday, 15-Jun-24 02:53:13 UTC
+Date: Sunday, 16-Jun-24 02:57:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -9,6 +9,7 @@ Date: Saturday, 15-Jun-24 02:53:13 UTC
 | [accessibility/darkman](https://freshports.org/accessibility/darkman) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/eflite](https://freshports.org/accessibility/eflite) | David.K.Gerry@GMail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/feedbackd](https://freshports.org/accessibility/feedbackd) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [accessibility/gammastep](https://freshports.org/accessibility/gammastep) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/gammy](https://freshports.org/accessibility/gammy) | freebsd@igalic.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kdeaccessibility](https://freshports.org/accessibility/kdeaccessibility) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kmag](https://freshports.org/accessibility/kmag) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1064,7 +1065,6 @@ Date: Saturday, 15-Jun-24 02:53:13 UTC
 | [audio/swhplugins](https://freshports.org/audio/swhplugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/synthpod-lv2](https://freshports.org/audio/synthpod-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/synthv1-lv2](https://freshports.org/audio/synthv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/taglookup](https://freshports.org/audio/taglookup) | alex@kamaz.org.uk | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tagutil](https://freshports.org/audio/tagutil) | alex@kaworu.ch | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tamgamp-lv2](https://freshports.org/audio/tamgamp-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tap-plugins](https://freshports.org/audio/tap-plugins) | taku@tackymt.homeip.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 15-Jun-24 02:53:13 UTC
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26584 more ports
+ 26546 more ports
