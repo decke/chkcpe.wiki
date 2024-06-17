@@ -1,4 +1,4 @@
-Date: Sunday, 16-Jun-24 02:57:42 UTC
+Date: Monday, 17-Jun-24 02:57:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -822,6 +822,7 @@ Date: Sunday, 16-Jun-24 02:57:42 UTC
 | [net-im/mastodon](https://freshports.org/net-im/mastodon) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joinmastodon:mastodon:*:*:*:*:*:*:*:*` |
 | [net-im/nheko](https://freshports.org/net-im/nheko) | adridg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nheko-reborn:nheko:*:*:*:*:*:*:*:*` |
 | [net-im/pidgin](https://freshports.org/net-im/pidgin) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:libpurple:*:*:*:*:*:*:*:*` |
+| [net-im/py-apprise](https://freshports.org/net-im/py-apprise) | nick@kirby.cx | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxref:apprise:*:*:*:*:*:*:*:*` |
 | [net-im/py-matrix-synapse](https://freshports.org/net-im/py-matrix-synapse) | ports@skyforge.at | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matrix:synapse:*:*:*:*:*:*:*:*` |
 | [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/alertmanager](https://freshports.org/net-mgmt/alertmanager) | michal@hanu.la | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prometheus:alertmanager:*:*:*:*:*:*:*:*` |
