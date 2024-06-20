@@ -1,4 +1,4 @@
-Date: Wednesday, 19-Jun-24 02:55:34 UTC
+Date: Thursday, 20-Jun-24 02:54:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -508,6 +508,7 @@ Date: Wednesday, 19-Jun-24 02:55:34 UTC
 | [finance/fabric](https://freshports.org/finance/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
 | [finance/venice](https://freshports.org/finance/venice) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
+| [ftp/axel](https://freshports.org/ftp/axel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` |
 | [ftp/bftpd](https://freshports.org/ftp/bftpd) | jsmith@resonatingmedia.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bftpd:bftpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:jesse_smith:bftpd:*:*:*:*:*:*:*:*` |
 | [ftp/curl](https://freshports.org/ftp/curl) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:curl:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:haxx:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libcurl:libcurl:*:*:*:*:*:*:*:*` |
 | [ftp/filezilla](https://freshports.org/ftp/filezilla) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:filezilla:filezilla:*:*:*:*:*:*:*:*` |
@@ -1133,6 +1134,7 @@ Date: Wednesday, 19-Jun-24 02:55:34 UTC
 | [textproc/man2html](https://freshports.org/textproc/man2html) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:man2html_project:man2html:*:*:*:*:*:*:*:*` |
 | [textproc/markdown](https://freshports.org/textproc/markdown) | miguel@gocobachi.dev | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gomarkdown:markdown:*:*:*:*:*:*:*:*` |
 | [textproc/md2roff](https://freshports.org/textproc/md2roff) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:md2roff_project:md2roff:*:*:*:*:*:*:*:*` |
+| [textproc/obsidian](https://freshports.org/textproc/obsidian) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:obsidian:obsidian:*:*:*:*:*:*:*:*` `cpe:2.3:a:plesk:obsidian:*:*:*:*:*:*:*:*` |
 | [textproc/p5-YAML](https://freshports.org/textproc/p5-YAML) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
 | [textproc/p5-libxml](https://freshports.org/textproc/p5-libxml) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xmlsoft:libxml:*:*:*:*:*:*:*:*` |
 | [textproc/pear-Symfony_Component_Yaml](https://freshports.org/textproc/pear-Symfony_Component_Yaml) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
