@@ -1,4 +1,4 @@
-Date: Thursday, 20-Jun-24 02:54:21 UTC
+Date: Friday, 21-Jun-24 02:54:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -888,7 +888,6 @@ Date: Thursday, 20-Jun-24 02:54:21 UTC
 | [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:network_block_device_project:network_block_device:*:*:*:*:*:*:*:*` |
 | [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
 | [net/p5-URI](https://freshports.org/net/p5-URI) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gaiwan:uri:*:*:*:*:*:*:*:*` `cpe:2.3:a:ruby-lang:uri:*:*:*:*:*:*:*:*` |
-| [net/pear-SOAP](https://freshports.org/net/pear-SOAP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
 | [net/pear-XML_RPC](https://freshports.org/net/pear-XML_RPC) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php:xml_rpc:*:*:*:*:*:*:*:*` |
 | [net/pecl-radius](https://freshports.org/net/pecl-radius) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:systematica:radius:*:*:*:*:*:*:*:*` |
 | [net/php81-ldap](https://freshports.org/net/php81-ldap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
