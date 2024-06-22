@@ -1,4 +1,4 @@
-Date: Friday, 21-Jun-24 02:54:30 UTC
+Date: Saturday, 22-Jun-24 02:51:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1556,7 +1556,7 @@ Date: Friday, 21-Jun-24 02:54:30 UTC
 | [cad/gdt](https://freshports.org/cad/gdt) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/geda](https://freshports.org/cad/geda) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ghdl](https://freshports.org/cad/ghdl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/gmsh](https://freshports.org/cad/gmsh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/gmsh](https://freshports.org/cad/gmsh) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gnucap](https://freshports.org/cad/gnucap) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gplcver](https://freshports.org/cad/gplcver) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/graywolf](https://freshports.org/cad/graywolf) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 21-Jun-24 02:54:30 UTC
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26578 more ports
+ 26579 more ports
