@@ -1,4 +1,4 @@
-Date: Tuesday, 25-Jun-24 02:55:17 UTC
+Date: Wednesday, 26-Jun-24 02:54:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1142,6 +1142,7 @@ Date: Tuesday, 25-Jun-24 02:55:17 UTC
 | [audio/xsynth-dssi](https://freshports.org/audio/xsynth-dssi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xuidesigner](https://freshports.org/audio/xuidesigner) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xwave](https://freshports.org/audio/xwave) | a0516@marimga.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/xwax](https://freshports.org/audio/xwax) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/yell](https://freshports.org/audio/yell) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ympd](https://freshports.org/audio/ympd) | dch@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/yoshimi](https://freshports.org/audio/yoshimi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 25-Jun-24 02:55:17 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26587 more ports
+ 26589 more ports
