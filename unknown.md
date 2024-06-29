@@ -1,4 +1,4 @@
-Date: Friday, 28-Jun-24 02:56:58 UTC
+Date: Saturday, 29-Jun-24 02:53:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -240,8 +240,6 @@ Date: Friday, 28-Jun-24 02:56:58 UTC
 | [archivers/zstr](https://freshports.org/archivers/zstr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/R-cran-maptools](https://freshports.org/astro/R-cran-maptools) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/accrete](https://freshports.org/astro/accrete) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/astrometry](https://freshports.org/astro/astrometry) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/calcmysky](https://freshports.org/astro/calcmysky) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia](https://freshports.org/astro/celestia) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia-gtk](https://freshports.org/astro/celestia-gtk) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/erfa](https://freshports.org/astro/erfa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Friday, 28-Jun-24 02:56:58 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26584 more ports
+ 26585 more ports
