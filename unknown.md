@@ -1,4 +1,4 @@
-Date: Saturday, 29-Jun-24 02:53:45 UTC
+Date: Sunday, 30-Jun-24 02:58:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -240,6 +240,8 @@ Date: Saturday, 29-Jun-24 02:53:45 UTC
 | [archivers/zstr](https://freshports.org/archivers/zstr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/R-cran-maptools](https://freshports.org/astro/R-cran-maptools) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/accrete](https://freshports.org/astro/accrete) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/astrometry](https://freshports.org/astro/astrometry) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/calcmysky](https://freshports.org/astro/calcmysky) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia](https://freshports.org/astro/celestia) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia-gtk](https://freshports.org/astro/celestia-gtk) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/erfa](https://freshports.org/astro/erfa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1656,7 +1658,6 @@ Date: Saturday, 29-Jun-24 02:53:45 UTC
 | [cad/veryl](https://freshports.org/cad/veryl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xcircuit](https://freshports.org/cad/xcircuit) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xyce](https://freshports.org/cad/xyce) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/yosys](https://freshports.org/cad/yosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys-ghdl-plugin](https://freshports.org/cad/yosys-ghdl-plugin) | nsonack@outlook.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys-systemverilog](https://freshports.org/cad/yosys-systemverilog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/z88](https://freshports.org/cad/z88) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1916,7 +1917,6 @@ Date: Saturday, 29-Jun-24 02:53:45 UTC
 | [comms/qico](https://freshports.org/comms/qico) | admin@5034.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qpage](https://freshports.org/comms/qpage) | rand@iteris.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qrq](https://freshports.org/comms/qrq) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/qsstv](https://freshports.org/comms/qsstv) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-sensors](https://freshports.org/comms/qt6-sensors) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
