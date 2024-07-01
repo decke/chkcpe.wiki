@@ -1,4 +1,4 @@
-Date: Sunday, 30-Jun-24 02:58:40 UTC
+Date: Monday, 01-Jul-24 03:00:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -689,7 +689,6 @@ Date: Sunday, 30-Jun-24 02:58:40 UTC
 | [lang/kotlin](https://freshports.org/lang/kotlin) | mizhka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pubnub:kotlin:*:*:*:*:*:*:*:*` |
 | [lang/micropython](https://freshports.org/lang/micropython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:micropython:micropython:*:*:*:*:*:*:*:*` |
 | [lang/ocaml](https://freshports.org/lang/ocaml) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
-| [lang/perl5.34](https://freshports.org/lang/perl5.34) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:larry_wall:perl:*:*:*:*:*:*:*:*` |
 | [lang/perl5.36](https://freshports.org/lang/perl5.36) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:larry_wall:perl:*:*:*:*:*:*:*:*` |
 | [lang/php81](https://freshports.org/lang/php81) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [lang/php82](https://freshports.org/lang/php82) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
@@ -1195,7 +1194,6 @@ Date: Sunday, 30-Jun-24 02:58:40 UTC
 | [www/apache24](https://freshports.org/www/apache24) | apache@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:apache_http_server:*:*:*:*:*:*:*:*` |
 | [www/aria2](https://freshports.org/www/aria2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tatsuhiro_tsujikawa:aria2:*:*:*:*:*:*:*:*` |
 | [www/awstats](https://freshports.org/www/awstats) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awstats:awstats:*:*:*:*:*:*:*:*` |
-| [www/bolt](https://freshports.org/www/bolt) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bolt:bolt_cms:*:*:*:*:*:*:*:*` |
 | [www/dasherr](https://freshports.org/www/dasherr) | DtxdF@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dasherr_project:dasherr:*:*:*:*:*:*:*:*` |
 | [www/dojo](https://freshports.org/www/dojo) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dojotoolkit:dojo:*:*:*:*:*:*:*:*` |
 | [www/dokuwiki](https://freshports.org/www/dokuwiki) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wiki:dokuwiki:*:*:*:*:*:*:*:*` |
