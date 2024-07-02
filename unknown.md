@@ -1,4 +1,4 @@
-Date: Monday, 01-Jul-24 03:00:53 UTC
+Date: Tuesday, 02-Jul-24 02:55:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -173,6 +173,7 @@ Date: Monday, 01-Jul-24 03:00:53 UTC
 | [archivers/py-lz4](https://freshports.org/archivers/py-lz4) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-lzma](https://freshports.org/archivers/py-lzma) | sbz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-lzstring](https://freshports.org/archivers/py-lzstring) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-patool](https://freshports.org/archivers/py-patool) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-pyminizip](https://freshports.org/archivers/py-pyminizip) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-python-lhafile](https://freshports.org/archivers/py-python-lhafile) | cs@innolan.dk | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-python-lzo](https://freshports.org/archivers/py-python-lzo) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 01-Jul-24 03:00:53 UTC
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26568 more ports
+ 26554 more ports
