@@ -1,4 +1,4 @@
-Date: Tuesday, 02-Jul-24 02:55:17 UTC
+Date: Wednesday, 03-Jul-24 02:54:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1543,7 +1543,6 @@ Date: Tuesday, 02-Jul-24 02:55:17 UTC
 | [cad/ecpprog](https://freshports.org/cad/ecpprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/electric](https://freshports.org/cad/electric) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/electric-ng](https://freshports.org/cad/electric-ng) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/fasm](https://freshports.org/cad/fasm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/fdm_materials](https://freshports.org/cad/fdm_materials) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/feappv](https://freshports.org/cad/feappv) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/fidocadj](https://freshports.org/cad/fidocadj) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 02-Jul-24 02:55:17 UTC
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26554 more ports
+ 26551 more ports
