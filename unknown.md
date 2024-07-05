@@ -1,4 +1,4 @@
-Date: Thursday, 04-Jul-24 02:56:23 UTC
+Date: Friday, 05-Jul-24 02:55:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1435,7 +1435,7 @@ Date: Thursday, 04-Jul-24 02:56:23 UTC
 | [biology/py-deeptools](https://freshports.org/biology/py-deeptools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-deeptoolsintervals](https://freshports.org/biology/py-deeptoolsintervals) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-dna-features-viewer](https://freshports.org/biology/py-dna-features-viewer) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/py-dnaio](https://freshports.org/biology/py-dnaio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-dnaio](https://freshports.org/biology/py-dnaio) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-ete3](https://freshports.org/biology/py-ete3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-gffutils](https://freshports.org/biology/py-gffutils) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-goatools](https://freshports.org/biology/py-goatools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 04-Jul-24 02:56:23 UTC
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26557 more ports
+ 26559 more ports
