@@ -1,4 +1,4 @@
-Date: Tuesday, 09-Jul-24 02:56:56 UTC
+Date: Wednesday, 10-Jul-24 02:56:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -141,6 +141,8 @@ Date: Tuesday, 09-Jul-24 02:56:56 UTC
 | [archivers/p5-PerlIO-gzip](https://freshports.org/archivers/p5-PerlIO-gzip) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-PerlIO-via-Bzip2](https://freshports.org/archivers/p5-PerlIO-via-Bzip2) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/packddir](https://freshports.org/archivers/packddir) | ayu@commun.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/paq](https://freshports.org/archivers/paq) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/par](https://freshports.org/archivers/par) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/par2cmdline](https://freshports.org/archivers/par2cmdline) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/par2cmdline-turbo](https://freshports.org/archivers/par2cmdline-turbo) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/parchive](https://freshports.org/archivers/parchive) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Tuesday, 09-Jul-24 02:56:56 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26559 more ports
+ 26563 more ports
