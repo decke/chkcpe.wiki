@@ -1,4 +1,4 @@
-Date: Wednesday, 10-Jul-24 02:56:48 UTC
+Date: Thursday, 11-Jul-24 02:58:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1862,6 +1862,7 @@ Date: Wednesday, 10-Jul-24 02:56:48 UTC
 | [comms/libdc](https://freshports.org/comms/libdc) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfap](https://freshports.org/comms/libfap) | akh@nobugware.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfec](https://freshports.org/comms/libfec) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/libimobiledevice-glue](https://freshports.org/comms/libimobiledevice-glue) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libirman](https://freshports.org/comms/libirman) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/librs232](https://freshports.org/comms/librs232) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libsdr](https://freshports.org/comms/libsdr) | jeff@baitis.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 10-Jul-24 02:56:48 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26563 more ports
+ 26572 more ports
