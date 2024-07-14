@@ -1,4 +1,4 @@
-Date: Saturday, 13-Jul-24 02:55:18 UTC
+Date: Sunday, 14-Jul-24 03:02:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -567,6 +567,8 @@ Date: Saturday, 13-Jul-24 02:55:18 UTC
 | [audio/gigedit](https://freshports.org/audio/gigedit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmsynth-lv2](https://freshports.org/audio/gmsynth-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gmtp](https://freshports.org/audio/gmtp) | freebsd-ports-local@be-well.ilk.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/gmusicbrowser](https://freshports.org/audio/gmusicbrowser) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/gnaural](https://freshports.org/audio/gnaural) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnome-music](https://freshports.org/audio/gnome-music) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnome-podcasts](https://freshports.org/audio/gnome-podcasts) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnupod](https://freshports.org/audio/gnupod) | steve.roome@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Saturday, 13-Jul-24 02:55:18 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26573 more ports
+ 26570 more ports
