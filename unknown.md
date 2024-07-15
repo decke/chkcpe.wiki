@@ -1,4 +1,4 @@
-Date: Sunday, 14-Jul-24 03:02:10 UTC
+Date: Monday, 15-Jul-24 03:00:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1785,7 +1785,6 @@ Date: Sunday, 14-Jul-24 03:02:10 UTC
 | [chinese/sourcehanserif-sc-otf](https://freshports.org/chinese/sourcehanserif-sc-otf) | hyun@caffeinated.codes | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/sourcehanserif-tc-otf](https://freshports.org/chinese/sourcehanserif-tc-otf) | hyun@caffeinated.codes | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/taipeisanstc](https://freshports.org/chinese/taipeisanstc) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/tin](https://freshports.org/chinese/tin) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ttf2pt1](https://freshports.org/chinese/ttf2pt1) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ttfm](https://freshports.org/chinese/ttfm) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ve](https://freshports.org/chinese/ve) | gaod@hychen.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Sunday, 14-Jul-24 03:02:10 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26570 more ports
+ 26573 more ports

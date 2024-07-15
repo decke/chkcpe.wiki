@@ -1,4 +1,4 @@
-Date: Sunday, 14-Jul-24 03:02:09 UTC
+Date: Monday, 15-Jul-24 03:00:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -846,7 +846,7 @@ Date: Sunday, 14-Jul-24 03:02:09 UTC
 | [games/openbor3979](https://freshports.org/games/openbor3979) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openbor:openbor:3979:*:*:*:*:freebsd13:x64:2` |
 | [games/openbor4432](https://freshports.org/games/openbor4432) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openbor:openbor:4432:*:*:*:*:freebsd13:x64:6` |
 | [games/openttd](https://freshports.org/games/openttd) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openttd:openttd:14.1:*:*:*:*:freebsd13:x64:0` |
-| [games/retroarch](https://freshports.org/games/retroarch) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libretro:retroarch:1.18.0:*:*:*:*:freebsd13:x64:1` |
+| [games/retroarch](https://freshports.org/games/retroarch) | dmenelkir@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libretro:retroarch:1.19.1:*:*:*:*:freebsd13:x64:1` |
 | [games/robocode](https://freshports.org/games/robocode) | dbaio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:robocode_project:robocode:1.9.5.2:*:*:*:*:freebsd13:x64:0` |
 | [games/robocode-naval](https://freshports.org/games/robocode-naval) | dbaio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:robocode_project:robocode:0.9.2:*:*:*:*:freebsd13:x64:2` |
 | [games/runelite](https://freshports.org/games/runelite) | Alexander88207@protonmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:runelite:runelite:2.2.0:*:*:*:*:freebsd13:x64:0` |
@@ -1141,7 +1141,7 @@ Date: Sunday, 14-Jul-24 03:02:09 UTC
 | [mail/james](https://freshports.org/mail/james) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:james:2.3.2.1:*:*:*:*:freebsd13:x64:1` |
 | [mail/libesmtp](https://freshports.org/mail/libesmtp) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libesmtp_project:libesmtp:1.1.0:*:*:*:*:freebsd13:x64:0` |
 | [mail/libetpan](https://freshports.org/mail/libetpan) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libetpan_project:libetpan:1.9.4:*:*:*:*:freebsd13:x64:1` |
-| [mail/maildrop](https://freshports.org/mail/maildrop) | madpilot@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:maildrop:maildrop:3.1.6:*:*:*:*:freebsd13:x64:2` |
+| [mail/maildrop](https://freshports.org/mail/maildrop) | madpilot@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:maildrop:maildrop:3.1.7:*:*:*:*:freebsd13:x64:0` |
 | [mail/mailman](https://freshports.org/mail/mailman) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.39:*:*:*:*:freebsd13:x64:4` |
 | [mail/mailman-exim4](https://freshports.org/mail/mailman-exim4) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.39:*:*:*:*:freebsd13:x64:4` |
 | [mail/mailman-postfix](https://freshports.org/mail/mailman-postfix) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:mailman:2.1.39:*:*:*:*:freebsd13:x64:4` |
