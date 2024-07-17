@@ -1,4 +1,4 @@
-Date: Tuesday, 16-Jul-24 02:57:59 UTC
+Date: Wednesday, 17-Jul-24 02:57:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1885,6 +1885,7 @@ Date: Tuesday, 16-Jul-24 02:57:59 UTC
 | [comms/opencbm-kmod](https://freshports.org/comms/opencbm-kmod) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/opencbm-plugin-xa1541](https://freshports.org/comms/opencbm-plugin-xa1541) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/openzwave](https://freshports.org/comms/openzwave) | johan@stromnet.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/owfs](https://freshports.org/comms/owfs) | johan@stromnet.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-Cisco-UCS](https://freshports.org/comms/p5-Cisco-UCS) | snowfly@yuntech.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-Device-Gsm](https://freshports.org/comms/p5-Device-Gsm) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/p5-Device-Modem](https://freshports.org/comms/p5-Device-Modem) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 16-Jul-24 02:57:59 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26596 more ports
+ 26595 more ports
