@@ -1,4 +1,4 @@
-Date: Sunday, 21-Jul-24 02:57:31 UTC
+Date: Monday, 22-Jul-24 02:59:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -160,6 +160,7 @@ Date: Sunday, 21-Jul-24 02:57:31 UTC
 | [databases/py-redis4](https://freshports.org/databases/py-redis4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlite3](https://freshports.org/databases/py-sqlite3) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:python:*:*:*:*:*:*:*:*` `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlparse](https://freshports.org/databases/py-sqlparse) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` |
+| [databases/py-xrootd](https://freshports.org/databases/py-xrootd) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xrootd:xrootd:*:*:*:*:*:*:*:*` |
 | [databases/qdrant](https://freshports.org/databases/qdrant) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qdrant:qdrant:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sql](https://freshports.org/databases/qt5-sql) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-mysql](https://freshports.org/databases/qt5-sqldrivers-mysql) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |

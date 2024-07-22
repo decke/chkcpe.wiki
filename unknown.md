@@ -1,4 +1,4 @@
-Date: Sunday, 21-Jul-24 02:57:32 UTC
+Date: Monday, 22-Jul-24 02:59:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -162,6 +162,7 @@ Date: Sunday, 21-Jul-24 02:57:32 UTC
 | [archivers/py-blosc2](https://freshports.org/archivers/py-blosc2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-borgbackup](https://freshports.org/archivers/py-borgbackup) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-borgbackup11](https://freshports.org/archivers/py-borgbackup11) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-borgbackup12](https://freshports.org/archivers/py-borgbackup12) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-brotlicffi](https://freshports.org/archivers/py-brotlicffi) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-brotlipy](https://freshports.org/archivers/py-brotlipy) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-bup](https://freshports.org/archivers/py-bup) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -171,6 +172,7 @@ Date: Sunday, 21-Jul-24 02:57:32 UTC
 | [archivers/py-laszip](https://freshports.org/archivers/py-laszip) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-libarchive-c](https://freshports.org/archivers/py-libarchive-c) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-lz4](https://freshports.org/archivers/py-lz4) | python@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-lzma](https://freshports.org/archivers/py-lzma) | sbz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-lzstring](https://freshports.org/archivers/py-lzstring) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-patool](https://freshports.org/archivers/py-patool) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-pyminizip](https://freshports.org/archivers/py-pyminizip) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -363,6 +365,7 @@ Date: Sunday, 21-Jul-24 02:57:32 UTC
 | [astro/viking](https://freshports.org/astro/viking) | lantw44@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wcslib](https://freshports.org/astro/wcslib) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/weather](https://freshports.org/astro/weather) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/wmglobe](https://freshports.org/astro/wmglobe) | jd.fbsd@goneja.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmjupiter](https://freshports.org/astro/wmjupiter) | tkuiper@inxsoft.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmmoonclock](https://freshports.org/astro/wmmoonclock) | mbeis@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/wmsolar](https://freshports.org/astro/wmsolar) | tkuiper@inxsoft.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Sunday, 21-Jul-24 02:57:32 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26604 more ports
+ 26612 more ports
