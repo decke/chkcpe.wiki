@@ -1,4 +1,4 @@
-Date: Tuesday, 23-Jul-24 02:57:26 UTC
+Date: Wednesday, 24-Jul-24 02:57:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -427,7 +427,7 @@ Date: Tuesday, 23-Jul-24 02:57:26 UTC
 | [audio/bcg729](https://freshports.org/audio/bcg729) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bchoppr-lv2](https://freshports.org/audio/bchoppr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/beep](https://freshports.org/audio/beep) | garga@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/beets](https://freshports.org/audio/beets) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/beets](https://freshports.org/audio/beets) | leonhard@wachutka.eu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bespokesynth](https://freshports.org/audio/bespokesynth) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bharvestr-lv2](https://freshports.org/audio/bharvestr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bjumblr-lv2](https://freshports.org/audio/bjumblr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 23-Jul-24 02:57:26 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26612 more ports
+ 26615 more ports

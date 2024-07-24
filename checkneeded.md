@@ -1,4 +1,4 @@
-Date: Tuesday, 23-Jul-24 02:57:26 UTC
+Date: Wednesday, 24-Jul-24 02:57:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -101,6 +101,7 @@ Date: Tuesday, 23-Jul-24 02:57:26 UTC
 | [converters/wkhtmltopdf](https://freshports.org/converters/wkhtmltopdf) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wkhtmltopdf:wkhtmltopdf:*:*:*:*:*:*:*:*` |
 | [databases/adminerevo](https://freshports.org/databases/adminerevo) | DtxdF@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adminerevo:adminerevo:*:*:*:*:*:*:*:*` |
 | [databases/arrow-glib](https://freshports.org/databases/arrow-glib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:arrow:*:*:*:*:*:*:*:*` `cpe:2.3:a:arrow-kt:arrow:*:*:*:*:*:*:*:*` |
+| [databases/compass](https://freshports.org/databases/compass) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:act:compass:*:*:*:*:*:*:*:*` `cpe:2.3:a:compass-project:compass:*:*:*:*:*:*:*:*` `cpe:2.3:a:mongodb:compass:*:*:*:*:*:*:*:*` |
 | [databases/datasette](https://freshports.org/databases/datasette) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:datasette:datasette:*:*:*:*:*:*:*:*` |
 | [databases/db](https://freshports.org/databases/db) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db18](https://freshports.org/databases/db18) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
@@ -440,6 +441,7 @@ Date: Tuesday, 23-Jul-24 02:57:26 UTC
 | [devel/rubygem-actionview60](https://freshports.org/devel/rubygem-actionview60) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-actionview61](https://freshports.org/devel/rubygem-actionview61) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-actionview70](https://freshports.org/devel/rubygem-actionview70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-async212](https://freshports.org/devel/rubygem-async212) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-bson](https://freshports.org/devel/rubygem-bson) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:bson:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-cbor](https://freshports.org/devel/rubygem-cbor) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:peteroupc:cbor:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-console](https://freshports.org/devel/rubygem-console) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:console_project:console:*:*:*:*:*:*:*:*` `cpe:2.3:a:minio:console:*:*:*:*:*:*:*:*` |
