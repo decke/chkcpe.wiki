@@ -1,4 +1,4 @@
-Date: Wednesday, 24-Jul-24 02:57:19 UTC
+Date: Thursday, 25-Jul-24 02:58:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1717,7 +1717,7 @@ Date: Wednesday, 24-Jul-24 02:57:19 UTC
 | [chinese/jis2gb](https://freshports.org/chinese/jis2gb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/kcfonts](https://freshports.org/chinese/kcfonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libcangjie](https://freshports.org/chinese/libcangjie) | hello@blubee.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/libchewing](https://freshports.org/chinese/libchewing) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/libchewing](https://freshports.org/chinese/libchewing) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libime](https://freshports.org/chinese/libime) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libime-jyutping](https://freshports.org/chinese/libime-jyutping) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libpinyin](https://freshports.org/chinese/libpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 24-Jul-24 02:57:19 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26615 more ports
+ 26619 more ports
