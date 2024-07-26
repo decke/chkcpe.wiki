@@ -1,4 +1,4 @@
-Date: Thursday, 25-Jul-24 02:58:14 UTC
+Date: Friday, 26-Jul-24 02:57:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -394,7 +394,7 @@ Date: Thursday, 25-Jul-24 02:58:14 UTC
 | [audio/alacenc](https://freshports.org/audio/alacenc) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alienwah](https://freshports.org/audio/alienwah) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alo-lv2](https://freshports.org/audio/alo-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/alsa-plugins](https://freshports.org/audio/alsa-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/alsa-plugins](https://freshports.org/audio/alsa-plugins) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-seq-server](https://freshports.org/audio/alsa-seq-server) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-sndio](https://freshports.org/audio/alsa-sndio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alsa-utils](https://freshports.org/audio/alsa-utils) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 25-Jul-24 02:58:14 UTC
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26619 more ports
+ 26622 more ports
