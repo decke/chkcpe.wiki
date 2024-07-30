@@ -1,4 +1,4 @@
-Date: Monday, 29-Jul-24 02:59:46 UTC
+Date: Tuesday, 30-Jul-24 02:57:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -578,8 +578,8 @@ Date: Monday, 29-Jul-24 02:59:46 UTC
 | [graphics/libexif](https://freshports.org/graphics/libexif) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libexif:libexif:*:*:*:*:*:*:*:*` |
 | [graphics/libosmesa](https://freshports.org/graphics/libosmesa) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
 | [graphics/libpotrace](https://freshports.org/graphics/libpotrace) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:potrace_project:potrace:*:*:*:*:*:*:*:*` |
-| [graphics/libwmf](https://freshports.org/graphics/libwmf) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:francis_james_franklin:libwmf:*:*:*:*:*:*:*:*` |
-| [graphics/libwmf-nox11](https://freshports.org/graphics/libwmf-nox11) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:francis_james_franklin:libwmf:*:*:*:*:*:*:*:*` |
+| [graphics/libwmf](https://freshports.org/graphics/libwmf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:francis_james_franklin:libwmf:*:*:*:*:*:*:*:*` |
+| [graphics/libwmf-nox11](https://freshports.org/graphics/libwmf-nox11) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:francis_james_franklin:libwmf:*:*:*:*:*:*:*:*` |
 | [graphics/linux-c7-gdk-pixbuf2](https://freshports.org/graphics/linux-c7-gdk-pixbuf2) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gdkpixbuf:*:*:*:*:*:*:*:*` |
 | [graphics/linux-c7-png](https://freshports.org/graphics/linux-c7-png) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:greg_roelofs:libpng:*:*:*:*:*:*:*:*` |
 | [graphics/linux-c7-sdl_image](https://freshports.org/graphics/linux-c7-sdl_image) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sdl:sdl_image:*:*:*:*:*:*:*:*` |
