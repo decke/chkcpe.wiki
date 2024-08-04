@@ -1,4 +1,4 @@
-Date: Saturday, 03-Aug-24 02:56:00 UTC
+Date: Sunday, 04-Aug-24 03:00:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -118,6 +118,7 @@ Date: Saturday, 03-Aug-24 02:56:00 UTC
 | [databases/ldb22](https://freshports.org/databases/ldb22) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/libmemcached](https://freshports.org/databases/libmemcached) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awesome:libmemcached:*:*:*:*:*:*:*:*` |
 | [databases/libmongocrypt](https://freshports.org/databases/libmongocrypt) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:libmongocrypt:*:*:*:*:*:*:*:*` |
+| [databases/litestream](https://freshports.org/databases/litestream) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litestream:litestream:*:*:*:*:*:*:*:*` |
 | [databases/mantis](https://freshports.org/databases/mantis) | zab@zltech.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mantis:mantis:*:*:*:*:*:*:*:*` `cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*:*` |
 | [databases/mariadb-connector-c](https://freshports.org/databases/mariadb-connector-c) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mariadb:connector\/c:*:*:*:*:*:*:*:*` |
 | [databases/memcached](https://freshports.org/databases/memcached) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcachedb:memcached:*:*:*:*:*:*:*:*` |
@@ -920,6 +921,7 @@ Date: Saturday, 03-Aug-24 02:56:00 UTC
 | [net/redpanda-connect](https://freshports.org/net/redpanda-connect) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:1password:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:adobe:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:epson:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:fortinet:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:garmin:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:jamasoftware:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:mitreid:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:openvpn:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:rstudio:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:saphira:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:sencha:connect:*:*:*:*:*:*:*:*` |
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
 | [net/rubygem-cloudflare](https://freshports.org/net/rubygem-cloudflare) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
+| [net/rubygem-ipaddress](https://freshports.org/net/rubygem-ipaddress) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:seancfoley:ipaddress:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth0](https://freshports.org/net/rubygem-oauth0) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atlassian:oauth:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth2](https://freshports.org/net/rubygem-oauth2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
 | [net/rubygem-oauth21](https://freshports.org/net/rubygem-oauth21) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:oauth2:*:*:*:*:*:*:*:*` |
