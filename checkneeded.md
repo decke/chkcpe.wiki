@@ -1,4 +1,4 @@
-Date: Sunday, 04-Aug-24 03:00:08 UTC
+Date: Monday, 05-Aug-24 02:59:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1200,6 +1200,7 @@ Date: Sunday, 04-Aug-24 03:00:08 UTC
 | [textproc/sphinxsearch](https://freshports.org/textproc/sphinxsearch) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/unrtf](https://freshports.org/textproc/unrtf) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zack_smith:unrtf:*:*:*:*:*:*:*:*` |
 | [textproc/xerces-j](https://freshports.org/textproc/xerces-j) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xerces2_java:*:*:*:*:*:*:*:*` |
+| [textproc/xlsxio](https://freshports.org/textproc/xlsxio) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xlsxio_project:xlsxio:*:*:*:*:*:*:*:*` |
 | [textproc/xp](https://freshports.org/textproc/xp) | mike@vee.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:enonic:xp:*:*:*:*:*:*:*:*` |
 | [www/analog](https://freshports.org/www/analog) | john@essenz.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stephen_turner:analog:*:*:*:*:*:*:*:*` |
 | [www/apache24](https://freshports.org/www/apache24) | apache@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:apache_http_server:*:*:*:*:*:*:*:*` |
