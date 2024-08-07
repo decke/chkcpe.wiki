@@ -1,4 +1,4 @@
-Date: Tuesday, 06-Aug-24 02:58:27 UTC
+Date: Wednesday, 07-Aug-24 02:59:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -409,6 +409,7 @@ Date: Tuesday, 06-Aug-24 02:58:27 UTC
 | [devel/py-virtualenv](https://freshports.org/devel/py-virtualenv) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:virtualenv:*:*:*:*:*:*:*:*` |
 | [devel/py-wheel](https://freshports.org/devel/py-wheel) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wheel_project:wheel:*:*:*:*:*:*:*:*` |
 | [devel/py-xdg](https://freshports.org/devel/py-xdg) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:pyxdg:*:*:*:*:*:*:*:*` |
+| [devel/pycdc](https://freshports.org/devel/pycdc) | tiago.gasiba@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pycdc_project:pycdc:*:*:*:*:*:*:*:*` |
 | [devel/pycharm-ce](https://freshports.org/devel/pycharm-ce) | jonc@chen.org.nz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:pycharm:*:*:*:*:*:*:*:*` |
 | [devel/qt5-assistant](https://freshports.org/devel/qt5-assistant) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fastlinemedia:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:mimsoftware:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:uipath:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-buildtools](https://freshports.org/devel/qt5-buildtools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
