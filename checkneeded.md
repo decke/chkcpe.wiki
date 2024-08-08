@@ -1,4 +1,4 @@
-Date: Wednesday, 07-Aug-24 02:59:51 UTC
+Date: Thursday, 08-Aug-24 02:59:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -538,6 +538,7 @@ Date: Wednesday, 07-Aug-24 02:59:51 UTC
 | [games/gargoyle](https://freshports.org/games/gargoyle) | tobias.rehbein@web.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gargoyle-router:gargoyle:*:*:*:*:*:*:*:*` `cpe:2.3:a:gargoyle_project:gargoyle:*:*:*:*:*:*:*:*` |
 | [games/gtkradiant](https://freshports.org/games/gtkradiant) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtkradiant_project:gtkradiant:*:*:*:*:*:*:*:*` |
 | [games/lbreakout2](https://freshports.org/games/lbreakout2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lgames:lbreakout2:*:*:*:*:*:*:*:*` |
+| [games/libretro-play](https://freshports.org/games/libretro-play) | rozhuk.im@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pimax:play:*:*:*:*:*:*:*:*` |
 | [games/moonlight-qt](https://freshports.org/games/moonlight-qt) | lisp_25689@163.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:moonlight-stream:moonlight:*:*:*:*:*:*:*:*` |
 | [games/multimc](https://freshports.org/games/multimc) | me@tsundoku.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multimc:multimc:*:*:*:*:*:*:*:*` |
 | [games/nethack32](https://freshports.org/games/nethack32) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nethack:nethack:*:*:*:*:*:*:*:*` |
@@ -898,6 +899,7 @@ Date: Wednesday, 07-Aug-24 02:59:51 UTC
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_server:*:*:*:*:*:*:*:*` |
 | [net/nats-streaming-server](https://freshports.org/net/nats-streaming-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_streaming_server:*:*:*:*:*:*:*:*` |
 | [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:network_block_device_project:network_block_device:*:*:*:*:*:*:*:*` |
+| [net/neatvnc](https://freshports.org/net/neatvnc) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:any1:neatvnc:*:*:*:*:*:*:*:*` |
 | [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
 | [net/p5-URI](https://freshports.org/net/p5-URI) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gaiwan:uri:*:*:*:*:*:*:*:*` `cpe:2.3:a:ruby-lang:uri:*:*:*:*:*:*:*:*` |
 | [net/pear-SOAP](https://freshports.org/net/pear-SOAP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
