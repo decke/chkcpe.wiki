@@ -1,4 +1,4 @@
-Date: Thursday, 08-Aug-24 02:59:40 UTC
+Date: Friday, 09-Aug-24 03:00:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -391,6 +391,7 @@ Date: Thursday, 08-Aug-24 02:59:40 UTC
 | [devel/py-lief](https://freshports.org/devel/py-lief) | ports@nicandneal.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lief-project:lief:*:*:*:*:*:*:*:*` |
 | [devel/py-magic](https://freshports.org/devel/py-magic) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` |
 | [devel/py-mock](https://freshports.org/devel/py-mock) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm-software-management:mock:*:*:*:*:*:*:*:*` |
+| [devel/py-monkeytype](https://freshports.org/devel/py-monkeytype) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:monkeytype:monkeytype:*:*:*:*:*:*:*:*` |
 | [devel/py-multipart](https://freshports.org/devel/py-multipart) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:konghq:multipart:*:*:*:*:*:*:*:*` |
 | [devel/py-nbconvert](https://freshports.org/devel/py-nbconvert) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:*:*:*` |
 | [devel/py-pdm](https://freshports.org/devel/py-pdm) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frostming:pdm:*:*:*:*:*:*:*:*` |
@@ -895,6 +896,7 @@ Date: Thursday, 08-Aug-24 02:59:40 UTC
 | [net/liveMedia](https://freshports.org/net/liveMedia) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:live555:liblivemedia:*:*:*:*:*:*:*:*` `cpe:2.3:a:live555:live555:*:*:*:*:*:*:*:*` |
 | [net/mercury](https://freshports.org/net/mercury) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:accenture:mercury:*:*:*:*:*:*:*:*` |
 | [net/minidlna](https://freshports.org/net/minidlna) | glebius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:readymedia_project:readymedia:*:*:*:*:*:*:*:*` |
+| [net/nats-nkeys](https://freshports.org/net/nats-nkeys) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nkeys:*:*:*:*:*:*:*:*` |
 | [net/nats-nsc](https://freshports.org/net/nats-nsc) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:saleswizard:nsc:*:*:*:*:*:*:*:*` |
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_server:*:*:*:*:*:*:*:*` |
 | [net/nats-streaming-server](https://freshports.org/net/nats-streaming-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_streaming_server:*:*:*:*:*:*:*:*` |

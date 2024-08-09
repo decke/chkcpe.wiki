@@ -1,4 +1,4 @@
-Date: Thursday, 08-Aug-24 02:59:40 UTC
+Date: Friday, 09-Aug-24 03:00:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -497,7 +497,7 @@ Date: Thursday, 08-Aug-24 02:59:40 UTC
 | [audio/ebur128](https://freshports.org/audio/ebur128) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ecasound](https://freshports.org/audio/ecasound) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/elisa](https://freshports.org/audio/elisa) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/emms](https://freshports.org/audio/emms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/emms](https://freshports.org/audio/emms) | alster@vinterdalen.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/enscribe](https://freshports.org/audio/enscribe) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/eq10q-lv2](https://freshports.org/audio/eq10q-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/espeak-ng](https://freshports.org/audio/espeak-ng) | se@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 08-Aug-24 02:59:40 UTC
 | [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26655 more ports
+ 26661 more ports
