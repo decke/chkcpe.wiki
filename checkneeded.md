@@ -1,4 +1,4 @@
-Date: Friday, 09-Aug-24 03:00:12 UTC
+Date: Saturday, 10-Aug-24 02:59:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -844,8 +844,8 @@ Date: Friday, 09-Aug-24 03:00:12 UTC
 | [net-mgmt/alertmanager](https://freshports.org/net-mgmt/alertmanager) | michal@hanu.la | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prometheus:alertmanager:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | m.muenz@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
-| [net-mgmt/icinga2](https://freshports.org/net-mgmt/icinga2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga:*:*:*:*:*:*:*:*` |
-| [net-mgmt/icingaweb2](https://freshports.org/net-mgmt/icingaweb2) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga_web_2:*:*:*:*:*:*:*:*` |
+| [net-mgmt/icinga2](https://freshports.org/net-mgmt/icinga2) | flo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga:*:*:*:*:*:*:*:*` |
+| [net-mgmt/icingaweb2](https://freshports.org/net-mgmt/icingaweb2) | flo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga_web_2:*:*:*:*:*:*:*:*` |
 | [net-mgmt/kapacitor](https://freshports.org/net-mgmt/kapacitor) | cheffo@freebsd-bg.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:influxdata:kapacitor:*:*:*:*:*:*:*:*` |
 | [net-mgmt/kismet](https://freshports.org/net-mgmt/kismet) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kismet:kismet:*:*:*:*:*:*:*:*` |
 | [net-mgmt/nagios](https://freshports.org/net-mgmt/nagios) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:nagios_core:*:*:*:*:*:*:*:*` |
