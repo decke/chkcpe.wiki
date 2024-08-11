@@ -1,4 +1,4 @@
-Date: Saturday, 10-Aug-24 02:59:06 UTC
+Date: Sunday, 11-Aug-24 03:02:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 10-Aug-24 02:59:06 UTC
 | [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26662 more ports
+ 26664 more ports

@@ -1,4 +1,4 @@
-Date: Saturday, 10-Aug-24 02:59:06 UTC
+Date: Sunday, 11-Aug-24 03:02:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -136,7 +136,7 @@ Date: Saturday, 10-Aug-24 02:59:06 UTC
 | [audio/milkytracker](https://freshports.org/audio/milkytracker) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:milkytracker_project:milkytracker:1.04.00:*:*:*:*:freebsd13:x64:3` |
 | [audio/miniaudio](https://freshports.org/audio/miniaudio) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:miniaudio_project:miniaudio:0.11.21:*:*:*:*:freebsd13:x64:0` |
 | [audio/mp3splt](https://freshports.org/audio/mp3splt) | citrin@citrin.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mp3splt_project:mp3splt:2.6.2:*:*:*:*:freebsd13:x64:1` |
-| [audio/mpg123](https://freshports.org/audio/mpg123) | novel@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mpg123:mpg123:1.32.6:*:*:*:*:freebsd13:x64:0` |
+| [audio/mpg123](https://freshports.org/audio/mpg123) | novel@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mpg123:mpg123:1.32.7:*:*:*:*:freebsd13:x64:0` |
 | [audio/mumble](https://freshports.org/audio/mumble) | vvd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mumble:mumble:1.5.634:*:*:*:*:freebsd13:x64:1` |
 | [audio/ncmpc](https://freshports.org/audio/ncmpc) | laurent@nilio.ca | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ncmpc_project:ncmpc:0.48:*:*:*:*:freebsd13:x64:1` |
 | [audio/nosefart](https://freshports.org/audio/nosefart) | sethk@meowfishies.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nosefart_project:nosefart:1.92f:*:*:*:*:freebsd13:x64:1` |
@@ -354,7 +354,7 @@ Date: Saturday, 10-Aug-24 02:59:06 UTC
 | [databases/sqliteodbc](https://freshports.org/databases/sqliteodbc) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sqliteodbc_project:sqliteodbc:0.99991:*:*:*:*:freebsd13:x64:0` |
 | [databases/tarantool](https://freshports.org/databases/tarantool) | balaev@tarantool.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tarantool:tarantool:3.0.0:*:*:*:*:freebsd13:x64:0` |
 | [databases/tarantool2](https://freshports.org/databases/tarantool2) | balaev@tarantool.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tarantool:tarantool:2.11.2:*:*:*:*:freebsd13:x64:0` |
-| [databases/timescaledb](https://freshports.org/databases/timescaledb) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:timescale:timescaledb:2.16.0:*:*:*:*:freebsd13:x64:0` |
+| [databases/timescaledb](https://freshports.org/databases/timescaledb) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:timescale:timescaledb:2.16.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/unixODBC](https://freshports.org/databases/unixODBC) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:unixodbc:unixodbc:2.3.12:*:*:*:*:freebsd13:x64:1` |
 | [databases/vfront](https://freshports.org/databases/vfront) | crees@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:vfront:vfront:0.96.c:*:*:*:*:freebsd13:x64:2` |
 | [databases/xrootd](https://freshports.org/databases/xrootd) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xrootd:xrootd:5.6.9:*:*:*:*:freebsd13:x64:0` |
