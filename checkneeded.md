@@ -1,4 +1,4 @@
-Date: Tuesday, 13-Aug-24 03:00:48 UTC
+Date: Wednesday, 14-Aug-24 02:59:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -112,10 +112,10 @@ Date: Tuesday, 13-Aug-24 03:00:48 UTC
 | [databases/immudb](https://freshports.org/databases/immudb) | ronald@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:codenotary:immudb:*:*:*:*:*:*:*:*` |
 | [databases/iowow](https://freshports.org/databases/iowow) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:softmotions:iowow:*:*:*:*:*:*:*:*` |
 | [databases/jetbrains-datagrip](https://freshports.org/databases/jetbrains-datagrip) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:datagrip:*:*:*:*:*:*:*:*` |
-| [databases/ldb15](https://freshports.org/databases/ldb15) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
-| [databases/ldb20](https://freshports.org/databases/ldb20) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
-| [databases/ldb21](https://freshports.org/databases/ldb21) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
-| [databases/ldb22](https://freshports.org/databases/ldb22) | timur@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
+| [databases/ldb15](https://freshports.org/databases/ldb15) | samba@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
+| [databases/ldb20](https://freshports.org/databases/ldb20) | samba@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
+| [databases/ldb21](https://freshports.org/databases/ldb21) | samba@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
+| [databases/ldb22](https://freshports.org/databases/ldb22) | samba@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/libmemcached](https://freshports.org/databases/libmemcached) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awesome:libmemcached:*:*:*:*:*:*:*:*` |
 | [databases/libmongocrypt](https://freshports.org/databases/libmongocrypt) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:libmongocrypt:*:*:*:*:*:*:*:*` |
 | [databases/litestream](https://freshports.org/databases/litestream) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litestream:litestream:*:*:*:*:*:*:*:*` |
@@ -850,6 +850,7 @@ Date: Tuesday, 13-Aug-24 03:00:48 UTC
 | [net-mgmt/kismet](https://freshports.org/net-mgmt/kismet) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kismet:kismet:*:*:*:*:*:*:*:*` |
 | [net-mgmt/nagios](https://freshports.org/net-mgmt/nagios) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:nagios_core:*:*:*:*:*:*:*:*` |
 | [net-mgmt/nagios4](https://freshports.org/net-mgmt/nagios4) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:nagios_core:*:*:*:*:*:*:*:*` |
+| [net-mgmt/ndoutils](https://freshports.org/net-mgmt/ndoutils) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:ndoutils:*:*:*:*:*:*:*:*` |
 | [net-mgmt/php81-snmp](https://freshports.org/net-mgmt/php81-snmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net-mgmt/php82-snmp](https://freshports.org/net-mgmt/php82-snmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net-mgmt/realmd](https://freshports.org/net-mgmt/realmd) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:realmd_project:realmd:*:*:*:*:*:*:*:*` |
