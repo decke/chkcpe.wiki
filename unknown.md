@@ -1,4 +1,4 @@
-Date: Saturday, 17-Aug-24 02:57:03 UTC
+Date: Sunday, 18-Aug-24 02:59:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1863,6 +1863,7 @@ Date: Saturday, 17-Aug-24 02:57:03 UTC
 | [comms/libsdr-gui](https://freshports.org/comms/libsdr-gui) | jeff@baitis.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libticables2](https://freshports.org/comms/libticables2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libticalcs2](https://freshports.org/comms/libticalcs2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/libusbsio](https://freshports.org/comms/libusbsio) | fluffy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/limesuite](https://freshports.org/comms/limesuite) | tomek@cedro.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/linrad](https://freshports.org/comms/linrad) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/liquid-dsp](https://freshports.org/comms/liquid-dsp) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1904,9 +1905,16 @@ Date: Saturday, 17-Aug-24 02:57:03 UTC
 | [comms/py-hid](https://freshports.org/comms/py-hid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libscrc](https://freshports.org/comms/py-libscrc) | zarychtam@plan-b.pwste.edu.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-libusbsio](https://freshports.org/comms/py-libusbsio) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-nkdfu](https://freshports.org/comms/py-nkdfu) | aishapoval@mts.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-pylink-square](https://freshports.org/comms/py-pylink-square) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-pymodbus](https://freshports.org/comms/py-pymodbus) | chris@chrullrich.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-pynitrokey](https://freshports.org/comms/py-pynitrokey) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-pyocd](https://freshports.org/comms/py-pyocd) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-pyocd-pemicro](https://freshports.org/comms/py-pyocd-pemicro) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-pyserial](https://freshports.org/comms/py-pyserial) | sbz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-pyserial-asyncio](https://freshports.org/comms/py-pyserial-asyncio) | chris@chrullrich.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-spsdk](https://freshports.org/comms/py-spsdk) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-streamdeck](https://freshports.org/comms/py-streamdeck) | tiago.gasiba@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-xmodem](https://freshports.org/comms/py-xmodem) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/pyla](https://freshports.org/comms/pyla) | mike@Reifenberger.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1995,13 +2003,5 @@ Date: Saturday, 17-Aug-24 02:57:03 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel-sbcl](https://freshports.org/converters/cl-babel-sbcl) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cmios9](https://freshports.org/converters/cmios9) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cocot](https://freshports.org/converters/cocot) | mew14930xvi@inbox.lv | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/convmv](https://freshports.org/converters/convmv) | kcwu@csie.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dos2ansi](https://freshports.org/converters/dos2ansi) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dos2unix](https://freshports.org/converters/dos2unix) | dim@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/dosunix](https://freshports.org/converters/dosunix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26678 more ports
+ 26693 more ports
