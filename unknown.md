@@ -1,4 +1,4 @@
-Date: Thursday, 22-Aug-24 03:01:15 UTC
+Date: Friday, 23-Aug-24 03:00:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -603,7 +603,6 @@ Date: Thursday, 22-Aug-24 03:01:15 UTC
 | [audio/hpsjam](https://freshports.org/audio/hpsjam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hts_engine-API](https://freshports.org/audio/hts_engine-API) | tomason510@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hydrogen](https://freshports.org/audio/hydrogen) | FreeBSD@ShaneWare.Biz | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/icecast-kh](https://freshports.org/audio/icecast-kh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/icegenerator](https://freshports.org/audio/icegenerator) | funkblaster@mail.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ices](https://freshports.org/audio/ices) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/id3el](https://freshports.org/audio/id3el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 22-Aug-24 03:01:15 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  26712 more ports
