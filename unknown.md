@@ -1,4 +1,4 @@
-Date: Tuesday, 27-Aug-24 03:00:37 UTC
+Date: Wednesday, 28-Aug-24 03:01:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 27-Aug-24 03:00:37 UTC
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26722 more ports
+ 26725 more ports
