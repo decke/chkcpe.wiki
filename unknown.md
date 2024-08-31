@@ -1,4 +1,4 @@
-Date: Friday, 30-Aug-24 03:04:12 UTC
+Date: Saturday, 31-Aug-24 03:02:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1199,6 +1199,7 @@ Date: Friday, 30-Aug-24 03:04:12 UTC
 | [benchmarks/linux-vdbench](https://freshports.org/benchmarks/linux-vdbench) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/lmbench](https://freshports.org/benchmarks/lmbench) | sacchi@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/lzbench](https://freshports.org/benchmarks/lzbench) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/mangohud](https://freshports.org/benchmarks/mangohud) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/mdtest](https://freshports.org/benchmarks/mdtest) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/mst-bench](https://freshports.org/benchmarks/mst-bench) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/nbench](https://freshports.org/benchmarks/nbench) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 30-Aug-24 03:04:12 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/chmview](https://freshports.org/converters/chmview) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/cl-babel](https://freshports.org/converters/cl-babel) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26728 more ports
+ 26730 more ports
