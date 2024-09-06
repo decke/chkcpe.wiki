@@ -1,4 +1,4 @@
-Date: Thursday, 05-Sep-24 03:05:02 UTC
+Date: Friday, 06-Sep-24 03:04:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -969,7 +969,6 @@ Date: Thursday, 05-Sep-24 03:05:02 UTC
 | [audio/raul](https://freshports.org/audio/raul) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rawrec](https://freshports.org/audio/rawrec) | antonfb@hesiod.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/re](https://freshports.org/audio/re) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/resid](https://freshports.org/audio/resid) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rexima](https://freshports.org/audio/rexima) | jerry@freebsd.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rezound](https://freshports.org/audio/rezound) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rhvoice](https://freshports.org/audio/rhvoice) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 05-Sep-24 03:05:02 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26721 more ports
+ 26742 more ports
