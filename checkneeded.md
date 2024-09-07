@@ -1,4 +1,4 @@
-Date: Friday, 06-Sep-24 03:04:21 UTC
+Date: Saturday, 07-Sep-24 03:02:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -813,6 +813,7 @@ Date: Friday, 06-Sep-24 03:04:21 UTC
 | [misc/qt5-l10n](https://freshports.org/misc/qt5-l10n) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [misc/silicon](https://freshports.org/misc/silicon) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silicon_project:silicon:*:*:*:*:*:*:*:*` |
 | [misc/team](https://freshports.org/misc/team) | joerg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpwax:team:*:*:*:*:*:*:*:*` |
+| [misc/thefuck](https://freshports.org/misc/thefuck) | ygy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_fuck_project:the_fuck:*:*:*:*:*:*:*:*` |
 | [multimedia/Bento4](https://freshports.org/multimedia/Bento4) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bento4:bento4:*:*:*:*:*:*:*:*` |
 | [multimedia/dav1d](https://freshports.org/multimedia/dav1d) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:dav1d:*:*:*:*:*:*:*:*` |
 | [multimedia/dirac](https://freshports.org/multimedia/dirac) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diracgrid:dirac:*:*:*:*:*:*:*:*` |
