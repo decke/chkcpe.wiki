@@ -1,4 +1,4 @@
-Date: Saturday, 07-Sep-24 03:02:49 UTC
+Date: Sunday, 08-Sep-24 03:09:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -539,6 +539,7 @@ Date: Saturday, 07-Sep-24 03:02:49 UTC
 | [ftp/sftpgo](https://freshports.org/ftp/sftpgo) | skozlov@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sftpgo_project:sftpgo:*:*:*:*:*:*:*:*` |
 | [ftp/vsftpd](https://freshports.org/ftp/vsftpd) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:beasts:vsftpd:*:*:*:*:*:*:*:*` |
 | [games/abuse_sdl](https://freshports.org/games/abuse_sdl) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:abuse:abuse:*:*:*:*:*:*:*:*` |
+| [games/anki](https://freshports.org/games/anki) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ankiweb:anki:*:*:*:*:*:*:*:*` |
 | [games/doomsday](https://freshports.org/games/doomsday) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:doomsday:doomsday:*:*:*:*:*:*:*:*` |
 | [games/gargoyle](https://freshports.org/games/gargoyle) | tobias.rehbein@web.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gargoyle-router:gargoyle:*:*:*:*:*:*:*:*` `cpe:2.3:a:gargoyle_project:gargoyle:*:*:*:*:*:*:*:*` |
 | [games/gtkradiant](https://freshports.org/games/gtkradiant) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gtkradiant_project:gtkradiant:*:*:*:*:*:*:*:*` |
