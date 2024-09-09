@@ -1,4 +1,4 @@
-Date: Sunday, 08-Sep-24 03:09:56 UTC
+Date: Monday, 09-Sep-24 03:10:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -324,6 +324,7 @@ Date: Sunday, 08-Sep-24 03:09:56 UTC
 | [astro/py-astropy-helpers](https://freshports.org/astro/py-astropy-helpers) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-ephem](https://freshports.org/astro/py-ephem) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-extension-helpers](https://freshports.org/astro/py-extension-helpers) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-fitsio](https://freshports.org/astro/py-fitsio) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-horoscopegenerator](https://freshports.org/astro/py-horoscopegenerator) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-indiweb](https://freshports.org/astro/py-indiweb) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-jplephem](https://freshports.org/astro/py-jplephem) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 08-Sep-24 03:09:56 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26751 more ports
+ 26766 more ports
