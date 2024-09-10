@@ -1,4 +1,4 @@
-Date: Monday, 09-Sep-24 03:10:36 UTC
+Date: Tuesday, 10-Sep-24 03:06:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -816,7 +816,6 @@ Date: Monday, 09-Sep-24 03:10:36 UTC
 | [audio/oaml](https://freshports.org/audio/oaml) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ocp](https://freshports.org/audio/ocp) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ogg2mp3](https://freshports.org/audio/ogg2mp3) | tobias.rehbein@web.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/openal-soft](https://freshports.org/audio/openal-soft) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/opencore-amr](https://freshports.org/audio/opencore-amr) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/openspc](https://freshports.org/audio/openspc) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/opus-tools](https://freshports.org/audio/opus-tools) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Monday, 09-Sep-24 03:10:36 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  26766 more ports

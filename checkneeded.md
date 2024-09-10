@@ -1,4 +1,4 @@
-Date: Monday, 09-Sep-24 03:10:36 UTC
+Date: Tuesday, 10-Sep-24 03:06:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -510,6 +510,7 @@ Date: Monday, 09-Sep-24 03:10:36 UTC
 | [editors/py-editorconfig](https://freshports.org/editors/py-editorconfig) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:editorconfig:editorconfig:*:*:*:*:*:*:*:*` |
 | [editors/vim](https://freshports.org/editors/vim) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vim_development_group:vim:*:*:*:*:*:*:*:*` |
 | [emulators/dynamips-community](https://freshports.org/emulators/dynamips-community) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:solarwinds:dynamips:*:*:*:*:*:*:*:*` |
+| [emulators/mednafen](https://freshports.org/emulators/mednafen) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` |
 | [emulators/mtools](https://freshports.org/emulators/mtools) | skreuzer@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mtools:mformat:*:*:*:*:*:*:*:*` |
 | [emulators/py-unicorn](https://freshports.org/emulators/py-unicorn) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3:unicorn:*:*:*:*:*:*:*:*` |
 | [emulators/qemu](https://freshports.org/emulators/qemu) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabrice_bellard:qemu:*:*:*:*:*:*:*:*` |
