@@ -1,4 +1,4 @@
-Date: Tuesday, 10-Sep-24 03:06:57 UTC
+Date: Wednesday, 11-Sep-24 03:03:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1350,7 +1350,7 @@ Date: Tuesday, 10-Sep-24 03:06:57 UTC
 | [x11-fm/dolphin-devel](https://freshports.org/x11-fm/dolphin-devel) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:boonex:dolphin:*:*:*:*:*:*:*:*` `cpe:2.3:a:changyou:dolphin:*:*:*:*:*:*:*:*` |
 | [x11-fm/konqueror](https://freshports.org/x11-fm/konqueror) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:konqueror:*:*:*:*:*:*:*:*` |
 | [x11-fm/nautilus](https://freshports.org/x11-fm/nautilus) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eazel:nautilus:*:*:*:*:*:*:*:*` |
-| [x11-fm/worker](https://freshports.org/x11-fm/worker) | mp39590@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:worker:*:*:*:*:*:*:*:*` |
+| [x11-fm/worker](https://freshports.org/x11-fm/worker) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-vela:worker:*:*:*:*:*:*:*:*` |
 | [x11-fonts/exo](https://freshports.org/x11-fonts/exo) | pkubaj@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xfce:exo:*:*:*:*:*:*:*:*` |
 | [x11-fonts/hermit](https://freshports.org/x11-fonts/hermit) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hermit_project:hermit:*:*:*:*:*:*:*:*` |
 | [x11-fonts/libXfont2](https://freshports.org/x11-fonts/libXfont2) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:x:libxfont2:*:*:*:*:*:*:*:*` |
