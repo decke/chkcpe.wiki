@@ -1,4 +1,4 @@
-Date: Wednesday, 11-Sep-24 03:03:47 UTC
+Date: Thursday, 12-Sep-24 03:05:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -461,7 +461,6 @@ Date: Wednesday, 11-Sep-24 03:03:47 UTC
 | [devel/rubygem-google-protobuf](https://freshports.org/devel/rubygem-google-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-graphql](https://freshports.org/devel/rubygem-graphql) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:graphql:graphql:*:*:*:*:*:*:*:*` `cpe:2.3:a:silverstripe:graphql:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-interact](https://freshports.org/devel/rubygem-interact) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:interactsoftware:interact:*:*:*:*:*:*:*:*` |
-| [devel/rubygem-json26](https://freshports.org/devel/rubygem-json26) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-logger15](https://freshports.org/devel/rubygem-logger15) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:weechat:logger:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-metrics](https://freshports.org/devel/rubygem-metrics) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:metrics:*:*:*:*:*:*:*:*` `cpe:2.3:a:kbase:metrics:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-platform](https://freshports.org/devel/rubygem-platform) | don@na.rim.or.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:1e:platform:*:*:*:*:*:*:*:*` |
