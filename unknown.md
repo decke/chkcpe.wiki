@@ -1,4 +1,4 @@
-Date: Friday, 13-Sep-24 03:08:25 UTC
+Date: Saturday, 14-Sep-24 03:04:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1455,6 +1455,7 @@ Date: Friday, 13-Sep-24 03:08:25 UTC
 | [biology/py-pybigwig](https://freshports.org/biology/py-pybigwig) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-pyfaidx](https://freshports.org/biology/py-pyfaidx) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-pyrodigal](https://freshports.org/biology/py-pyrodigal) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-pysam](https://freshports.org/biology/py-pysam) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-python-libsbml](https://freshports.org/biology/py-python-libsbml) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-pywgsim](https://freshports.org/biology/py-pywgsim) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-resdk](https://freshports.org/biology/py-resdk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 13-Sep-24 03:08:25 UTC
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26757 more ports
+ 26763 more ports
