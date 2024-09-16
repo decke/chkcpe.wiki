@@ -1,4 +1,4 @@
-Date: Sunday, 15-Sep-24 03:15:48 UTC
+Date: Monday, 16-Sep-24 03:16:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -213,7 +213,7 @@ Date: Sunday, 15-Sep-24 03:15:48 UTC
 | [devel/R-cran-evaluate](https://freshports.org/devel/R-cran-evaluate) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evaluate_project:evaluate:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-hms](https://freshports.org/devel/R-cran-hms) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hms_project:hms:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-kit](https://freshports.org/devel/R-cran-kit) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:svelte:kit:*:*:*:*:*:*:*:*` |
-| [devel/R-cran-mockery](https://freshports.org/devel/R-cran-mockery) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mockery_project:mockery:*:*:*:*:*:*:*:*` |
+| [devel/R-cran-mockery](https://freshports.org/devel/R-cran-mockery) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mockery_project:mockery:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-msm](https://freshports.org/devel/R-cran-msm) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:marvalglobal:msm:*:*:*:*:*:*:*:*` |
 | [devel/acme](https://freshports.org/devel/acme) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netgate:acme:*:*:*:*:*:*:*:*` |
 | [devel/allegro](https://freshports.org/devel/allegro) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liballeg:allegro:*:*:*:*:*:*:*:*` |
@@ -381,7 +381,7 @@ Date: Sunday, 15-Sep-24 03:15:48 UTC
 | [devel/py-fields](https://freshports.org/devel/py-fields) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teclib-edition:fields:*:*:*:*:*:*:*:*` |
 | [devel/py-flex](https://freshports.org/devel/py-flex) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:westes:flex:*:*:*:*:*:*:*:*` |
 | [devel/py-geocoder](https://freshports.org/devel/py-geocoder) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubygeocoder:geocoder:*:*:*:*:*:*:*:*` |
-| [devel/py-gitpython](https://freshports.org/devel/py-gitpython) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitpython_project:gitpython:*:*:*:*:*:*:*:*` |
+| [devel/py-gitpython](https://freshports.org/devel/py-gitpython) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitpython_project:gitpython:*:*:*:*:*:*:*:*` |
 | [devel/py-hunter](https://freshports.org/devel/py-hunter) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:experian:hunter:*:*:*:*:*:*:*:*` |
 | [devel/py-installer](https://freshports.org/devel/py-installer) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:modoboa:installer:*:*:*:*:*:*:*:*` |
 | [devel/py-janus](https://freshports.org/devel/py-janus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:meetecho:janus:*:*:*:*:*:*:*:*` |
