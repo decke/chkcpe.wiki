@@ -1,4 +1,4 @@
-Date: Monday, 16-Sep-24 03:16:24 UTC
+Date: Tuesday, 17-Sep-24 02:46:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1230,6 +1230,7 @@ Date: Monday, 16-Sep-24 03:16:24 UTC
 | [www/drill](https://freshports.org/www/drill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:drill:*:*:*:*:*:*:*:*` |
 | [www/drupal7](https://freshports.org/www/drupal7) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*` |
 | [www/e2guardian](https://freshports.org/www/e2guardian) | marcellocoutinho@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:e2bn:e2guardian:*:*:*:*:*:*:*:*` |
+| [www/elog](https://freshports.org/www/elog) | erik@tenku.dk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elog_project:elog:*:*:*:*:*:*:*:*` |
 | [www/envoy](https://freshports.org/www/envoy) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:envoy:*:*:*:*:*:*:*:*` |
 | [www/fgallery](https://freshports.org/www/fgallery) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fgallery_project:fgallery:*:*:*:*:*:*:*:*` |
 | [www/firefox](https://freshports.org/www/firefox) | gecko@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:firefox_esr:*:*:*:*:*:*:*:*` |
