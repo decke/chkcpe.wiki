@@ -1,4 +1,4 @@
-Date: Thursday, 19-Sep-24 15:16:18 UTC
+Date: Friday, 20-Sep-24 03:09:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1285,6 +1285,7 @@ Date: Thursday, 19-Sep-24 15:16:18 UTC
 | [www/py-crossplane](https://freshports.org/www/py-crossplane) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:crossplane:*:*:*:*:*:*:*:*` |
 | [www/py-dropbox](https://freshports.org/www/py-dropbox) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dropbox:dropbox:*:*:*:*:*:*:*:*` |
 | [www/py-falcon](https://freshports.org/www/py-falcon) | lichray@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:crowdstrike:falcon:*:*:*:*:*:*:*:*` |
+| [www/py-feedgen](https://freshports.org/www/py-feedgen) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:feedgen_project:feedgen:*:*:*:*:*:*:*:*` |
 | [www/py-flower](https://freshports.org/www/py-flower) | grembo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flower_project:flower:*:*:*:*:*:*:*:*` |
 | [www/py-h2](https://freshports.org/www/py-h2) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hyper:h2:*:*:*:*:*:*:*:*` |
 | [www/py-mechanicalsoup](https://freshports.org/www/py-mechanicalsoup) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mechanicalsoup_project:mechanicalsoup:*:*:*:*:*:*:*:*` |
