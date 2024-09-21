@@ -1,4 +1,4 @@
-Date: Friday, 20-Sep-24 03:09:15 UTC
+Date: Saturday, 21-Sep-24 03:05:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1084,6 +1084,7 @@ Date: Friday, 20-Sep-24 03:09:15 UTC
 | [shells/ksh-devel](https://freshports.org/shells/ksh-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh93](https://freshports.org/shells/ksh93) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ohmyzsh](https://freshports.org/shells/ohmyzsh) | skozlov@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ohmyz:ohmyzsh:*:*:*:*:*:*:*:*` `cpe:2.3:a:planetargon:oh_my_zsh:*:*:*:*:*:*:*:*` |
+| [shells/starship](https://freshports.org/shells/starship) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:starship:starship:*:*:*:*:*:*:*:*` |
 | [shells/zsh](https://freshports.org/shells/zsh) | bapt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zsh_project:zsh:*:*:*:*:*:*:*:*` |
 | [sysutils/afflib](https://freshports.org/sysutils/afflib) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:afflib:afflib:*:*:*:*:*:*:*:*` |
 | [sysutils/amazon-ssm-agent](https://freshports.org/sysutils/amazon-ssm-agent) | cperciva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:amazon:amazon_ssm_agent:*:*:*:*:*:*:*:*` |
