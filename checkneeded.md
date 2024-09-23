@@ -1,4 +1,4 @@
-Date: Sunday, 22-Sep-24 03:15:19 UTC
+Date: Monday, 23-Sep-24 03:12:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -109,8 +109,6 @@ Date: Sunday, 22-Sep-24 03:15:19 UTC
 | [databases/immudb](https://freshports.org/databases/immudb) | ronald@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:codenotary:immudb:*:*:*:*:*:*:*:*` |
 | [databases/iowow](https://freshports.org/databases/iowow) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:softmotions:iowow:*:*:*:*:*:*:*:*` |
 | [databases/jetbrains-datagrip](https://freshports.org/databases/jetbrains-datagrip) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:datagrip:*:*:*:*:*:*:*:*` |
-| [databases/ldb20](https://freshports.org/databases/ldb20) | samba@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
-| [databases/ldb21](https://freshports.org/databases/ldb21) | samba@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/ldb22](https://freshports.org/databases/ldb22) | samba@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samba:ldb:*:*:*:*:*:*:*:*` |
 | [databases/libmemcached](https://freshports.org/databases/libmemcached) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awesome:libmemcached:*:*:*:*:*:*:*:*` |
 | [databases/libmongocrypt](https://freshports.org/databases/libmongocrypt) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:libmongocrypt:*:*:*:*:*:*:*:*` |
