@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Sep-24 03:14:22 UTC
+Date: Thursday, 26-Sep-24 03:12:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -546,7 +546,6 @@ Date: Wednesday, 25-Sep-24 03:14:22 UTC
 | [audio/festvox-russian](https://freshports.org/audio/festvox-russian) | yerenkow@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/flacon](https://freshports.org/audio/flacon) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fluid-soundfont](https://freshports.org/audio/fluid-soundfont) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/fluida-lv2](https://freshports.org/audio/fluida-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fluidplug-lv2](https://freshports.org/audio/fluidplug-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fluidsynth-dssi](https://freshports.org/audio/fluidsynth-dssi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fmit](https://freshports.org/audio/fmit) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 25-Sep-24 03:14:22 UTC
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26818 more ports
+ 26832 more ports

@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Sep-24 03:14:22 UTC
+Date: Thursday, 26-Sep-24 03:12:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -40,6 +40,7 @@ Date: Wednesday, 25-Sep-24 03:14:22 UTC
 | [audio/faad](https://freshports.org/audio/faad) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audiocoding:faad2:*:*:*:*:*:*:*:*` `cpe:2.3:a:faad2_project:faad2:*:*:*:*:*:*:*:*` |
 | [audio/faust](https://freshports.org/audio/faust) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
 | [audio/faust-lv2](https://freshports.org/audio/faust-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
+| [audio/fluida-lv2](https://freshports.org/audio/fluida-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cryoutcreations:fluida:*:*:*:*:*:*:*:*` |
 | [audio/furnace](https://freshports.org/audio/furnace) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildearrow:furnace:*:*:*:*:*:*:*:*` `cpe:2.3:a:tidearrow:furnace:*:*:*:*:*:*:*:*` |
 | [audio/gnome-metronome](https://freshports.org/audio/gnome-metronome) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lightwitch:metronome:*:*:*:*:*:*:*:*` |
 | [audio/icecast](https://freshports.org/audio/icecast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icecast:icecast:*:*:*:*:*:*:*:*` |
@@ -1161,6 +1162,7 @@ Date: Wednesday, 25-Sep-24 03:14:22 UTC
 | [textproc/libsphinxclient](https://freshports.org/textproc/libsphinxclient) | mephius@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/libwpd010](https://freshports.org/textproc/libwpd010) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libwpd:libwpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:libwpd:libwpd_library:*:*:*:*:*:*:*:*` |
 | [textproc/man2html](https://freshports.org/textproc/man2html) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:man2html_project:man2html:*:*:*:*:*:*:*:*` |
+| [textproc/mantra](https://freshports.org/textproc/mantra) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cryoutcreations:mantra:*:*:*:*:*:*:*:*` |
 | [textproc/markdown](https://freshports.org/textproc/markdown) | miguel@gocobachi.dev | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gomarkdown:markdown:*:*:*:*:*:*:*:*` |
 | [textproc/md2roff](https://freshports.org/textproc/md2roff) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:md2roff_project:md2roff:*:*:*:*:*:*:*:*` |
 | [textproc/obsidian](https://freshports.org/textproc/obsidian) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:obsidian:obsidian:*:*:*:*:*:*:*:*` `cpe:2.3:a:plesk:obsidian:*:*:*:*:*:*:*:*` |
