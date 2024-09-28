@@ -1,4 +1,4 @@
-Date: Friday, 27-Sep-24 03:13:27 UTC
+Date: Saturday, 28-Sep-24 03:10:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -501,7 +501,7 @@ Date: Friday, 27-Sep-24 03:13:27 UTC
 | [editors/lazarus](https://freshports.org/editors/lazarus) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lazarus:lazarus:*:*:*:*:*:*:*:*` |
 | [editors/lazarus-qt5](https://freshports.org/editors/lazarus-qt5) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lazarus:lazarus:*:*:*:*:*:*:*:*` |
 | [editors/libreoffice-hy](https://freshports.org/editors/libreoffice-hy) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libreoffice:libreoffice:*:*:*:*:*:*:*:*` |
-| [editors/nano](https://freshports.org/editors/nano) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` |
+| [editors/nano](https://freshports.org/editors/nano) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` |
 | [editors/ox](https://freshports.org/editors/ox) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ox_project:ox:*:*:*:*:*:*:*:*` |
 | [editors/py-editorconfig](https://freshports.org/editors/py-editorconfig) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:editorconfig:editorconfig:*:*:*:*:*:*:*:*` |
 | [editors/vim](https://freshports.org/editors/vim) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vim_development_group:vim:*:*:*:*:*:*:*:*` |
