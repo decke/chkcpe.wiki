@@ -1,4 +1,4 @@
-Date: Sunday, 29-Sep-24 03:17:25 UTC
+Date: Monday, 30-Sep-24 03:18:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -433,6 +433,7 @@ Date: Sunday, 29-Sep-24 03:17:25 UTC
 | [devel/qt5-testlib](https://freshports.org/devel/qt5-testlib) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-uitools](https://freshports.org/devel/qt5-uitools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt6-base](https://freshports.org/devel/qt6-base) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
+| [devel/qt6-grpc](https://freshports.org/devel/qt6-grpc) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grpc:grpc:*:*:*:*:*:*:*:*` |
 | [devel/qt6-location](https://freshports.org/devel/qt6-location) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:location_module_project:location:*:*:*:*:*:*:*:*` |
 | [devel/qt6-tools](https://freshports.org/devel/qt6-tools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:tools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vmware:tools:*:*:*:*:*:*:*:*` |
 | [devel/raylib](https://freshports.org/devel/raylib) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:raylib:raylib:*:*:*:*:*:*:*:*` |
@@ -1153,7 +1154,6 @@ Date: Sunday, 29-Sep-24 03:17:25 UTC
 | [textproc/halibut](https://freshports.org/textproc/halibut) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:halibut_project:halibut:*:*:*:*:*:*:*:*` `cpe:2.3:a:halibut_project:halibut:*:*:*:*:*:*:*:*` |
 | [textproc/highlight](https://freshports.org/textproc/highlight) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:highlight:highlight:*:*:*:*:*:*:*:*` |
 | [textproc/hs-pandoc](https://freshports.org/textproc/hs-pandoc) | haskell@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pandoc:pandoc:*:*:*:*:*:*:*:*` |
-| [textproc/hs-pandoc32](https://freshports.org/textproc/hs-pandoc32) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pandoc:pandoc:*:*:*:*:*:*:*:*` |
 | [textproc/hs-yaml](https://freshports.org/textproc/hs-yaml) | haskell@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
 | [textproc/htdig](https://freshports.org/textproc/htdig) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:htdig:htdig:*:*:*:*:*:*:*:*` |
 | [textproc/html2xhtml](https://freshports.org/textproc/html2xhtml) | wilfried.meindl@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:html2xhtml_project:html2xhtml:*:*:*:*:*:*:*:*` |
