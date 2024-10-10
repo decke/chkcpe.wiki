@@ -1,4 +1,4 @@
-Date: Wednesday, 09-Oct-24 03:12:28 UTC
+Date: Thursday, 10-Oct-24 03:13:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -759,7 +759,7 @@ Date: Wednesday, 09-Oct-24 03:12:28 UTC
 | [audio/midivisualizer](https://freshports.org/audio/midivisualizer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/minimp3](https://freshports.org/audio/minimp3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mio2jack](https://freshports.org/audio/mio2jack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/mixer.app](https://freshports.org/audio/mixer.app) | mbeis@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/mixer.app](https://freshports.org/audio/mixer.app) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mixertui](https://freshports.org/audio/mixertui) | alfix86@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mixxx](https://freshports.org/audio/mixxx) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mkcue](https://freshports.org/audio/mkcue) | tobias.rehbein@web.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
