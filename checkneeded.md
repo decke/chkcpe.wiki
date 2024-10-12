@@ -1,4 +1,4 @@
-Date: Friday, 11-Oct-24 03:12:29 UTC
+Date: Saturday, 12-Oct-24 03:10:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1148,6 +1148,7 @@ Date: Friday, 11-Oct-24 03:12:29 UTC
 | [sysutils/toybox](https://freshports.org/sysutils/toybox) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:toybox_project:toybox:*:*:*:*:*:*:*:*` |
 | [sysutils/triton](https://freshports.org/sysutils/triton) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:triton_project:triton:*:*:*:*:*:*:*:*` |
 | [sysutils/ttyd](https://freshports.org/sysutils/ttyd) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ttyd_project:ttyd:*:*:*:*:*:*:*:*` |
+| [sysutils/turbostat](https://freshports.org/sysutils/turbostat) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linux:linux_kernel:*:*:*:*:*:*:*:*` |
 | [sysutils/uptimed](https://freshports.org/sysutils/uptimed) | pkubaj@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:uptimed_project:uptimed:*:*:*:*:*:*:*:*` |
 | [sysutils/usermin](https://freshports.org/sysutils/usermin) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:usermin:usermin:*:*:*:*:*:*:*:*` |
 | [textproc/R-cran-markdown](https://freshports.org/textproc/R-cran-markdown) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gomarkdown:markdown:*:*:*:*:*:*:*:*` |

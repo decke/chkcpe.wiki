@@ -1,4 +1,4 @@
-Date: Friday, 11-Oct-24 03:12:29 UTC
+Date: Saturday, 12-Oct-24 03:10:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -288,8 +288,6 @@ Date: Friday, 11-Oct-24 03:12:29 UTC
 | [astro/p5-Astro-ADS](https://freshports.org/astro/p5-Astro-ADS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-App-Satpass2](https://freshports.org/astro/p5-Astro-App-Satpass2) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-Catalog](https://freshports.org/astro/p5-Astro-Catalog) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/p5-Astro-Constants](https://freshports.org/astro/p5-Astro-Constants) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/p5-Astro-Coords](https://freshports.org/astro/p5-Astro-Coords) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-DSS](https://freshports.org/astro/p5-Astro-DSS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-FITS-CFITSIO](https://freshports.org/astro/p5-Astro-FITS-CFITSIO) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-FITS-Header](https://freshports.org/astro/p5-Astro-FITS-Header) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -852,6 +850,8 @@ Date: Friday, 11-Oct-24 03:12:29 UTC
 | [audio/p5-Net-DAAP-Client](https://freshports.org/audio/p5-Net-DAAP-Client) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Net-DAAP-DMAP](https://freshports.org/audio/p5-Net-DAAP-DMAP) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Net-FreeDB](https://freshports.org/audio/p5-Net-FreeDB) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/p5-Net-LibLO](https://freshports.org/audio/p5-Net-LibLO) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/p5-Ogg-Vorbis-Header](https://freshports.org/audio/p5-Ogg-Vorbis-Header) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Ogg-Vorbis-Header-PurePerl](https://freshports.org/audio/p5-Ogg-Vorbis-Header-PurePerl) | dominique.goncalves@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Shout](https://freshports.org/audio/p5-Shout) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Test-Corpus-Audio-MPD](https://freshports.org/audio/p5-Test-Corpus-Audio-MPD) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 11-Oct-24 03:12:29 UTC
 | [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26885 more ports
+ 26887 more ports
