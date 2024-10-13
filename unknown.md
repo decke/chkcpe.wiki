@@ -1,4 +1,4 @@
-Date: Saturday, 12-Oct-24 03:10:19 UTC
+Date: Sunday, 13-Oct-24 03:17:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -288,6 +288,8 @@ Date: Saturday, 12-Oct-24 03:10:19 UTC
 | [astro/p5-Astro-ADS](https://freshports.org/astro/p5-Astro-ADS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-App-Satpass2](https://freshports.org/astro/p5-Astro-App-Satpass2) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-Catalog](https://freshports.org/astro/p5-Astro-Catalog) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/p5-Astro-Constants](https://freshports.org/astro/p5-Astro-Constants) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/p5-Astro-Coords](https://freshports.org/astro/p5-Astro-Coords) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-DSS](https://freshports.org/astro/p5-Astro-DSS) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-FITS-CFITSIO](https://freshports.org/astro/p5-Astro-FITS-CFITSIO) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/p5-Astro-FITS-Header](https://freshports.org/astro/p5-Astro-FITS-Header) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Saturday, 12-Oct-24 03:10:19 UTC
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bsdconv](https://freshports.org/converters/bsdconv) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/btoa](https://freshports.org/converters/btoa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26887 more ports
+ 26892 more ports
