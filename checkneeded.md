@@ -1,4 +1,4 @@
-Date: Monday, 14-Oct-24 03:17:20 UTC
+Date: Tuesday, 15-Oct-24 03:17:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -491,6 +491,7 @@ Date: Monday, 14-Oct-24 03:17:20 UTC
 | [devel/zziplib](https://freshports.org/devel/zziplib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zziplib:zziplib:*:*:*:*:*:*:*:*` |
 | [dns/coredns](https://freshports.org/dns/coredns) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coredns.io:coredns:*:*:*:*:*:*:*:*` |
 | [dns/dnsmasq](https://freshports.org/dns/dnsmasq) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnsmasq:dnsmasq:*:*:*:*:*:*:*:*` `cpe:2.3:a:the_kelleys:dnsmasq:*:*:*:*:*:*:*:*` |
+| [dns/dnstracer-rs](https://freshports.org/dns/dnstracer-rs) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnstracer_project:dnstracer:*:*:*:*:*:*:*:*` |
 | [dns/knot-resolver](https://freshports.org/dns/knot-resolver) | freebsd@dns.company | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nic:knot_resolver:*:*:*:*:*:*:*:*` |
 | [dns/libidn2](https://freshports.org/dns/libidn2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:libidn2:*:*:*:*:*:*:*:*` |
 | [dns/maradns](https://freshports.org/dns/maradns) | je3kmz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:maradns_project:maradns:*:*:*:*:*:*:*:*` |
