@@ -1,4 +1,4 @@
-Date: Monday, 21-Oct-24 03:18:05 UTC
+Date: Tuesday, 22-Oct-24 03:15:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -199,6 +199,7 @@ Date: Monday, 21-Oct-24 03:18:05 UTC
 | [deskutils/baobab](https://freshports.org/deskutils/baobab) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:baobab_project:baobab:*:*:*:*:*:*:*:*` |
 | [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/cherrytree](https://freshports.org/deskutils/cherrytree) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cherrytree_project:cherrytree:*:*:*:*:*:*:*:*` |
+| [deskutils/deforaos-notes](https://freshports.org/deskutils/deforaos-notes) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hcltech:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:notes:*:*:*:*:*:*:*:*` |
 | [deskutils/elementary-calendar](https://freshports.org/deskutils/elementary-calendar) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/gnustep-wrapper](https://freshports.org/deskutils/gnustep-wrapper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [deskutils/havoc](https://freshports.org/deskutils/havoc) | manu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:havocframework:havoc:*:*:*:*:*:*:*:*` |
@@ -1407,6 +1408,8 @@ Date: Monday, 21-Oct-24 03:18:05 UTC
 | [x11-toolkits/qt5-widgets](https://freshports.org/x11-toolkits/qt5-widgets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/tk-wrapper](https://freshports.org/x11-toolkits/tk-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/wxgtk30](https://freshports.org/x11-toolkits/wxgtk30) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wxwidgets:wxwidgets:*:*:*:*:*:*:*:*` |
+| [x11-wm/deforaos-panel](https://freshports.org/x11-wm/deforaos-panel) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getkirby:panel:*:*:*:*:*:*:*:*` `cpe:2.3:a:pterodactyl:panel:*:*:*:*:*:*:*:*` |
+| [x11/deforaos-integration](https://freshports.org/x11/deforaos-integration) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matomo:integration:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:integration:*:*:*:*:*:*:*:*` |
 | [x11/elementary-terminal](https://freshports.org/x11/elementary-terminal) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:terminal:*:*:*:*:*:*:*:*` |
 | [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
 | [x11/libXrender](https://freshports.org/x11/libXrender) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:x:libxrender:*:*:*:*:*:*:*:*` |
