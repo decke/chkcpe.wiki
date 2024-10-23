@@ -1,4 +1,4 @@
-Date: Tuesday, 22-Oct-24 03:15:03 UTC
+Date: Wednesday, 23-Oct-24 03:13:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1060,6 +1060,7 @@ Date: Tuesday, 22-Oct-24 03:15:03 UTC
 | [audio/synthv1-lv2](https://freshports.org/audio/synthv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tagutil](https://freshports.org/audio/tagutil) | alex@kaworu.ch | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tamgamp-lv2](https://freshports.org/audio/tamgamp-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/tap-plugins](https://freshports.org/audio/tap-plugins) | taku@tackymt.homeip.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tap-plugins-lv2](https://freshports.org/audio/tap-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tcd](https://freshports.org/audio/tcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/teamspeak3-server](https://freshports.org/audio/teamspeak3-server) | ultima@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 22-Oct-24 03:15:03 UTC
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bmfdec](https://freshports.org/converters/bmfdec) | takawata@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26896 more ports
+ 26894 more ports
