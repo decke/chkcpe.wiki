@@ -1,4 +1,4 @@
-Date: Wednesday, 23-Oct-24 03:13:37 UTC
+Date: Thursday, 24-Oct-24 03:13:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -534,7 +534,6 @@ Date: Wednesday, 23-Oct-24 03:13:37 UTC
 | [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
 | [finance/fabric](https://freshports.org/finance/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
-| [finance/frontaccounting](https://freshports.org/finance/frontaccounting) | james@elstone.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frontaccounting:frontaccounting:*:*:*:*:*:*:*:*` |
 | [finance/venice](https://freshports.org/finance/venice) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
 | [ftp/axel](https://freshports.org/ftp/axel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` |
 | [ftp/bftpd](https://freshports.org/ftp/bftpd) | jsmith@resonatingmedia.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bftpd:bftpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:jesse_smith:bftpd:*:*:*:*:*:*:*:*` |
@@ -1308,7 +1307,6 @@ Date: Wednesday, 23-Oct-24 03:13:37 UTC
 | [www/py-h2](https://freshports.org/www/py-h2) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hyper:h2:*:*:*:*:*:*:*:*` |
 | [www/py-mechanicalsoup](https://freshports.org/www/py-mechanicalsoup) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mechanicalsoup_project:mechanicalsoup:*:*:*:*:*:*:*:*` |
 | [www/py-paste](https://freshports.org/www/py-paste) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:paste:*:*:*:*:*:*:*:*` |
-| [www/py-planet](https://freshports.org/www/py-planet) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:planet:planet:*:*:*:*:*:*:*:*` |
 | [www/py-priority](https://freshports.org/www/py-priority) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:priority-software:priority:*:*:*:*:*:*:*:*` |
 | [www/py-priority1](https://freshports.org/www/py-priority1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:priority-software:priority:*:*:*:*:*:*:*:*` |
 | [www/py-pyramid](https://freshports.org/www/py-pyramid) | jun-g@daemonfreaks.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:agendaless:pyramid:*:*:*:*:*:*:*:*` |
