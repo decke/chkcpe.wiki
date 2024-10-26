@@ -1,4 +1,4 @@
-Date: Friday, 25-Oct-24 03:16:04 UTC
+Date: Saturday, 26-Oct-24 03:10:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -883,6 +883,7 @@ Date: Friday, 25-Oct-24 03:16:04 UTC
 | [audio/picard](https://freshports.org/audio/picard) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/picard-plugins](https://freshports.org/audio/picard-plugins) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pipewire-module-xrdp](https://freshports.org/audio/pipewire-module-xrdp) | meta@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/pipewire-spa-oss](https://freshports.org/audio/pipewire-spa-oss) | arrowd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pithos](https://freshports.org/audio/pithos) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma5-kpipewire](https://freshports.org/audio/plasma5-kpipewire) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma5-oxygen-sounds](https://freshports.org/audio/plasma5-oxygen-sounds) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 25-Oct-24 03:16:04 UTC
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26894 more ports
+ 26901 more ports
