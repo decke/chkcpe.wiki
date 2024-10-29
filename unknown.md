@@ -1,4 +1,4 @@
-Date: Monday, 28-Oct-24 03:19:06 UTC
+Date: Tuesday, 29-Oct-24 03:15:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1316,7 +1316,7 @@ Date: Monday, 28-Oct-24 03:19:06 UTC
 | [biology/edlib](https://freshports.org/biology/edlib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/emboss](https://freshports.org/biology/emboss) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/erminej](https://freshports.org/biology/erminej) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/exonerate](https://freshports.org/biology/exonerate) | mzaki@niid.go.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/exonerate](https://freshports.org/biology/exonerate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasda](https://freshports.org/biology/fasda) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasta](https://freshports.org/biology/fasta) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasta3](https://freshports.org/biology/fasta3) | wendell@bsd.com.br | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1387,7 +1387,7 @@ Date: Monday, 28-Oct-24 03:19:06 UTC
 | [biology/ncbi-cxx-toolkit](https://freshports.org/biology/ncbi-cxx-toolkit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ncbi-entrez-direct](https://freshports.org/biology/ncbi-entrez-direct) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ncbi-toolkit](https://freshports.org/biology/ncbi-toolkit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/ncbi-vdb](https://freshports.org/biology/ncbi-vdb) | mzaki@niid.go.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/ncbi-vdb](https://freshports.org/biology/ncbi-vdb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ngs-sdk](https://freshports.org/biology/ngs-sdk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-AcePerl](https://freshports.org/biology/p5-AcePerl) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-Bio-ASN1-EntrezGene](https://freshports.org/biology/p5-Bio-ASN1-EntrezGene) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 28-Oct-24 03:19:06 UTC
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26898 more ports
+ 26910 more ports
