@@ -1,4 +1,4 @@
-Date: Wednesday, 30-Oct-24 03:15:10 UTC
+Date: Thursday, 31-Oct-24 03:16:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1191,6 +1191,7 @@ Date: Wednesday, 30-Oct-24 03:15:10 UTC
 | [benchmarks/iozone](https://freshports.org/benchmarks/iozone) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/ipc-bench](https://freshports.org/benchmarks/ipc-bench) | olivier@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/libcelero](https://freshports.org/benchmarks/libcelero) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/libcpucycles](https://freshports.org/benchmarks/libcpucycles) | fuz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/libmicro](https://freshports.org/benchmarks/libmicro) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/linux-gputest](https://freshports.org/benchmarks/linux-gputest) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/linux-unigine-heaven](https://freshports.org/benchmarks/linux-unigine-heaven) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1683,6 +1684,7 @@ Date: Wednesday, 30-Oct-24 03:15:10 UTC
 | [chinese/cless](https://freshports.org/chinese/cless) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/cnprint](https://freshports.org/chinese/cnprint) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/dictd-database](https://freshports.org/chinese/dictd-database) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/elffont](https://freshports.org/chinese/elffont) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fandol](https://freshports.org/chinese/fandol) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx](https://freshports.org/chinese/fcitx) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-chewing](https://freshports.org/chinese/fcitx-chewing) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Wednesday, 30-Oct-24 03:15:10 UTC
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26909 more ports
+ 26918 more ports
