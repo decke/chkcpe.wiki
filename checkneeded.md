@@ -1,4 +1,4 @@
-Date: Friday, 01-Nov-24 03:23:41 UTC
+Date: Saturday, 02-Nov-24 03:11:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -777,7 +777,7 @@ Date: Friday, 01-Nov-24 03:23:41 UTC
 | [mail/ssmtp](https://freshports.org/mail/ssmtp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anibal_monsalve_salaz:ssmtp:*:*:*:*:*:*:*:*` `cpe:2.3:a:ssmtp:ssmtp:*:*:*:*:*:*:*:*` |
 | [mail/sylpheed](https://freshports.org/mail/sylpheed) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sylpheed:sylpheed:*:*:*:*:*:*:*:*` |
 | [math/R](https://freshports.org/math/R) | jrm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:r_project:r:*:*:*:*:*:*:*:*` |
-| [math/R-cran-Formula](https://freshports.org/math/R-cran-Formula) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hapi:formula:*:*:*:*:*:*:*:*` |
+| [math/R-cran-Formula](https://freshports.org/math/R-cran-Formula) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awplife:formula:*:*:*:*:*:*:*:*` `cpe:2.3:a:hapi:formula:*:*:*:*:*:*:*:*` |
 | [math/R-cran-ash](https://freshports.org/math/R-cran-ash) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ash_project:ash:*:*:*:*:*:*:*:*` |
 | [math/R-cran-haven](https://freshports.org/math/R-cran-haven) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:havenweb:haven:*:*:*:*:*:*:*:*` |
 | [math/R-cran-proxy](https://freshports.org/math/R-cran-proxy) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxy_project:proxy:*:*:*:*:*:*:*:*` |
