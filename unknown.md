@@ -1,4 +1,4 @@
-Date: Sunday, 03-Nov-24 03:19:15 UTC
+Date: Monday, 04-Nov-24 03:18:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -162,6 +162,7 @@ Date: Sunday, 03-Nov-24 03:19:15 UTC
 | [archivers/ppunpack](https://freshports.org/archivers/ppunpack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-acefile](https://freshports.org/archivers/py-acefile) | antoine@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-bitshuffle](https://freshports.org/archivers/py-bitshuffle) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-blosc](https://freshports.org/archivers/py-blosc) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-blosc2](https://freshports.org/archivers/py-blosc2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-borgbackup](https://freshports.org/archivers/py-borgbackup) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-borgbackup12](https://freshports.org/archivers/py-borgbackup12) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1860,6 +1861,7 @@ Date: Sunday, 03-Nov-24 03:19:15 UTC
 | [comms/libdc](https://freshports.org/comms/libdc) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfap](https://freshports.org/comms/libfap) | akh@nobugware.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfec](https://freshports.org/comms/libfec) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/libfobos](https://freshports.org/comms/libfobos) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libimobiledevice-glue](https://freshports.org/comms/libimobiledevice-glue) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libirman](https://freshports.org/comms/libirman) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/librs232](https://freshports.org/comms/librs232) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Sunday, 03-Nov-24 03:19:15 UTC
 | [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/base91](https://freshports.org/converters/base91) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/bibtexconv](https://freshports.org/converters/bibtexconv) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26914 more ports
+ 26920 more ports
