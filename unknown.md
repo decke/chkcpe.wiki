@@ -1,4 +1,4 @@
-Date: Wednesday, 06-Nov-24 03:10:13 UTC
+Date: Thursday, 07-Nov-24 03:11:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -554,7 +554,6 @@ Date: Wednesday, 06-Nov-24 03:10:13 UTC
 | [audio/fooyin](https://freshports.org/audio/fooyin) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fossmixer](https://freshports.org/audio/fossmixer) | salojan@goto10.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freac](https://freshports.org/audio/freac) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/freealut](https://freshports.org/audio/freealut) | oliver@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freebsd-13-mixer](https://freshports.org/audio/freebsd-13-mixer) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freedesktop-sound-theme](https://freshports.org/audio/freedesktop-sound-theme) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freepats](https://freshports.org/audio/freepats) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1936,6 +1935,7 @@ Date: Wednesday, 06-Nov-24 03:10:13 UTC
 | [comms/redsea](https://freshports.org/comms/redsea) | morrand276@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/remserial](https://freshports.org/comms/remserial) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rtl-sdr](https://freshports.org/comms/rtl-sdr) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/rtlbt-firmware](https://freshports.org/comms/rtlbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
