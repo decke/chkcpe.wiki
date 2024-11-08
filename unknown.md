@@ -1,4 +1,4 @@
-Date: Thursday, 07-Nov-24 03:11:24 UTC
+Date: Friday, 08-Nov-24 03:11:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -554,6 +554,7 @@ Date: Thursday, 07-Nov-24 03:11:24 UTC
 | [audio/fooyin](https://freshports.org/audio/fooyin) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fossmixer](https://freshports.org/audio/fossmixer) | salojan@goto10.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freac](https://freshports.org/audio/freac) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/freealut](https://freshports.org/audio/freealut) | oliver@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freebsd-13-mixer](https://freshports.org/audio/freebsd-13-mixer) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freedesktop-sound-theme](https://freshports.org/audio/freedesktop-sound-theme) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freepats](https://freshports.org/audio/freepats) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1871,6 +1872,10 @@ Date: Thursday, 07-Nov-24 03:11:24 UTC
 | [comms/libusbsio](https://freshports.org/comms/libusbsio) | fluffy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/limesuite](https://freshports.org/comms/limesuite) | tomek@cedro.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/linrad](https://freshports.org/comms/linrad) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/linux-rl9-qt5-qtconnectivity](https://freshports.org/comms/linux-rl9-qt5-qtconnectivity) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/linux-rl9-qt5-qtsensors](https://freshports.org/comms/linux-rl9-qt5-qtsensors) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/linux-rl9-qt5-qtserialbus](https://freshports.org/comms/linux-rl9-qt5-qtserialbus) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/linux-rl9-qt5-qtserialport](https://freshports.org/comms/linux-rl9-qt5-qtserialport) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/liquid-dsp](https://freshports.org/comms/liquid-dsp) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/lirc](https://freshports.org/comms/lirc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/locator](https://freshports.org/comms/locator) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1998,10 +2003,5 @@ Date: Thursday, 07-Nov-24 03:11:24 UTC
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-rjson](https://freshports.org/converters/R-cran-rjson) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/aish](https://freshports.org/converters/aish) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/ascii2binary](https://freshports.org/converters/ascii2binary) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/asr10](https://freshports.org/converters/asr10) | M.Indlekofer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/base64](https://freshports.org/converters/base64) | nikola.lecic@anthesphoria.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26927 more ports
+ 26958 more ports

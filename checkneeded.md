@@ -1,4 +1,4 @@
-Date: Thursday, 07-Nov-24 03:11:24 UTC
+Date: Friday, 08-Nov-24 03:11:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -122,6 +122,7 @@ Date: Thursday, 07-Nov-24 03:11:24 UTC
 | [databases/mysql80-client](https://freshports.org/databases/mysql80-client) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
 | [databases/mysql80-server](https://freshports.org/databases/mysql80-server) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:mysql_server:*:*:*:*:*:*:*:*` |
 | [databases/p5-DBI](https://freshports.org/databases/p5-DBI) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl:database_interface:*:*:*:*:*:*:*:*` |
+| [databases/p5-Mango](https://freshports.org/databases/p5-Mango) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:radixiot:mango:*:*:*:*:*:*:*:*` |
 | [databases/pecl-memcached](https://freshports.org/databases/pecl-memcached) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php:memcached:*:*:*:*:*:*:*:*` `cpe:2.3:a:php:memcached:*:*:*:*:*:*:*:*` |
 | [databases/percona-orchestrator](https://freshports.org/databases/percona-orchestrator) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:uipath:orchestrator:*:*:*:*:*:*:*:*` |
 | [databases/php81-dba](https://freshports.org/databases/php81-dba) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
