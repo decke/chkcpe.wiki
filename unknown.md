@@ -1,4 +1,4 @@
-Date: Friday, 08-Nov-24 03:11:41 UTC
+Date: Saturday, 09-Nov-24 03:05:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -585,7 +585,7 @@ Date: Friday, 08-Nov-24 03:11:41 UTC
 | [audio/gsequencer](https://freshports.org/audio/gsequencer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gsm](https://freshports.org/audio/gsm) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gsound](https://freshports.org/audio/gsound) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/gstreamer1-plugins-sndio](https://freshports.org/audio/gstreamer1-plugins-sndio) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/gstreamer1-plugins-sndio](https://freshports.org/audio/gstreamer1-plugins-sndio) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gtick](https://freshports.org/audio/gtick) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gtk-mixer](https://freshports.org/audio/gtk-mixer) | rozhuk.im@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gtkguitune](https://freshports.org/audio/gtkguitune) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 08-Nov-24 03:11:41 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26958 more ports
+ 26960 more ports
