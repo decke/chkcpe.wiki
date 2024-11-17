@@ -1,4 +1,4 @@
-Date: Saturday, 16-Nov-24 03:18:40 UTC
+Date: Sunday, 17-Nov-24 03:23:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 16-Nov-24 03:18:40 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26979 more ports
+ 26978 more ports

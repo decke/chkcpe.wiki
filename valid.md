@@ -1,4 +1,4 @@
-Date: Saturday, 16-Nov-24 03:18:40 UTC
+Date: Sunday, 17-Nov-24 03:23:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -409,7 +409,7 @@ Date: Saturday, 16-Nov-24 03:18:40 UTC
 | [devel/electron29](https://freshports.org/devel/electron29) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:29.4.6:*:*:*:*:freebsd13:x64:1` |
 | [devel/electron30](https://freshports.org/devel/electron30) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:30.5.1:*:*:*:*:freebsd13:x64:2` |
 | [devel/electron31](https://freshports.org/devel/electron31) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:31.7.5:*:*:*:*:freebsd13:x64:0` |
-| [devel/electron32](https://freshports.org/devel/electron32) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:32.2.4:*:*:*:*:freebsd13:x64:0` |
+| [devel/electron32](https://freshports.org/devel/electron32) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:32.2.5:*:*:*:*:freebsd13:x64:0` |
 | [devel/electron33](https://freshports.org/devel/electron33) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:33.2.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/elfutils](https://freshports.org/devel/elfutils) | cem@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:elfutils_project:elfutils:0.187:*:*:*:*:freebsd13:x64:2` |
 | [devel/fam](https://freshports.org/devel/fam) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sgi:fam:2.6.10:*:*:*:*:freebsd13:x64:10` |
@@ -1905,7 +1905,6 @@ Date: Saturday, 16-Nov-24 03:18:40 UTC
 | [sysutils/py-salt](https://freshports.org/sysutils/py-salt) | krion@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:saltstack:salt:3006.8:*:*:*:*:freebsd13:x64:2` |
 | [sysutils/py-supervisor](https://freshports.org/sysutils/py-supervisor) | otis@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:supervisord:supervisor:4.2.5:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/qtpass](https://freshports.org/sysutils/qtpass) | brouwer@annejan.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ijhack:qtpass:1.4.0:*:*:*:*:freebsd13:x64:0` |
-| [sysutils/racktables](https://freshports.org/sysutils/racktables) | dinoex@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:racktables_project:racktables:0.22.0:*:*:*:*:freebsd13:x64:1` |
 | [sysutils/rsyslog8](https://freshports.org/sysutils/rsyslog8) | matthew@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rsyslog:rsyslog:8.2410.0:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/rubygem-bundler](https://freshports.org/sysutils/rubygem-bundler) | ruby@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bundler:bundler:2.5.22:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/rubygem-chef](https://freshports.org/sysutils/rubygem-chef) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:chef:chef:18.5.0:*:*:*:*:freebsd13:x64:1` |
@@ -2003,5 +2002,6 @@ Date: Saturday, 16-Nov-24 03:18:40 UTC
 | [textproc/php83-ctype](https://freshports.org/textproc/php83-ctype) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.13:*:*:*:*:freebsd13:x64:0` |
 | [textproc/php83-dom](https://freshports.org/textproc/php83-dom) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.13:*:*:*:*:freebsd13:x64:0` |
 | [textproc/php83-enchant](https://freshports.org/textproc/php83-enchant) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.13:*:*:*:*:freebsd13:x64:0` |
+| [textproc/php83-pspell](https://freshports.org/textproc/php83-pspell) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.13:*:*:*:*:freebsd13:x64:0` |
 
- 441 more ports
+ 439 more ports
