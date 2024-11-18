@@ -1,4 +1,4 @@
-Date: Sunday, 17-Nov-24 03:23:59 UTC
+Date: Monday, 18-Nov-24 03:23:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1084,6 +1084,7 @@ Date: Sunday, 17-Nov-24 03:23:59 UTC
 | [audio/umix](https://freshports.org/audio/umix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/umodplayer](https://freshports.org/audio/umodplayer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/umurmur](https://freshports.org/audio/umurmur) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/unflac](https://freshports.org/audio/unflac) | bsd@abinet.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vamp-plugin-sdk](https://freshports.org/audio/vamp-plugin-sdk) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vban](https://freshports.org/audio/vban) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vgmplay](https://freshports.org/audio/vgmplay) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 17-Nov-24 03:23:59 UTC
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26978 more ports
+ 26984 more ports
