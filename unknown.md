@@ -1,4 +1,4 @@
-Date: Wednesday, 20-Nov-24 03:20:57 UTC
+Date: Thursday, 21-Nov-24 03:20:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 20-Nov-24 03:20:57 UTC
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 26986 more ports
+ 26993 more ports
