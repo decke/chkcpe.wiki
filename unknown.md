@@ -1,4 +1,4 @@
-Date: Friday, 22-Nov-24 03:20:59 UTC
+Date: Saturday, 23-Nov-24 03:16:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1426,6 +1426,7 @@ Date: Friday, 22-Nov-24 03:20:59 UTC
 | [biology/picard-tools](https://freshports.org/biology/picard-tools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/plink](https://freshports.org/biology/plink) | mzaki@e-mail.ne.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pooler](https://freshports.org/biology/pooler) | ssb22@cam.ac.uk | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/preseq](https://freshports.org/biology/preseq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/primer3](https://freshports.org/biology/primer3) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/prodigy-lig](https://freshports.org/biology/prodigy-lig) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/protomol](https://freshports.org/biology/protomol) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 22-Nov-24 03:20:59 UTC
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27017 more ports
+ 27055 more ports
