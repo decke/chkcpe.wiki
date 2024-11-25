@@ -1,4 +1,4 @@
-Date: Sunday, 24-Nov-24 03:25:17 UTC
+Date: Monday, 25-Nov-24 03:23:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1305,7 +1305,7 @@ Date: Sunday, 24-Nov-24 03:25:17 UTC
 | [biology/bowtie](https://freshports.org/biology/bowtie) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bowtie2](https://freshports.org/biology/bowtie2) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/btllib](https://freshports.org/biology/btllib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/bwa](https://freshports.org/biology/bwa) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/bwa](https://freshports.org/biology/bwa) | alster@vinterdalen.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/canu](https://freshports.org/biology/canu) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/cd-hit](https://freshports.org/biology/cd-hit) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/cdbfasta](https://freshports.org/biology/cdbfasta) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
