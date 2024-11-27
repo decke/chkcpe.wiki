@@ -1,4 +1,4 @@
-Date: Tuesday, 26-Nov-24 03:22:22 UTC
+Date: Wednesday, 27-Nov-24 03:24:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -6,6 +6,7 @@ Date: Tuesday, 26-Nov-24 03:22:22 UTC
 | [audio/mp3gain](https://freshports.org/audio/mp3gain) | dinoex@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/hub](https://freshports.org/devel/hub) | egypcio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [devel/py-twisted](https://freshports.org/devel/py-twisted) | python@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gifsicle](https://freshports.org/graphics/gifsicle) | tagattie@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
