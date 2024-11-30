@@ -1,4 +1,4 @@
-Date: Friday, 29-Nov-24 03:23:58 UTC
+Date: Saturday, 30-Nov-24 03:19:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1169,7 +1169,7 @@ Date: Friday, 29-Nov-24 03:23:58 UTC
 | [benchmarks/bombardier](https://freshports.org/benchmarks/bombardier) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/bonnie](https://freshports.org/benchmarks/bonnie) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/bonnie++](https://freshports.org/benchmarks/bonnie++) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/clpeak](https://freshports.org/benchmarks/clpeak) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/clpeak](https://freshports.org/benchmarks/clpeak) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/cpipe](https://freshports.org/benchmarks/cpipe) | chris@uminac.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/dbench](https://freshports.org/benchmarks/dbench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/ddosify](https://freshports.org/benchmarks/ddosify) | dutra@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 29-Nov-24 03:23:58 UTC
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27066 more ports
+ 27068 more ports
