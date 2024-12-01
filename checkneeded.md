@@ -1,4 +1,4 @@
-Date: Saturday, 30-Nov-24 03:19:19 UTC
+Date: Sunday, 01-Dec-24 03:39:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1128,6 +1128,7 @@ Date: Saturday, 30-Nov-24 03:19:19 UTC
 | [sysutils/cdrtools](https://freshports.org/sysutils/cdrtools) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cdrtools:cdrtools:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine](https://freshports.org/sysutils/cfengine) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
 | [sysutils/cfengine-devel](https://freshports.org/sysutils/cfengine-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:northern:cfengine:*:*:*:*:*:*:*:*` |
+| [sysutils/cilium](https://freshports.org/sysutils/cilium) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cilium:cilium:*:*:*:*:*:*:*:*` |
 | [sysutils/clone](https://freshports.org/sysutils/clone) | cyclaero@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:backupbliss:clone:*:*:*:*:*:*:*:*` |
 | [sysutils/cluster-glue](https://freshports.org/sysutils/cluster-glue) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clusterlabs:cluster_glue:*:*:*:*:*:*:*:*` |
 | [sysutils/cpu-microcode-amd](https://freshports.org/sysutils/cpu-microcode-amd) | jrm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:microcode:*:*:*:*:*:*:*:*` |
