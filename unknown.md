@@ -1,4 +1,4 @@
-Date: Monday, 02-Dec-24 03:28:27 UTC
+Date: Tuesday, 03-Dec-24 03:28:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1976,7 +1976,7 @@ Date: Monday, 02-Dec-24 03:28:27 UTC
 | [comms/suscan](https://freshports.org/comms/suscan) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/suwidgets](https://freshports.org/comms/suwidgets) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/syncterm](https://freshports.org/comms/syncterm) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tilp2](https://freshports.org/comms/tilp2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 02-Dec-24 03:28:27 UTC
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27053 more ports
+ 27059 more ports

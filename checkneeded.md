@@ -1,4 +1,4 @@
-Date: Monday, 02-Dec-24 03:28:27 UTC
+Date: Tuesday, 03-Dec-24 03:28:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -933,7 +933,6 @@ Date: Monday, 02-Dec-24 03:28:27 UTC
 | [net/nats-nkeys](https://freshports.org/net/nats-nkeys) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nkeys:*:*:*:*:*:*:*:*` |
 | [net/nats-nsc](https://freshports.org/net/nats-nsc) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:saleswizard:nsc:*:*:*:*:*:*:*:*` |
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_server:*:*:*:*:*:*:*:*` |
-| [net/nats-streaming-server](https://freshports.org/net/nats-streaming-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_streaming_server:*:*:*:*:*:*:*:*` |
 | [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:network_block_device_project:network_block_device:*:*:*:*:*:*:*:*` |
 | [net/neatvnc](https://freshports.org/net/neatvnc) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:any1:neatvnc:*:*:*:*:*:*:*:*` |
 | [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
