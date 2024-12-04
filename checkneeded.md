@@ -1,4 +1,4 @@
-Date: Tuesday, 03-Dec-24 03:28:42 UTC
+Date: Wednesday, 04-Dec-24 03:27:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -933,6 +933,7 @@ Date: Tuesday, 03-Dec-24 03:28:42 UTC
 | [net/nats-nkeys](https://freshports.org/net/nats-nkeys) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nkeys:*:*:*:*:*:*:*:*` |
 | [net/nats-nsc](https://freshports.org/net/nats-nsc) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:saleswizard:nsc:*:*:*:*:*:*:*:*` |
 | [net/nats-server](https://freshports.org/net/nats-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_server:*:*:*:*:*:*:*:*` |
+| [net/nats-streaming-server](https://freshports.org/net/nats-streaming-server) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nats:nats_streaming_server:*:*:*:*:*:*:*:*` |
 | [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:network_block_device_project:network_block_device:*:*:*:*:*:*:*:*` |
 | [net/neatvnc](https://freshports.org/net/neatvnc) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:any1:neatvnc:*:*:*:*:*:*:*:*` |
 | [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
@@ -1250,6 +1251,7 @@ Date: Tuesday, 03-Dec-24 03:28:42 UTC
 | [www/apache24](https://freshports.org/www/apache24) | apache@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:apache_http_server:*:*:*:*:*:*:*:*` |
 | [www/aria2](https://freshports.org/www/aria2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tatsuhiro_tsujikawa:aria2:*:*:*:*:*:*:*:*` |
 | [www/awstats](https://freshports.org/www/awstats) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awstats:awstats:*:*:*:*:*:*:*:*` |
+| [www/butterfly](https://freshports.org/www/butterfly) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openrefine:butterfly:*:*:*:*:*:*:*:*` |
 | [www/cas](https://freshports.org/www/cas) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:cas:*:*:*:*:*:*:*:*` |
 | [www/dasherr](https://freshports.org/www/dasherr) | DtxdF@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dasherr_project:dasherr:*:*:*:*:*:*:*:*` |
 | [www/dojo](https://freshports.org/www/dojo) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dojotoolkit:dojo:*:*:*:*:*:*:*:*` |
