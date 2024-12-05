@@ -1,4 +1,4 @@
-Date: Wednesday, 04-Dec-24 03:27:23 UTC
+Date: Thursday, 05-Dec-24 03:27:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1062,6 +1062,7 @@ Date: Wednesday, 04-Dec-24 03:27:23 UTC
 | [audio/swh-lv2](https://freshports.org/audio/swh-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/swhplugins](https://freshports.org/audio/swhplugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/synthpod-lv2](https://freshports.org/audio/synthpod-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/synthv1-lv2](https://freshports.org/audio/synthv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tagutil](https://freshports.org/audio/tagutil) | alex@kaworu.ch | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tamgamp-lv2](https://freshports.org/audio/tamgamp-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tap-plugins](https://freshports.org/audio/tap-plugins) | taku@tackymt.homeip.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1748,6 +1749,7 @@ Date: Wednesday, 04-Dec-24 03:27:23 UTC
 | [chinese/p5-Lingua-ZH-Keywords](https://freshports.org/chinese/p5-Lingua-ZH-Keywords) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Numbers](https://freshports.org/chinese/p5-Lingua-ZH-Numbers) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Romanize-Pinyin](https://freshports.org/chinese/p5-Lingua-ZH-Romanize-Pinyin) | bokutin@bokut.in | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/p5-Lingua-ZH-Segment](https://freshports.org/chinese/p5-Lingua-ZH-Segment) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Summarize](https://freshports.org/chinese/p5-Lingua-ZH-Summarize) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-TaBE](https://freshports.org/chinese/p5-Lingua-ZH-TaBE) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Toke](https://freshports.org/chinese/p5-Lingua-ZH-Toke) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Wednesday, 04-Dec-24 03:27:23 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27059 more ports
+ 27063 more ports
