@@ -1,4 +1,4 @@
-Date: Thursday, 05-Dec-24 03:27:37 UTC
+Date: Friday, 06-Dec-24 03:25:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -820,7 +820,6 @@ Date: Thursday, 05-Dec-24 03:27:37 UTC
 | [audio/ocp](https://freshports.org/audio/ocp) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ogg2mp3](https://freshports.org/audio/ogg2mp3) | tobias.rehbein@web.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/opencore-amr](https://freshports.org/audio/opencore-amr) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/openspc](https://freshports.org/audio/openspc) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/opus-tools](https://freshports.org/audio/opus-tools) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/opustags](https://freshports.org/audio/opustags) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/orbit-lv2](https://freshports.org/audio/orbit-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 05-Dec-24 03:27:37 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27063 more ports
+ 27062 more ports
