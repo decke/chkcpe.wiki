@@ -1,4 +1,4 @@
-Date: Tuesday, 10-Dec-24 03:29:04 UTC
+Date: Wednesday, 11-Dec-24 03:26:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -321,7 +321,6 @@ Date: Tuesday, 10-Dec-24 03:29:04 UTC
 | [devel/ocaml-fmt](https://freshports.org/devel/ocaml-fmt) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fmt:fmt:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-logs](https://freshports.org/devel/ocaml-logs) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ethercreative:logs:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-pcre2](https://freshports.org/devel/ocaml-pcre2) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pcre:pcre2:*:*:*:*:*:*:*:*` |
-| [devel/ocaml-seq](https://freshports.org/devel/ocaml-seq) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:datalust:seq:*:*:*:*:*:*:*:*` |
 | [devel/open62541](https://freshports.org/devel/open62541) | nsonack@outlook.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:open62541:open62541:*:*:*:*:*:*:*:*` |
 | [devel/opencl](https://freshports.org/devel/opencl) | ohartmann@walstatt.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:khronos:opencl:*:*:*:*:*:*:*:*` |
 | [devel/opentelemetry-proto](https://freshports.org/devel/opentelemetry-proto) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:*:*:*` |
