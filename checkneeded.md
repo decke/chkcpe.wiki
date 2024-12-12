@@ -1,4 +1,4 @@
-Date: Wednesday, 11-Dec-24 03:26:28 UTC
+Date: Thursday, 12-Dec-24 03:26:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -973,7 +973,6 @@ Date: Wednesday, 11-Dec-24 03:26:28 UTC
 | [net/ryu](https://freshports.org/net/ryu) | akoshibe@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facuet:ryu:*:*:*:*:*:*:*:*` |
 | [net/slurm](https://freshports.org/net/slurm) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schedmd:slurm:*:*:*:*:*:*:*:*` |
 | [net/smb4k](https://freshports.org/net/smb4k) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:smb4k:smb4k:*:*:*:*:*:*:*:*` |
-| [net/sngrep](https://freshports.org/net/sngrep) | tad@vif.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irontec:sngrep:*:*:*:*:*:*:*:*` |
 | [net/sniproxy](https://freshports.org/net/sniproxy) | krion@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sniproxy_project:sniproxy:*:*:*:*:*:*:*:*` |
 | [net/ssldump](https://freshports.org/net/ssldump) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rtfm:ssldump:*:*:*:*:*:*:*:*` |
 | [net/sslh](https://freshports.org/net/sslh) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sslh_project:sslh:*:*:*:*:*:*:*:*` |
