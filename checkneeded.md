@@ -1,4 +1,4 @@
-Date: Saturday, 14-Dec-24 03:22:18 UTC
+Date: Sunday, 15-Dec-24 03:33:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1002,6 +1002,7 @@ Date: Saturday, 14-Dec-24 03:22:18 UTC
 | [print/fig2dev](https://freshports.org/print/fig2dev) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fig2dev_project:fig2dev:*:*:*:*:*:*:*:*` |
 | [print/fontforge](https://freshports.org/print/fontforge) | cyberbotx@cyberbotx.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:alexej_kryukov:fontforge:*:*:*:*:*:*:*:*` |
 | [print/gv](https://freshports.org/print/gv) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gv:gv:*:*:*:*:*:*:*:*` |
+| [print/hplip](https://freshports.org/print/hplip) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hp:linux_imaging_and_printing_project:*:*:*:*:*:*:*:*` |
 | [print/linux-c7-cups-libs](https://freshports.org/print/linux-c7-cups-libs) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:cups:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
 | [print/py-fonttools](https://freshports.org/print/py-fonttools) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fonttools:fonttools:*:*:*:*:*:*:*:*` |
 | [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf_project:pypdf:*:*:*:*:*:*:*:*` |
@@ -1312,6 +1313,7 @@ Date: Saturday, 14-Dec-24 03:22:18 UTC
 | [www/py-channels](https://freshports.org/www/py-channels) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |
 | [www/py-crossplane](https://freshports.org/www/py-crossplane) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:crossplane:*:*:*:*:*:*:*:*` |
 | [www/py-dash](https://freshports.org/www/py-dash) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dash_project:dash:*:*:*:*:*:*:*:*` `cpe:2.3:a:plotly:dash:*:*:*:*:*:*:*:*` |
+| [www/py-dj50-channels](https://freshports.org/www/py-dj50-channels) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |
 | [www/py-dropbox](https://freshports.org/www/py-dropbox) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dropbox:dropbox:*:*:*:*:*:*:*:*` |
 | [www/py-falcon](https://freshports.org/www/py-falcon) | lichray@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:crowdstrike:falcon:*:*:*:*:*:*:*:*` |
 | [www/py-feedgen](https://freshports.org/www/py-feedgen) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:feedgen_project:feedgen:*:*:*:*:*:*:*:*` |
