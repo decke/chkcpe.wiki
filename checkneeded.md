@@ -1,4 +1,4 @@
-Date: Monday, 16-Dec-24 03:31:26 UTC
+Date: Tuesday, 17-Dec-24 03:26:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -227,6 +227,7 @@ Date: Monday, 16-Dec-24 03:31:26 UTC
 | [devel/allegro5](https://freshports.org/devel/allegro5) | kpedersen@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liballeg:allegro:*:*:*:*:*:*:*:*` |
 | [devel/android-tools](https://freshports.org/devel/android-tools) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:android_debug_bridge:*:*:*:*:*:*:*:*` |
 | [devel/apache-commons-configuration](https://freshports.org/devel/apache-commons-configuration) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:commons_configuration:*:*:*:*:*:*:*:*` |
+| [devel/apache-orc](https://freshports.org/devel/apache-orc) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:orc:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer:orc:*:*:*:*:*:*:*:*` |
 | [devel/apr1](https://freshports.org/devel/apr1) | apache@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:portable_runtime:*:*:*:*:*:*:*:*` |
 | [devel/atlantis](https://freshports.org/devel/atlantis) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:runatlantis:atlantis:*:*:*:*:*:*:*:*` |
 | [devel/bennugd-core](https://freshports.org/devel/bennugd-core) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:core:*:*:*:*:*:*:*:*` |
