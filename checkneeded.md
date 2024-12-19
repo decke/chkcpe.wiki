@@ -1,4 +1,4 @@
-Date: Wednesday, 18-Dec-24 03:21:11 UTC
+Date: Thursday, 19-Dec-24 03:21:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1220,6 +1220,7 @@ Date: Wednesday, 18-Dec-24 03:21:11 UTC
 | [textproc/py-jq](https://freshports.org/textproc/py-jq) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jqlang:jq:*:*:*:*:*:*:*:*` |
 | [textproc/py-mako](https://freshports.org/textproc/py-mako) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlalchemy:mako:*:*:*:*:*:*:*:*` |
 | [textproc/py-markdown](https://freshports.org/textproc/py-markdown) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gomarkdown:markdown:*:*:*:*:*:*:*:*` |
+| [textproc/py-markdownify](https://freshports.org/textproc/py-markdownify) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:markdownify_project:markdownify:*:*:*:*:*:*:*:*` |
 | [textproc/py-parsec](https://freshports.org/textproc/py-parsec) | awoonyaa@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:parsecgaming:parsec:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:parsec:*:*:*:*:*:*:*:*` |
 | [textproc/py-regex](https://freshports.org/textproc/py-regex) | fax@nohik.ee | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rust-lang:regex:*:*:*:*:*:*:*:*` |
 | [textproc/py-spacy](https://freshports.org/textproc/py-spacy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:explosion:spacy:*:*:*:*:*:*:*:*` |
