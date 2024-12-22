@@ -1,4 +1,4 @@
-Date: Saturday, 21-Dec-24 03:10:46 UTC
+Date: Sunday, 22-Dec-24 03:18:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1747,6 +1747,8 @@ Date: Saturday, 21-Dec-24 03:10:46 UTC
 | [chinese/p5-Lingua-ZH-HanDetect](https://freshports.org/chinese/p5-Lingua-ZH-HanDetect) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Keywords](https://freshports.org/chinese/p5-Lingua-ZH-Keywords) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Numbers](https://freshports.org/chinese/p5-Lingua-ZH-Numbers) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/p5-Lingua-ZH-Romanize-Pinyin](https://freshports.org/chinese/p5-Lingua-ZH-Romanize-Pinyin) | bokutin@bokut.in | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/p5-Lingua-ZH-Segment](https://freshports.org/chinese/p5-Lingua-ZH-Segment) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Summarize](https://freshports.org/chinese/p5-Lingua-ZH-Summarize) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-TaBE](https://freshports.org/chinese/p5-Lingua-ZH-TaBE) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Lingua-ZH-Toke](https://freshports.org/chinese/p5-Lingua-ZH-Toke) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Saturday, 21-Dec-24 03:10:46 UTC
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27127 more ports
+ 27128 more ports
