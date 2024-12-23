@@ -1,4 +1,4 @@
-Date: Sunday, 22-Dec-24 03:18:30 UTC
+Date: Monday, 23-Dec-24 03:16:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -681,7 +681,7 @@ Date: Sunday, 22-Dec-24 03:18:30 UTC
 | [graphics/xpdf4](https://freshports.org/graphics/xpdf4) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xpdf:xpdf:*:*:*:*:*:*:*:*` |
 | [graphics/zbar](https://freshports.org/graphics/zbar) | dev2@heesakkers.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zbar_project:zbar:*:*:*:*:*:*:*:*` |
 | [irc/bitchx](https://freshports.org/irc/bitchx) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colten_edwards:bitchx:*:*:*:*:*:*:*:*` |
-| [irc/eggdrop](https://freshports.org/irc/eggdrop) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eggheads:eggdrop:*:*:*:*:*:*:*:*` `cpe:2.3:a:eggheads:eggdrop_irc_bot:*:*:*:*:*:*:*:*` |
+| [irc/eggdrop](https://freshports.org/irc/eggdrop) | cpetrik@proton.me | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eggheads:eggdrop:*:*:*:*:*:*:*:*` `cpe:2.3:a:eggheads:eggdrop_irc_bot:*:*:*:*:*:*:*:*` |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | me@svmhdvn.name | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ngircd:ngircd:*:*:*:*:*:*:*:*` |
 | [irc/weechat](https://freshports.org/irc/weechat) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flashtux:weechat:*:*:*:*:*:*:*:*` |
 | [japanese/canna-lib](https://freshports.org/japanese/canna-lib) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
