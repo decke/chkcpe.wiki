@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Dec-24 03:13:29 UTC
+Date: Wednesday, 25-Dec-24 03:12:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1037,7 +1037,6 @@ Date: Tuesday, 24-Dec-24 03:13:29 UTC
 | [audio/speexdsp](https://freshports.org/audio/speexdsp) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spek](https://freshports.org/audio/spek) | alexander@kojevnikov.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spiralloops](https://freshports.org/audio/spiralloops) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/spiralsynth](https://freshports.org/audio/spiralsynth) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spiralsynthmodular](https://freshports.org/audio/spiralsynthmodular) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spotify-player](https://freshports.org/audio/spotify-player) | jfree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spotify-qt](https://freshports.org/audio/spotify-qt) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 24-Dec-24 03:13:29 UTC
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27129 more ports
+ 27130 more ports

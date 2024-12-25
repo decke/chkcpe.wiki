@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Dec-24 03:13:29 UTC
+Date: Wednesday, 25-Dec-24 03:12:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -283,6 +283,7 @@ Date: Tuesday, 24-Dec-24 03:13:29 UTC
 | [devel/iscd-commons](https://freshports.org/devel/iscd-commons) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:acquia:commons:*:*:*:*:*:*:*:*` `cpe:2.3:a:xwiki:commons:*:*:*:*:*:*:*:*` |
 | [devel/jech-dht](https://freshports.org/devel/jech-dht) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dht_project:dht:*:*:*:*:*:*:*:*` |
 | [devel/jetbrains-sqlite](https://freshports.org/devel/jetbrains-sqlite) | dmitry.wagin@ya.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
+| [devel/jline](https://freshports.org/devel/jline) | mkamm@gmx.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jline:jline:*:*:*:*:*:*:*:*` |
 | [devel/juce](https://freshports.org/devel/juce) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:juce:juce:*:*:*:*:*:*:*:*` |
 | [devel/kf6-kauth](https://freshports.org/devel/kf6-kauth) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kauth:*:*:*:*:*:*:*:*` |
 | [devel/kf6-kconfig](https://freshports.org/devel/kf6-kconfig) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kconfig:*:*:*:*:*:*:*:*` |
