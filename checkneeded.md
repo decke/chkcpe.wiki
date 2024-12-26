@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Dec-24 03:12:47 UTC
+Date: Thursday, 26-Dec-24 03:13:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1121,6 +1121,7 @@ Date: Wednesday, 25-Dec-24 03:12:47 UTC
 | [shells/starship](https://freshports.org/shells/starship) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:starship:starship:*:*:*:*:*:*:*:*` |
 | [shells/zsh](https://freshports.org/shells/zsh) | bapt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zsh_project:zsh:*:*:*:*:*:*:*:*` |
 | [sysutils/afflib](https://freshports.org/sysutils/afflib) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:afflib:afflib:*:*:*:*:*:*:*:*` |
+| [sysutils/alloy](https://freshports.org/sysutils/alloy) | zach.leslie@grafana.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grafana:alloy:*:*:*:*:*:*:*:*` |
 | [sysutils/amazon-ssm-agent](https://freshports.org/sysutils/amazon-ssm-agent) | cperciva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:amazon:amazon_ssm_agent:*:*:*:*:*:*:*:*` |
 | [sysutils/ansible](https://freshports.org/sysutils/ansible) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
 | [sysutils/apcupsd](https://freshports.org/sysutils/apcupsd) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apc:apcupsd:*:*:*:*:*:*:*:*` |
