@@ -1,4 +1,4 @@
-Date: Thursday, 26-Dec-24 03:13:00 UTC
+Date: Friday, 27-Dec-24 03:13:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -44,7 +44,6 @@ Date: Thursday, 26-Dec-24 03:13:00 UTC
 | [audio/faust-lv2](https://freshports.org/audio/faust-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
 | [audio/fluida-lv2](https://freshports.org/audio/fluida-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cryoutcreations:fluida:*:*:*:*:*:*:*:*` |
 | [audio/furnace](https://freshports.org/audio/furnace) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildearrow:furnace:*:*:*:*:*:*:*:*` `cpe:2.3:a:tidearrow:furnace:*:*:*:*:*:*:*:*` |
-| [audio/gnome-metronome](https://freshports.org/audio/gnome-metronome) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lightwitch:metronome:*:*:*:*:*:*:*:*` |
 | [audio/icecast](https://freshports.org/audio/icecast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icecast:icecast:*:*:*:*:*:*:*:*` |
 | [audio/jack](https://freshports.org/audio/jack) | dev@submerge.ch | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jackaudio:jack2:*:*:*:*:*:*:*:*` |
 | [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audacious_media_player_team:adplug:*:*:*:*:*:*:*:*` |
