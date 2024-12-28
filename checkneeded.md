@@ -1,4 +1,4 @@
-Date: Friday, 27-Dec-24 03:13:11 UTC
+Date: Saturday, 28-Dec-24 03:09:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -44,6 +44,7 @@ Date: Friday, 27-Dec-24 03:13:11 UTC
 | [audio/faust-lv2](https://freshports.org/audio/faust-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
 | [audio/fluida-lv2](https://freshports.org/audio/fluida-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cryoutcreations:fluida:*:*:*:*:*:*:*:*` |
 | [audio/furnace](https://freshports.org/audio/furnace) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildearrow:furnace:*:*:*:*:*:*:*:*` `cpe:2.3:a:tidearrow:furnace:*:*:*:*:*:*:*:*` |
+| [audio/gnome-metronome](https://freshports.org/audio/gnome-metronome) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lightwitch:metronome:*:*:*:*:*:*:*:*` |
 | [audio/icecast](https://freshports.org/audio/icecast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icecast:icecast:*:*:*:*:*:*:*:*` |
 | [audio/jack](https://freshports.org/audio/jack) | dev@submerge.ch | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jackaudio:jack2:*:*:*:*:*:*:*:*` |
 | [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audacious_media_player_team:adplug:*:*:*:*:*:*:*:*` |
@@ -429,7 +430,7 @@ Date: Friday, 27-Dec-24 03:13:11 UTC
 | [devel/py-xdg](https://freshports.org/devel/py-xdg) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:pyxdg:*:*:*:*:*:*:*:*` |
 | [devel/pycdc](https://freshports.org/devel/pycdc) | tiago.gasiba@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pycdc_project:pycdc:*:*:*:*:*:*:*:*` |
 | [devel/pycharm-ce](https://freshports.org/devel/pycharm-ce) | jonc@chen.org.nz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:pycharm:*:*:*:*:*:*:*:*` |
-| [devel/qt5-assistant](https://freshports.org/devel/qt5-assistant) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fastlinemedia:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:mimsoftware:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:uipath:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [devel/qt5-assistant](https://freshports.org/devel/qt5-assistant) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fastlinemedia:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:mimsoftware:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:uipath:assistant:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-buildtools](https://freshports.org/devel/qt5-buildtools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-concurrent](https://freshports.org/devel/qt5-concurrent) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-core](https://freshports.org/devel/qt5-core) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:core:*:*:*:*:*:*:*:*` `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
