@@ -1,4 +1,4 @@
-Date: Monday, 30-Dec-24 03:16:29 UTC
+Date: Tuesday, 31-Dec-24 03:13:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Monday, 30-Dec-24 03:16:29 UTC
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27153 more ports
+ 27154 more ports
