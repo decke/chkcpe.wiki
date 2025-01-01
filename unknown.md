@@ -1,4 +1,4 @@
-Date: Tuesday, 31-Dec-24 03:13:08 UTC
+Date: Wednesday, 01-Jan-25 03:20:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -211,7 +211,6 @@ Date: Tuesday, 31-Dec-24 03:13:08 UTC
 | [archivers/rubygem-libarchive](https://freshports.org/archivers/rubygem-libarchive) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rubygem-minitar](https://freshports.org/archivers/rubygem-minitar) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rubygem-minitar-cli](https://freshports.org/archivers/rubygem-minitar-cli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/rubygem-minitar-cli0](https://freshports.org/archivers/rubygem-minitar-cli0) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rubygem-ruby-xz](https://freshports.org/archivers/rubygem-ruby-xz) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rvm](https://freshports.org/archivers/rvm) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/sectar](https://freshports.org/archivers/sectar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 31-Dec-24 03:13:08 UTC
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27154 more ports
+ 27139 more ports
