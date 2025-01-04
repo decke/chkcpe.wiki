@@ -1,4 +1,4 @@
-Date: Friday, 03-Jan-25 03:13:54 UTC
+Date: Saturday, 04-Jan-25 03:11:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 03-Jan-25 03:13:54 UTC
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27132 more ports
+ 27129 more ports
