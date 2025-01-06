@@ -1,4 +1,4 @@
-Date: Sunday, 05-Jan-25 03:19:11 UTC
+Date: Monday, 06-Jan-25 03:18:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1167,6 +1167,7 @@ Date: Sunday, 05-Jan-25 03:19:11 UTC
 | [sysutils/skopeo](https://freshports.org/sysutils/skopeo) | dfr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:skopeo_project:skopeo:*:*:*:*:*:*:*:*` |
 | [sysutils/sleuthkit](https://freshports.org/sysutils/sleuthkit) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sleuthkit:the_sleuth_kit:*:*:*:*:*:*:*:*` |
 | [sysutils/swtpm](https://freshports.org/sysutils/swtpm) | meka@tilda.center | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swtpm_project:swtpm:*:*:*:*:*:*:*:*` |
+| [sysutils/tempo](https://freshports.org/sysutils/tempo) | daniel@morante.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tempo:tempo:*:*:*:*:*:*:*:*` `cpe:2.3:a:tm_software:tempo:*:*:*:*:*:*:*:*` |
 | [sysutils/tmux](https://freshports.org/sysutils/tmux) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/tmux23](https://freshports.org/sysutils/tmux23) | 000.fbsd@quip.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/toybox](https://freshports.org/sysutils/toybox) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:toybox_project:toybox:*:*:*:*:*:*:*:*` |
