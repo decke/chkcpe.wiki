@@ -1,4 +1,4 @@
-Date: Tuesday, 07-Jan-25 03:15:41 UTC
+Date: Wednesday, 08-Jan-25 03:13:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1876,6 +1876,7 @@ Date: Tuesday, 07-Jan-25 03:15:41 UTC
 | [comms/linrad](https://freshports.org/comms/linrad) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/linux-rl9-qt5-qtconnectivity](https://freshports.org/comms/linux-rl9-qt5-qtconnectivity) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/linux-rl9-qt5-qtsensors](https://freshports.org/comms/linux-rl9-qt5-qtsensors) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/linux-rl9-qt5-qtserialbus](https://freshports.org/comms/linux-rl9-qt5-qtserialbus) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/linux-rl9-qt5-qtserialport](https://freshports.org/comms/linux-rl9-qt5-qtserialport) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/liquid-dsp](https://freshports.org/comms/liquid-dsp) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/lirc](https://freshports.org/comms/lirc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 07-Jan-25 03:15:41 UTC
 | [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27127 more ports
+ 27133 more ports

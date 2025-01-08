@@ -1,4 +1,4 @@
-Date: Tuesday, 07-Jan-25 03:15:41 UTC
+Date: Wednesday, 08-Jan-25 03:13:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -449,6 +449,7 @@ Date: Tuesday, 07-Jan-25 03:15:41 UTC
 | [devel/qt5-script](https://freshports.org/devel/qt5-script) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-scripttools](https://freshports.org/devel/qt5-scripttools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-scxml](https://freshports.org/devel/qt5-scxml) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
+| [devel/qt5-testlib](https://freshports.org/devel/qt5-testlib) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt5-uitools](https://freshports.org/devel/qt5-uitools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [devel/qt6-base](https://freshports.org/devel/qt6-base) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
 | [devel/qt6-grpc](https://freshports.org/devel/qt6-grpc) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grpc:grpc:*:*:*:*:*:*:*:*` |
@@ -1123,7 +1124,6 @@ Date: Tuesday, 07-Jan-25 03:15:41 UTC
 | [sysutils/amazon-ssm-agent](https://freshports.org/sysutils/amazon-ssm-agent) | cperciva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:amazon:amazon_ssm_agent:*:*:*:*:*:*:*:*` |
 | [sysutils/ansible](https://freshports.org/sysutils/ansible) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
 | [sysutils/apcupsd](https://freshports.org/sysutils/apcupsd) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apc:apcupsd:*:*:*:*:*:*:*:*` |
-| [sysutils/async](https://freshports.org/sysutils/async) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
 | [sysutils/bacula13-docs](https://freshports.org/sysutils/bacula13-docs) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bacula:bacula:*:*:*:*:*:*:*:*` |
 | [sysutils/bacula15-docs](https://freshports.org/sysutils/bacula15-docs) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bacula:bacula:*:*:*:*:*:*:*:*` |
 | [sysutils/buildah](https://freshports.org/sysutils/buildah) | dfr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildah_project:buildah:*:*:*:*:*:*:*:*` |
