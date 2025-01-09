@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Jan-25 03:13:40 UTC
+Date: Thursday, 09-Jan-25 03:37:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1124,6 +1124,7 @@ Date: Wednesday, 08-Jan-25 03:13:40 UTC
 | [sysutils/amazon-ssm-agent](https://freshports.org/sysutils/amazon-ssm-agent) | cperciva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:amazon:amazon_ssm_agent:*:*:*:*:*:*:*:*` |
 | [sysutils/ansible](https://freshports.org/sysutils/ansible) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
 | [sysutils/apcupsd](https://freshports.org/sysutils/apcupsd) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apc:apcupsd:*:*:*:*:*:*:*:*` |
+| [sysutils/async](https://freshports.org/sysutils/async) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
 | [sysutils/bacula13-docs](https://freshports.org/sysutils/bacula13-docs) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bacula:bacula:*:*:*:*:*:*:*:*` |
 | [sysutils/bacula15-docs](https://freshports.org/sysutils/bacula15-docs) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bacula:bacula:*:*:*:*:*:*:*:*` |
 | [sysutils/buildah](https://freshports.org/sysutils/buildah) | dfr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildah_project:buildah:*:*:*:*:*:*:*:*` |
