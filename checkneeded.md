@@ -1,4 +1,4 @@
-Date: Friday, 10-Jan-25 03:17:25 UTC
+Date: Saturday, 11-Jan-25 03:13:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -295,6 +295,7 @@ Date: Friday, 10-Jan-25 03:17:25 UTC
 | [devel/libgsf](https://freshports.org/devel/libgsf) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libgsf:libgsf:*:*:*:*:*:*:*:*` |
 | [devel/libiec61850](https://freshports.org/devel/libiec61850) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mz-automation:libiec61850:*:*:*:*:*:*:*:*` |
 | [devel/libkiwix](https://freshports.org/devel/libkiwix) | olce.freebsd.ports@certner.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kiwix:libkiwix:*:*:*:*:*:*:*:*` |
+| [devel/libkiwix13](https://freshports.org/devel/libkiwix13) | olce.freebsd.ports@certner.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kiwix:libkiwix:*:*:*:*:*:*:*:*` |
 | [devel/libosinfo](https://freshports.org/devel/libosinfo) | novel@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libosinfo:libosinfo:*:*:*:*:*:*:*:*` `cpe:2.3:a:libosinfo:libosinfo:*:*:*:*:*:*:*:*` |
 | [devel/librest](https://freshports.org/devel/librest) | cmt@burggraben.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plone:rest:*:*:*:*:*:*:*:*` |
 | [devel/libtextstyle](https://freshports.org/devel/libtextstyle) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gettext:*:*:*:*:*:*:*:*` |
