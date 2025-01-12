@@ -1,4 +1,4 @@
-Date: Saturday, 11-Jan-25 03:13:59 UTC
+Date: Sunday, 12-Jan-25 03:21:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1079,7 +1079,6 @@ Date: Saturday, 11-Jan-25 03:13:59 UTC
 | [security/php82-sodium](https://freshports.org/security/php82-sodium) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [security/plasma6-kscreenlocker](https://freshports.org/security/plasma6-kscreenlocker) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kscreenlocker:*:*:*:*:*:*:*:*` |
 | [security/please](https://freshports.org/security/please) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:edneville:please:*:*:*:*:*:*:*:*` |
-| [security/py-RestrictedPython](https://freshports.org/security/py-RestrictedPython) | zope@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zope:restrictedpython:*:*:*:*:*:*:*:*` |
 | [security/py-acme](https://freshports.org/security/py-acme) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netgate:acme:*:*:*:*:*:*:*:*` |
 | [security/py-authlib](https://freshports.org/security/py-authlib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:authlib:authlib:*:*:*:*:*:*:*:*` |
 | [security/py-certifi](https://freshports.org/security/py-certifi) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kennethreitz:certifi:*:*:*:*:*:*:*:*` |
