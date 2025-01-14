@@ -1,4 +1,4 @@
-Date: Monday, 13-Jan-25 03:20:12 UTC
+Date: Tuesday, 14-Jan-25 03:06:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -243,6 +243,7 @@ Date: Monday, 13-Jan-25 03:20:12 UTC
 | [archivers/xarchiver](https://freshports.org/archivers/xarchiver) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xdms](https://freshports.org/archivers/xdms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xmill](https://freshports.org/archivers/xmill) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/zim-tools](https://freshports.org/archivers/zim-tools) | olce.freebsd.ports@certner.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zipmix](https://freshports.org/archivers/zipmix) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zlib-ng](https://freshports.org/archivers/zlib-ng) | vvd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zopfli](https://freshports.org/archivers/zopfli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -586,7 +587,6 @@ Date: Monday, 13-Jan-25 03:20:12 UTC
 | [audio/gogglesmm](https://freshports.org/audio/gogglesmm) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gonic](https://freshports.org/audio/gonic) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/goobox](https://freshports.org/audio/goobox) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/gqradio](https://freshports.org/audio/gqradio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gramofile](https://freshports.org/audio/gramofile) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/grip](https://freshports.org/audio/grip) | freebsd-ports@jan0sch.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gsequencer](https://freshports.org/audio/gsequencer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 13-Jan-25 03:20:12 UTC
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27130 more ports
+ 27131 more ports
