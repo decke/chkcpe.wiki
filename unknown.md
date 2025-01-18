@@ -1,4 +1,4 @@
-Date: Friday, 17-Jan-25 03:06:46 UTC
+Date: Saturday, 18-Jan-25 03:04:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -115,8 +115,6 @@ Date: Friday, 17-Jan-25 03:06:46 UTC
 | [archivers/p5-Archive-Extract-Libarchive](https://freshports.org/archivers/p5-Archive-Extract-Libarchive) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Archive-Libarchive](https://freshports.org/archivers/p5-Archive-Libarchive) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Archive-Peek](https://freshports.org/archivers/p5-Archive-Peek) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/p5-Archive-Rar](https://freshports.org/archivers/p5-Archive-Rar) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/p5-Archive-SimpleExtractor](https://freshports.org/archivers/p5-Archive-SimpleExtractor) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Archive-Tar-Wrapper](https://freshports.org/archivers/p5-Archive-Tar-Wrapper) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Archive-Zip](https://freshports.org/archivers/p5-Archive-Zip) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Bzip2](https://freshports.org/archivers/p5-Compress-Bzip2) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1796,7 +1794,7 @@ Date: Friday, 17-Jan-25 03:06:46 UTC
 | [comms/acfax](https://freshports.org/comms/acfax) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/airspy](https://freshports.org/comms/airspy) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/airspyhf](https://freshports.org/comms/airspyhf) | dmgk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/aldo](https://freshports.org/comms/aldo) | lambert@lambertfam.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/aldo](https://freshports.org/comms/aldo) | alster@vinterdalen.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/amtterm](https://freshports.org/comms/amtterm) | crees@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/anyremote](https://freshports.org/comms/anyremote) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/apitran](https://freshports.org/comms/apitran) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Friday, 17-Jan-25 03:06:46 UTC
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27125 more ports
+ 27124 more ports
