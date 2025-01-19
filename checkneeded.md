@@ -1,4 +1,4 @@
-Date: Saturday, 18-Jan-25 03:04:15 UTC
+Date: Sunday, 19-Jan-25 03:11:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1299,6 +1299,7 @@ Date: Saturday, 18-Jan-25 03:04:15 UTC
 | [www/newsboat](https://freshports.org/www/newsboat) | mt-bugs@markoturk.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:newsbeuter:newsbeuter:*:*:*:*:*:*:*:*` |
 | [www/nextcloud](https://freshports.org/www/nextcloud) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:nextcloud_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:server:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-deck](https://freshports.org/www/nextcloud-deck) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:deck:*:*:*:*:*:*:*:*` |
+| [www/nextcloud-news](https://freshports.org/www/nextcloud-news) | nomoo@nomoo.ru | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:geniusocean:news:*:*:*:*:*:*:*:*` `cpe:2.3:a:news_project:news:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:news:*:*:*:*:*:*:*:*` `cpe:2.3:a:teclib-edition:news:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-notes](https://freshports.org/www/nextcloud-notes) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-tasks](https://freshports.org/www/nextcloud-tasks) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tasks:tasks:*:*:*:*:*:*:*:*` |
 | [www/nostromo](https://freshports.org/www/nostromo) | loox@e-shell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nazgul:nostromo:*:*:*:*:*:*:*:*` |
