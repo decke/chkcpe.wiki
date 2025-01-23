@@ -1,4 +1,4 @@
-Date: Wednesday, 22-Jan-25 03:10:19 UTC
+Date: Thursday, 23-Jan-25 03:08:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1113,6 +1113,7 @@ Date: Wednesday, 22-Jan-25 03:10:19 UTC
 | [audio/wavplay](https://freshports.org/audio/wavplay) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/webrtc-audio-processing](https://freshports.org/audio/webrtc-audio-processing) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/webrtc-audio-processing0](https://freshports.org/audio/webrtc-audio-processing0) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/webrtc-audio-processing2](https://freshports.org/audio/webrtc-audio-processing2) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/welle.io](https://freshports.org/audio/welle.io) | nsonack@outlook.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/whysynth](https://freshports.org/audio/whysynth) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wmix](https://freshports.org/audio/wmix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 22-Jan-25 03:10:19 UTC
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27129 more ports
+ 27131 more ports
