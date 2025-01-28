@@ -1,4 +1,4 @@
-Date: Monday, 27-Jan-25 03:09:40 UTC
+Date: Tuesday, 28-Jan-25 03:05:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1717,7 +1717,6 @@ Date: Monday, 27-Jan-25 03:09:40 UTC
 | [chinese/ibus-rime](https://freshports.org/chinese/ibus-rime) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-table-chinese](https://freshports.org/chinese/ibus-table-chinese) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/jis2gb](https://freshports.org/chinese/jis2gb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/kcfonts](https://freshports.org/chinese/kcfonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libcangjie](https://freshports.org/chinese/libcangjie) | hello@blubee.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libchewing](https://freshports.org/chinese/libchewing) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libime](https://freshports.org/chinese/libime) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Monday, 27-Jan-25 03:09:40 UTC
 | [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27130 more ports
+ 27127 more ports
