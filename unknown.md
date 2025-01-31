@@ -1,4 +1,4 @@
-Date: Thursday, 30-Jan-25 03:03:21 UTC
+Date: Friday, 31-Jan-25 03:06:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -31,9 +31,7 @@ Date: Thursday, 30-Jan-25 03:03:21 UTC
 | [accessibility/speech-dispatcher](https://freshports.org/accessibility/speech-dispatcher) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/wl-gammarelay-rs](https://freshports.org/accessibility/wl-gammarelay-rs) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/wlsunset](https://freshports.org/accessibility/wlsunset) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [accessibility/yasr](https://freshports.org/accessibility/yasr) | David.K.Gerry@GMail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [arabic/ae_fonts_mono](https://freshports.org/arabic/ae_fonts_mono) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [arabic/ae_fonts_ttf](https://freshports.org/arabic/ae_fonts_ttf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [arabic/arabtex](https://freshports.org/arabic/arabtex) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [arabic/aspell](https://freshports.org/arabic/aspell) | office@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [arabic/kacst_fonts](https://freshports.org/arabic/kacst_fonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Thursday, 30-Jan-25 03:03:21 UTC
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27158 more ports
+ 27157 more ports
