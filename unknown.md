@@ -1,4 +1,4 @@
-Date: Monday, 03-Feb-25 03:08:33 UTC
+Date: Tuesday, 04-Feb-25 03:06:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -885,8 +885,6 @@ Date: Monday, 03-Feb-25 03:08:33 UTC
 | [audio/pipewire-module-xrdp](https://freshports.org/audio/pipewire-module-xrdp) | meta@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pipewire-spa-oss](https://freshports.org/audio/pipewire-spa-oss) | arrowd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pithos](https://freshports.org/audio/pithos) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/plasma5-kpipewire](https://freshports.org/audio/plasma5-kpipewire) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/plasma5-plasma-pa](https://freshports.org/audio/plasma5-plasma-pa) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma6-kpipewire](https://freshports.org/audio/plasma6-kpipewire) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma6-ocean-sound-theme](https://freshports.org/audio/plasma6-ocean-sound-theme) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma6-oxygen-sounds](https://freshports.org/audio/plasma6-oxygen-sounds) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Monday, 03-Feb-25 03:08:33 UTC
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27170 more ports
+ 27140 more ports
