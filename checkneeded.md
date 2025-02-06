@@ -1,4 +1,4 @@
-Date: Wednesday, 05-Feb-25 03:10:34 UTC
+Date: Thursday, 06-Feb-25 03:10:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1034,7 +1034,7 @@ Date: Wednesday, 05-Feb-25 03:10:34 UTC
 | [science/octopus](https://freshports.org/science/octopus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hongmaple:octopus:*:*:*:*:*:*:*:*` |
 | [science/orthanc](https://freshports.org/science/orthanc) | maintainer.freebsd@xpoundit.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:orthanc-server:orthanc:*:*:*:*:*:*:*:*` |
 | [science/py-access](https://freshports.org/science/py-access) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vmware:access:*:*:*:*:*:*:*:*` |
-| [science/py-pymatgen](https://freshports.org/science/py-pymatgen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pymatgen:pymatgen:*:*:*:*:*:*:*:*` |
+| [science/py-pymatgen](https://freshports.org/science/py-pymatgen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:materialsvirtuallab:pymatgen:*:*:*:*:*:*:*:*` |
 | [science/py-tensorflow](https://freshports.org/science/py-tensorflow) | amzo1337@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*` |
 | [security/2fa](https://freshports.org/security/2fa) | dmgk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thememylogin:2fa:*:*:*:*:*:*:*:*` |
 | [security/authenticator](https://freshports.org/security/authenticator) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:authenticator:authenticator:*:*:*:*:*:*:*:*` `cpe:2.3:a:microsoft:authenticator:*:*:*:*:*:*:*:*` `cpe:2.3:a:sap:authenticator:*:*:*:*:*:*:*:*` |

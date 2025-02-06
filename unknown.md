@@ -1,4 +1,4 @@
-Date: Wednesday, 05-Feb-25 03:10:34 UTC
+Date: Thursday, 06-Feb-25 03:10:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -678,7 +678,7 @@ Date: Wednesday, 05-Feb-25 03:10:34 UTC
 | [audio/libkcddb](https://freshports.org/audio/libkcddb) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkcompactdisc](https://freshports.org/audio/libkcompactdisc) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkeyfinder](https://freshports.org/audio/libkeyfinder) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/liblastfm-qt5](https://freshports.org/audio/liblastfm-qt5) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/liblastfm](https://freshports.org/audio/liblastfm) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liblo](https://freshports.org/audio/liblo) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liblscp](https://freshports.org/audio/liblscp) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libltc](https://freshports.org/audio/libltc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
