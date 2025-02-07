@@ -1,4 +1,4 @@
-Date: Thursday, 06-Feb-25 03:10:24 UTC
+Date: Friday, 07-Feb-25 03:11:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 06-Feb-25 03:10:24 UTC
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27134 more ports
+ 27131 more ports
