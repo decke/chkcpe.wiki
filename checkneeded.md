@@ -1,4 +1,4 @@
-Date: Friday, 07-Feb-25 03:11:06 UTC
+Date: Saturday, 08-Feb-25 03:04:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1160,6 +1160,7 @@ Date: Friday, 07-Feb-25 03:11:06 UTC
 | [sysutils/libtpms](https://freshports.org/sysutils/libtpms) | meka@tilda.center | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtpms_project:libtpms:*:*:*:*:*:*:*:*` |
 | [sysutils/libudisks](https://freshports.org/sysutils/libudisks) | pauamma@gundo.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:udisks:*:*:*:*:*:*:*:*` `cpe:2.3:a:udisks_project:udisks:*:*:*:*:*:*:*:*` |
 | [sysutils/monit](https://freshports.org/sysutils/monit) | martinp@tildeslash.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildeslash:monit:*:*:*:*:*:*:*:*` |
+| [sysutils/parallel](https://freshports.org/sysutils/parallel) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:parallel:*:*:*:*:*:*:*:*` |
 | [sysutils/patchelf](https://freshports.org/sysutils/patchelf) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nixos:patchelf:*:*:*:*:*:*:*:*` |
 | [sysutils/php81-fileinfo](https://freshports.org/sysutils/php81-fileinfo) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [sysutils/php81-posix](https://freshports.org/sysutils/php81-posix) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |

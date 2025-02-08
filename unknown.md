@@ -1,4 +1,4 @@
-Date: Friday, 07-Feb-25 03:11:06 UTC
+Date: Saturday, 08-Feb-25 03:04:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1923,6 +1923,7 @@ Date: Friday, 07-Feb-25 03:11:06 UTC
 | [comms/py-pyocd-pemicro](https://freshports.org/comms/py-pyocd-pemicro) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-pyserial](https://freshports.org/comms/py-pyserial) | sbz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-pyserial-asyncio](https://freshports.org/comms/py-pyserial-asyncio) | chris@chrullrich.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-sdm_modbus](https://freshports.org/comms/py-sdm_modbus) | kiwi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-spsdk](https://freshports.org/comms/py-spsdk) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-streamdeck](https://freshports.org/comms/py-streamdeck) | tiago.gasiba@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-xmodem](https://freshports.org/comms/py-xmodem) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 07-Feb-25 03:11:06 UTC
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-jsonlite](https://freshports.org/converters/R-cran-jsonlite) | uzsolt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27131 more ports
+ 27140 more ports
