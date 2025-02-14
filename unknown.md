@@ -1,4 +1,4 @@
-Date: Thursday, 13-Feb-25 03:10:47 UTC
+Date: Friday, 14-Feb-25 03:10:55 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -252,6 +252,7 @@ Date: Thursday, 13-Feb-25 03:10:47 UTC
 | [astro/R-cran-maptools](https://freshports.org/astro/R-cran-maptools) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/accrete](https://freshports.org/astro/accrete) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/astrometry](https://freshports.org/astro/astrometry) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/astroterm](https://freshports.org/astro/astroterm) | nxjoseph@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/calcmysky](https://freshports.org/astro/calcmysky) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia](https://freshports.org/astro/celestia) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/celestia-gtk](https://freshports.org/astro/celestia-gtk) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1911,7 +1912,7 @@ Date: Thursday, 13-Feb-25 03:10:47 UTC
 | [comms/py-adafruit-ampy](https://freshports.org/comms/py-adafruit-ampy) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-elelabs-zigbee-ezsp-utility](https://freshports.org/comms/py-elelabs-zigbee-ezsp-utility) | rozhuk.im@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-fritzconnection](https://freshports.org/comms/py-fritzconnection) | freebsd@michael-bueker.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/py-hid](https://freshports.org/comms/py-hid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-hid](https://freshports.org/comms/py-hid) | nxjoseph@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libscrc](https://freshports.org/comms/py-libscrc) | zarychtam@plan-b.pwste.edu.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libusbsio](https://freshports.org/comms/py-libusbsio) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 13-Feb-25 03:10:47 UTC
 | [comms/zigbee2mqtt](https://freshports.org/comms/zigbee2mqtt) | otis@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-RJSONIO](https://freshports.org/converters/R-cran-RJSONIO) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [converters/R-cran-arabic2kansuji](https://freshports.org/converters/R-cran-arabic2kansuji) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [converters/R-cran-base64enc](https://freshports.org/converters/R-cran-base64enc) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27157 more ports
+ 27161 more ports
