@@ -1,4 +1,4 @@
-Date: Monday, 17-Feb-25 03:14:27 UTC
+Date: Tuesday, 18-Feb-25 03:10:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -748,6 +748,8 @@ Date: Monday, 17-Feb-25 03:14:27 UTC
 | [lang/python39](https://freshports.org/lang/python39) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [lang/rexx-wrapper](https://freshports.org/lang/rexx-wrapper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [lang/rizin](https://freshports.org/lang/rizin) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rizin:rizin:*:*:*:*:*:*:*:*` |
+| [lang/ruby31](https://freshports.org/lang/ruby31) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yukihiro_matsumoto:ruby:*:*:*:*:*:*:*:*` |
+| [lang/ruby32](https://freshports.org/lang/ruby32) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yukihiro_matsumoto:ruby:*:*:*:*:*:*:*:*` |
 | [lang/scm](https://freshports.org/lang/scm) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:scm_project:scm:*:*:*:*:*:*:*:*` |
 | [lang/squirrel](https://freshports.org/lang/squirrel) | mclay@astate.edu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squirrel-lang:squirrel:*:*:*:*:*:*:*:*` |
 | [lang/tcl-wrapper](https://freshports.org/lang/tcl-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
