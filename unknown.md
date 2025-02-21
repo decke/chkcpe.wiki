@@ -1,4 +1,4 @@
-Date: Thursday, 20-Feb-25 03:12:08 UTC
+Date: Friday, 21-Feb-25 03:12:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1028,6 +1028,7 @@ Date: Thursday, 20-Feb-25 03:12:08 UTC
 | [audio/sound-juicer](https://freshports.org/audio/sound-juicer) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/soundgrab](https://freshports.org/audio/soundgrab) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/soundtracker](https://freshports.org/audio/soundtracker) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sox-noise](https://freshports.org/audio/sox-noise) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spc2it](https://freshports.org/audio/spc2it) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spectacle-lv2](https://freshports.org/audio/spectacle-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spectmorph](https://freshports.org/audio/spectmorph) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 20-Feb-25 03:12:08 UTC
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27193 more ports
+ 27200 more ports
