@@ -1,4 +1,4 @@
-Date: Saturday, 22-Feb-25 03:07:55 UTC
+Date: Sunday, 23-Feb-25 03:15:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -883,7 +883,6 @@ Date: Saturday, 22-Feb-25 03:07:55 UTC
 | [net-im/concord](https://freshports.org/net-im/concord) | mail@souji-thenria.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:walmart:concord:*:*:*:*:*:*:*:*` |
 | [net-im/conduit](https://freshports.org/net-im/conduit) | ashish@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:conduit:conduit:*:*:*:*:*:*:*:*` |
 | [net-im/finch](https://freshports.org/net-im/finch) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:libpurple:*:*:*:*:*:*:*:*` |
-| [net-im/kopete](https://freshports.org/net-im/kopete) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kopete:*:*:*:*:*:*:*:*` |
 | [net-im/libpurple](https://freshports.org/net-im/libpurple) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:pidgin:*:*:*:*:*:*:*:*` |
 | [net-im/linux-discord](https://freshports.org/net-im/linux-discord) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discord:discord:*:*:*:*:*:*:*:*` |
 | [net-im/mastodon](https://freshports.org/net-im/mastodon) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joinmastodon:mastodon:*:*:*:*:*:*:*:*` |
