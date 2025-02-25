@@ -1,4 +1,4 @@
-Date: Monday, 24-Feb-25 03:16:16 UTC
+Date: Tuesday, 25-Feb-25 03:15:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1054,6 +1054,7 @@ Date: Monday, 24-Feb-25 03:16:16 UTC
 | [security/cyrus-sasl2-sql](https://freshports.org/security/cyrus-sasl2-sql) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2-srp](https://freshports.org/security/cyrus-sasl2-srp) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/duo](https://freshports.org/security/duo) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:duo:*:*:*:*:*:*:*:*` |
+| [security/gauth](https://freshports.org/security/gauth) | nxjoseph@protonmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gbraad:gauth:*:*:*:*:*:*:*:*` |
 | [security/gnome-keyring](https://freshports.org/security/gnome-keyring) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gnome_keyring:*:*:*:*:*:*:*:*` |
 | [security/gnutls](https://freshports.org/security/gnutls) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnutls:gnutls:*:*:*:*:*:*:*:*` |
 | [security/gost-engine](https://freshports.org/security/gost-engine) | eugen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gost_engine_project:gost_engine:*:*:*:*:*:*:*:*` |
