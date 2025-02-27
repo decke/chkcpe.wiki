@@ -1,4 +1,4 @@
-Date: Wednesday, 26-Feb-25 03:14:35 UTC
+Date: Thursday, 27-Feb-25 03:15:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -386,7 +386,7 @@ Date: Wednesday, 26-Feb-25 03:14:35 UTC
 | [devel/capstone4](https://freshports.org/devel/capstone4) | oleksii.tsai@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:capstone-engine:capstone:4.0.2:*:*:*:*:freebsd13:x64:1` |
 | [devel/cereal](https://freshports.org/devel/cereal) | teodor@sigaev.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:usc:cereal:1.3.2:*:*:*:*:freebsd13:x64:1` |
 | [devel/cityhash](https://freshports.org/devel/cityhash) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:google:cityhash:1.1.1:*:*:*:*:freebsd13:x64:1` |
-| [devel/cmake-core](https://freshports.org/devel/cmake-core) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cmake_project:cmake:3.31.5:*:*:*:*:freebsd13:x64:0` |
+| [devel/cmake-core](https://freshports.org/devel/cmake-core) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cmake_project:cmake:3.31.6:*:*:*:*:freebsd13:x64:0` |
 | [devel/cscope](https://freshports.org/devel/cscope) | moritz@schmi.tt | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cscope:cscope:15.9:*:*:*:*:freebsd13:x64:1` |
 | [devel/cvs+ipv6](https://freshports.org/devel/cvs+ipv6) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:cvs:1.20120905:*:*:*:*:freebsd13:x64:4` |
 | [devel/cvstrac](https://freshports.org/devel/cvstrac) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cvstrac:cvstrac:2.0.1:*:*:*:*:freebsd13:x64:1` |
@@ -998,7 +998,7 @@ Date: Wednesday, 26-Feb-25 03:14:35 UTC
 | [graphics/linux-rl9-tiff](https://freshports.org/graphics/linux-rl9-tiff) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libtiff:libtiff:4.4.0:*:*:*:*:freebsd13:x64:5` |
 | [graphics/linux-rl9-wayland](https://freshports.org/graphics/linux-rl9-wayland) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:wayland:wayland:1.21.0:*:*:*:*:freebsd13:x64:1` |
 | [graphics/mapserver](https://freshports.org/graphics/mapserver) | wen@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:osgeo:mapserver:8.4.0:*:*:*:*:freebsd13:x64:0` |
-| [graphics/mesa-devel](https://freshports.org/graphics/mesa-devel) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mesa3d:mesa:25.0.b.1007:*:*:*:*:freebsd13:x64:1` |
+| [graphics/mesa-devel](https://freshports.org/graphics/mesa-devel) | jbeich@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mesa3d:mesa:25.0.b.1339:*:*:*:*:freebsd13:x64:0` |
 | [graphics/mozjpeg](https://freshports.org/graphics/mozjpeg) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mozilla:mozjpeg:4.1.5:*:*:*:*:freebsd13:x64:0` |
 | [graphics/mupdf](https://freshports.org/graphics/mupdf) | uzsolt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:artifex:mupdf:1.24.11:*:*:*:*:freebsd13:x64:0` |
 | [graphics/nanosvg](https://freshports.org/graphics/nanosvg) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nanosvg_project:nanosvg:20241219:*:*:*:*:freebsd13:x64:0` |
