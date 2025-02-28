@@ -1,4 +1,4 @@
-Date: Thursday, 27-Feb-25 03:15:21 UTC
+Date: Friday, 28-Feb-25 03:16:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1183,7 +1183,7 @@ Date: Thursday, 27-Feb-25 03:15:21 UTC
 | [benchmarks/gtkperf](https://freshports.org/benchmarks/gtkperf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/hey](https://freshports.org/benchmarks/hey) | dmgk@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/himenobench](https://freshports.org/benchmarks/himenobench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/hipercontracer](https://freshports.org/benchmarks/hipercontracer) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/hipercontracer](https://freshports.org/benchmarks/hipercontracer) | dreibh@simula.no | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/hpl](https://freshports.org/benchmarks/hpl) | oliver@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/httperf](https://freshports.org/benchmarks/httperf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/hyperfine](https://freshports.org/benchmarks/hyperfine) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 27-Feb-25 03:15:21 UTC
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27214 more ports
+ 27216 more ports
