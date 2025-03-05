@@ -1,4 +1,4 @@
-Date: Tuesday, 04-Mar-25 03:16:57 UTC
+Date: Wednesday, 05-Mar-25 03:16:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -46,7 +46,7 @@ Date: Tuesday, 04-Mar-25 03:16:57 UTC
 | [audio/faust-lv2](https://freshports.org/audio/faust-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
 | [audio/fluida-lv2](https://freshports.org/audio/fluida-lv2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cryoutcreations:fluida:*:*:*:*:*:*:*:*` |
 | [audio/furnace](https://freshports.org/audio/furnace) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildearrow:furnace:*:*:*:*:*:*:*:*` `cpe:2.3:a:tidearrow:furnace:*:*:*:*:*:*:*:*` |
-| [audio/gnome-metronome](https://freshports.org/audio/gnome-metronome) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lightwitch:metronome:*:*:*:*:*:*:*:*` |
+| [audio/gnome-metronome](https://freshports.org/audio/gnome-metronome) | nxjoseph@protonmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lightwitch:metronome:*:*:*:*:*:*:*:*` |
 | [audio/icecast](https://freshports.org/audio/icecast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icecast:icecast:*:*:*:*:*:*:*:*` |
 | [audio/jack](https://freshports.org/audio/jack) | dev@submerge.ch | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jackaudio:jack2:*:*:*:*:*:*:*:*` |
 | [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audacious_media_player_team:adplug:*:*:*:*:*:*:*:*` |
@@ -77,6 +77,7 @@ Date: Tuesday, 04-Mar-25 03:16:57 UTC
 | [benchmarks/kdiskmark](https://freshports.org/benchmarks/kdiskmark) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdiskmark_project:kdiskmark:*:*:*:*:*:*:*:*` |
 | [benchmarks/netperf](https://freshports.org/benchmarks/netperf) | marius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netperf:netperf:*:*:*:*:*:*:*:*` |
 | [benchmarks/plow](https://freshports.org/benchmarks/plow) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plow_project:plow:*:*:*:*:*:*:*:*` |
+| [benchmarks/postal](https://freshports.org/benchmarks/postal) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:postalserver:postal:*:*:*:*:*:*:*:*` |
 | [biology/bifrost](https://freshports.org/biology/bifrost) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:arm:bifrost:*:*:*:*:*:*:*:*` `cpe:2.3:a:xbifrost:bifrost:*:*:*:*:*:*:*:*` |
 | [cad/admesh](https://freshports.org/cad/admesh) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` |
 | [cad/freecad](https://freshports.org/cad/freecad) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freecadweb:freecad:*:*:*:*:*:*:*:*` |
