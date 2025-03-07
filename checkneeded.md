@@ -1,4 +1,4 @@
-Date: Thursday, 06-Mar-25 03:17:16 UTC
+Date: Friday, 07-Mar-25 03:17:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -404,6 +404,7 @@ Date: Thursday, 06-Mar-25 03:17:16 UTC
 | [devel/py-janus](https://freshports.org/devel/py-janus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:meetecho:janus:*:*:*:*:*:*:*:*` |
 | [devel/py-joblib](https://freshports.org/devel/py-joblib) | skreuzer@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joblib_project:joblib:*:*:*:*:*:*:*:*` |
 | [devel/py-json5](https://freshports.org/devel/py-json5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:json5:json5:*:*:*:*:*:*:*:*` |
+| [devel/py-jsonpointer](https://freshports.org/devel/py-jsonpointer) | harm@weites.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:janl:jsonpointer:*:*:*:*:*:*:*:*` |
 | [devel/py-jupyter](https://freshports.org/devel/py-jupyter) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:jupyter:*:*:*:*:*:*:*:*` |
 | [devel/py-jupyter-server](https://freshports.org/devel/py-jupyter-server) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyter_server:*:*:*:*:*:*:*:*` |
 | [devel/py-jupyterlab](https://freshports.org/devel/py-jupyterlab) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyterlab:*:*:*:*:*:*:*:*` |
