@@ -1,4 +1,4 @@
-Date: Saturday, 08-Mar-25 02:51:05 UTC
+Date: Sunday, 09-Mar-25 02:55:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1452,6 +1452,7 @@ Date: Saturday, 08-Mar-25 02:51:05 UTC
 | [x11-toolkits/tk-wrapper](https://freshports.org/x11-toolkits/tk-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/wxgtk30](https://freshports.org/x11-toolkits/wxgtk30) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wxwidgets:wxwidgets:*:*:*:*:*:*:*:*` |
 | [x11-wm/deforaos-panel](https://freshports.org/x11-wm/deforaos-panel) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getkirby:panel:*:*:*:*:*:*:*:*` `cpe:2.3:a:pterodactyl:panel:*:*:*:*:*:*:*:*` |
+| [x11-wm/notion](https://freshports.org/x11-wm/notion) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:notion:notion:*:*:*:*:*:*:*:*` |
 | [x11/deforaos-integration](https://freshports.org/x11/deforaos-integration) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matomo:integration:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:integration:*:*:*:*:*:*:*:*` |
 | [x11/elementary-terminal](https://freshports.org/x11/elementary-terminal) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:terminal:*:*:*:*:*:*:*:*` |
 | [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
