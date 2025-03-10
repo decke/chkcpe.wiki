@@ -1,4 +1,4 @@
-Date: Sunday, 09-Mar-25 02:55:17 UTC
+Date: Monday, 10-Mar-25 02:55:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -40,7 +40,7 @@ Date: Sunday, 09-Mar-25 02:55:17 UTC
 | [graphics/linux-rl9-spirv-tools](https://freshports.org/graphics/linux-rl9-spirv-tools) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:spirv-tools:spirv-tools:2024.2:*:*:*:*:freebsd13:x64:0` |
 | [graphics/linux-rl9-vulkan](https://freshports.org/graphics/linux-rl9-vulkan) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:vulkan:vulkan:1.3.283.0:*:*:*:*:freebsd13:x64:0` |
 | [graphics/linux-rl9-webp](https://freshports.org/graphics/linux-rl9-webp) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libwebp:libwebp:1.2.0:*:*:*:*:freebsd13:x64:1` |
-| [graphics/lunasvg](https://freshports.org/graphics/lunasvg) | alster@vinterdalen.se | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sammycage:lunasvg:3.2.0:*:*:*:*:freebsd13:x64:0` |
+| [graphics/lunasvg](https://freshports.org/graphics/lunasvg) | alster@vinterdalen.se | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sammycage:lunasvg:3.2.1:*:*:*:*:freebsd13:x64:0` |
 | [graphics/plutovg](https://freshports.org/graphics/plutovg) | alster@vinterdalen.se | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sammycage:plutovg:0.0.12:*:*:*:*:freebsd13:x64:0` |
 | [lang/linux-rl9-python3](https://freshports.org/lang/linux-rl9-python3) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python3:python3:3.9.21:*:*:*:*:freebsd13:x64:0` |
 | [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd13:x64:3` |
