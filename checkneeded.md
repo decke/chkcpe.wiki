@@ -1,4 +1,4 @@
-Date: Tuesday, 11-Mar-25 03:18:50 UTC
+Date: Wednesday, 12-Mar-25 03:17:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -863,6 +863,7 @@ Date: Tuesday, 11-Mar-25 03:18:50 UTC
 | [misc/thefuck](https://freshports.org/misc/thefuck) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_fuck_project:the_fuck:*:*:*:*:*:*:*:*` |
 | [multimedia/Bento4](https://freshports.org/multimedia/Bento4) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bento4:bento4:*:*:*:*:*:*:*:*` |
 | [multimedia/dav1d](https://freshports.org/multimedia/dav1d) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:dav1d:*:*:*:*:*:*:*:*` |
+| [multimedia/deforaos-camera](https://freshports.org/multimedia/deforaos-camera) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:camera:*:*:*:*:*:*:*:*` |
 | [multimedia/dirac](https://freshports.org/multimedia/dirac) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diracgrid:dirac:*:*:*:*:*:*:*:*` |
 | [multimedia/flvmeta](https://freshports.org/multimedia/flvmeta) | earl@eeg3.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flvmeta:flvmeta:*:*:*:*:*:*:*:*` |
 | [multimedia/gpac-libgpac](https://freshports.org/multimedia/gpac-libgpac) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
