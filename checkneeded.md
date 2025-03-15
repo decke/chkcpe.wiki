@@ -1,4 +1,4 @@
-Date: Friday, 14-Mar-25 03:17:14 UTC
+Date: Saturday, 15-Mar-25 03:14:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -225,6 +225,7 @@ Date: Friday, 14-Mar-25 03:17:14 UTC
 | [devel/R-cran-msm](https://freshports.org/devel/R-cran-msm) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:marvalglobal:msm:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-uuid](https://freshports.org/devel/R-cran-uuid) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:satori:uuid:*:*:*:*:*:*:*:*` |
 | [devel/acme](https://freshports.org/devel/acme) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netgate:acme:*:*:*:*:*:*:*:*` |
+| [devel/air-go](https://freshports.org/devel/air-go) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:air:*:*:*:*:*:*:*:*` |
 | [devel/allegro](https://freshports.org/devel/allegro) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liballeg:allegro:*:*:*:*:*:*:*:*` |
 | [devel/allegro5](https://freshports.org/devel/allegro5) | kpedersen@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liballeg:allegro:*:*:*:*:*:*:*:*` |
 | [devel/android-tools](https://freshports.org/devel/android-tools) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:android_debug_bridge:*:*:*:*:*:*:*:*` |
