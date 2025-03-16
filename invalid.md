@@ -1,4 +1,4 @@
-Date: Saturday, 15-Mar-25 03:14:43 UTC
+Date: Sunday, 16-Mar-25 03:22:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -75,6 +75,7 @@ Date: Saturday, 15-Mar-25 03:14:43 UTC
 | [textproc/opensearch213](https://freshports.org/textproc/opensearch213) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.13.0:*:*:*:*:freebsd13:x64:1` |
 | [textproc/opensearch216](https://freshports.org/textproc/opensearch216) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.16.0:*:*:*:*:freebsd13:x64:0` |
 | [textproc/py-mistune0](https://freshports.org/textproc/py-mistune0) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mistune_project:mistune0:0.8.4:*:*:*:*:freebsd13:x64:2` |
+| [www/codeberg-pages-server](https://freshports.org/www/codeberg-pages-server) | orville@anislet.dev | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:codeberg-pages-server:codeberg-pages-server:6.2.1:*:*:*:*:freebsd13:x64:0` |
 | [www/dolibarr16](https://freshports.org/www/dolibarr16) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr16:dolibarr16:16.0.5:*:*:*:*:freebsd13:x64:0` |
 | [www/dolibarr17](https://freshports.org/www/dolibarr17) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr17:dolibarr17:17.0.4:*:*:*:*:freebsd13:x64:0` |
 | [www/dolibarr18](https://freshports.org/www/dolibarr18) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr18:dolibarr18:18.0.6:*:*:*:*:freebsd13:x64:0` |
