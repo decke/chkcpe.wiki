@@ -1,4 +1,4 @@
-Date: Sunday, 16-Mar-25 03:22:29 UTC
+Date: Monday, 17-Mar-25 03:21:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1139,6 +1139,7 @@ Date: Sunday, 16-Mar-25 03:22:29 UTC
 | [audio/xmmix](https://freshports.org/audio/xmmix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xmp](https://freshports.org/audio/xmp) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xoscope](https://freshports.org/audio/xoscope) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/xsynth](https://freshports.org/audio/xsynth) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xsynth-dssi](https://freshports.org/audio/xsynth-dssi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xuidesigner](https://freshports.org/audio/xuidesigner) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xwave](https://freshports.org/audio/xwave) | a0516@marimga.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1651,6 +1652,7 @@ Date: Sunday, 16-Mar-25 03:22:29 UTC
 | [cad/stm32flash](https://freshports.org/cad/stm32flash) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/sumo](https://freshports.org/cad/sumo) | enriquefynn@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/surelog](https://freshports.org/cad/surelog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/surfer](https://freshports.org/cad/surfer) | jbo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/svlint](https://freshports.org/cad/svlint) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/svls](https://freshports.org/cad/svls) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/sweethome3d](https://freshports.org/cad/sweethome3d) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Sunday, 16-Mar-25 03:22:29 UTC
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27219 more ports
+ 27228 more ports
