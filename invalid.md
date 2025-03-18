@@ -1,4 +1,4 @@
-Date: Monday, 17-Mar-25 03:21:13 UTC
+Date: Tuesday, 18-Mar-25 03:20:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -32,6 +32,7 @@ Date: Monday, 17-Mar-25 03:21:13 UTC
 | [filesystems/afuse](https://freshports.org/filesystems/afuse) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:afuse:afuse:0.5.0:*:*:*:*:freebsd13:x64:0` |
 | [games/luanti](https://freshports.org/games/luanti) | amdmi3@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:luanti:luanti:5.11.0:*:*:*:*:freebsd13:x64:0` |
 | [games/openbor7144](https://freshports.org/games/openbor7144) | jbeich@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openbor:openbor:7144:*:*:*:*:freebsd13:x64:1` |
+| [graphics/gdk-pixbuf-extra](https://freshports.org/graphics/gdk-pixbuf-extra) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-extra:0.1.0:*:*:*:*:freebsd13:x64:0` |
 | [graphics/gdk-pixbuf2-xlib](https://freshports.org/graphics/gdk-pixbuf2-xlib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-xlib:2.40.2:*:*:*:*:freebsd13:x64:1` |
 | [graphics/linux-rl9-graphene](https://freshports.org/graphics/linux-rl9-graphene) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:graphene:graphene:1.10.6:*:*:*:*:freebsd13:x64:0` |
 | [graphics/linux-rl9-sdl2_gfx](https://freshports.org/graphics/linux-rl9-sdl2_gfx) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libsdl:sdl2_gfx:1.0.4:*:*:*:*:freebsd13:x64:0` |
@@ -93,3 +94,4 @@ Date: Monday, 17-Mar-25 03:21:13 UTC
 | [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:14.0.7:*:*:*:*:freebsd13:x64:0` |
 | [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.5.5:*:*:*:*:freebsd13:x64:0` |
 | [x11-toolkits/linux-rl9-tk86](https://freshports.org/x11-toolkits/linux-rl9-tk86) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tk:tk:8.6.10:*:*:*:*:freebsd13:x64:0` |
+| [x11/ptyxis](https://freshports.org/x11/ptyxis) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:ptyxis:ptyxis:47.10:*:*:*:*:freebsd13:x64:0` |
