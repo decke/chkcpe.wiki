@@ -1,4 +1,4 @@
-Date: Friday, 21-Mar-25 03:21:20 UTC
+Date: Saturday, 22-Mar-25 03:18:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -836,6 +836,7 @@ Date: Friday, 21-Mar-25 03:21:20 UTC
 | [misc/air](https://freshports.org/misc/air) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:air:*:*:*:*:*:*:*:*` |
 | [misc/binbloom](https://freshports.org/misc/binbloom) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:quarkslab:binbloom:*:*:*:*:*:*:*:*` |
 | [misc/e2fsprogs-libuuid](https://freshports.org/misc/e2fsprogs-libuuid) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ext2_filesystems_utilities:e2fsprogs:*:*:*:*:*:*:*:*` |
+| [misc/fabric](https://freshports.org/misc/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
 | [misc/lesspipe](https://freshports.org/misc/lesspipe) | slaven@rezic.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lesspipe_project:lesspipe:*:*:*:*:*:*:*:*` |
 | [misc/librepo](https://freshports.org/misc/librepo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm:librepo:*:*:*:*:*:*:*:*` |
 | [misc/lightgbm](https://freshports.org/misc/lightgbm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:lightgbm:*:*:*:*:*:*:*:*` |
@@ -1161,6 +1162,7 @@ Date: Friday, 21-Mar-25 03:21:20 UTC
 | [sysutils/cluster-glue](https://freshports.org/sysutils/cluster-glue) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clusterlabs:cluster_glue:*:*:*:*:*:*:*:*` |
 | [sysutils/cpu-microcode-amd](https://freshports.org/sysutils/cpu-microcode-amd) | jrm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:microcode:*:*:*:*:*:*:*:*` |
 | [sysutils/cpu-microcode-rc](https://freshports.org/sysutils/cpu-microcode-rc) | jrm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:microcode:*:*:*:*:*:*:*:*` |
+| [sysutils/digdag](https://freshports.org/sysutils/digdag) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:treasuredata:digdag:*:*:*:*:*:*:*:*` |
 | [sysutils/docker-registry](https://freshports.org/sysutils/docker-registry) | freebsd@yapsoft.it | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:docker:docker_registry:*:*:*:*:*:*:*:*` |
 | [sysutils/fluent-bit](https://freshports.org/sysutils/fluent-bit) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:treasuredata:fluent_bit:*:*:*:*:*:*:*:*` |
 | [sysutils/ganglia-monitor-core](https://freshports.org/sysutils/ganglia-monitor-core) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ganglia:ganglia:*:*:*:*:*:*:*:*` |
