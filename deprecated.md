@@ -1,4 +1,4 @@
-Date: Saturday, 22-Mar-25 03:18:31 UTC
+Date: Sunday, 23-Mar-25 03:25:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -27,7 +27,6 @@ Date: Saturday, 22-Mar-25 03:18:31 UTC
 | [www/py-aiohttp-session](https://freshports.org/www/py-aiohttp-session) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-fastapi](https://freshports.org/www/py-fastapi) | wen@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [www/sogo-activesync](https://freshports.org/www/sogo-activesync) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish7](https://freshports.org/www/varnish7) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/w3m-img](https://freshports.org/www/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [x11/libXpm](https://freshports.org/x11/libXpm) | x11@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
