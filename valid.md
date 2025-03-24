@@ -1,4 +1,4 @@
-Date: Sunday, 23-Mar-25 03:25:38 UTC
+Date: Monday, 24-Mar-25 03:25:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -208,7 +208,7 @@ Date: Sunday, 23-Mar-25 03:25:38 UTC
 | [databases/firebird40-client](https://freshports.org/databases/firebird40-client) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:firebirdsql:firebird:4.0.5:*:*:*:*:freebsd13:x64:1` |
 | [databases/firebird40-server](https://freshports.org/databases/firebird40-server) | acm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:firebirdsql:firebird:4.0.5:*:*:*:*:freebsd13:x64:1` |
 | [databases/freetds](https://freshports.org/databases/freetds) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freetds:freetds:1.4.26:*:*:*:*:freebsd13:x64:0` |
-| [databases/freetds-devel](https://freshports.org/databases/freetds-devel) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freetds:freetds:1.4.413:*:*:*:*:freebsd13:x64:0` |
+| [databases/freetds-devel](https://freshports.org/databases/freetds-devel) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freetds:freetds:1.4.415:*:*:*:*:freebsd13:x64:0` |
 | [databases/geoserver-mysql-plugin](https://freshports.org/databases/geoserver-mysql-plugin) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:osgeo:geoserver:2.26.0:*:*:*:*:freebsd13:x64:0` |
 | [databases/gnats4](https://freshports.org/databases/gnats4) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:gnats:4.1.0:*:*:*:*:freebsd13:x64:25` |
 | [databases/influxdb](https://freshports.org/databases/influxdb) | driesm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:influxdata:influxdb:1.8.10:*:*:*:*:freebsd13:x64:26` |
@@ -1437,7 +1437,6 @@ Date: Sunday, 23-Mar-25 03:25:38 UTC
 | [net/bird3](https://freshports.org/net/bird3) | olivier@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nic:bird:3.0.0:*:*:*:*:freebsd13:x64:0` |
 | [net/c3270](https://freshports.org/net/c3270) | kbowling@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:paul_mattes:x3270:4.3:*:*:*:*:freebsd13:x64:1` |
 | [net/chrony-lite](https://freshports.org/net/chrony-lite) | decke@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tuxfamily:chrony:4.6.1:*:*:*:*:freebsd13:x64:1` |
-| [net/clash](https://freshports.org/net/clash) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:clash_project:clash:1.18.0:*:*:*:*:freebsd13:x64:9` |
 | [net/cloudflared](https://freshports.org/net/cloudflared) | egypcio@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cloudflare:cloudflared:2023.10.0:*:*:*:*:freebsd13:x64:2` |
 | [net/concourse-fly](https://freshports.org/net/concourse-fly) | dumbbell@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pivotal_software:concourse:6.7.1:*:*:*:*:freebsd13:x64:23` |
 | [net/corosync2](https://freshports.org/net/corosync2) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:corosync:corosync:2.4.6:*:*:*:*:freebsd13:x64:1` |
@@ -2003,5 +2002,6 @@ Date: Sunday, 23-Mar-25 03:25:38 UTC
 | [textproc/php83-simplexml](https://freshports.org/textproc/php83-simplexml) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.19:*:*:*:*:freebsd13:x64:0` |
 | [textproc/php83-xml](https://freshports.org/textproc/php83-xml) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.19:*:*:*:*:freebsd13:x64:0` |
 | [textproc/php83-xmlreader](https://freshports.org/textproc/php83-xmlreader) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.19:*:*:*:*:freebsd13:x64:0` |
+| [textproc/php83-xmlwriter](https://freshports.org/textproc/php83-xmlwriter) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.19:*:*:*:*:freebsd13:x64:0` |
 
- 425 more ports
+ 424 more ports
