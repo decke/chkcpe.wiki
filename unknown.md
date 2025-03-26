@@ -1,4 +1,4 @@
-Date: Tuesday, 25-Mar-25 03:21:55 UTC
+Date: Wednesday, 26-Mar-25 03:21:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1573,7 +1573,7 @@ Date: Tuesday, 25-Mar-25 03:21:55 UTC
 | [cad/hs-verismith](https://freshports.org/cad/hs-verismith) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ifcopenshell](https://freshports.org/cad/ifcopenshell) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/impact](https://freshports.org/cad/impact) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/irsim](https://freshports.org/cad/irsim) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/irsim](https://freshports.org/cad/irsim) | alster@vinterdalen.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/iverilog](https://freshports.org/cad/iverilog) | kbowling@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/k40-whisperer](https://freshports.org/cad/k40-whisperer) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/kicad-doc](https://freshports.org/cad/kicad-doc) | cmt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 25-Mar-25 03:21:55 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27233 more ports
+ 27235 more ports
