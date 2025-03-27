@@ -1,4 +1,4 @@
-Date: Wednesday, 26-Mar-25 03:21:15 UTC
+Date: Thursday, 27-Mar-25 03:21:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -603,6 +603,7 @@ Date: Wednesday, 26-Mar-25 03:21:15 UTC
 | [audio/gtultra](https://freshports.org/audio/gtultra) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/guidoar](https://freshports.org/audio/guidoar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/guidolib](https://freshports.org/audio/guidolib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/guitarix-lv2](https://freshports.org/audio/guitarix-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gula-plugins-lv2](https://freshports.org/audio/gula-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/guspat](https://freshports.org/audio/guspat) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gvolwheel](https://freshports.org/audio/gvolwheel) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -813,6 +814,7 @@ Date: Wednesday, 26-Mar-25 03:21:15 UTC
 | [audio/ncpamixer](https://freshports.org/audio/ncpamixer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ncspot](https://freshports.org/audio/ncspot) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/netease-music-tui](https://freshports.org/audio/netease-music-tui) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/neuralrack-lv2](https://freshports.org/audio/neuralrack-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/noise-repellent-lv2](https://freshports.org/audio/noise-repellent-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/noise-suppression-for-voice-lv2](https://freshports.org/audio/noise-suppression-for-voice-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/normalize](https://freshports.org/audio/normalize) | alex@fafula.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Wednesday, 26-Mar-25 03:21:15 UTC
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27235 more ports
+ 27241 more ports
