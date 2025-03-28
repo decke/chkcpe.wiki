@@ -1,4 +1,4 @@
-Date: Thursday, 27-Mar-25 03:21:40 UTC
+Date: Friday, 28-Mar-25 03:23:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -971,6 +971,7 @@ Date: Thursday, 27-Mar-25 03:21:40 UTC
 | [audio/qtractor](https://freshports.org/audio/qtractor) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/quimup](https://freshports.org/audio/quimup) | cmangin@arobas.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qxgedit](https://freshports.org/audio/qxgedit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/ratatouille-lv2](https://freshports.org/audio/ratatouille-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/raul](https://freshports.org/audio/raul) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rawrec](https://freshports.org/audio/rawrec) | antonfb@hesiod.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/re](https://freshports.org/audio/re) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 27-Mar-25 03:21:40 UTC
 | [comms/wy60](https://freshports.org/comms/wy60) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27241 more ports
+ 27242 more ports
