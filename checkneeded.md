@@ -1,4 +1,4 @@
-Date: Friday, 28-Mar-25 03:23:25 UTC
+Date: Saturday, 29-Mar-25 03:19:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -202,10 +202,10 @@ Date: Friday, 28-Mar-25 03:23:25 UTC
 | [databases/tcl-sqlite3](https://freshports.org/databases/tcl-sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
 | [databases/trilogy](https://freshports.org/databases/trilogy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trilogy_project:trilogy:*:*:*:*:*:*:*:*` |
 | [deskutils/baobab](https://freshports.org/deskutils/baobab) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:baobab_project:baobab:*:*:*:*:*:*:*:*` |
-| [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
+| [deskutils/calendar](https://freshports.org/deskutils/calendar) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/cherrytree](https://freshports.org/deskutils/cherrytree) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cherrytree_project:cherrytree:*:*:*:*:*:*:*:*` |
 | [deskutils/deforaos-notes](https://freshports.org/deskutils/deforaos-notes) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hcltech:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:notes:*:*:*:*:*:*:*:*` |
-| [deskutils/elementary-calendar](https://freshports.org/deskutils/elementary-calendar) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
+| [deskutils/elementary-calendar](https://freshports.org/deskutils/elementary-calendar) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [deskutils/gnustep-wrapper](https://freshports.org/deskutils/gnustep-wrapper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [deskutils/havoc](https://freshports.org/deskutils/havoc) | manu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:havocframework:havoc:*:*:*:*:*:*:*:*` |
 | [deskutils/health](https://freshports.org/deskutils/health) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:health:*:*:*:*:*:*:*:*` |
@@ -324,7 +324,7 @@ Date: Friday, 28-Mar-25 03:23:25 UTC
 | [devel/ncurses](https://freshports.org/devel/ncurses) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ncurses_project:ncurses:*:*:*:*:*:*:*:*` |
 | [devel/ninja](https://freshports.org/devel/ninja) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:itrsgroup:ninja:*:*:*:*:*:*:*:*` `cpe:2.3:a:ninjaframework:ninja:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-base](https://freshports.org/devel/ocaml-base) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
-| [devel/ocaml-calendar](https://freshports.org/devel/ocaml-calendar) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
+| [devel/ocaml-calendar](https://freshports.org/devel/ocaml-calendar) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-curses](https://freshports.org/devel/ocaml-curses) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:curses_project:curses:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-fmt](https://freshports.org/devel/ocaml-fmt) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fmt:fmt:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-logs](https://freshports.org/devel/ocaml-logs) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ethercreative:logs:*:*:*:*:*:*:*:*` |
@@ -798,7 +798,7 @@ Date: Friday, 28-Mar-25 03:23:25 UTC
 | [mail/php82-imap](https://freshports.org/mail/php82-imap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [mail/phplist](https://freshports.org/mail/phplist) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tincan:phplist:*:*:*:*:*:*:*:*` |
 | [mail/qmail](https://freshports.org/mail/qmail) | erdgeist@erdgeist.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frederik_vermeulen:netqmail:*:*:*:*:*:*:*:*` |
-| [mail/roundcube-calendar-kolab](https://freshports.org/mail/roundcube-calendar-kolab) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
+| [mail/roundcube-calendar-kolab](https://freshports.org/mail/roundcube-calendar-kolab) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discourse:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:calendar:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:calendar:*:*:*:*:*:*:*:*` |
 | [mail/sendmail](https://freshports.org/mail/sendmail) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eric_allman:sendmail:*:*:*:*:*:*:*:*` |
 | [mail/spamassassin](https://freshports.org/mail/spamassassin) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spamassassin:spamassassin:*:*:*:*:*:*:*:*` |
 | [mail/squirrelmail-notes-plugin](https://freshports.org/mail/squirrelmail-notes-plugin) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` |
