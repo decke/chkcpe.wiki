@@ -1,4 +1,4 @@
-Date: Sunday, 30-Mar-25 03:29:16 UTC
+Date: Tuesday, 01-Apr-25 03:35:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1738,7 +1738,6 @@ Date: Sunday, 30-Mar-25 03:29:16 UTC
 | [chinese/linux-wps-office-zh_CN](https://freshports.org/chinese/linux-wps-office-zh_CN) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/lunar](https://freshports.org/chinese/lunar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/moettf](https://freshports.org/chinese/moettf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/muni](https://freshports.org/chinese/muni) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/opencc](https://freshports.org/chinese/opencc) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/opendesktop-fonts](https://freshports.org/chinese/opendesktop-fonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/oto](https://freshports.org/chinese/oto) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Sunday, 30-Mar-25 03:29:16 UTC
 | [comms/wy60](https://freshports.org/comms/wy60) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27256 more ports
+ 27196 more ports
