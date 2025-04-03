@@ -1,4 +1,4 @@
-Date: Wednesday, 02-Apr-25 03:23:23 UTC
+Date: Thursday, 03-Apr-25 03:21:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -20,6 +20,7 @@ Date: Wednesday, 02-Apr-25 03:23:23 UTC
 | [sysutils/puppet7](https://freshports.org/sysutils/puppet7) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet8](https://freshports.org/sysutils/puppet8) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [textproc/flex](https://freshports.org/textproc/flex) | mandree@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [textproc/xstream](https://freshports.org/textproc/xstream) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/darkhttpd](https://freshports.org/www/darkhttpd) | henrichhartzer@tuta.io | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/mod_auth_openidc](https://freshports.org/www/mod_auth_openidc) | zi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
