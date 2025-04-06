@@ -1,4 +1,4 @@
-Date: Saturday, 05-Apr-25 03:19:33 UTC
+Date: Sunday, 06-Apr-25 03:27:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -432,6 +432,7 @@ Date: Saturday, 05-Apr-25 03:19:33 UTC
 | [devel/py-unearth](https://freshports.org/devel/py-unearth) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frostming:unearth:*:*:*:*:*:*:*:*` |
 | [devel/py-virtualenv](https://freshports.org/devel/py-virtualenv) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:virtualenv:*:*:*:*:*:*:*:*` |
 | [devel/py-wheel](https://freshports.org/devel/py-wheel) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wheel_project:wheel:*:*:*:*:*:*:*:*` |
+| [devel/py-wheel044](https://freshports.org/devel/py-wheel044) | vishwin@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wheel_project:wheel:*:*:*:*:*:*:*:*` |
 | [devel/py-xdg](https://freshports.org/devel/py-xdg) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:pyxdg:*:*:*:*:*:*:*:*` |
 | [devel/pycdc](https://freshports.org/devel/pycdc) | tiago.gasiba@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pycdc_project:pycdc:*:*:*:*:*:*:*:*` |
 | [devel/pycharm-ce](https://freshports.org/devel/pycharm-ce) | jonc@chen.org.nz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:pycharm:*:*:*:*:*:*:*:*` |
@@ -924,7 +925,7 @@ Date: Saturday, 05-Apr-25 03:19:33 UTC
 | [net-p2p/ktorrent](https://freshports.org/net-p2p/ktorrent) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joris_guisson:ktorrent:*:*:*:*:*:*:*:*` `cpe:2.3:a:ktorrent:ktorrent:*:*:*:*:*:*:*:*` |
 | [net-p2p/libtorrent-rasterbar](https://freshports.org/net-p2p/libtorrent-rasterbar) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rasterbar_software:libtorrent:*:*:*:*:*:*:*:*` |
 | [net-p2p/minder](https://freshports.org/net-p2p/minder) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:minder:*:*:*:*:*:*:*:*` |
-| [net-p2p/monero-cli](https://freshports.org/net-p2p/monero-cli) | alexander@perechnev.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getmonero:monero:*:*:*:*:*:*:*:*` |
+| [net-p2p/monero-cli](https://freshports.org/net-p2p/monero-cli) | alex.perechnev@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getmonero:monero:*:*:*:*:*:*:*:*` |
 | [net-p2p/py-libtorrent-rasterbar](https://freshports.org/net-p2p/py-libtorrent-rasterbar) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rasterbar_software:libtorrent:*:*:*:*:*:*:*:*` |
 | [net-p2p/warpinator](https://freshports.org/net-p2p/warpinator) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxmint:warpinator:*:*:*:*:*:*:*:*` |
 | [net/6tunnel](https://freshports.org/net/6tunnel) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:6tunnel_project:6tunnel:*:*:*:*:*:*:*:*` |
@@ -1037,6 +1038,7 @@ Date: Saturday, 05-Apr-25 03:19:33 UTC
 | [science/conduit](https://freshports.org/science/conduit) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:conduit:conduit:*:*:*:*:*:*:*:*` |
 | [science/dirac](https://freshports.org/science/dirac) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diracgrid:dirac:*:*:*:*:*:*:*:*` |
 | [science/dssp](https://freshports.org/science/dssp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teradata:dssp:*:*:*:*:*:*:*:*` |
+| [science/dvc](https://freshports.org/science/dvc) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trcore:dvc:*:*:*:*:*:*:*:*` |
 | [science/hdf5](https://freshports.org/science/hdf5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` `cpe:2.3:a:hdfgroup:hdf5:*:*:*:*:*:*:*:*` |
 | [science/nest](https://freshports.org/science/nest) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nestjs:nest:*:*:*:*:*:*:*:*` |
 | [science/octopus](https://freshports.org/science/octopus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hongmaple:octopus:*:*:*:*:*:*:*:*` |
