@@ -1,4 +1,4 @@
-Date: Sunday, 06-Apr-25 03:27:56 UTC
+Date: Monday, 07-Apr-25 03:27:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1327,6 +1327,7 @@ Date: Sunday, 06-Apr-25 03:27:56 UTC
 | [biology/erminej](https://freshports.org/biology/erminej) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/exonerate](https://freshports.org/biology/exonerate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasda](https://freshports.org/biology/fasda) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/fasda-utils](https://freshports.org/biology/fasda-utils) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasta](https://freshports.org/biology/fasta) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasta3](https://freshports.org/biology/fasta3) | wendell@bsd.com.br | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastahack](https://freshports.org/biology/fastahack) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 06-Apr-25 03:27:56 UTC
 | [comms/wy60](https://freshports.org/comms/wy60) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27189 more ports
+ 27190 more ports
