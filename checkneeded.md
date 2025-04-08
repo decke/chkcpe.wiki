@@ -1,4 +1,4 @@
-Date: Monday, 07-Apr-25 03:27:13 UTC
+Date: Tuesday, 08-Apr-25 03:22:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -383,6 +383,7 @@ Date: Monday, 07-Apr-25 03:27:13 UTC
 | [devel/py-aniso8601](https://freshports.org/devel/py-aniso8601) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aniso8601_project:aniso8601:*:*:*:*:*:*:*:*` |
 | [devel/py-aniso86016](https://freshports.org/devel/py-aniso86016) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aniso8601_project:aniso8601:*:*:*:*:*:*:*:*` |
 | [devel/py-ariadne](https://freshports.org/devel/py-ariadne) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:muze:ariadne:*:*:*:*:*:*:*:*` |
+| [devel/py-attr](https://freshports.org/devel/py-attr) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:attr_project:attr:*:*:*:*:*:*:*:*` |
 | [devel/py-attrs](https://freshports.org/devel/py-attrs) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:attrs_project:attrs:*:*:*:*:*:*:*:*` |
 | [devel/py-buildbot-console-view](https://freshports.org/devel/py-buildbot-console-view) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
 | [devel/py-buildbot-grid-view](https://freshports.org/devel/py-buildbot-grid-view) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*` |
