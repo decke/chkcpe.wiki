@@ -1,4 +1,4 @@
-Date: Tuesday, 08-Apr-25 03:22:53 UTC
+Date: Wednesday, 09-Apr-25 03:24:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -78,7 +78,7 @@ Date: Tuesday, 08-Apr-25 03:22:53 UTC
 | [benchmarks/netperf](https://freshports.org/benchmarks/netperf) | marius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netperf:netperf:*:*:*:*:*:*:*:*` |
 | [benchmarks/plow](https://freshports.org/benchmarks/plow) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plow_project:plow:*:*:*:*:*:*:*:*` |
 | [benchmarks/postal](https://freshports.org/benchmarks/postal) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:postalserver:postal:*:*:*:*:*:*:*:*` |
-| [biology/bifrost](https://freshports.org/biology/bifrost) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:arm:bifrost:*:*:*:*:*:*:*:*` `cpe:2.3:a:xbifrost:bifrost:*:*:*:*:*:*:*:*` |
+| [biology/bifrost](https://freshports.org/biology/bifrost) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xbifrost:bifrost:*:*:*:*:*:*:*:*` |
 | [cad/admesh](https://freshports.org/cad/admesh) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` |
 | [cad/freecad](https://freshports.org/cad/freecad) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freecadweb:freecad:*:*:*:*:*:*:*:*` |
 | [cad/gtkwave](https://freshports.org/cad/gtkwave) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tonybybell:gtkwave:*:*:*:*:*:*:*:*` |
