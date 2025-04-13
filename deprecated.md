@@ -1,8 +1,9 @@
-Date: Saturday, 12-Apr-25 03:20:50 UTC
+Date: Sunday, 13-Apr-25 04:29:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/lrzip](https://freshports.org/archivers/lrzip) | delphij@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [archivers/upx](https://freshports.org/archivers/upx) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [audio/mp3gain](https://freshports.org/audio/mp3gain) | dinoex@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/hub](https://freshports.org/devel/hub) | egypcio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
