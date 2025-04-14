@@ -1,4 +1,4 @@
-Date: Sunday, 13-Apr-25 04:29:07 UTC
+Date: Monday, 14-Apr-25 03:30:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1013,7 +1013,7 @@ Date: Sunday, 13-Apr-25 04:29:07 UTC
 | [audio/shairport-sync](https://freshports.org/audio/shairport-sync) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sherlock-lv2](https://freshports.org/audio/sherlock-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/shntool](https://freshports.org/audio/shntool) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/shortwave](https://freshports.org/audio/shortwave) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/shortwave](https://freshports.org/audio/shortwave) | decke@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sidplayer](https://freshports.org/audio/sidplayer) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sidplayfp](https://freshports.org/audio/sidplayfp) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/simplemod](https://freshports.org/audio/simplemod) | xi@borderworlds.dk | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
