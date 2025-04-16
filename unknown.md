@@ -1,4 +1,4 @@
-Date: Tuesday, 15-Apr-25 03:28:03 UTC
+Date: Wednesday, 16-Apr-25 03:27:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -278,7 +278,7 @@ Date: Tuesday, 15-Apr-25 03:28:03 UTC
 | [astro/kosmorro](https://freshports.org/astro/kosmorro) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/kstars](https://freshports.org/astro/kstars) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/libgal](https://freshports.org/astro/libgal) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/libnova](https://freshports.org/astro/libnova) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/libnova](https://freshports.org/astro/libnova) | alster@vinterdalen.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/libosmium](https://freshports.org/astro/libosmium) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/libosmpbf](https://freshports.org/astro/libosmpbf) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/luna](https://freshports.org/astro/luna) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 15-Apr-25 03:28:03 UTC
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27201 more ports
+ 27200 more ports
