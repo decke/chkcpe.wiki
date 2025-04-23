@@ -1,4 +1,4 @@
-Date: Tuesday, 22-Apr-25 03:26:17 UTC
+Date: Wednesday, 23-Apr-25 03:26:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -234,7 +234,7 @@ Date: Tuesday, 22-Apr-25 03:26:17 UTC
 | [databases/metabase](https://freshports.org/databases/metabase) | daniel@morante.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:metabase:metabase:0.41.5:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb50](https://freshports.org/databases/mongodb50) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:5.0.31:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb60](https://freshports.org/databases/mongodb60) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:6.0.21:*:*:*:*:freebsd13:x64:0` |
-| [databases/mongodb70](https://freshports.org/databases/mongodb70) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:7.0.17:*:*:*:*:freebsd13:x64:0` |
+| [databases/mongodb70](https://freshports.org/databases/mongodb70) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:7.0.18:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb80](https://freshports.org/databases/mongodb80) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:8.0.6:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql-connector-j](https://freshports.org/databases/mysql-connector-j) | ultima@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql_connector_j:9.0.0:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql84-client](https://freshports.org/databases/mysql84-client) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql:8.4.3:*:*:*:*:freebsd13:x64:1` |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 22-Apr-25 03:26:17 UTC
 | [textproc/php83-xsl](https://freshports.org/textproc/php83-xsl) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.20:*:*:*:*:freebsd13:x64:0` |
 | [textproc/php84-ctype](https://freshports.org/textproc/php84-ctype) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.4.6:*:*:*:*:freebsd13:x64:0` |
 
- 424 more ports
+ 425 more ports
