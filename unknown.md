@@ -1,4 +1,4 @@
-Date: Thursday, 24-Apr-25 03:28:27 UTC
+Date: Friday, 25-Apr-25 03:28:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 24-Apr-25 03:28:27 UTC
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27209 more ports
+ 27207 more ports
