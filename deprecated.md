@@ -1,4 +1,4 @@
-Date: Friday, 25-Apr-25 03:28:34 UTC
+Date: Saturday, 26-Apr-25 03:22:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -32,4 +32,5 @@ Date: Friday, 25-Apr-25 03:28:34 UTC
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish7](https://freshports.org/www/varnish7) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/w3m-img](https://freshports.org/www/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [x11/kitty](https://freshports.org/x11/kitty) | nivit@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [x11/libXpm](https://freshports.org/x11/libXpm) | x11@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
