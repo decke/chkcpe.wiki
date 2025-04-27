@@ -1,4 +1,4 @@
-Date: Saturday, 26-Apr-25 03:22:10 UTC
+Date: Sunday, 27-Apr-25 03:31:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -302,7 +302,7 @@ Date: Saturday, 26-Apr-25 03:22:10 UTC
 | [devel/libosinfo](https://freshports.org/devel/libosinfo) | novel@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libosinfo:libosinfo:*:*:*:*:*:*:*:*` `cpe:2.3:a:libosinfo:libosinfo:*:*:*:*:*:*:*:*` |
 | [devel/librest](https://freshports.org/devel/librest) | cmt@burggraben.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plone:rest:*:*:*:*:*:*:*:*` |
 | [devel/libtextstyle](https://freshports.org/devel/libtextstyle) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gettext:*:*:*:*:*:*:*:*` |
-| [devel/libuv](https://freshports.org/devel/libuv) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libuv_project:libuv:*:*:*:*:*:*:*:*` |
+| [devel/libuv](https://freshports.org/devel/libuv) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libuv_project:libuv:*:*:*:*:*:*:*:*` |
 | [devel/libvirt](https://freshports.org/devel/libvirt) | novel@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvirt:libvirt:*:*:*:*:*:*:*:*` |
 | [devel/linux-c7-devtools](https://freshports.org/devel/linux-c7-devtools) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
 | [devel/linux-c7-libgfortran](https://freshports.org/devel/linux-c7-libgfortran) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gcc:*:*:*:*:*:*:*:*` |
@@ -941,6 +941,7 @@ Date: Saturday, 26-Apr-25 03:22:10 UTC
 | [net/dpdk](https://freshports.org/net/dpdk) | bruce.richardson@intel.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dpdk:data_plane_development_kit:*:*:*:*:*:*:*:*` |
 | [net/freeswitch](https://freshports.org/net/freeswitch) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:signalwire:freeswitch:*:*:*:*:*:*:*:*` |
 | [net/gamenetworkingsockets](https://freshports.org/net/gamenetworkingsockets) | kpedersen@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:valvesoftware:game_networking_sockets:*:*:*:*:*:*:*:*` |
+| [net/gobgp](https://freshports.org/net/gobgp) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osrg:gobgp:*:*:*:*:*:*:*:*` |
 | [net/keycloak](https://freshports.org/net/keycloak) | freebsd@rheinwolf.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keycloak:keycloak:*:*:*:*:*:*:*:*` |
 | [net/krill](https://freshports.org/net/krill) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nlnetlabs:krill:*:*:*:*:*:*:*:*` |
 | [net/kube-controller-manager](https://freshports.org/net/kube-controller-manager) | loic.blot@unix-experience.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |

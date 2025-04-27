@@ -1,4 +1,4 @@
-Date: Saturday, 26-Apr-25 03:22:10 UTC
+Date: Sunday, 27-Apr-25 03:31:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -235,7 +235,7 @@ Date: Saturday, 26-Apr-25 03:22:10 UTC
 | [databases/mongodb50](https://freshports.org/databases/mongodb50) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:5.0.31:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb60](https://freshports.org/databases/mongodb60) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:6.0.22:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb70](https://freshports.org/databases/mongodb70) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:7.0.18:*:*:*:*:freebsd13:x64:0` |
-| [databases/mongodb80](https://freshports.org/databases/mongodb80) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:8.0.6:*:*:*:*:freebsd13:x64:0` |
+| [databases/mongodb80](https://freshports.org/databases/mongodb80) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:8.0.7:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql-connector-j](https://freshports.org/databases/mysql-connector-j) | ultima@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql_connector_j:9.0.0:*:*:*:*:freebsd13:x64:0` |
 | [databases/mysql84-client](https://freshports.org/databases/mysql84-client) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql:8.4.3:*:*:*:*:freebsd13:x64:1` |
 | [databases/mysql84-server](https://freshports.org/databases/mysql84-server) | joneum@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:oracle:mysql:8.4.3:*:*:*:*:freebsd13:x64:1` |
@@ -395,7 +395,7 @@ Date: Saturday, 26-Apr-25 03:22:10 UTC
 | [devel/distcc](https://freshports.org/devel/distcc) | laurent.chardon@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:distcc:distcc:3.4:*:*:*:*:freebsd13:x64:2` |
 | [devel/doxygen](https://freshports.org/devel/doxygen) | fluffy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:doxygen:doxygen:1.9.6:*:*:*:*:freebsd13:x64:2` |
 | [devel/electron32](https://freshports.org/devel/electron32) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:32.3.3:*:*:*:*:freebsd13:x64:3` |
-| [devel/electron33](https://freshports.org/devel/electron33) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:33.4.9:*:*:*:*:freebsd13:x64:0` |
+| [devel/electron33](https://freshports.org/devel/electron33) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:33.4.10:*:*:*:*:freebsd13:x64:0` |
 | [devel/electron34](https://freshports.org/devel/electron34) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:34.5.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/electron35](https://freshports.org/devel/electron35) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:35.2.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/elfutils](https://freshports.org/devel/elfutils) | cem@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:elfutils_project:elfutils:0.187:*:*:*:*:freebsd13:x64:2` |
@@ -790,7 +790,7 @@ Date: Saturday, 26-Apr-25 03:22:10 UTC
 | [dns/libidn](https://freshports.org/dns/libidn) | gaod@hychen.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:libidn:1.43:*:*:*:*:freebsd13:x64:0` |
 | [dns/libmicrodns](https://freshports.org/dns/libmicrodns) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:videolabs:libmicrodns:0.2.0:*:*:*:*:freebsd13:x64:0` |
 | [dns/mDNSResponder_nss](https://freshports.org/dns/mDNSResponder_nss) | mazhe@alkumuna.eu | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apple:mdnsresponder:2559.80.8:*:*:*:*:freebsd13:x64:0` |
-| [dns/nsd](https://freshports.org/dns/nsd) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nlnetlabs:nsd:4.11.1:*:*:*:*:freebsd13:x64:0` |
+| [dns/nsd](https://freshports.org/dns/nsd) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nlnetlabs:nsd:4.12.0:*:*:*:*:freebsd13:x64:0` |
 | [dns/opendnssec2](https://freshports.org/dns/opendnssec2) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opendnssec:opendnssec:2.1.14:*:*:*:*:freebsd13:x64:0` |
 | [dns/openresolv](https://freshports.org/dns/openresolv) | driesm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openresolv_project:openresolv:3.14.0:*:*:*:*:freebsd13:x64:0` |
 | [dns/p5-DNS-Ldns](https://freshports.org/dns/p5-DNS-Ldns) | jaap@NLnetLabs.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nlnetlabs:ldns:1.8.4:*:*:*:*:freebsd13:x64:0` |
@@ -809,7 +809,7 @@ Date: Saturday, 26-Apr-25 03:22:10 UTC
 | [editors/jedit](https://freshports.org/editors/jedit) | danilo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jedit:jedit:5.7.0:*:*:*:*:freebsd13:x64:0` |
 | [editors/kile](https://freshports.org/editors/kile) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:kile:kile:3.0.b4:*:*:*:*:freebsd13:x64:2` |
 | [editors/libreoffice](https://freshports.org/editors/libreoffice) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libreoffice:libreoffice:25.2.2.2:*:*:*:*:freebsd13:x64:1` |
-| [editors/neovim](https://freshports.org/editors/neovim) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:neovim:neovim:0.11.0:*:*:*:*:freebsd13:x64:0` |
+| [editors/neovim](https://freshports.org/editors/neovim) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:neovim:neovim:0.11.1:*:*:*:*:freebsd13:x64:0` |
 | [editors/openoffice-4](https://freshports.org/editors/openoffice-4) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:openoffice:4.1.15:*:*:*:*:freebsd13:x64:5` |
 | [editors/openoffice-devel](https://freshports.org/editors/openoffice-devel) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:openoffice:4.2.1731847285:*:*:*:*:freebsd13:x64:4` |
 | [editors/pico-alpine](https://freshports.org/editors/pico-alpine) | mbeis@xs4all.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:alpine_project:alpine:2.26:*:*:*:*:freebsd13:x64:3` |
