@@ -1,4 +1,4 @@
-Date: Thursday, 01-May-25 03:39:24 UTC
+Date: Friday, 02-May-25 03:30:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1602,7 +1602,7 @@ Date: Thursday, 01-May-25 03:39:24 UTC
 | [cad/magic](https://freshports.org/cad/magic) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/meshdev](https://freshports.org/cad/meshdev) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/meshlab](https://freshports.org/cad/meshlab) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/netgen](https://freshports.org/cad/netgen) | stephen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/netgen](https://freshports.org/cad/netgen) | alster@vinterdalen.se | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/netgen-lvs](https://freshports.org/cad/netgen-lvs) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ngspice_rework](https://freshports.org/cad/ngspice_rework) | kevinz5000@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/nvc](https://freshports.org/cad/nvc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 01-May-25 03:39:24 UTC
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27219 more ports
+ 27220 more ports

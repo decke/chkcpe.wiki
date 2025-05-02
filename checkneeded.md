@@ -1,4 +1,4 @@
-Date: Thursday, 01-May-25 03:39:24 UTC
+Date: Friday, 02-May-25 03:30:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -619,7 +619,7 @@ Date: Thursday, 01-May-25 03:39:24 UTC
 | [graphics/flif](https://freshports.org/graphics/flif) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flif:free_lossless_image_format:*:*:*:*:*:*:*:*` |
 | [graphics/gdal](https://freshports.org/graphics/gdal) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gdal:gdal:*:*:*:*:*:*:*:*` |
 | [graphics/gdk-pixbuf2](https://freshports.org/graphics/gdk-pixbuf2) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gdkpixbuf:*:*:*:*:*:*:*:*` |
-| [graphics/geoserver](https://freshports.org/graphics/geoserver) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*` |
+| [graphics/geoserver](https://freshports.org/graphics/geoserver) | jbo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*` |
 | [graphics/gimp-app](https://freshports.org/graphics/gimp-app) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_gimp_team:gimp:*:*:*:*:*:*:*:*` |
 | [graphics/gimp-jxl-plugin](https://freshports.org/graphics/gimp-jxl-plugin) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jpeg:jpeg_xl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libjxl_project:libjxl:*:*:*:*:*:*:*:*` |
 | [graphics/gtk-update-icon-cache](https://freshports.org/graphics/gtk-update-icon-cache) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gtk:*:*:*:*:*:*:*:*` `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
