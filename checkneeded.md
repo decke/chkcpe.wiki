@@ -1,4 +1,4 @@
-Date: Saturday, 03-May-25 03:26:52 UTC
+Date: Sunday, 04-May-25 03:40:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -632,10 +632,7 @@ Date: Saturday, 03-May-25 03:26:52 UTC
 | [graphics/libpotrace](https://freshports.org/graphics/libpotrace) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:potrace_project:potrace:*:*:*:*:*:*:*:*` |
 | [graphics/libwmf](https://freshports.org/graphics/libwmf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:francis_james_franklin:libwmf:*:*:*:*:*:*:*:*` |
 | [graphics/linux-c7-gdk-pixbuf2](https://freshports.org/graphics/linux-c7-gdk-pixbuf2) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gdkpixbuf:*:*:*:*:*:*:*:*` |
-| [graphics/linux-c7-sdl_image](https://freshports.org/graphics/linux-c7-sdl_image) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sdl:sdl_image:*:*:*:*:*:*:*:*` |
-| [graphics/linux-c7-sdl_ttf](https://freshports.org/graphics/linux-c7-sdl_ttf) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` |
 | [graphics/linux-rl9-libjxl](https://freshports.org/graphics/linux-rl9-libjxl) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libjxl_project:libjxl:*:*:*:*:*:*:*:*` |
-| [graphics/linux-rl9-sdl_ttf](https://freshports.org/graphics/linux-rl9-sdl_ttf) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:sdl_ttf:*:*:*:*:*:*:*:*` |
 | [graphics/magnum](https://freshports.org/graphics/magnum) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openstack:magnum:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-dri](https://freshports.org/graphics/mesa-dri) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-libs](https://freshports.org/graphics/mesa-libs) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
