@@ -1,4 +1,4 @@
-Date: Sunday, 04-May-25 03:40:28 UTC
+Date: Monday, 05-May-25 03:36:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -345,7 +345,7 @@ Date: Sunday, 04-May-25 03:40:28 UTC
 | [astro/py-metpy](https://freshports.org/astro/py-metpy) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pyerfa](https://freshports.org/astro/py-pyerfa) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pykep](https://freshports.org/astro/py-pykep) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/py-pymeeus](https://freshports.org/astro/py-pymeeus) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-pymeeus](https://freshports.org/astro/py-pymeeus) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pymetar](https://freshports.org/astro/py-pymetar) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pysofa](https://freshports.org/astro/py-pysofa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pywapi](https://freshports.org/astro/py-pywapi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1181,6 +1181,7 @@ Date: Sunday, 04-May-25 03:40:28 UTC
 | [benchmarks/flamegraph](https://freshports.org/benchmarks/flamegraph) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/flops](https://freshports.org/benchmarks/flops) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/flowgrind](https://freshports.org/benchmarks/flowgrind) | dbaio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/forkbomb](https://freshports.org/benchmarks/forkbomb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/glmark2](https://freshports.org/benchmarks/glmark2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/gtkperf](https://freshports.org/benchmarks/gtkperf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/hey](https://freshports.org/benchmarks/hey) | adamw@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 04-May-25 03:40:28 UTC
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27225 more ports
+ 27186 more ports
