@@ -1,4 +1,4 @@
-Date: Thursday, 08-May-25 03:34:18 UTC
+Date: Friday, 09-May-25 03:33:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -257,7 +257,7 @@ Date: Thursday, 08-May-25 03:34:18 UTC
 | [devel/etcd31](https://freshports.org/devel/etcd31) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
 | [devel/etcd32](https://freshports.org/devel/etcd32) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
 | [devel/etcd33](https://freshports.org/devel/etcd33) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
-| [devel/etcd34](https://freshports.org/devel/etcd34) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
+| [devel/etcd34](https://freshports.org/devel/etcd34) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
 | [devel/evdev-proto](https://freshports.org/devel/evdev-proto) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linux:linux_kernel:*:*:*:*:*:*:*:*` |
 | [devel/fbthrift](https://freshports.org/devel/fbthrift) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facebook:thrift:*:*:*:*:*:*:*:*` |
 | [devel/flatcc](https://freshports.org/devel/flatcc) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flatcc_project:flatcc:*:*:*:*:*:*:*:*` |
@@ -480,6 +480,7 @@ Date: Thursday, 08-May-25 03:34:18 UTC
 | [devel/rubygem-cbor](https://freshports.org/devel/rubygem-cbor) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:peteroupc:cbor:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-console](https://freshports.org/devel/rubygem-console) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:console_project:console:*:*:*:*:*:*:*:*` `cpe:2.3:a:minio:console:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-datadog](https://freshports.org/devel/rubygem-datadog) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:datadog:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-debug](https://freshports.org/devel/rubygem-debug) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:soninow:debug:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-find](https://freshports.org/devel/rubygem-find) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:find_project:find:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-fugit](https://freshports.org/devel/rubygem-fugit) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-gems](https://freshports.org/devel/rubygem-gems) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubygems:rubygems:*:*:*:*:*:*:*:*` |
