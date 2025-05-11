@@ -1,4 +1,4 @@
-Date: Saturday, 10-May-25 03:27:01 UTC
+Date: Sunday, 11-May-25 03:37:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -19,7 +19,6 @@ Date: Saturday, 10-May-25 03:27:01 UTC
 | [security/py-cryptography-legacy](https://freshports.org/security/py-cryptography-legacy) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-pycryptodome](https://freshports.org/security/py-pycryptodome) | john@saltant.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/xml-security](https://freshports.org/security/xml-security) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [sysutils/puppet7](https://freshports.org/sysutils/puppet7) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [sysutils/puppet8](https://freshports.org/sysutils/puppet8) | puppet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [textproc/flex](https://freshports.org/textproc/flex) | mandree@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [textproc/xstream](https://freshports.org/textproc/xstream) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
