@@ -1,4 +1,4 @@
-Date: Sunday, 11-May-25 03:37:47 UTC
+Date: Monday, 12-May-25 03:36:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -11,7 +11,7 @@ Date: Sunday, 11-May-25 03:37:47 UTC
 | [databases/xtrabackup84](https://freshports.org/databases/xtrabackup84) | samm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup84:8.4.0.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.3:*:*:*:*:freebsd13:x64:1` |
 | [devel/hwloc2](https://freshports.org/devel/hwloc2) | phd_kimberlite@yahoo.co.jp | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:open-mpi:hwloc:2.11.2:*:*:*:*:freebsd13:x64:0` |
-| [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.9.0:*:*:*:*:freebsd13:x64:0` |
+| [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.9.0:*:*:*:*:freebsd13:x64:1` |
 | [devel/libwasmtime](https://freshports.org/devel/libwasmtime) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bytecodealliance:libwasmtime:32.0.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/linux-c7-systemd-libs](https://freshports.org/devel/linux-c7-systemd-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:systemd_project:systemd-libs:219:*:*:*:*:freebsd13:x64:13` |
 | [devel/linux-rl9-lld](https://freshports.org/devel/linux-rl9-lld) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lld:lld:18.1.8:*:*:*:*:freebsd13:x64:0` |
@@ -75,6 +75,7 @@ Date: Sunday, 11-May-25 03:37:47 UTC
 | [textproc/opensearch210](https://freshports.org/textproc/opensearch210) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.10.0:*:*:*:*:freebsd13:x64:2` |
 | [textproc/opensearch213](https://freshports.org/textproc/opensearch213) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.13.0:*:*:*:*:freebsd13:x64:1` |
 | [textproc/opensearch216](https://freshports.org/textproc/opensearch216) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.16.0:*:*:*:*:freebsd13:x64:0` |
+| [textproc/opensearch219](https://freshports.org/textproc/opensearch219) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.19.1:*:*:*:*:freebsd13:x64:0` |
 | [textproc/py-mistune0](https://freshports.org/textproc/py-mistune0) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mistune_project:mistune0:0.8.4:*:*:*:*:freebsd13:x64:2` |
 | [www/codeberg-pages-server](https://freshports.org/www/codeberg-pages-server) | orville@anislet.dev | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:codeberg-pages-server:codeberg-pages-server:6.2.1:*:*:*:*:freebsd13:x64:0` |
 | [www/dolibarr16](https://freshports.org/www/dolibarr16) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr16:dolibarr16:16.0.5:*:*:*:*:freebsd13:x64:0` |
