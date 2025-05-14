@@ -1,4 +1,4 @@
-Date: Tuesday, 13-May-25 03:35:21 UTC
+Date: Wednesday, 14-May-25 03:33:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 13-May-25 03:35:21 UTC
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27199 more ports
+ 27202 more ports

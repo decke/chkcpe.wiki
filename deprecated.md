@@ -1,4 +1,4 @@
-Date: Tuesday, 13-May-25 03:35:21 UTC
+Date: Wednesday, 14-May-25 03:33:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -12,6 +12,7 @@ Date: Tuesday, 13-May-25 03:35:21 UTC
 | [graphics/gimp3-app](https://freshports.org/graphics/gimp3-app) | gnome@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/linux-rl9-sdl2_image](https://freshports.org/graphics/linux-rl9-sdl2_image) | emulation@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [java/bouncycastle](https://freshports.org/java/bouncycastle) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/netatalk3](https://freshports.org/net/netatalk3) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/netatalk4](https://freshports.org/net/netatalk4) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
