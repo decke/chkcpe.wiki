@@ -1,4 +1,4 @@
-Date: Monday, 19-May-25 03:41:21 UTC
+Date: Tuesday, 20-May-25 03:35:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -93,7 +93,7 @@ Date: Monday, 19-May-25 03:41:21 UTC
 | [www/openemr](https://freshports.org/www/openemr) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openemr:openemr:7.0.3:*:*:*:*:freebsd13:x64:0` |
 | [www/py-aiohttp-jinja2](https://freshports.org/www/py-aiohttp-jinja2) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiohttp-jinja2_project:aiohttp-jinja2:1.5.1:*:*:*:*:freebsd13:x64:1` |
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.6.0:*:*:*:*:freebsd13:x64:0` |
-| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:14.5.1:*:*:*:*:freebsd13:x64:0` |
+| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:14.5.2:*:*:*:*:freebsd13:x64:0` |
 | [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.5.7:*:*:*:*:freebsd13:x64:0` |
 | [x11-toolkits/linux-rl9-tk86](https://freshports.org/x11-toolkits/linux-rl9-tk86) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tk:tk:8.6.10:*:*:*:*:freebsd13:x64:0` |
 | [x11/ptyxis](https://freshports.org/x11/ptyxis) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:ptyxis:ptyxis:47.10:*:*:*:*:freebsd13:x64:0` |

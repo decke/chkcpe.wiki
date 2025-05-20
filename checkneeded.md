@@ -1,4 +1,4 @@
-Date: Monday, 19-May-25 03:41:21 UTC
+Date: Tuesday, 20-May-25 03:35:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -172,6 +172,7 @@ Date: Monday, 19-May-25 03:41:21 UTC
 | [databases/qt5-sqldrivers-tds](https://freshports.org/databases/qt5-sqldrivers-tds) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt6-base_sqldriver](https://freshports.org/databases/qt6-base_sqldriver) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
 | [databases/redis](https://freshports.org/databases/redis) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-activerecord-gitlab](https://freshports.org/databases/rubygem-activerecord-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:activerecord_project:activerecord:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord-session_store](https://freshports.org/databases/rubygem-activerecord-session_store) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:active_record_session_store:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord4](https://freshports.org/databases/rubygem-activerecord4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:activerecord_project:activerecord:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord5](https://freshports.org/databases/rubygem-activerecord5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:activerecord_project:activerecord:*:*:*:*:*:*:*:*` |
@@ -185,6 +186,7 @@ Date: Monday, 19-May-25 03:41:21 UTC
 | [databases/rubygem-activerecord80](https://freshports.org/databases/rubygem-activerecord80) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:activerecord_project:activerecord:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-dalli](https://freshports.org/databases/rubygem-dalli) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dalli_project:dalli:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid](https://freshports.org/databases/rubygem-globalid) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-globalid-rails-gitlab](https://freshports.org/databases/rubygem-globalid-rails-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails5](https://freshports.org/databases/rubygem-globalid-rails5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails50](https://freshports.org/databases/rubygem-globalid-rails50) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails52](https://freshports.org/databases/rubygem-globalid-rails52) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
@@ -498,7 +500,7 @@ Date: Monday, 19-May-25 03:41:21 UTC
 | [devel/rubygem-tzinfo](https://freshports.org/devel/rubygem-tzinfo) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tzinfo_project:tzinfo:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-tzinfo1](https://freshports.org/devel/rubygem-tzinfo1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tzinfo_project:tzinfo:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-uuid](https://freshports.org/devel/rubygem-uuid) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:satori:uuid:*:*:*:*:*:*:*:*` |
-| [devel/rubygem-view_component-rails70](https://freshports.org/devel/rubygem-view_component-rails70) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:viewcomponent:view_component:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-view_component-rails-gitlab](https://freshports.org/devel/rubygem-view_component-rails-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:viewcomponent:view_component:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-zlib](https://freshports.org/devel/rubygem-zlib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:zlib:*:*:*:*:*:*:*:*` |
 | [devel/sdl12](https://freshports.org/devel/sdl12) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` |
 | [devel/sdl20](https://freshports.org/devel/sdl20) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |
@@ -1379,6 +1381,7 @@ Date: Monday, 19-May-25 03:41:21 UTC
 | [www/qt5-webview](https://freshports.org/www/qt5-webview) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [www/qt6-httpserver](https://freshports.org/www/qt6-httpserver) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:httpserver_project:httpserver:*:*:*:*:*:*:*:*` |
 | [www/qt6-websockets](https://freshports.org/www/qt6-websockets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:websockets_project:websockets:*:*:*:*:*:*:*:*` |
+| [www/rubygem-actionpack-gitlab](https://freshports.org/www/rubygem-actionpack-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actionpack_project:actionpack:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack4](https://freshports.org/www/rubygem-actionpack4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actionpack_project:actionpack:*:*:*:*:*:*:*:*` `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack5](https://freshports.org/www/rubygem-actionpack5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actionpack_project:actionpack:*:*:*:*:*:*:*:*` `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
 | [www/rubygem-actionpack50](https://freshports.org/www/rubygem-actionpack50) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actionpack_project:actionpack:*:*:*:*:*:*:*:*` `cpe:2.3:a:rubyonrails:actionpack:*:*:*:*:*:*:*:*` |
