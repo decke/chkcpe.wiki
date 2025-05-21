@@ -1,4 +1,4 @@
-Date: Tuesday, 20-May-25 03:35:01 UTC
+Date: Wednesday, 21-May-25 03:34:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1366,7 +1366,7 @@ Date: Tuesday, 20-May-25 03:35:01 UTC
 | [biology/jellyfish](https://freshports.org/biology/jellyfish) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/kallisto](https://freshports.org/biology/kallisto) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/kmcp](https://freshports.org/biology/kmcp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/lamarc](https://freshports.org/biology/lamarc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/lamarc](https://freshports.org/biology/lamarc) | hayzam@alchemilla.io | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/libbigwig](https://freshports.org/biology/libbigwig) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/libcombine](https://freshports.org/biology/libcombine) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/libgff](https://freshports.org/biology/libgff) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 20-May-25 03:35:01 UTC
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27241 more ports
+ 27242 more ports
