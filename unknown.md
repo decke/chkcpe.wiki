@@ -1,4 +1,4 @@
-Date: Thursday, 22-May-25 03:35:03 UTC
+Date: Friday, 23-May-25 03:34:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -724,7 +724,6 @@ Date: Thursday, 22-May-25 03:35:03 UTC
 | [audio/linux-rl9-gsm](https://freshports.org/audio/linux-rl9-gsm) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linux-rl9-libogg](https://freshports.org/audio/linux-rl9-libogg) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linux-rl9-openal-soft](https://freshports.org/audio/linux-rl9-openal-soft) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/linux-rl9-sdl2_mixer](https://freshports.org/audio/linux-rl9-sdl2_mixer) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linuxsampler](https://freshports.org/audio/linuxsampler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/linuxwave](https://freshports.org/audio/linuxwave) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liquidsfz](https://freshports.org/audio/liquidsfz) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 22-May-25 03:35:03 UTC
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27243 more ports
+ 27240 more ports

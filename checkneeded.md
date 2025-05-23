@@ -1,4 +1,4 @@
-Date: Thursday, 22-May-25 03:35:03 UTC
+Date: Friday, 23-May-25 03:34:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -694,6 +694,7 @@ Date: Thursday, 22-May-25 03:35:03 UTC
 | [graphics/xpdf3](https://freshports.org/graphics/xpdf3) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xpdf:xpdf:*:*:*:*:*:*:*:*` `cpe:2.3:a:xpdfreader:xpdf:*:*:*:*:*:*:*:*` |
 | [graphics/xpdf4](https://freshports.org/graphics/xpdf4) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xpdf:xpdf:*:*:*:*:*:*:*:*` |
 | [graphics/zbar](https://freshports.org/graphics/zbar) | dev2@heesakkers.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zbar_project:zbar:*:*:*:*:*:*:*:*` |
+| [irc/anope](https://freshports.org/irc/anope) | devnull@apt322.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anope:anope:*:*:*:*:*:*:*:*` |
 | [irc/bitchx](https://freshports.org/irc/bitchx) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colten_edwards:bitchx:*:*:*:*:*:*:*:*` |
 | [irc/eggdrop](https://freshports.org/irc/eggdrop) | cpetrik@proton.me | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eggheads:eggdrop:*:*:*:*:*:*:*:*` `cpe:2.3:a:eggheads:eggdrop_irc_bot:*:*:*:*:*:*:*:*` |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | me@svmhdvn.name | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ngircd:ngircd:*:*:*:*:*:*:*:*` |
