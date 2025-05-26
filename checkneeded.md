@@ -1,4 +1,4 @@
-Date: Sunday, 25-May-25 03:42:33 UTC
+Date: Monday, 26-May-25 03:39:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -489,6 +489,7 @@ Date: Sunday, 25-May-25 03:42:33 UTC
 | [devel/rubygem-google-protobuf](https://freshports.org/devel/rubygem-google-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-graphql](https://freshports.org/devel/rubygem-graphql) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:graphql:graphql:*:*:*:*:*:*:*:*` `cpe:2.3:a:silverstripe:graphql:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-interact](https://freshports.org/devel/rubygem-interact) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:interactsoftware:interact:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-json-gitlab](https://freshports.org/devel/rubygem-json-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-json27](https://freshports.org/devel/rubygem-json27) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-logger-gitlab](https://freshports.org/devel/rubygem-logger-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:weechat:logger:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-logger15](https://freshports.org/devel/rubygem-logger15) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:weechat:logger:*:*:*:*:*:*:*:*` |
@@ -1017,7 +1018,7 @@ Date: Sunday, 25-May-25 03:42:33 UTC
 | [net/unison251](https://freshports.org/net/unison251) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:unison:*:*:*:*:*:*:*:*` |
 | [net/vde2](https://freshports.org/net/vde2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vde_project:vde:*:*:*:*:*:*:*:*` |
 | [net/vinagre](https://freshports.org/net/vinagre) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:vinagre:*:*:*:*:*:*:*:*` |
-| [net/vtun](https://freshports.org/net/vtun) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtun_project:vtun:*:*:*:*:*:*:*:*` |
+| [net/vtun](https://freshports.org/net/vtun) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtun_project:vtun:*:*:*:*:*:*:*:*` |
 | [net/wakeonlan](https://freshports.org/net/wakeonlan) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:emcosoftware:wakeonlan:*:*:*:*:*:*:*:*` |
 | [net/wpa_supplicant_gui](https://freshports.org/net/wpa_supplicant_gui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:*:*:*:*:*:*:*:*` |
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inn:inn:*:*:*:*:*:*:*:*` |
