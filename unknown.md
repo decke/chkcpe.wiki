@@ -1,4 +1,4 @@
-Date: Wednesday, 28-May-25 03:36:44 UTC
+Date: Thursday, 29-May-25 03:36:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -79,7 +79,6 @@ Date: Wednesday, 28-May-25 03:36:44 UTC
 | [archivers/libarc](https://freshports.org/archivers/libarc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libarchive-qt](https://freshports.org/archivers/libarchive-qt) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libcabinet](https://freshports.org/archivers/libcabinet) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/libcomprex](https://freshports.org/archivers/libcomprex) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdeflate](https://freshports.org/archivers/libdeflate) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdynamite](https://freshports.org/archivers/libdynamite) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/liblzxcomp](https://freshports.org/archivers/liblzxcomp) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -129,7 +128,7 @@ Date: Wednesday, 28-May-25 03:36:44 UTC
 | [archivers/p5-Compress-Raw-Zlib](https://freshports.org/archivers/p5-Compress-Raw-Zlib) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Snappy](https://freshports.org/archivers/p5-Compress-Snappy) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Zstd](https://freshports.org/archivers/p5-Compress-Zstd) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/p5-Gzip-Faster](https://freshports.org/archivers/p5-Gzip-Faster) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/p5-Gzip-Faster](https://freshports.org/archivers/p5-Gzip-Faster) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress](https://freshports.org/archivers/p5-IO-Compress) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress-Brotli](https://freshports.org/archivers/p5-IO-Compress-Brotli) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-IO-Compress-Lzf](https://freshports.org/archivers/p5-IO-Compress-Lzf) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -852,7 +851,7 @@ Date: Wednesday, 28-May-25 03:36:44 UTC
 | [audio/p5-MPEG-ID3v2Tag](https://freshports.org/audio/p5-MPEG-ID3v2Tag) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Music-Audioscrobbler-MPD](https://freshports.org/audio/p5-Music-Audioscrobbler-MPD) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Music-Audioscrobbler-Submit](https://freshports.org/audio/p5-Music-Audioscrobbler-Submit) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/p5-MusicBrainz-DiscID](https://freshports.org/audio/p5-MusicBrainz-DiscID) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/p5-MusicBrainz-DiscID](https://freshports.org/audio/p5-MusicBrainz-DiscID) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Net-DAAP-Client](https://freshports.org/audio/p5-Net-DAAP-Client) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Net-DAAP-DMAP](https://freshports.org/audio/p5-Net-DAAP-DMAP) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Net-FreeDB](https://freshports.org/audio/p5-Net-FreeDB) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1414,7 +1413,7 @@ Date: Wednesday, 28-May-25 03:36:44 UTC
 | [biology/p5-Bio-Variation](https://freshports.org/biology/p5-Bio-Variation) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-BioPerl](https://freshports.org/biology/p5-BioPerl) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-BioPerl-Run](https://freshports.org/biology/p5-BioPerl-Run) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/p5-TrimGalore](https://freshports.org/biology/p5-TrimGalore) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/p5-TrimGalore](https://freshports.org/biology/p5-TrimGalore) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-transdecoder](https://freshports.org/biology/p5-transdecoder) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/paml](https://freshports.org/biology/paml) | jrm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pbbam](https://freshports.org/biology/pbbam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 28-May-25 03:36:44 UTC
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27251 more ports
+ 27249 more ports
