@@ -1,4 +1,4 @@
-Date: Thursday, 29-May-25 03:36:47 UTC
+Date: Friday, 30-May-25 03:34:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -749,7 +749,6 @@ Date: Thursday, 29-May-25 03:36:47 UTC
 | [lang/kotlin](https://freshports.org/lang/kotlin) | mizhka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pubnub:kotlin:*:*:*:*:*:*:*:*` |
 | [lang/micropython](https://freshports.org/lang/micropython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:micropython:micropython:*:*:*:*:*:*:*:*` |
 | [lang/ocaml](https://freshports.org/lang/ocaml) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
-| [lang/perl5.36](https://freshports.org/lang/perl5.36) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:larry_wall:perl:*:*:*:*:*:*:*:*` |
 | [lang/php81](https://freshports.org/lang/php81) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [lang/php82](https://freshports.org/lang/php82) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [lang/pomsky](https://freshports.org/lang/pomsky) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pomsky-lang:pomsky:*:*:*:*:*:*:*:*` |
