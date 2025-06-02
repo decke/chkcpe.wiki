@@ -1,11 +1,11 @@
-Date: Sunday, 01-Jun-25 04:02:55 UTC
+Date: Monday, 02-Jun-25 03:43:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/linux-rl9-brotli](https://freshports.org/archivers/linux-rl9-brotli) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:brotli:brotli:1.0.9:*:*:*:*:freebsd13:x64:2` |
 | [databases/keydb](https://freshports.org/databases/keydb) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:keydb:keydb:6.3.4:*:*:*:*:freebsd13:x64:0` |
 | [databases/linux-rl9-libtracker-sparql](https://freshports.org/databases/linux-rl9-libtracker-sparql) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libtracker-sparql:libtracker-sparql:3.1.2:*:*:*:*:freebsd13:x64:1` |
-| [databases/mysql-connector-c++](https://freshports.org/databases/mysql-connector-c++) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:oracle:mysql-connector-c++:8.0.33:*:*:*:*:freebsd13:x64:11` |
+| [databases/mysql-connector-c++](https://freshports.org/databases/mysql-connector-c++) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:oracle:mysql-connector-c++:8.0.33:*:*:*:*:freebsd13:x64:12` |
 | [databases/py-aiomcache](https://freshports.org/databases/py-aiomcache) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiomcache_project:aiomcache:0.7.0:*:*:*:*:freebsd13:x64:3` |
 | [databases/xtrabackup80](https://freshports.org/databases/xtrabackup80) | eugene@zhegan.in | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup80:8.0.35:*:*:*:*:freebsd13:x64:8` |
 | [databases/xtrabackup84](https://freshports.org/databases/xtrabackup84) | samm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup84:8.4.0.2:*:*:*:*:freebsd13:x64:0` |

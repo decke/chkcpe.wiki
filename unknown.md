@@ -1,4 +1,4 @@
-Date: Sunday, 01-Jun-25 04:02:55 UTC
+Date: Monday, 02-Jun-25 03:43:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 01-Jun-25 04:02:55 UTC
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27259 more ports
+ 27235 more ports
