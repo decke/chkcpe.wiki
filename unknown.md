@@ -1,4 +1,4 @@
-Date: Monday, 02-Jun-25 03:43:48 UTC
+Date: Tuesday, 03-Jun-25 03:39:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1308,7 +1308,6 @@ Date: Monday, 02-Jun-25 03:43:48 UTC
 | [biology/canu](https://freshports.org/biology/canu) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/cd-hit](https://freshports.org/biology/cd-hit) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/cdbfasta](https://freshports.org/biology/cdbfasta) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/checkm](https://freshports.org/biology/checkm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/chip-seq](https://freshports.org/biology/chip-seq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/clustal-omega](https://freshports.org/biology/clustal-omega) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/clustalw](https://freshports.org/biology/clustalw) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Monday, 02-Jun-25 03:43:48 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27235 more ports
+ 27206 more ports
