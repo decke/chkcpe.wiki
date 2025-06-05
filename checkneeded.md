@@ -1,4 +1,4 @@
-Date: Wednesday, 04-Jun-25 03:39:12 UTC
+Date: Thursday, 05-Jun-25 03:39:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -311,7 +311,6 @@ Date: Wednesday, 04-Jun-25 03:39:12 UTC
 | [devel/linux-c7-sdl20](https://freshports.org/devel/linux-c7-sdl20) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-devtools](https://freshports.org/devel/linux-rl9-devtools) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-libevent](https://freshports.org/devel/linux-rl9-libevent) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libevent_project:libevent:*:*:*:*:*:*:*:*` |
-| [devel/linux-rl9-libsoup](https://freshports.org/devel/linux-rl9-libsoup) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:libsoup:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-libunistring](https://freshports.org/devel/linux-rl9-libunistring) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:libunistring:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-orc](https://freshports.org/devel/linux-rl9-orc) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:orc:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer:orc:*:*:*:*:*:*:*:*` |
 | [devel/log4cxx](https://freshports.org/devel/log4cxx) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:log4cxx:*:*:*:*:*:*:*:*` |
@@ -885,6 +884,7 @@ Date: Wednesday, 04-Jun-25 03:39:12 UTC
 | [multimedia/py-mat2](https://freshports.org/multimedia/py-mat2) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*` |
 | [multimedia/qt5-multimedia](https://freshports.org/multimedia/qt5-multimedia) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [multimedia/snapcast](https://freshports.org/multimedia/snapcast) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:badaix:snapcast:*:*:*:*:*:*:*:*` |
+| [multimedia/supersonic](https://freshports.org/multimedia/supersonic) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tencentmusic:supersonic:*:*:*:*:*:*:*:*` |
 | [multimedia/vlc](https://freshports.org/multimedia/vlc) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:vlc_media_player:*:*:*:*:*:*:*:*` |
 | [multimedia/x265](https://freshports.org/multimedia/x265) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multicorewareinc:x265_high_efficiency_video_coding:*:*:*:*:*:*:*:*` |
 | [net-im/concord](https://freshports.org/net-im/concord) | mail@souji-thenria.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:walmart:concord:*:*:*:*:*:*:*:*` |
