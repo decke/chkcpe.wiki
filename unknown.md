@@ -1,4 +1,4 @@
-Date: Friday, 06-Jun-25 03:38:57 UTC
+Date: Saturday, 07-Jun-25 03:36:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -617,7 +617,6 @@ Date: Friday, 06-Jun-25 03:38:57 UTC
 | [audio/ices](https://freshports.org/audio/ices) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/id3el](https://freshports.org/audio/id3el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/id3mtag](https://freshports.org/audio/id3mtag) | info@squell.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/id3tool](https://freshports.org/audio/id3tool) | gavin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/id3v2](https://freshports.org/audio/id3v2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/iir1](https://freshports.org/audio/iir1) | makc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/infamous-plugins-lv2](https://freshports.org/audio/infamous-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -778,7 +777,6 @@ Date: Friday, 06-Jun-25 03:38:57 UTC
 | [audio/mp3asm](https://freshports.org/audio/mp3asm) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3blaster](https://freshports.org/audio/mp3blaster) | novel@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3burn](https://freshports.org/audio/mp3burn) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/mp3check](https://freshports.org/audio/mp3check) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3guessenc](https://freshports.org/audio/mp3guessenc) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3lint](https://freshports.org/audio/mp3lint) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mp3mover](https://freshports.org/audio/mp3mover) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Friday, 06-Jun-25 03:38:57 UTC
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27216 more ports
+ 27214 more ports
