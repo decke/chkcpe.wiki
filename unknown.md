@@ -1,4 +1,4 @@
-Date: Saturday, 07-Jun-25 03:36:23 UTC
+Date: Sunday, 08-Jun-25 03:46:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1327,7 +1327,7 @@ Date: Saturday, 07-Jun-25 03:36:23 UTC
 | [biology/fastani](https://freshports.org/biology/fastani) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastdnaml](https://freshports.org/biology/fastdnaml) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastool](https://freshports.org/biology/fastool) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/fastp](https://freshports.org/biology/fastp) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/fastp](https://freshports.org/biology/fastp) | hayzam@alchemilla.io | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastq-trim](https://freshports.org/biology/fastq-trim) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fastqc](https://freshports.org/biology/fastqc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasttree](https://freshports.org/biology/fasttree) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 07-Jun-25 03:36:23 UTC
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27214 more ports
+ 27215 more ports
