@@ -1,4 +1,4 @@
-Date: Tuesday, 10-Jun-25 03:42:13 UTC
+Date: Wednesday, 11-Jun-25 03:40:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -311,7 +311,6 @@ Date: Tuesday, 10-Jun-25 03:42:13 UTC
 | [devel/linux-c7-sdl20](https://freshports.org/devel/linux-c7-sdl20) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-devtools](https://freshports.org/devel/linux-rl9-devtools) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-libevent](https://freshports.org/devel/linux-rl9-libevent) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libevent_project:libevent:*:*:*:*:*:*:*:*` |
-| [devel/linux-rl9-libunistring](https://freshports.org/devel/linux-rl9-libunistring) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:libunistring:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-orc](https://freshports.org/devel/linux-rl9-orc) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:orc:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer:orc:*:*:*:*:*:*:*:*` |
 | [devel/log4cxx](https://freshports.org/devel/log4cxx) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:log4cxx:*:*:*:*:*:*:*:*` |
 | [devel/mongo-c-driver](https://freshports.org/devel/mongo-c-driver) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:c_driver:*:*:*:*:*:*:*:*` |
@@ -1294,6 +1293,7 @@ Date: Tuesday, 10-Jun-25 03:42:13 UTC
 | [www/e2guardian](https://freshports.org/www/e2guardian) | marcellocoutinho@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:e2bn:e2guardian:*:*:*:*:*:*:*:*` |
 | [www/elog](https://freshports.org/www/elog) | erik@tenku.dk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elog_project:elog:*:*:*:*:*:*:*:*` |
 | [www/envoy](https://freshports.org/www/envoy) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:envoy:*:*:*:*:*:*:*:*` |
+| [www/fabio](https://freshports.org/www/fabio) | stl@ossuary.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabiolb:fabio:*:*:*:*:*:*:*:*` |
 | [www/fgallery](https://freshports.org/www/fgallery) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fgallery_project:fgallery:*:*:*:*:*:*:*:*` |
 | [www/filebrowser](https://freshports.org/www/filebrowser) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:filebrowser:filebrowser:*:*:*:*:*:*:*:*` |
 | [www/firefox-esr](https://freshports.org/www/firefox-esr) | gecko@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:firefox:*:*:*:*:*:*:*:*` |
