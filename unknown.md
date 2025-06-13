@@ -1,4 +1,4 @@
-Date: Thursday, 12-Jun-25 03:39:05 UTC
+Date: Friday, 13-Jun-25 03:40:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1233,6 +1233,7 @@ Date: Thursday, 12-Jun-25 03:39:05 UTC
 | [benchmarks/py-asv](https://freshports.org/benchmarks/py-asv) | vishwin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/py-asv-runner](https://freshports.org/benchmarks/py-asv-runner) | vishwin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/py-locust](https://freshports.org/benchmarks/py-locust) | egypcio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/py-locust-cloud](https://freshports.org/benchmarks/py-locust-cloud) | dtxdf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/py-naarad](https://freshports.org/benchmarks/py-naarad) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/py-throughpy](https://freshports.org/benchmarks/py-throughpy) | contato@kanazuchi.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/py-zopkio](https://freshports.org/benchmarks/py-zopkio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 12-Jun-25 03:39:05 UTC
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27245 more ports
+ 27247 more ports

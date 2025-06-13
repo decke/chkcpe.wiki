@@ -1,4 +1,4 @@
-Date: Thursday, 12-Jun-25 03:39:05 UTC
+Date: Friday, 13-Jun-25 03:40:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -462,6 +462,7 @@ Date: Thursday, 12-Jun-25 03:39:05 UTC
 | [devel/qt6-location](https://freshports.org/devel/qt6-location) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:location_module_project:location:*:*:*:*:*:*:*:*` |
 | [devel/qt6-tools](https://freshports.org/devel/qt6-tools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:tools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vmware:tools:*:*:*:*:*:*:*:*` |
 | [devel/raylib](https://freshports.org/devel/raylib) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:raylib:raylib:*:*:*:*:*:*:*:*` |
+| [devel/reposilite](https://freshports.org/devel/reposilite) | thorsteinn@isnic.is | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dzikoysk:reposilite:*:*:*:*:*:*:*:*` |
 | [devel/root](https://freshports.org/devel/root) | erik@tenku.dk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cern:root:*:*:*:*:*:*:*:*` |
 | [devel/ruby-subversion](https://freshports.org/devel/ruby-subversion) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-actionview4](https://freshports.org/devel/rubygem-actionview4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
