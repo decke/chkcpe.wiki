@@ -1,4 +1,4 @@
-Date: Tuesday, 17-Jun-25 03:41:08 UTC
+Date: Wednesday, 18-Jun-25 03:39:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -885,6 +885,8 @@ Date: Tuesday, 17-Jun-25 03:41:08 UTC
 | [audio/pianod2](https://freshports.org/audio/pianod2) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/picard](https://freshports.org/audio/picard) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/picard-plugins](https://freshports.org/audio/picard-plugins) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/piper](https://freshports.org/audio/piper) | kenrap@kennethraplee.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/piper-phonemize](https://freshports.org/audio/piper-phonemize) | kenrap@kennethraplee.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pipewire-module-xrdp](https://freshports.org/audio/pipewire-module-xrdp) | meta@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pipewire-spa-oss](https://freshports.org/audio/pipewire-spa-oss) | arrowd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pithos](https://freshports.org/audio/pithos) | jhixson@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Tuesday, 17-Jun-25 03:41:08 UTC
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27254 more ports
+ 27260 more ports
