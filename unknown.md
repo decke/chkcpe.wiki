@@ -1,4 +1,4 @@
-Date: Thursday, 19-Jun-25 03:40:45 UTC
+Date: Friday, 20-Jun-25 03:40:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -287,7 +287,6 @@ Date: Thursday, 19-Jun-25 03:40:45 UTC
 | [astro/mepo](https://freshports.org/astro/mepo) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/merkaartor](https://freshports.org/astro/merkaartor) | dev2@heesakkers.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/mkgmap](https://freshports.org/astro/mkgmap) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/mkgmap-splitter](https://freshports.org/astro/mkgmap-splitter) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/mymoon](https://freshports.org/astro/mymoon) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/nightfall](https://freshports.org/astro/nightfall) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/opencpn](https://freshports.org/astro/opencpn) | ml@netfence.it | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 19-Jun-25 03:40:45 UTC
 | [comms/xastir](https://freshports.org/comms/xastir) | carl@stagecraft.cx | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27253 more ports
+ 27252 more ports
