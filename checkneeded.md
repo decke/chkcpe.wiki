@@ -1,4 +1,4 @@
-Date: Sunday, 22-Jun-25 03:48:26 UTC
+Date: Monday, 23-Jun-25 03:56:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1362,6 +1362,7 @@ Date: Sunday, 22-Jun-25 03:48:26 UTC
 | [www/py-crossplane](https://freshports.org/www/py-crossplane) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:crossplane:*:*:*:*:*:*:*:*` |
 | [www/py-dash](https://freshports.org/www/py-dash) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dash_project:dash:*:*:*:*:*:*:*:*` `cpe:2.3:a:plotly:dash:*:*:*:*:*:*:*:*` |
 | [www/py-dj51-channels](https://freshports.org/www/py-dj51-channels) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |
+| [www/py-dj52-channels](https://freshports.org/www/py-dj52-channels) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |
 | [www/py-dropbox](https://freshports.org/www/py-dropbox) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dropbox:dropbox:*:*:*:*:*:*:*:*` |
 | [www/py-falcon](https://freshports.org/www/py-falcon) | lichray@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:crowdstrike:falcon:*:*:*:*:*:*:*:*` |
 | [www/py-feedgen](https://freshports.org/www/py-feedgen) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:feedgen_project:feedgen:*:*:*:*:*:*:*:*` |
