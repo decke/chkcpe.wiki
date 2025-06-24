@@ -1,4 +1,4 @@
-Date: Monday, 23-Jun-25 03:56:50 UTC
+Date: Tuesday, 24-Jun-25 03:42:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -717,7 +717,6 @@ Date: Monday, 23-Jun-25 03:56:50 UTC
 | [java/bootstrap-openjdk8](https://freshports.org/java/bootstrap-openjdk8) | jkim@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:openjdk:*:*:*:*:*:*:*:*` `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/intellij-ultimate](https://freshports.org/java/intellij-ultimate) | andoriyu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:intellij_idea:*:*:*:*:*:*:*:*` |
 | [java/java-subversion](https://freshports.org/java/java-subversion) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
-| [java/jdom](https://freshports.org/java/jdom) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jdom:jdom:*:*:*:*:*:*:*:*` |
 | [java/jfreechart](https://freshports.org/java/jfreechart) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jfree:jfreechart:*:*:*:*:*:*:*:*` |
 | [java/netbeans](https://freshports.org/java/netbeans) | kwm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:netbeans:*:*:*:*:*:*:*:*` |
 | [java/openjdk11](https://freshports.org/java/openjdk11) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
