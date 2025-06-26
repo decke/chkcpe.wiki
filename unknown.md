@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Jun-25 03:43:10 UTC
+Date: Thursday, 26-Jun-25 03:41:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -80,7 +80,7 @@ Date: Wednesday, 25-Jun-25 03:43:10 UTC
 | [archivers/lib1541img](https://freshports.org/archivers/lib1541img) | zirias@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libarc](https://freshports.org/archivers/libarc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libarchive-qt](https://freshports.org/archivers/libarchive-qt) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/libcabinet](https://freshports.org/archivers/libcabinet) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/libcabinet](https://freshports.org/archivers/libcabinet) | portmaster@BSDForge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdeflate](https://freshports.org/archivers/libdeflate) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libdynamite](https://freshports.org/archivers/libdynamite) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/liblzxcomp](https://freshports.org/archivers/liblzxcomp) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 25-Jun-25 03:43:10 UTC
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27288 more ports
+ 27290 more ports

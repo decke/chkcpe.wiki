@@ -1,4 +1,4 @@
-Date: Wednesday, 25-Jun-25 03:43:10 UTC
+Date: Thursday, 26-Jun-25 03:41:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -277,7 +277,7 @@ Date: Wednesday, 25-Jun-25 03:43:10 UTC
 | [devel/gogs](https://freshports.org/devel/gogs) | me@svmhdvn.name | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gogits:gogs:*:*:*:*:*:*:*:*` |
 | [devel/gomigrate](https://freshports.org/devel/gomigrate) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:migrate_project:migrate:*:*:*:*:*:*:*:*` |
 | [devel/goreleaser](https://freshports.org/devel/goreleaser) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goreleaser:goreleaser:*:*:*:*:*:*:*:*` |
-| [devel/hotspot](https://freshports.org/devel/hotspot) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdab:hotspot:*:*:*:*:*:*:*:*` |
+| [devel/hotspot](https://freshports.org/devel/hotspot) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdab:hotspot:*:*:*:*:*:*:*:*` |
 | [devel/hs-hpack](https://freshports.org/devel/hs-hpack) | haskell@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:hpack:*:*:*:*:*:*:*:*` |
 | [devel/hyperscan](https://freshports.org/devel/hyperscan) | vsevolod@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:hyperscan:*:*:*:*:*:*:*:*` |
 | [devel/immer](https://freshports.org/devel/immer) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:immer_project:immer:*:*:*:*:*:*:*:*` |
