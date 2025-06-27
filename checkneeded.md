@@ -1,4 +1,4 @@
-Date: Thursday, 26-Jun-25 03:41:59 UTC
+Date: Friday, 27-Jun-25 03:43:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1098,6 +1098,7 @@ Date: Thursday, 26-Jun-25 03:41:59 UTC
 | [security/opensaml](https://freshports.org/security/opensaml) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:internet2:opensaml:*:*:*:*:*:*:*:*` |
 | [security/osslsigncode](https://freshports.org/security/osslsigncode) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osslsigncode_project:osslsigncode:*:*:*:*:*:*:*:*` |
 | [security/p5-Crypt-JWT](https://freshports.org/security/p5-Crypt-JWT) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl_crypt\:\:jwt_project:perl_crypt\:\:jwt:*:*:*:*:*:*:*:*` |
+| [security/p5-CryptX](https://freshports.org/security/p5-CryptX) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dcit:cryptx:*:*:*:*:*:*:*:*` |
 | [security/p5-Sudo](https://freshports.org/security/p5-Sudo) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gratisoft:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:memorysafety:sudo:*:*:*:*:*:*:*:*` |
 | [security/pdfcrack](https://freshports.org/security/pdfcrack) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pdfcrack_project:pdfcrack:*:*:*:*:*:*:*:*` |
 | [security/pear-Crypt_Blowfish](https://freshports.org/security/pear-Crypt_Blowfish) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openwall:crypt_blowfish:*:*:*:*:*:*:*:*` |
@@ -1193,6 +1194,7 @@ Date: Thursday, 26-Jun-25 03:41:59 UTC
 | [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
 | [sysutils/py-director](https://freshports.org/sysutils/py-director) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:bluecoat:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:enhydra:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:hp:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:macromedia:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:verodin:director:*:*:*:*:*:*:*:*` |
 | [sysutils/py-glances](https://freshports.org/sysutils/py-glances) | gasol.wu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:glances_project:glances:*:*:*:*:*:*:*:*` |
+| [sysutils/py-healthchecks](https://freshports.org/sysutils/py-healthchecks) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:healthchecks:healthchecks:*:*:*:*:*:*:*:*` |
 | [sysutils/py-keep](https://freshports.org/sysutils/py-keep) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keep_project:keep:*:*:*:*:*:*:*:*` |
 | [sysutils/qt5-qtdiag](https://freshports.org/sysutils/qt5-qtdiag) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [sysutils/qt5-qtpaths](https://freshports.org/sysutils/qt5-qtpaths) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
