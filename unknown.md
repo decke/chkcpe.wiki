@@ -1,4 +1,4 @@
-Date: Monday, 30-Jun-25 03:48:00 UTC
+Date: Tuesday, 01-Jul-25 04:02:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -588,6 +588,7 @@ Date: Monday, 30-Jun-25 03:48:00 UTC
 | [audio/goattracker](https://freshports.org/audio/goattracker) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gogglesmm](https://freshports.org/audio/gogglesmm) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gonic](https://freshports.org/audio/gonic) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/goobox](https://freshports.org/audio/goobox) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gramofile](https://freshports.org/audio/gramofile) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/grip](https://freshports.org/audio/grip) | freebsd-ports@jan0sch.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gsequencer](https://freshports.org/audio/gsequencer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1916,7 +1917,7 @@ Date: Monday, 30-Jun-25 03:48:00 UTC
 | [comms/py-adafruit-ampy](https://freshports.org/comms/py-adafruit-ampy) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-elelabs-zigbee-ezsp-utility](https://freshports.org/comms/py-elelabs-zigbee-ezsp-utility) | rozhuk.im@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-fritzconnection](https://freshports.org/comms/py-fritzconnection) | freebsd@michael-bueker.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/py-hid](https://freshports.org/comms/py-hid) | nxjoseph@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-hid](https://freshports.org/comms/py-hid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libscrc](https://freshports.org/comms/py-libscrc) | zarychtam@plan-b.pwste.edu.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libusbsio](https://freshports.org/comms/py-libusbsio) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 30-Jun-25 03:48:00 UTC
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/yfklog](https://freshports.org/comms/yfklog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27302 more ports
+ 27269 more ports
