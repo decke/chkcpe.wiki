@@ -1,4 +1,4 @@
-Date: Wednesday, 02-Jul-25 03:41:48 UTC
+Date: Thursday, 03-Jul-25 03:42:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -700,6 +700,7 @@ Date: Wednesday, 02-Jul-25 03:41:48 UTC
 | [graphics/xpdf4](https://freshports.org/graphics/xpdf4) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xpdf:xpdf:*:*:*:*:*:*:*:*` |
 | [graphics/zbar](https://freshports.org/graphics/zbar) | dev2@heesakkers.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zbar_project:zbar:*:*:*:*:*:*:*:*` |
 | [irc/anope](https://freshports.org/irc/anope) | devnull@apt322.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anope:anope:*:*:*:*:*:*:*:*` |
+| [irc/anope-devel](https://freshports.org/irc/anope-devel) | devnull@apt322.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anope:anope:*:*:*:*:*:*:*:*` |
 | [irc/bitchx](https://freshports.org/irc/bitchx) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colten_edwards:bitchx:*:*:*:*:*:*:*:*` |
 | [irc/eggdrop](https://freshports.org/irc/eggdrop) | cpetrik@proton.me | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eggheads:eggdrop:*:*:*:*:*:*:*:*` `cpe:2.3:a:eggheads:eggdrop_irc_bot:*:*:*:*:*:*:*:*` |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | me@svmhdvn.name | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ngircd:ngircd:*:*:*:*:*:*:*:*` |
@@ -1334,7 +1335,7 @@ Date: Wednesday, 02-Jul-25 03:41:48 UTC
 | [www/nostromo](https://freshports.org/www/nostromo) | loox@e-shell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nazgul:nostromo:*:*:*:*:*:*:*:*` |
 | [www/npm-node18](https://freshports.org/www/npm-node18) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cli_project:cli:*:*:*:*:*:*:*:*` |
 | [www/oauth2-proxy](https://freshports.org/www/oauth2-proxy) | freebsd@rheinwolf.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*` |
-| [www/onlyoffice-documentserver](https://freshports.org/www/onlyoffice-documentserver) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:document_server:*:*:*:*:*:*:*:*` |
+| [www/onlyoffice-documentserver](https://freshports.org/www/onlyoffice-documentserver) | fsbruva@yahoo.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:document_server:*:*:*:*:*:*:*:*` |
 | [www/osticket](https://freshports.org/www/osticket) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osticket:osticket:*:*:*:*:*:*:*:*` |
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:owncloud_server:*:*:*:*:*:*:*:*` |
 | [www/pacparser](https://freshports.org/www/pacparser) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pacparser_project:pacparser:*:*:*:*:*:*:*:*` |

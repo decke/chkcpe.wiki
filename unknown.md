@@ -1,4 +1,4 @@
-Date: Wednesday, 02-Jul-25 03:41:48 UTC
+Date: Thursday, 03-Jul-25 03:42:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -653,7 +653,7 @@ Date: Wednesday, 02-Jul-25 03:41:48 UTC
 | [audio/ladspa](https://freshports.org/audio/ladspa) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lash](https://freshports.org/audio/lash) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lenticular-lv2](https://freshports.org/audio/lenticular-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/lewton](https://freshports.org/audio/lewton) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/lewton](https://freshports.org/audio/lewton) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liba52](https://freshports.org/audio/liba52) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libaiff](https://freshports.org/audio/libaiff) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libamrnb](https://freshports.org/audio/libamrnb) | tatsuki_makino@hotmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 02-Jul-25 03:41:48 UTC
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27269 more ports
+ 27271 more ports
