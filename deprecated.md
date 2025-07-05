@@ -1,4 +1,4 @@
-Date: Friday, 04-Jul-25 03:41:51 UTC
+Date: Saturday, 05-Jul-25 03:36:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -16,6 +16,7 @@ Date: Friday, 04-Jul-25 03:41:51 UTC
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/netatalk3](https://freshports.org/net/netatalk3) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/netatalk4](https://freshports.org/net/netatalk4) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [security/modsecurity3](https://freshports.org/security/modsecurity3) | marius.halden@modirum.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-cryptography](https://freshports.org/security/py-cryptography) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-cryptography-legacy](https://freshports.org/security/py-cryptography-legacy) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-pycryptodome](https://freshports.org/security/py-pycryptodome) | john@saltant.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
