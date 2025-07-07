@@ -1,4 +1,4 @@
-Date: Sunday, 06-Jul-25 03:56:57 UTC
+Date: Monday, 07-Jul-25 03:47:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1310,6 +1310,7 @@ Date: Sunday, 06-Jul-25 03:56:57 UTC
 | [www/grails](https://freshports.org/www/grails) | mjs@bur.st | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grails:grails:*:*:*:*:*:*:*:*` |
 | [www/gtkhtml4](https://freshports.org/www/gtkhtml4) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gtkhtml:*:*:*:*:*:*:*:*` |
 | [www/h2c](https://freshports.org/www/h2c) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:h2c:*:*:*:*:*:*:*:*` |
+| [www/homepage](https://freshports.org/www/homepage) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:homepage_project:homepage:*:*:*:*:*:*:*:*` |
 | [www/hotcrp](https://freshports.org/www/hotcrp) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hotcrp:hotcrp:*:*:*:*:*:*:*:*` |
 | [www/htdigest](https://freshports.org/www/htdigest) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:apache_http_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*` |
 | [www/httpclient](https://freshports.org/www/httpclient) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:httpclient:*:*:*:*:*:*:*:*` |
