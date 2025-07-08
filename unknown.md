@@ -1,4 +1,4 @@
-Date: Monday, 07-Jul-25 03:47:21 UTC
+Date: Tuesday, 08-Jul-25 03:42:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -694,7 +694,7 @@ Date: Monday, 07-Jul-25 03:47:21 UTC
 | [audio/libogg](https://freshports.org/audio/libogg) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liboggz](https://freshports.org/audio/liboggz) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libopenshot-audio](https://freshports.org/audio/libopenshot-audio) | tatsuki_makino@hotmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/libopenspc](https://freshports.org/audio/libopenspc) | kwm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libopenspc](https://freshports.org/audio/libopenspc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libopusenc](https://freshports.org/audio/libopusenc) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libremidi](https://freshports.org/audio/libremidi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libsidplay](https://freshports.org/audio/libsidplay) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 07-Jul-25 03:47:21 UTC
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27273 more ports
+ 27276 more ports
