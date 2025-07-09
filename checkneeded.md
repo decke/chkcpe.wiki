@@ -1,4 +1,4 @@
-Date: Tuesday, 08-Jul-25 03:42:32 UTC
+Date: Wednesday, 09-Jul-25 03:45:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -253,9 +253,6 @@ Date: Tuesday, 08-Jul-25 03:42:32 UTC
 | [devel/dbus](https://freshports.org/devel/dbus) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:dbus:*:*:*:*:*:*:*:*` |
 | [devel/dbus-tcl](https://freshports.org/devel/dbus-tcl) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:dbus:*:*:*:*:*:*:*:*` |
 | [devel/etcd](https://freshports.org/devel/etcd) | robak@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
-| [devel/etcd31](https://freshports.org/devel/etcd31) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
-| [devel/etcd32](https://freshports.org/devel/etcd32) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
-| [devel/etcd33](https://freshports.org/devel/etcd33) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
 | [devel/etcd34](https://freshports.org/devel/etcd34) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:etcd:*:*:*:*:*:*:*:*` |
 | [devel/evdev-proto](https://freshports.org/devel/evdev-proto) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linux:linux_kernel:*:*:*:*:*:*:*:*` |
 | [devel/fbthrift](https://freshports.org/devel/fbthrift) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facebook:thrift:*:*:*:*:*:*:*:*` |
