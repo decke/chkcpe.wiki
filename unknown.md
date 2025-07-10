@@ -1,4 +1,4 @@
-Date: Wednesday, 09-Jul-25 03:45:01 UTC
+Date: Thursday, 10-Jul-25 03:44:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 09-Jul-25 03:45:01 UTC
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27278 more ports
+ 27283 more ports

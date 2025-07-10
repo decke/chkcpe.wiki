@@ -1,4 +1,4 @@
-Date: Wednesday, 09-Jul-25 03:45:01 UTC
+Date: Thursday, 10-Jul-25 03:44:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -751,6 +751,7 @@ Date: Wednesday, 09-Jul-25 03:45:01 UTC
 | [lang/php81](https://freshports.org/lang/php81) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [lang/php82](https://freshports.org/lang/php82) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [lang/pomsky](https://freshports.org/lang/pomsky) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pomsky-lang:pomsky:*:*:*:*:*:*:*:*` |
+| [lang/python](https://freshports.org/lang/python) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:python:*:*:*:*:*:*:*:*` |
 | [lang/python27](https://freshports.org/lang/python27) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [lang/python310](https://freshports.org/lang/python310) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [lang/python311](https://freshports.org/lang/python311) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
