@@ -1,4 +1,4 @@
-Date: Friday, 11-Jul-25 03:59:34 UTC
+Date: Saturday, 12-Jul-25 03:47:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1917,8 +1917,8 @@ Date: Friday, 11-Jul-25 03:59:34 UTC
 | [comms/py-adafruit-ampy](https://freshports.org/comms/py-adafruit-ampy) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-elelabs-zigbee-ezsp-utility](https://freshports.org/comms/py-elelabs-zigbee-ezsp-utility) | rozhuk.im@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-fritzconnection](https://freshports.org/comms/py-fritzconnection) | freebsd@michael-bueker.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/py-hid](https://freshports.org/comms/py-hid) | nxjoseph@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-hid](https://freshports.org/comms/py-hid) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/py-hidapi](https://freshports.org/comms/py-hidapi) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libscrc](https://freshports.org/comms/py-libscrc) | zarychtam@plan-b.pwste.edu.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-libusbsio](https://freshports.org/comms/py-libusbsio) | awoonyaa@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/py-nkdfu](https://freshports.org/comms/py-nkdfu) | aishapoval@mts.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 11-Jul-25 03:59:34 UTC
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27290 more ports
+ 27291 more ports
