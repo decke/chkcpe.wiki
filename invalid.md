@@ -1,4 +1,4 @@
-Date: Saturday, 12-Jul-25 03:47:49 UTC
+Date: Sunday, 13-Jul-25 04:02:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -16,7 +16,7 @@ Date: Saturday, 12-Jul-25 03:47:49 UTC
 | [devel/linux-rl9-lld](https://freshports.org/devel/linux-rl9-lld) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lld:lld:19.1.7:*:*:*:*:freebsd13:x64:0` |
 | [devel/linux-rl9-lldb](https://freshports.org/devel/linux-rl9-lldb) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lldb:lldb:19.1.7:*:*:*:*:freebsd13:x64:0` |
 | [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:25.04.3:*:*:*:*:freebsd13:x64:0` |
-| [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.21.0:*:*:*:*:freebsd13:x64:0` |
+| [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.22.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/py-gitlab-webhook-handler](https://freshports.org/devel/py-gitlab-webhook-handler) | michael.osipov@innomotics.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python:gitlab-webhook-handler:1.0.2:*:*:*:*:freebsd13:x64:2` |
 | [devel/py-looseversion](https://freshports.org/devel/py-looseversion) | krion@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:looseversion:looseversion:1.3.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/py-pydantic-settings](https://freshports.org/devel/py-pydantic-settings) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pydantic_project:pydantic-settings:2.6.0:*:*:*:*:freebsd13:x64:0` |
@@ -65,7 +65,7 @@ Date: Saturday, 12-Jul-25 03:47:49 UTC
 | [security/wpa_supplicant210](https://freshports.org/security/wpa_supplicant210) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:2.10:*:*:*:*:freebsd13:x64:12` |
 | [security/wpa_supplicant29](https://freshports.org/security/wpa_supplicant29) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:2.9:*:*:*:*:freebsd13:x64:12` |
 | [sysutils/cloud-nuke](https://freshports.org/sysutils/cloud-nuke) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gruntwork-io:cloud-nuke:0.41.0:*:*:*:*:freebsd13:x64:0` |
-| [sysutils/data-prepper](https://freshports.org/sysutils/data-prepper) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:data-prepper:data-prepper:2.11.0:*:*:*:*:freebsd13:x64:0` |
+| [sysutils/data-prepper](https://freshports.org/sysutils/data-prepper) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:data-prepper:data-prepper:2.12.0:*:*:*:*:freebsd13:x64:0` |
 | [sysutils/kubo-go](https://freshports.org/sysutils/kubo-go) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:protocol:kubo:0.29.0:*:*:*:*:freebsd13:x64:8` |
 | [textproc/lexilla](https://freshports.org/textproc/lexilla) | cyberbotx@cyberbotx.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lexilla:lexilla:5.4.4:*:*:*:*:freebsd13:x64:0` |
 | [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.14.4:*:*:*:*:freebsd13:x64:0` |
