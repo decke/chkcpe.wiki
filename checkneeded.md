@@ -1,4 +1,4 @@
-Date: Tuesday, 15-Jul-25 04:01:06 UTC
+Date: Wednesday, 16-Jul-25 03:59:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -690,7 +690,7 @@ Date: Tuesday, 15-Jul-25 04:01:06 UTC
 | [graphics/tiff](https://freshports.org/graphics/tiff) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:remotesensing:libtiff:*:*:*:*:*:*:*:*` `cpe:2.3:a:simplesystems:libtiff:*:*:*:*:*:*:*:*` |
 | [graphics/timg](https://freshports.org/graphics/timg) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hzeller:timg:*:*:*:*:*:*:*:*` |
 | [graphics/webp](https://freshports.org/graphics/webp) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webmproject:libwebp:*:*:*:*:*:*:*:*` |
-| [graphics/xmlgraphics-commons](https://freshports.org/graphics/xmlgraphics-commons) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xmlgraphics_commons:*:*:*:*:*:*:*:*` |
+| [graphics/xmlgraphics-commons](https://freshports.org/graphics/xmlgraphics-commons) | atanubiswas484@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xmlgraphics_commons:*:*:*:*:*:*:*:*` |
 | [graphics/xpdf](https://freshports.org/graphics/xpdf) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xpdf:xpdf:*:*:*:*:*:*:*:*` |
 | [graphics/xpdf3](https://freshports.org/graphics/xpdf3) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xpdf:xpdf:*:*:*:*:*:*:*:*` `cpe:2.3:a:xpdfreader:xpdf:*:*:*:*:*:*:*:*` |
 | [graphics/xpdf4](https://freshports.org/graphics/xpdf4) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xpdf:xpdf:*:*:*:*:*:*:*:*` |

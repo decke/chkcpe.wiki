@@ -1,4 +1,4 @@
-Date: Tuesday, 15-Jul-25 04:01:06 UTC
+Date: Wednesday, 16-Jul-25 03:59:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1274,7 +1274,7 @@ Date: Tuesday, 15-Jul-25 04:01:06 UTC
 | [benchmarks/wrk](https://freshports.org/benchmarks/wrk) | osa@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/R-cran-Biobase](https://freshports.org/biology/R-cran-Biobase) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/R-cran-BiocGenerics](https://freshports.org/biology/R-cran-BiocGenerics) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/R-cran-BiocManager](https://freshports.org/biology/R-cran-BiocManager) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/R-cran-BiocManager](https://freshports.org/biology/R-cran-BiocManager) | atanubiswas484@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/abyss](https://freshports.org/biology/abyss) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ad2vcf](https://freshports.org/biology/ad2vcf) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/andi](https://freshports.org/biology/andi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 15-Jul-25 04:01:06 UTC
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27301 more ports
+ 27302 more ports
