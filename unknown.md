@@ -1,4 +1,4 @@
-Date: Wednesday, 16-Jul-25 03:59:19 UTC
+Date: Thursday, 17-Jul-25 03:58:52 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -176,6 +176,7 @@ Date: Wednesday, 16-Jul-25 03:59:19 UTC
 | [archivers/py-comicapi](https://freshports.org/archivers/py-comicapi) | matthew@wener.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-compressed-rtf](https://freshports.org/archivers/py-compressed-rtf) | dtxdf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-cramjam](https://freshports.org/archivers/py-cramjam) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-extractcode](https://freshports.org/archivers/py-extractcode) | tuukka.pasanen@ilmi.fi | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-inflate64](https://freshports.org/archivers/py-inflate64) | matthew@wener.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-laszip](https://freshports.org/archivers/py-laszip) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-libarchive-c](https://freshports.org/archivers/py-libarchive-c) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 16-Jul-25 03:59:19 UTC
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/yagiuda](https://freshports.org/comms/yagiuda) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27302 more ports
+ 27316 more ports
