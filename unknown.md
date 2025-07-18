@@ -1,4 +1,4 @@
-Date: Thursday, 17-Jul-25 03:58:52 UTC
+Date: Friday, 18-Jul-25 04:00:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -11,7 +11,7 @@ Date: Thursday, 17-Jul-25 03:58:52 UTC
 | [accessibility/feedbackd](https://freshports.org/accessibility/feedbackd) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/gammastep](https://freshports.org/accessibility/gammastep) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/gammy](https://freshports.org/accessibility/gammy) | freebsd@igalic.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [accessibility/hyprsunset](https://freshports.org/accessibility/hyprsunset) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [accessibility/hyprsunset](https://freshports.org/accessibility/hyprsunset) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kdeaccessibility](https://freshports.org/accessibility/kdeaccessibility) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kmag](https://freshports.org/accessibility/kmag) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/kmousetool](https://freshports.org/accessibility/kmousetool) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 17-Jul-25 03:58:52 UTC
 | [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xnecview](https://freshports.org/comms/xnecview) | xride@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27316 more ports
+ 27319 more ports
