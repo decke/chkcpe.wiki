@@ -1,4 +1,4 @@
-Date: Friday, 18-Jul-25 04:00:58 UTC
+Date: Saturday, 19-Jul-25 03:45:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -851,6 +851,7 @@ Date: Friday, 18-Jul-25 04:00:58 UTC
 | [misc/php82-calendar](https://freshports.org/misc/php82-calendar) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [misc/py-emoji](https://freshports.org/misc/py-emoji) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:denosaurs:emoji:*:*:*:*:*:*:*:*` |
 | [misc/py-halo](https://freshports.org/misc/py-halo) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fit2cloud:halo:*:*:*:*:*:*:*:*` |
+| [misc/py-langchain](https://freshports.org/misc/py-langchain) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:langchain:langchain:*:*:*:*:*:*:*:*` |
 | [misc/py-lightgbm](https://freshports.org/misc/py-lightgbm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:lightgbm:*:*:*:*:*:*:*:*` |
 | [misc/py-litellm](https://freshports.org/misc/py-litellm) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litellm:litellm:*:*:*:*:*:*:*:*` |
 | [misc/py-mixpanel](https://freshports.org/misc/py-mixpanel) | dch@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mixpanel_project:mixpanel:*:*:*:*:*:*:*:*` |
