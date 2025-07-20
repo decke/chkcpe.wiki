@@ -1,4 +1,4 @@
-Date: Saturday, 19-Jul-25 03:45:40 UTC
+Date: Sunday, 20-Jul-25 04:08:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -526,6 +526,7 @@ Date: Saturday, 19-Jul-25 03:45:40 UTC
 | [dns/py-cloudflare](https://freshports.org/dns/py-cloudflare) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
 | [dns/py-dnspython](https://freshports.org/dns/py-dnspython) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnspython:dnspython:*:*:*:*:*:*:*:*` |
 | [dns/py-dnspython1](https://freshports.org/dns/py-dnspython1) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnspython:dnspython:*:*:*:*:*:*:*:*` |
+| [dns/py-idna](https://freshports.org/dns/py-idna) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:servo:idna:*:*:*:*:*:*:*:*` |
 | [dns/totd](https://freshports.org/dns/totd) | ed@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:totd_project:totd:*:*:*:*:*:*:*:*` |
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
 | [editors/amp](https://freshports.org/editors/amp) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cubecoders:amp:*:*:*:*:*:*:*:*` |
