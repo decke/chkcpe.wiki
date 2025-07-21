@@ -1,4 +1,4 @@
-Date: Sunday, 20-Jul-25 04:08:12 UTC
+Date: Monday, 21-Jul-25 04:07:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -124,7 +124,7 @@ Date: Sunday, 20-Jul-25 04:08:12 UTC
 | [audio/libmodplug](https://freshports.org/audio/libmodplug) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:konstanty_bialkowski:libmodplug:0.8.9.1.r461:*:*:*:*:freebsd13:x64:0` |
 | [audio/libmp3splt](https://freshports.org/audio/libmp3splt) | citrin@citrin.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libmp3splt_project:libmp3splt:0.9.2:*:*:*:*:freebsd13:x64:5` |
 | [audio/libmysofa](https://freshports.org/audio/libmysofa) | jhale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:symonics:libmysofa:1.3.3:*:*:*:*:freebsd13:x64:0` |
-| [audio/libopenmpt](https://freshports.org/audio/libopenmpt) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openmpt:libopenmpt:0.8.1:*:*:*:*:freebsd13:x64:0` |
+| [audio/libopenmpt](https://freshports.org/audio/libopenmpt) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openmpt:libopenmpt:0.8.2:*:*:*:*:freebsd13:x64:0` |
 | [audio/libsamplerate](https://freshports.org/audio/libsamplerate) | multimedia@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libsamplerate_project:libsamplerate:0.2.2:*:*:*:*:freebsd13:x64:1` |
 | [audio/libshout](https://freshports.org/audio/libshout) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libshout:libshout:2.4.6:*:*:*:*:freebsd13:x64:1` |
 | [audio/libsndfile](https://freshports.org/audio/libsndfile) | multimedia@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libsndfile_project:libsndfile:1.2.2:*:*:*:*:freebsd13:x64:2` |
@@ -526,6 +526,7 @@ Date: Sunday, 20-Jul-25 04:08:12 UTC
 | [devel/libunit](https://freshports.org/devel/libunit) | osa@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:nginx:unit:1.34.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/libunwind](https://freshports.org/devel/libunwind) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libunwind_project:libunwind:20240221:*:*:*:*:freebsd13:x64:2` |
 | [devel/libvterm](https://freshports.org/devel/libvterm) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:leonerd:libvterm:0.3.3:*:*:*:*:freebsd13:x64:0` |
+| [devel/libwasmtime](https://freshports.org/devel/libwasmtime) | osa@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bytecodealliance:wasmtime:34.0.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/libzookeeper](https://freshports.org/devel/libzookeeper) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:zookeeper:3.8.3:*:*:*:*:freebsd13:x64:0` |
 | [devel/lightning](https://freshports.org/devel/lightning) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:lightning:2.2.3:*:*:*:*:freebsd13:x64:0` |
 | [devel/linux-c7-dbus-libs](https://freshports.org/devel/linux-c7-dbus-libs) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:freedesktop:dbus:1.10.24:*:*:*:*:freebsd13:x64:4` |
@@ -891,7 +892,7 @@ Date: Sunday, 20-Jul-25 04:08:12 UTC
 | [filesystems/openzfs-kmod](https://freshports.org/filesystems/openzfs-kmod) | mm@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openzfs:openzfs:2.3.3:*:*:*:*:freebsd13:x64:0` |
 | [filesystems/squashfs-tools](https://freshports.org/filesystems/squashfs-tools) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:squashfs_project:squashfs:4.6.1:*:*:*:*:freebsd13:x64:1` |
 | [filesystems/xfsprogs](https://freshports.org/filesystems/xfsprogs) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sgi:xfsprogs:3.2.4:*:*:*:*:freebsd13:x64:4` |
-| [finance/electrum](https://freshports.org/finance/electrum) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electrum:electrum:4.5.8:*:*:*:*:freebsd13:x64:3` |
+| [finance/electrum](https://freshports.org/finance/electrum) | ehaupt@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electrum:electrum:4.6.0:*:*:*:*:freebsd13:x64:0` |
 | [finance/frontaccounting](https://freshports.org/finance/frontaccounting) | james@elstone.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:frontaccounting:frontaccounting:2.4.12:*:*:*:*:freebsd13:x64:1` |
 | [finance/gnucash](https://freshports.org/finance/gnucash) | madpilot@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnucash:gnucash:5.12:*:*:*:*:freebsd13:x64:0` |
 | [finance/ledger](https://freshports.org/finance/ledger) | woodycarey@hotmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ledger-cli:ledger:3.3.2:*:*:*:*:freebsd13:x64:5` |
@@ -2002,6 +2003,5 @@ Date: Sunday, 20-Jul-25 04:08:12 UTC
 | [textproc/gstreamer1-plugins-zxing](https://freshports.org/textproc/gstreamer1-plugins-zxing) | multimedia@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gstreamer_project:gstreamer:1.26.3:*:*:*:*:freebsd13:x64:0` |
 | [textproc/halibut](https://freshports.org/textproc/halibut) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:halibut_project:halibut:1.3:*:*:*:*:freebsd13:x64:0` |
 | [textproc/hs-pandoc](https://freshports.org/textproc/hs-pandoc) | haskell@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pandoc:pandoc:3.7.0.2:*:*:*:*:freebsd13:x64:0` |
-| [textproc/htmldoc](https://freshports.org/textproc/htmldoc) | fuz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:htmldoc_project:htmldoc:1.9.20:*:*:*:*:freebsd13:x64:0` |
 
- 490 more ports
+ 491 more ports
