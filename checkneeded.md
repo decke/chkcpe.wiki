@@ -1,4 +1,4 @@
-Date: Wednesday, 23-Jul-25 04:02:27 UTC
+Date: Thursday, 24-Jul-25 04:00:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -310,6 +310,7 @@ Date: Wednesday, 23-Jul-25 04:02:27 UTC
 | [devel/linux-rl9-libevent](https://freshports.org/devel/linux-rl9-libevent) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libevent_project:libevent:*:*:*:*:*:*:*:*` |
 | [devel/linux-rl9-orc](https://freshports.org/devel/linux-rl9-orc) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:orc:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer:orc:*:*:*:*:*:*:*:*` |
 | [devel/log4cxx](https://freshports.org/devel/log4cxx) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:log4cxx:*:*:*:*:*:*:*:*` |
+| [devel/lua-cjson](https://freshports.org/devel/lua-cjson) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:davegamble:cjson:*:*:*:*:*:*:*:*` |
 | [devel/mongo-c-driver](https://freshports.org/devel/mongo-c-driver) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:c_driver:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-c](https://freshports.org/devel/msgpack-c) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msgpack:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-cxx](https://freshports.org/devel/msgpack-cxx) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msgpack:msgpack:*:*:*:*:*:*:*:*` |
@@ -484,6 +485,7 @@ Date: Wednesday, 23-Jul-25 04:02:27 UTC
 | [devel/rubygem-generator](https://freshports.org/devel/rubygem-generator) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:generator_project:generator:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-google-protobuf](https://freshports.org/devel/rubygem-google-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-graphql](https://freshports.org/devel/rubygem-graphql) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:graphql:graphql:*:*:*:*:*:*:*:*` `cpe:2.3:a:silverstripe:graphql:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-imagen](https://freshports.org/devel/rubygem-imagen) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:percipientstudios:imagen:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-interact](https://freshports.org/devel/rubygem-interact) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:interactsoftware:interact:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-json-gitlab](https://freshports.org/devel/rubygem-json-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-json27](https://freshports.org/devel/rubygem-json27) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` |
