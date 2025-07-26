@@ -1,4 +1,4 @@
-Date: Friday, 25-Jul-25 04:01:03 UTC
+Date: Saturday, 26-Jul-25 03:58:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -833,6 +833,7 @@ Date: Friday, 25-Jul-25 04:01:03 UTC
 | [math/php82-bcmath](https://freshports.org/math/php82-bcmath) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php82-gmp](https://freshports.org/math/php82-gmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/py-igraph](https://freshports.org/math/py-igraph) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:igraph:igraph:*:*:*:*:*:*:*:*` |
+| [math/py-keras](https://freshports.org/math/py-keras) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keras:keras:*:*:*:*:*:*:*:*` |
 | [math/py-mpmath](https://freshports.org/math/py-mpmath) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpmath:mpmath:*:*:*:*:*:*:*:*` |
 | [math/singular](https://freshports.org/math/singular) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:singular:singular:*:*:*:*:*:*:*:*` |
 | [math/spectra](https://freshports.org/math/spectra) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:brainstormforce:spectra:*:*:*:*:*:*:*:*` |
@@ -1098,7 +1099,7 @@ Date: Friday, 25-Jul-25 04:01:03 UTC
 | [security/osslsigncode](https://freshports.org/security/osslsigncode) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osslsigncode_project:osslsigncode:*:*:*:*:*:*:*:*` |
 | [security/p5-Crypt-JWT](https://freshports.org/security/p5-Crypt-JWT) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:perl_crypt\:\:jwt_project:perl_crypt\:\:jwt:*:*:*:*:*:*:*:*` |
 | [security/p5-CryptX](https://freshports.org/security/p5-CryptX) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dcit:cryptx:*:*:*:*:*:*:*:*` |
-| [security/p5-Sudo](https://freshports.org/security/p5-Sudo) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gratisoft:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:memorysafety:sudo:*:*:*:*:*:*:*:*` |
+| [security/p5-Sudo](https://freshports.org/security/p5-Sudo) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gratisoft:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:memorysafety:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:trifectatech:sudo:*:*:*:*:*:*:*:*` |
 | [security/pdfcrack](https://freshports.org/security/pdfcrack) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pdfcrack_project:pdfcrack:*:*:*:*:*:*:*:*` |
 | [security/pear-Crypt_Blowfish](https://freshports.org/security/pear-Crypt_Blowfish) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openwall:crypt_blowfish:*:*:*:*:*:*:*:*` |
 | [security/pear-Crypt_GPG](https://freshports.org/security/pear-Crypt_GPG) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pear:crypt_gpg:*:*:*:*:*:*:*:*` |
