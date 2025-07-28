@@ -1,4 +1,4 @@
-Date: Sunday, 27-Jul-25 04:09:24 UTC
+Date: Monday, 28-Jul-25 04:08:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -169,7 +169,7 @@ Date: Sunday, 27-Jul-25 04:09:24 UTC
 | [databases/qt5-sqldrivers-sqlite3](https://freshports.org/databases/qt5-sqldrivers-sqlite3) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-tds](https://freshports.org/databases/qt5-sqldrivers-tds) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [databases/qt6-base_sqldriver](https://freshports.org/databases/qt6-base_sqldriver) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnustep:base:*:*:*:*:*:*:*:*` |
-| [databases/redis](https://freshports.org/databases/redis) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
+| [databases/redis](https://freshports.org/databases/redis) | bofh@freebsd.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord-gitlab](https://freshports.org/databases/rubygem-activerecord-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:activerecord_project:activerecord:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord-session_store](https://freshports.org/databases/rubygem-activerecord-session_store) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:active_record_session_store:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-activerecord4](https://freshports.org/databases/rubygem-activerecord4) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:activerecord_project:activerecord:*:*:*:*:*:*:*:*` |
