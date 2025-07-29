@@ -1,4 +1,4 @@
-Date: Monday, 28-Jul-25 04:08:03 UTC
+Date: Tuesday, 29-Jul-25 04:11:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -825,7 +825,7 @@ Date: Monday, 28-Jul-25 04:08:03 UTC
 | [math/gnuplot-lite](https://freshports.org/math/gnuplot-lite) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot:gnuplot:*:*:*:*:*:*:*:*` |
 | [math/gnuplot-tex-extras](https://freshports.org/math/gnuplot-tex-extras) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnuplot_project:gnuplot:*:*:*:*:*:*:*:*` |
 | [math/hydrogen](https://freshports.org/math/hydrogen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shopify:hydrogen:*:*:*:*:*:*:*:*` |
-| [math/libRmath](https://freshports.org/math/libRmath) | alster@vinterdalen.se | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:r_project:r:*:*:*:*:*:*:*:*` |
+| [math/libRmath](https://freshports.org/math/libRmath) | alven@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:r_project:r:*:*:*:*:*:*:*:*` |
 | [math/libtommath](https://freshports.org/math/libtommath) | gahr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtom:libtommath:*:*:*:*:*:*:*:*` |
 | [math/p5-Graph](https://freshports.org/math/p5-Graph) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:graph:*:*:*:*:*:*:*:*` |
 | [math/php81-bcmath](https://freshports.org/math/php81-bcmath) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
@@ -937,7 +937,7 @@ Date: Monday, 28-Jul-25 04:08:03 UTC
 | [net/6tunnel](https://freshports.org/net/6tunnel) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:6tunnel_project:6tunnel:*:*:*:*:*:*:*:*` |
 | [net/R-cran-twitteR](https://freshports.org/net/R-cran-twitteR) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bestwebsoft:twitter:*:*:*:*:*:*:*:*` |
 | [net/asterisk18](https://freshports.org/net/asterisk18) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:asterisk:asterisk:*:*:*:*:*:*:*:*` `cpe:2.3:a:sangoma:asterisk:*:*:*:*:*:*:*:*` |
-| [net/boinc-client](https://freshports.org/net/boinc-client) | alster@vinterdalen.se | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rom_walton:boinc:*:*:*:*:*:*:*:*` |
+| [net/boinc-client](https://freshports.org/net/boinc-client) | alven@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rom_walton:boinc:*:*:*:*:*:*:*:*` |
 | [net/charm](https://freshports.org/net/charm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jhu:charm:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:charm:*:*:*:*:*:*:*:*` |
 | [net/chrony](https://freshports.org/net/chrony) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chrony_project:chrony:*:*:*:*:*:*:*:*` |
 | [net/croc](https://freshports.org/net/croc) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schollz:croc:*:*:*:*:*:*:*:*` |
