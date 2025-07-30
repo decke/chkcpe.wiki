@@ -1,4 +1,4 @@
-Date: Tuesday, 29-Jul-25 04:11:35 UTC
+Date: Wednesday, 30-Jul-25 04:05:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -612,7 +612,7 @@ Date: Tuesday, 29-Jul-25 04:11:35 UTC
 | [graphics/colord](https://freshports.org/graphics/colord) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colord_project:colord:*:*:*:*:*:*:*:*` |
 | [graphics/dcraw](https://freshports.org/graphics/dcraw) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dave_coffin:dcraw:*:*:*:*:*:*:*:*` |
 | [graphics/dia](https://freshports.org/graphics/dia) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dia:dia:*:*:*:*:*:*:*:*` |
-| [graphics/dify](https://freshports.org/graphics/dify) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:langgenius:dify:*:*:*:*:*:*:*:*` |
+| [graphics/dify](https://freshports.org/graphics/dify) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dify:dify:*:*:*:*:*:*:*:*` `cpe:2.3:a:langgenius:dify:*:*:*:*:*:*:*:*` |
 | [graphics/diplib](https://freshports.org/graphics/diplib) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diplib:diplib:*:*:*:*:*:*:*:*` |
 | [graphics/drawio](https://freshports.org/graphics/drawio) | x636808@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diagrams:drawio:*:*:*:*:*:*:*:*` |
 | [graphics/elastix](https://freshports.org/graphics/elastix) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:palosanto:elastix:*:*:*:*:*:*:*:*` |
