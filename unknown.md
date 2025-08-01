@@ -1,4 +1,4 @@
-Date: Thursday, 31-Jul-25 04:04:30 UTC
+Date: Friday, 01-Aug-25 04:17:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -245,7 +245,7 @@ Date: Thursday, 31-Jul-25 04:04:30 UTC
 | [archivers/xarchive](https://freshports.org/archivers/xarchive) | mark@mkproductions.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xarchiver](https://freshports.org/archivers/xarchiver) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/xdms](https://freshports.org/archivers/xdms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/xmill](https://freshports.org/archivers/xmill) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/xmill](https://freshports.org/archivers/xmill) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zim-tools](https://freshports.org/archivers/zim-tools) | olce.freebsd.ports@certner.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zipmix](https://freshports.org/archivers/zipmix) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zlib-ng](https://freshports.org/archivers/zlib-ng) | vvd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 31-Jul-25 04:04:30 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27374 more ports
+ 27373 more ports
