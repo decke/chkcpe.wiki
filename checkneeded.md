@@ -1,4 +1,4 @@
-Date: Saturday, 02-Aug-25 03:56:58 UTC
+Date: Sunday, 03-Aug-25 04:13:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -513,7 +513,6 @@ Date: Saturday, 02-Aug-25 03:56:58 UTC
 | [devel/swig](https://freshports.org/devel/swig) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swig_project:swig:*:*:*:*:*:*:*:*` |
 | [devel/swig40](https://freshports.org/devel/swig40) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swig_project:swig:*:*:*:*:*:*:*:*` |
 | [devel/wasmer](https://freshports.org/devel/wasmer) | kjozic@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wasmer:wasmer:*:*:*:*:*:*:*:*` |
-| [devel/wrangler](https://freshports.org/devel/wrangler) | kfv@kfv.io | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:wrangler:*:*:*:*:*:*:*:*` `cpe:2.3:a:suse:wrangler:*:*:*:*:*:*:*:*` |
 | [devel/yajl](https://freshports.org/devel/yajl) | gregf@hugops.pw | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yajl_project:yajl:*:*:*:*:*:*:*:*` |
 | [devel/yasm](https://freshports.org/devel/yasm) | johnson.peter@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tortall:yasm:*:*:*:*:*:*:*:*` `cpe:2.3:a:yasm_project:yasm:*:*:*:*:*:*:*:*` |
 | [devel/zziplib](https://freshports.org/devel/zziplib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zziplib:zziplib:*:*:*:*:*:*:*:*` |
