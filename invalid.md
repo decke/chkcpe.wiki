@@ -1,4 +1,4 @@
-Date: Sunday, 03-Aug-25 04:13:06 UTC
+Date: Monday, 04-Aug-25 04:18:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -52,7 +52,7 @@ Date: Sunday, 03-Aug-25 04:13:06 UTC
 | [net/keama](https://freshports.org/net/keama) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:isc:keama:4.4.3p1:*:*:*:*:freebsd13:x64:1` |
 | [net/mihomo](https://freshports.org/net/mihomo) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:clash_project:mihomo:1.19.5:*:*:*:*:freebsd13:x64:0` |
 | [net/py-zeroconf](https://freshports.org/net/py-zeroconf) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zeroconf:zeroconf:0.132.2:*:*:*:*:freebsd13:x64:0` |
-| [ports-mgmt/packagekit-qt](https://freshports.org/ports-mgmt/packagekit-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:packagekit_project:packagekit-qt:1.1.2:*:*:*:*:freebsd13:x64:1` |
+| [ports-mgmt/packagekit-qt](https://freshports.org/ports-mgmt/packagekit-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:packagekit_project:packagekit-qt:1.1.3:*:*:*:*:freebsd13:x64:0` |
 | [security/certificate_maker](https://freshports.org/security/certificate_maker) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sigstore:certificate_maker:1.7.1:*:*:*:*:freebsd13:x64:3` |
 | [security/linux-c7-openssl-devel](https://freshports.org/security/linux-c7-openssl-devel) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openssl-devel:openssl-devel:1.0.2k:*:*:*:*:freebsd13:x64:2` |
 | [security/linux-rl9-gnupg](https://freshports.org/security/linux-rl9-gnupg) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:gnupg:2.3.3:*:*:*:*:freebsd13:x64:2` |

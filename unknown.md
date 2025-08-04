@@ -1,4 +1,4 @@
-Date: Sunday, 03-Aug-25 04:13:06 UTC
+Date: Monday, 04-Aug-25 04:18:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -252,7 +252,6 @@ Date: Sunday, 03-Aug-25 04:13:06 UTC
 | [archivers/zopfli](https://freshports.org/archivers/zopfli) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zpaqfranz](https://freshports.org/archivers/zpaqfranz) | franco@francocorbelli.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/zstr](https://freshports.org/archivers/zstr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/R-cran-maptools](https://freshports.org/astro/R-cran-maptools) | tota@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/accrete](https://freshports.org/astro/accrete) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/astrometry](https://freshports.org/astro/astrometry) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/astroterm](https://freshports.org/astro/astroterm) | nxjoseph@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Sunday, 03-Aug-25 04:13:06 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27346 more ports
+ 27345 more ports

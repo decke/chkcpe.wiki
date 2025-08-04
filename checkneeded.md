@@ -1,4 +1,4 @@
-Date: Sunday, 03-Aug-25 04:13:06 UTC
+Date: Monday, 04-Aug-25 04:18:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -106,6 +106,7 @@ Date: Sunday, 03-Aug-25 04:13:06 UTC
 | [databases/db](https://freshports.org/databases/db) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db18](https://freshports.org/databases/db18) | yasu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db5](https://freshports.org/databases/db5) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
+| [databases/dbeaver](https://freshports.org/databases/dbeaver) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dbeaver:dbeaver:*:*:*:*:*:*:*:*` |
 | [databases/diesel](https://freshports.org/databases/diesel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diesel:diesel:*:*:*:*:*:*:*:*` |
 | [databases/duckdb](https://freshports.org/databases/duckdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:duckdb:duckdb:*:*:*:*:*:*:*:*` |
 | [databases/hiredis](https://freshports.org/databases/hiredis) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redis:hiredis:*:*:*:*:*:*:*:*` |
