@@ -1,4 +1,4 @@
-Date: Tuesday, 05-Aug-25 04:10:30 UTC
+Date: Wednesday, 06-Aug-25 04:06:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -993,6 +993,7 @@ Date: Tuesday, 05-Aug-25 04:10:30 UTC
 | [net/quiche](https://freshports.org/net/quiche) | junho.choi@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:quiche:*:*:*:*:*:*:*:*` |
 | [net/radvd](https://freshports.org/net/radvd) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litech:router_advertisement_daemon:*:*:*:*:*:*:*:*` |
 | [net/redpanda-connect](https://freshports.org/net/redpanda-connect) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:1password:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:adobe:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:epson:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:fortinet:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:garmin:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:jamasoftware:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:mitreid:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:openvpn:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:rstudio:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:saphira:connect:*:*:*:*:*:*:*:*` `cpe:2.3:a:sencha:connect:*:*:*:*:*:*:*:*` |
+| [net/rosenpass](https://freshports.org/net/rosenpass) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rosenpass:rosenpass:*:*:*:*:*:*:*:*` |
 | [net/rsync](https://freshports.org/net/rsync) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andrew_tridgell:rsync:*:*:*:*:*:*:*:*` `cpe:2.3:a:rsync:rsync:*:*:*:*:*:*:*:*` |
 | [net/rubygem-cloudflare](https://freshports.org/net/rubygem-cloudflare) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
 | [net/rubygem-ipaddress](https://freshports.org/net/rubygem-ipaddress) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:seancfoley:ipaddress:*:*:*:*:*:*:*:*` |
@@ -1044,6 +1045,7 @@ Date: Tuesday, 05-Aug-25 04:10:30 UTC
 | [print/qt5-printsupport](https://freshports.org/print/qt5-printsupport) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [print/qt6-pdf](https://freshports.org/print/qt6-pdf) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:pdf:*:*:*:*:*:*:*:*` |
 | [print/tex-luatex](https://freshports.org/print/tex-luatex) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:luatex_project:luatex:*:*:*:*:*:*:*:*` |
+| [science/R-cran-snow](https://freshports.org/science/R-cran-snow) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mcginty:snow:*:*:*:*:*:*:*:*` |
 | [science/conduit](https://freshports.org/science/conduit) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:conduit:conduit:*:*:*:*:*:*:*:*` |
 | [science/dirac](https://freshports.org/science/dirac) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diracgrid:dirac:*:*:*:*:*:*:*:*` |
 | [science/dssp](https://freshports.org/science/dssp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teradata:dssp:*:*:*:*:*:*:*:*` |
