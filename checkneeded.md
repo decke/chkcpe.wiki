@@ -1,4 +1,4 @@
-Date: Thursday, 07-Aug-25 04:07:28 UTC
+Date: Friday, 08-Aug-25 04:06:55 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -513,6 +513,8 @@ Date: Thursday, 07-Aug-25 04:07:28 UTC
 | [devel/subversion-lts](https://freshports.org/devel/subversion-lts) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/swig](https://freshports.org/devel/swig) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swig_project:swig:*:*:*:*:*:*:*:*` |
 | [devel/swig40](https://freshports.org/devel/swig40) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swig_project:swig:*:*:*:*:*:*:*:*` |
+| [devel/tcl8-thread](https://freshports.org/devel/tcl8-thread) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thread_project:thread:*:*:*:*:*:*:*:*` |
+| [devel/tcl9-thread](https://freshports.org/devel/tcl9-thread) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thread_project:thread:*:*:*:*:*:*:*:*` |
 | [devel/wasmer](https://freshports.org/devel/wasmer) | kjozic@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wasmer:wasmer:*:*:*:*:*:*:*:*` |
 | [devel/yajl](https://freshports.org/devel/yajl) | gregf@hugops.pw | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yajl_project:yajl:*:*:*:*:*:*:*:*` |
 | [devel/yasm](https://freshports.org/devel/yasm) | johnson.peter@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tortall:yasm:*:*:*:*:*:*:*:*` `cpe:2.3:a:yasm_project:yasm:*:*:*:*:*:*:*:*` |
@@ -1513,5 +1515,5 @@ Date: Thursday, 07-Aug-25 04:07:28 UTC
 | [x11/xfce4-dashboard](https://freshports.org/x11/xfce4-dashboard) | xfce@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:open-falcon:dashboard:*:*:*:*:*:*:*:*` `cpe:2.3:a:zenoss:dashboard:*:*:*:*:*:*:*:*` |
 | [x11/xlockmore](https://freshports.org/x11/xlockmore) | jgh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:david_bagley:xlockmore:*:*:*:*:*:*:*:*` |
 | [x11/xrdb](https://freshports.org/x11/xrdb) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matthias_hopf:xrdb:*:*:*:*:*:*:*:*` |
-| [x11/xscreensaver](https://freshports.org/x11/xscreensaver) | zirias@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xscreensaver:xscreensaver:*:*:*:*:*:*:*:*` |
+| [x11/xscreensaver](https://freshports.org/x11/xscreensaver) | vsasjason@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xscreensaver:xscreensaver:*:*:*:*:*:*:*:*` |
 | [x11/zutty](https://freshports.org/x11/zutty) | flo@purplekraken.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zutty_project:zutty:*:*:*:*:*:*:*:*` |
