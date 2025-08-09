@@ -1,4 +1,4 @@
-Date: Friday, 08-Aug-25 04:06:55 UTC
+Date: Saturday, 09-Aug-25 03:42:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -766,7 +766,7 @@ Date: Friday, 08-Aug-25 04:06:55 UTC
 | [lang/scm](https://freshports.org/lang/scm) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:scm_project:scm:*:*:*:*:*:*:*:*` |
 | [lang/squirrel](https://freshports.org/lang/squirrel) | mclay@astate.edu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squirrel-lang:squirrel:*:*:*:*:*:*:*:*` |
 | [lang/tcl-wrapper](https://freshports.org/lang/tcl-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
-| [mail/antivirus-milter](https://freshports.org/mail/antivirus-milter) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:avg:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:trustport:antivirus:*:*:*:*:*:*:*:*` |
+| [mail/antivirus-milter](https://freshports.org/mail/antivirus-milter) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:avg:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:trustport:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:vipre:antivirus:*:*:*:*:*:*:*:*` |
 | [mail/balsa](https://freshports.org/mail/balsa) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stuart_parmenter:balsa:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter](https://freshports.org/mail/bogofilter) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter-sqlite](https://freshports.org/mail/bogofilter-sqlite) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
