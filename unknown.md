@@ -1,4 +1,4 @@
-Date: Saturday, 09-Aug-25 03:42:53 UTC
+Date: Sunday, 10-Aug-25 04:06:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1857,6 +1857,7 @@ Date: Saturday, 09-Aug-25 03:42:53 UTC
 | [comms/hamlib](https://freshports.org/comms/hamlib) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hcidump](https://freshports.org/comms/hcidump) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hidapi](https://freshports.org/comms/hidapi) | sstallion@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/hydrasdr](https://freshports.org/comms/hydrasdr) | unitrunker@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ibp](https://freshports.org/comms/ibp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/iceoryx](https://freshports.org/comms/iceoryx) | flo@purplekraken.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/inspectrum](https://freshports.org/comms/inspectrum) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 09-Aug-25 03:42:53 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xmorse](https://freshports.org/comms/xmorse) | sunrychen@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/xnec2c](https://freshports.org/comms/xnec2c) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27350 more ports
+ 27349 more ports

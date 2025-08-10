@@ -1,4 +1,4 @@
-Date: Saturday, 09-Aug-25 03:42:53 UTC
+Date: Sunday, 10-Aug-25 04:06:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -230,16 +230,14 @@ Date: Saturday, 09-Aug-25 03:42:53 UTC
 | [databases/linux-c7-sqlite3](https://freshports.org/databases/linux-c7-sqlite3) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sqlite:sqlite:3.7.17:*:*:*:*:freebsd13:x64:2` |
 | [databases/linux-c7-unixODBC](https://freshports.org/databases/linux-c7-unixODBC) | emulation@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:unixodbc:unixodbc:2.3.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/liquibase](https://freshports.org/databases/liquibase) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:liquibase:liquibase:4.3.5:*:*:*:*:freebsd13:x64:0` |
-| [databases/mariadb1011-client](https://freshports.org/databases/mariadb1011-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.11.13:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb1011-server](https://freshports.org/databases/mariadb1011-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.11.13:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb105-client](https://freshports.org/databases/mariadb105-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.5.29:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb105-server](https://freshports.org/databases/mariadb105-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.5.29:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb106-client](https://freshports.org/databases/mariadb106-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.6.22:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb106-server](https://freshports.org/databases/mariadb106-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.6.22:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb114-client](https://freshports.org/databases/mariadb114-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.4.7:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb114-server](https://freshports.org/databases/mariadb114-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.4.7:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb118-client](https://freshports.org/databases/mariadb118-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.8.2:*:*:*:*:freebsd13:x64:1` |
-| [databases/mariadb118-server](https://freshports.org/databases/mariadb118-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.8.2:*:*:*:*:freebsd13:x64:1` |
+| [databases/mariadb1011-client](https://freshports.org/databases/mariadb1011-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.11.14:*:*:*:*:freebsd13:x64:0` |
+| [databases/mariadb1011-server](https://freshports.org/databases/mariadb1011-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.11.14:*:*:*:*:freebsd13:x64:0` |
+| [databases/mariadb106-client](https://freshports.org/databases/mariadb106-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.6.23:*:*:*:*:freebsd13:x64:0` |
+| [databases/mariadb106-server](https://freshports.org/databases/mariadb106-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:10.6.23:*:*:*:*:freebsd13:x64:0` |
+| [databases/mariadb114-client](https://freshports.org/databases/mariadb114-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.4.8:*:*:*:*:freebsd13:x64:0` |
+| [databases/mariadb114-server](https://freshports.org/databases/mariadb114-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.4.8:*:*:*:*:freebsd13:x64:0` |
+| [databases/mariadb118-client](https://freshports.org/databases/mariadb118-client) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.8.3:*:*:*:*:freebsd13:x64:0` |
+| [databases/mariadb118-server](https://freshports.org/databases/mariadb118-server) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mariadb:mariadb:11.8.3:*:*:*:*:freebsd13:x64:0` |
 | [databases/mdbtools](https://freshports.org/databases/mdbtools) | rhurlin@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mdbtools_project:mdbtools:1.0.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/metabase](https://freshports.org/databases/metabase) | daniel@morante.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:metabase:metabase:0.55.4.1:*:*:*:*:freebsd13:x64:0` |
 | [databases/mongodb60](https://freshports.org/databases/mongodb60) | ronald@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:mongodb:mongodb:6.0.25:*:*:*:*:freebsd13:x64:0` |
@@ -360,6 +358,7 @@ Date: Saturday, 09-Aug-25 03:42:53 UTC
 | [databases/redis62](https://freshports.org/databases/redis62) | bofh@freebsd.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redislabs:redis:6.2.19:*:*:*:*:freebsd13:x64:0` |
 | [databases/redis72](https://freshports.org/databases/redis72) | bofh@freebsd.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redislabs:redis:7.2.10:*:*:*:*:freebsd13:x64:0` |
 | [databases/redis74](https://freshports.org/databases/redis74) | bofh@freebsd.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redislabs:redis:7.4.5:*:*:*:*:freebsd13:x64:0` |
+| [databases/redis80](https://freshports.org/databases/redis80) | bofh@freebsd.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:redislabs:redis:8.0.3:*:*:*:*:freebsd13:x64:0` |
 | [databases/rrdtool](https://freshports.org/databases/rrdtool) | eduardo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:rrdtool_project:rrdtool:1.9.0:*:*:*:*:freebsd13:x64:1` |
 | [databases/rubygem-marginalia](https://freshports.org/databases/rubygem-marginalia) | mfechner@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:marginalia_project:marginalia:1.11.1:*:*:*:*:freebsd13:x64:2` |
 | [databases/rubygem-pghero](https://freshports.org/databases/rubygem-pghero) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pghero_project:pghero:3.7.0:*:*:*:*:freebsd13:x64:0` |
@@ -2003,5 +2002,6 @@ Date: Saturday, 09-Aug-25 03:42:53 UTC
 | [textproc/gstreamer1-plugins-zxing](https://freshports.org/textproc/gstreamer1-plugins-zxing) | multimedia@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gstreamer_project:gstreamer:1.26.4:*:*:*:*:freebsd13:x64:0` |
 | [textproc/halibut](https://freshports.org/textproc/halibut) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:halibut_project:halibut:1.3:*:*:*:*:freebsd13:x64:0` |
 | [textproc/hs-pandoc](https://freshports.org/textproc/hs-pandoc) | haskell@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:pandoc:pandoc:3.7.0.2:*:*:*:*:freebsd13:x64:0` |
+| [textproc/htmldoc](https://freshports.org/textproc/htmldoc) | fuz@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:htmldoc_project:htmldoc:1.9.20:*:*:*:*:freebsd13:x64:0` |
 
- 489 more ports
+ 488 more ports
