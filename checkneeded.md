@@ -1,4 +1,4 @@
-Date: Tuesday, 12-Aug-25 03:40:49 UTC
+Date: Wednesday, 13-Aug-25 03:43:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -196,6 +196,7 @@ Date: Tuesday, 12-Aug-25 03:40:49 UTC
 | [databases/rubygem-globalid-rails72](https://freshports.org/databases/rubygem-globalid-rails72) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-globalid-rails80](https://freshports.org/databases/rubygem-globalid-rails80) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubyonrails:globalid:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-mysql2](https://freshports.org/databases/rubygem-mysql2) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sidorares:mysql2:*:*:*:*:*:*:*:*` |
+| [databases/rubygem-pg-gitlab](https://freshports.org/databases/rubygem-pg-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:node-postgres:pg:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-sqlite31](https://freshports.org/databases/rubygem-sqlite31) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ghost:sqlite3:*:*:*:*:*:*:*:*` |
 | [databases/rubygem-trilogy](https://freshports.org/databases/rubygem-trilogy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trilogy_project:trilogy:*:*:*:*:*:*:*:*` |
 | [databases/sqlite3](https://freshports.org/databases/sqlite3) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*` |
