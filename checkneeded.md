@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Aug-25 03:43:14 UTC
+Date: Thursday, 14-Aug-25 03:44:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1048,6 +1048,7 @@ Date: Wednesday, 13-Aug-25 03:43:14 UTC
 | [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf_project:pypdf:*:*:*:*:*:*:*:*` |
 | [print/qt5-printsupport](https://freshports.org/print/qt5-printsupport) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [print/qt6-pdf](https://freshports.org/print/qt6-pdf) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:pdf:*:*:*:*:*:*:*:*` |
+| [print/tex-formats](https://freshports.org/print/tex-formats) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:formats:*:*:*:*:*:*:*:*` |
 | [print/tex-luatex](https://freshports.org/print/tex-luatex) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:luatex_project:luatex:*:*:*:*:*:*:*:*` |
 | [science/R-cran-snow](https://freshports.org/science/R-cran-snow) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mcginty:snow:*:*:*:*:*:*:*:*` |
 | [science/conduit](https://freshports.org/science/conduit) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:conduit:conduit:*:*:*:*:*:*:*:*` |

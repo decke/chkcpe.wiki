@@ -1,4 +1,4 @@
-Date: Wednesday, 13-Aug-25 03:43:14 UTC
+Date: Thursday, 14-Aug-25 03:44:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -8,7 +8,9 @@ Date: Wednesday, 13-Aug-25 03:43:14 UTC
 | [databases/clickhouse](https://freshports.org/databases/clickhouse) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/hub](https://freshports.org/devel/hub) | egypcio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [devel/libunit](https://freshports.org/devel/libunit) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/py-twisted](https://freshports.org/devel/py-twisted) | python@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [devel/unit-otel](https://freshports.org/devel/unit-otel) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gifsicle](https://freshports.org/graphics/gifsicle) | tagattie@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gimp3-app](https://freshports.org/graphics/gimp3-app) | gnome@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
@@ -31,6 +33,14 @@ Date: Wednesday, 13-Aug-25 03:43:14 UTC
 | [www/py-aiohttp-session](https://freshports.org/www/py-aiohttp-session) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-fastapi](https://freshports.org/www/py-fastapi) | wen@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unit](https://freshports.org/www/unit) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unit-java](https://freshports.org/www/unit-java) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unit-perl](https://freshports.org/www/unit-perl) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unit-php](https://freshports.org/www/unit-php) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unit-python](https://freshports.org/www/unit-python) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unit-ruby](https://freshports.org/www/unit-ruby) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unit-wasm](https://freshports.org/www/unit-wasm) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/unitc](https://freshports.org/www/unitc) | osa@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/varnish7](https://freshports.org/www/varnish7) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/w3m-img](https://freshports.org/www/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [x11/kitty](https://freshports.org/x11/kitty) | nivit@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
