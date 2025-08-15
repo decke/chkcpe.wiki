@@ -1,4 +1,4 @@
-Date: Thursday, 14-Aug-25 03:44:09 UTC
+Date: Friday, 15-Aug-25 03:44:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -968,7 +968,7 @@ Date: Thursday, 14-Aug-25 03:44:09 UTC
 | [audio/qsampler](https://freshports.org/audio/qsampler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qsynth](https://freshports.org/audio/qsynth) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qtractor](https://freshports.org/audio/qtractor) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/quimup](https://freshports.org/audio/quimup) | cmangin@arobas.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/quimup](https://freshports.org/audio/quimup) | cmanv@duck.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qxgedit](https://freshports.org/audio/qxgedit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ratatouille-lv2](https://freshports.org/audio/ratatouille-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/raul](https://freshports.org/audio/raul) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 14-Aug-25 03:44:09 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27347 more ports
+ 27346 more ports

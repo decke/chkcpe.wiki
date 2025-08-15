@@ -1,4 +1,4 @@
-Date: Thursday, 14-Aug-25 03:44:09 UTC
+Date: Friday, 15-Aug-25 03:44:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -49,11 +49,9 @@ Date: Thursday, 14-Aug-25 03:44:09 UTC
 | [audio/icecast](https://freshports.org/audio/icecast) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icecast:icecast:*:*:*:*:*:*:*:*` |
 | [audio/jack](https://freshports.org/audio/jack) | dev@submerge.ch | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jackaudio:jack2:*:*:*:*:*:*:*:*` |
 | [audio/libadplug](https://freshports.org/audio/libadplug) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audacious_media_player_team:adplug:*:*:*:*:*:*:*:*` |
-| [audio/libaudiofile](https://freshports.org/audio/libaudiofile) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audio_file_library_project:audio_file_library:*:*:*:*:*:*:*:*` |
 | [audio/libgig](https://freshports.org/audio/libgig) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libgig0:libgig:*:*:*:*:*:*:*:*` |
 | [audio/libid3tag](https://freshports.org/audio/libid3tag) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:underbit:libid3tag:*:*:*:*:*:*:*:*` |
 | [audio/libmikmod](https://freshports.org/audio/libmikmod) | neuroworker@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:igno_saitz:libmikmod:*:*:*:*:*:*:*:*` |
-| [audio/linux-c7-audiofile](https://freshports.org/audio/linux-c7-audiofile) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audio_file_library_project:audio_file_library:*:*:*:*:*:*:*:*` |
 | [audio/linux-rl9-opus](https://freshports.org/audio/linux-rl9-opus) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opus-codec:opus:*:*:*:*:*:*:*:*` |
 | [audio/mikmod](https://freshports.org/audio/mikmod) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miod_vallat:mikmod:*:*:*:*:*:*:*:*` |
 | [audio/mpg321](https://freshports.org/audio/mpg321) | naddy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpg321:mpg321:*:*:*:*:*:*:*:*` |
