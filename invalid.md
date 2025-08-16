@@ -1,4 +1,4 @@
-Date: Friday, 15-Aug-25 03:44:31 UTC
+Date: Saturday, 16-Aug-25 03:38:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -11,12 +11,11 @@ Date: Friday, 15-Aug-25 03:44:31 UTC
 | [databases/xtrabackup80](https://freshports.org/databases/xtrabackup80) | eugene@zhegan.in | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup80:8.0.35:*:*:*:*:freebsd13:x64:9` |
 | [databases/xtrabackup84](https://freshports.org/databases/xtrabackup84) | samm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:percona:xtrabackup84:8.4.0.2:*:*:*:*:freebsd13:x64:0` |
 | [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.3:*:*:*:*:freebsd13:x64:1` |
-| [devel/hwloc2](https://freshports.org/devel/hwloc2) | phd_kimberlite@yahoo.co.jp | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:open-mpi:hwloc:2.12.1:*:*:*:*:freebsd13:x64:1` |
 | [devel/libnjs](https://freshports.org/devel/libnjs) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:0.9.1:*:*:*:*:freebsd13:x64:0` |
 | [devel/linux-c7-systemd-libs](https://freshports.org/devel/linux-c7-systemd-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:systemd_project:systemd-libs:219:*:*:*:*:freebsd13:x64:13` |
 | [devel/linux-rl9-lld](https://freshports.org/devel/linux-rl9-lld) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lld:lld:19.1.7:*:*:*:*:freebsd13:x64:0` |
 | [devel/linux-rl9-lldb](https://freshports.org/devel/linux-rl9-lldb) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lldb:lldb:19.1.7:*:*:*:*:freebsd13:x64:0` |
-| [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:25.04.3:*:*:*:*:freebsd13:x64:0` |
+| [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:25.08.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.22.0:*:*:*:*:freebsd13:x64:0` |
 | [devel/py-gitlab-webhook-handler](https://freshports.org/devel/py-gitlab-webhook-handler) | michael.osipov@innomotics.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python:gitlab-webhook-handler:1.0.2:*:*:*:*:freebsd13:x64:2` |
 | [devel/py-looseversion](https://freshports.org/devel/py-looseversion) | krion@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:looseversion:looseversion:1.3.0:*:*:*:*:freebsd13:x64:0` |
@@ -95,6 +94,6 @@ Date: Friday, 15-Aug-25 03:44:31 UTC
 | [www/py-aiohttp-jinja2](https://freshports.org/www/py-aiohttp-jinja2) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiohttp-jinja2_project:aiohttp-jinja2:1.5.1:*:*:*:*:freebsd13:x64:1` |
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.6.0:*:*:*:*:freebsd13:x64:0` |
 | [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:15.0.a1:*:*:*:*:freebsd13:x64:0` |
-| [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.6.0.b.5:*:*:*:*:freebsd13:x64:0` |
+| [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.6.0.b.6:*:*:*:*:freebsd13:x64:0` |
 | [x11-toolkits/linux-rl9-tk86](https://freshports.org/x11-toolkits/linux-rl9-tk86) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tk:tk:8.6.10:*:*:*:*:freebsd13:x64:0` |
 | [x11/ptyxis](https://freshports.org/x11/ptyxis) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:ptyxis:ptyxis:47.13:*:*:*:*:freebsd13:x64:0` |

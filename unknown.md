@@ -1,4 +1,4 @@
-Date: Friday, 15-Aug-25 03:44:31 UTC
+Date: Saturday, 16-Aug-25 03:38:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 15-Aug-25 03:44:31 UTC
 | [comms/xdx](https://freshports.org/comms/xdx) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xlog](https://freshports.org/comms/xlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27346 more ports
+ 27343 more ports
