@@ -1,4 +1,4 @@
-Date: Tuesday, 19-Aug-25 03:34:02 UTC
+Date: Wednesday, 20-Aug-25 03:31:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 19-Aug-25 03:34:02 UTC
 | [comms/xcwcp](https://freshports.org/comms/xcwcp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/xdemorse](https://freshports.org/comms/xdemorse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27360 more ports
+ 27363 more ports
