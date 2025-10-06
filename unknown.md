@@ -1,4 +1,4 @@
-Date: Sunday, 05-Oct-25 03:26:24 UTC
+Date: Monday, 06-Oct-25 03:20:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -593,6 +593,7 @@ Date: Sunday, 05-Oct-25 03:26:24 UTC
 | [audio/gnupod](https://freshports.org/audio/gnupod) | steve.roome@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnuspeechsa](https://freshports.org/audio/gnuspeechsa) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gnustep-cdplayer](https://freshports.org/audio/gnustep-cdplayer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/go-librespot](https://freshports.org/audio/go-librespot) | ale@biancalanas.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/goattracker](https://freshports.org/audio/goattracker) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gogglesmm](https://freshports.org/audio/gogglesmm) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gonic](https://freshports.org/audio/gonic) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 05-Oct-25 03:26:24 UTC
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uhd](https://freshports.org/comms/uhd) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uird](https://freshports.org/comms/uird) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27516 more ports
+ 27523 more ports

@@ -1,4 +1,4 @@
-Date: Sunday, 05-Oct-25 03:26:23 UTC
+Date: Monday, 06-Oct-25 03:20:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -18,7 +18,6 @@ Date: Sunday, 05-Oct-25 03:26:23 UTC
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [java/bouncycastle](https://freshports.org/java/bouncycastle) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [net/netatalk3](https://freshports.org/net/netatalk3) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/netatalk4](https://freshports.org/net/netatalk4) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/rabbitmq](https://freshports.org/net/rabbitmq) | erlang@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/modsecurity3](https://freshports.org/security/modsecurity3) | marius.halden@modirum.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
