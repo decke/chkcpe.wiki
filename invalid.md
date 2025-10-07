@@ -1,8 +1,8 @@
-Date: Monday, 06-Oct-25 03:20:23 UTC
+Date: Tuesday, 07-Oct-25 03:16:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [databases/keydb](https://freshports.org/databases/keydb) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:keydb:keydb:6.3.4:*:*:*:*:freebsd14:x64:1` |
+| [databases/keydb](https://freshports.org/databases/keydb) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:keydb:keydb:6.3.4:*:*:*:*:freebsd14:x64:2` |
 | [databases/linux-rl9-libtracker-sparql](https://freshports.org/databases/linux-rl9-libtracker-sparql) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libtracker-sparql:libtracker-sparql:3.1.2:*:*:*:*:freebsd14:x64:1` |
 | [databases/mariadb-java-client](https://freshports.org/databases/mariadb-java-client) | dmayoss@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mariadb:mariadb_connector/j:3.5.5:*:*:*:*:freebsd14:x64:0` |
 | [databases/mysql-connector-c++](https://freshports.org/databases/mysql-connector-c++) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:oracle:mysql-connector-c++:9.4.0:*:*:*:*:freebsd14:x64:0` |
@@ -17,7 +17,7 @@ Date: Monday, 06-Oct-25 03:20:23 UTC
 | [devel/linux-rl9-lld](https://freshports.org/devel/linux-rl9-lld) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lld:lld:19.1.7:*:*:*:*:freebsd14:x64:0` |
 | [devel/linux-rl9-lldb](https://freshports.org/devel/linux-rl9-lldb) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lldb:lldb:19.1.7:*:*:*:*:freebsd14:x64:0` |
 | [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:25.08.1:*:*:*:*:freebsd14:x64:0` |
-| [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.22.0:*:*:*:*:freebsd14:x64:0` |
+| [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.22.0:*:*:*:*:freebsd14:x64:0` |
 | [devel/py-gitlab-webhook-handler](https://freshports.org/devel/py-gitlab-webhook-handler) | michael.osipov@innomotics.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python:gitlab-webhook-handler:1.0.2:*:*:*:*:freebsd14:x64:2` |
 | [devel/py-looseversion](https://freshports.org/devel/py-looseversion) | krion@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:looseversion:looseversion:1.3.0:*:*:*:*:freebsd14:x64:0` |
 | [devel/py-pydantic-settings](https://freshports.org/devel/py-pydantic-settings) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pydantic_project:pydantic-settings:2.6.0:*:*:*:*:freebsd14:x64:0` |
