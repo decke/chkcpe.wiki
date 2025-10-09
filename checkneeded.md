@@ -1,4 +1,4 @@
-Date: Wednesday, 08-Oct-25 03:16:01 UTC
+Date: Thursday, 09-Oct-25 03:19:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -526,6 +526,7 @@ Date: Wednesday, 08-Oct-25 03:16:01 UTC
 | [devel/shapelib](https://freshports.org/devel/shapelib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osgeo:shapelib:*:*:*:*:*:*:*:*` |
 | [devel/spdlog](https://freshports.org/devel/spdlog) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gabime:spdlog:*:*:*:*:*:*:*:*` |
 | [devel/stb](https://freshports.org/devel/stb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stb_vorbis_project:stb_vorbis:*:*:*:*:*:*:*:*` |
+| [devel/stdgenerator](https://freshports.org/devel/stdgenerator) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:generator_project:generator:*:*:*:*:*:*:*:*` |
 | [devel/styx](https://freshports.org/devel/styx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hotels:styx:*:*:*:*:*:*:*:*` |
 | [devel/subversion](https://freshports.org/devel/subversion) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/subversion-lts](https://freshports.org/devel/subversion-lts) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
