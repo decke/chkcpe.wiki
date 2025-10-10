@@ -1,4 +1,4 @@
-Date: Thursday, 09-Oct-25 03:19:06 UTC
+Date: Friday, 10-Oct-25 03:19:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1115,6 +1115,7 @@ Date: Thursday, 09-Oct-25 03:19:06 UTC
 | [security/krb5-devel](https://freshports.org/security/krb5-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mit:kerberos_5:*:*:*:*:*:*:*:*` |
 | [security/libksba](https://freshports.org/security/libksba) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libksba_library:libksba_library:*:*:*:*:*:*:*:*` |
 | [security/libmcrypt](https://freshports.org/security/libmcrypt) | john@essenz.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mcrypt:libmcrypt:*:*:*:*:*:*:*:*` |
+| [security/liboqs](https://freshports.org/security/liboqs) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openquantumsafe:liboqs:*:*:*:*:*:*:*:*` |
 | [security/libtomcrypt](https://freshports.org/security/libtomcrypt) | gahr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtomcrypt:libtomcrypt:*:*:*:*:*:*:*:*` |
 | [security/linux-bitwarden-cli](https://freshports.org/security/linux-bitwarden-cli) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bitwarden:bitwarden:*:*:*:*:*:*:*:*` |
 | [security/linux-c7-cyrus-sasl2](https://freshports.org/security/linux-c7-cyrus-sasl2) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
