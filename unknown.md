@@ -1,4 +1,4 @@
-Date: Friday, 10-Oct-25 03:19:53 UTC
+Date: Saturday, 11-Oct-25 03:11:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1539,7 +1539,7 @@ Date: Friday, 10-Oct-25 03:19:53 UTC
 | [biology/wfa2-lib](https://freshports.org/biology/wfa2-lib) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/wise](https://freshports.org/biology/wise) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/Clipper2](https://freshports.org/cad/Clipper2) | mr@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/abc](https://freshports.org/cad/abc) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/abc](https://freshports.org/cad/abc) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/adms](https://freshports.org/cad/adms) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/alliance](https://freshports.org/cad/alliance) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/antimony](https://freshports.org/cad/antimony) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 10-Oct-25 03:19:53 UTC
 | [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uhd](https://freshports.org/comms/uhd) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27547 more ports
+ 27549 more ports
