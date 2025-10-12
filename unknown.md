@@ -1,4 +1,4 @@
-Date: Saturday, 11-Oct-25 03:11:37 UTC
+Date: Sunday, 12-Oct-25 03:20:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -352,6 +352,7 @@ Date: Saturday, 11-Oct-25 03:11:37 UTC
 | [astro/py-pymeeus](https://freshports.org/astro/py-pymeeus) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pymetar](https://freshports.org/astro/py-pymetar) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pysofa](https://freshports.org/astro/py-pysofa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-pysolar](https://freshports.org/astro/py-pysolar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pytest-astropy](https://freshports.org/astro/py-pytest-astropy) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pytest-astropy-header](https://freshports.org/astro/py-pytest-astropy-header) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pyvo](https://freshports.org/astro/py-pyvo) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1829,7 +1830,7 @@ Date: Saturday, 11-Oct-25 03:11:37 UTC
 | [comms/bpl+](https://freshports.org/comms/bpl+) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/chirp](https://freshports.org/comms/chirp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/chu](https://freshports.org/comms/chu) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/conserver-com](https://freshports.org/comms/conserver-com) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/conserver-com](https://freshports.org/comms/conserver-com) | philip@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cqrlog](https://freshports.org/comms/cqrlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cubicsdr](https://freshports.org/comms/cubicsdr) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cutecom](https://freshports.org/comms/cutecom) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 11-Oct-25 03:11:37 UTC
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uhd](https://freshports.org/comms/uhd) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27549 more ports
+ 27551 more ports
