@@ -1,4 +1,4 @@
-Date: Sunday, 12-Oct-25 03:20:42 UTC
+Date: Monday, 13-Oct-25 03:29:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1766,7 +1766,7 @@ Date: Sunday, 12-Oct-25 03:20:42 UTC
 | [security/openconnect](https://freshports.org/security/openconnect) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:infradead:openconnect:9.12:*:*:*:*:freebsd14:x64:2` |
 | [security/openfortivpn](https://freshports.org/security/openfortivpn) | atanubiswas484@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openfortivpn_project:openfortivpn:1.23.1:*:*:*:*:freebsd14:x64:0` |
 | [security/opensc](https://freshports.org/security/opensc) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:opensc_project:opensc:0.26.1:*:*:*:*:freebsd14:x64:0` |
-| [security/openssh-portable](https://freshports.org/security/openssh-portable) | bdrewery@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openbsd:openssh:10.1.p1:*:*:*:*:freebsd14:x64:5` |
+| [security/openssh-portable](https://freshports.org/security/openssh-portable) | bdrewery@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openbsd:openssh:10.2.p1:*:*:*:*:freebsd14:x64:0` |
 | [security/openssl](https://freshports.org/security/openssl) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openssl:openssl:3.0.18:*:*:*:*:freebsd14:x64:0` |
 | [security/openssl-quictls](https://freshports.org/security/openssl-quictls) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openssl:openssl:3.0.15:*:*:*:*:freebsd14:x64:1` |
 | [security/openssl-unsafe](https://freshports.org/security/openssl-unsafe) | brnrd@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openssl:openssl:1.0.2k:*:*:*:*:freebsd14:x64:0` |
