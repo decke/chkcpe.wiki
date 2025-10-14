@@ -1,4 +1,4 @@
-Date: Monday, 13-Oct-25 03:29:14 UTC
+Date: Tuesday, 14-Oct-25 03:16:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -498,6 +498,7 @@ Date: Monday, 13-Oct-25 03:29:14 UTC
 | [devel/rubygem-facets](https://freshports.org/devel/rubygem-facets) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facets_project:facets:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-find](https://freshports.org/devel/rubygem-find) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:find_project:find:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-fugit](https://freshports.org/devel/rubygem-fugit) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-fugit111](https://freshports.org/devel/rubygem-fugit111) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-gems](https://freshports.org/devel/rubygem-gems) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubygems:rubygems:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-generator](https://freshports.org/devel/rubygem-generator) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:generator_project:generator:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-google-protobuf](https://freshports.org/devel/rubygem-google-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
@@ -1415,6 +1416,7 @@ Date: Monday, 13-Oct-25 03:29:14 UTC
 | [www/py-priority](https://freshports.org/www/py-priority) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:priority-software:priority:*:*:*:*:*:*:*:*` |
 | [www/py-priority1](https://freshports.org/www/py-priority1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:priority-software:priority:*:*:*:*:*:*:*:*` |
 | [www/py-pyramid](https://freshports.org/www/py-pyramid) | jun-g@daemonfreaks.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:agendaless:pyramid:*:*:*:*:*:*:*:*` |
+| [www/py-quart](https://freshports.org/www/py-quart) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:palletsprojects:quart:*:*:*:*:*:*:*:*` |
 | [www/py-recaptcha](https://freshports.org/www/py-recaptcha) | philip@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:recaptcha_project:recaptcha:*:*:*:*:*:*:*:*` |
 | [www/py-selenium](https://freshports.org/www/py-selenium) | douglas@douglasthrift.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:selenium:selenium:*:*:*:*:*:*:*:*` |
 | [www/py-starlette](https://freshports.org/www/py-starlette) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:encode:starlette:*:*:*:*:*:*:*:*` |
