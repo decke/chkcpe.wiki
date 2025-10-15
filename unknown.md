@@ -1,4 +1,4 @@
-Date: Tuesday, 14-Oct-25 03:16:59 UTC
+Date: Wednesday, 15-Oct-25 03:22:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1197,6 +1197,7 @@ Date: Tuesday, 14-Oct-25 03:16:59 UTC
 | [benchmarks/flops](https://freshports.org/benchmarks/flops) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/flowgrind](https://freshports.org/benchmarks/flowgrind) | dbaio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/forkbomb](https://freshports.org/benchmarks/forkbomb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/glmark2](https://freshports.org/benchmarks/glmark2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/gtkperf](https://freshports.org/benchmarks/gtkperf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/hey](https://freshports.org/benchmarks/hey) | adamw@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/himenobench](https://freshports.org/benchmarks/himenobench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 14-Oct-25 03:16:59 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27580 more ports
+ 27579 more ports
