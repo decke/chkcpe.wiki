@@ -1,4 +1,4 @@
-Date: Wednesday, 15-Oct-25 03:22:48 UTC
+Date: Thursday, 16-Oct-25 03:22:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -157,6 +157,7 @@ Date: Wednesday, 15-Oct-25 03:22:48 UTC
 | [databases/py-duckdb](https://freshports.org/databases/py-duckdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:duckdb:duckdb:*:*:*:*:*:*:*:*` |
 | [databases/py-mariadb](https://freshports.org/databases/py-mariadb) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mariadb:mariadb:*:*:*:*:*:*:*:*` |
 | [databases/py-mycli](https://freshports.org/databases/py-mycli) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dbcli:mycli:*:*:*:*:*:*:*:*` |
+| [databases/py-prisma](https://freshports.org/databases/py-prisma) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prisma:prisma:*:*:*:*:*:*:*:*` |
 | [databases/py-pymongo](https://freshports.org/databases/py-pymongo) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:pymongo:*:*:*:*:*:*:*:*` |
 | [databases/py-redis5](https://freshports.org/databases/py-redis5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlite3](https://freshports.org/databases/py-sqlite3) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:python:*:*:*:*:*:*:*:*` `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
@@ -863,7 +864,6 @@ Date: Wednesday, 15-Oct-25 03:22:48 UTC
 | [math/py-mpmath](https://freshports.org/math/py-mpmath) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpmath:mpmath:*:*:*:*:*:*:*:*` |
 | [math/singular](https://freshports.org/math/singular) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:singular:singular:*:*:*:*:*:*:*:*` |
 | [math/spectra](https://freshports.org/math/spectra) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:brainstormforce:spectra:*:*:*:*:*:*:*:*` |
-| [math/vtk8](https://freshports.org/math/vtk8) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
 | [math/vtk9](https://freshports.org/math/vtk9) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
 | [math/z3](https://freshports.org/math/z3) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:z3:*:*:*:*:*:*:*:*` |
 | [misc/air](https://freshports.org/misc/air) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:air:*:*:*:*:*:*:*:*` |
@@ -1210,6 +1210,7 @@ Date: Wednesday, 15-Oct-25 03:22:48 UTC
 | [sysutils/digdag](https://freshports.org/sysutils/digdag) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:treasuredata:digdag:*:*:*:*:*:*:*:*` |
 | [sysutils/docker-registry](https://freshports.org/sysutils/docker-registry) | freebsd@yapsoft.it | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:docker:docker_registry:*:*:*:*:*:*:*:*` |
 | [sysutils/fluent-bit](https://freshports.org/sysutils/fluent-bit) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:treasuredata:fluent_bit:*:*:*:*:*:*:*:*` |
+| [sysutils/fwupd](https://freshports.org/sysutils/fwupd) | decke@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fwupd:fwupd:*:*:*:*:*:*:*:*` |
 | [sysutils/ganglia-monitor-core](https://freshports.org/sysutils/ganglia-monitor-core) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ganglia:ganglia:*:*:*:*:*:*:*:*` |
 | [sysutils/ipmitool](https://freshports.org/sysutils/ipmitool) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ipmitool_project:ipmitool:*:*:*:*:*:*:*:*` |
 | [sysutils/kcron](https://freshports.org/sysutils/kcron) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kcron:*:*:*:*:*:*:*:*` |
