@@ -1,4 +1,4 @@
-Date: Saturday, 18-Oct-25 03:14:09 UTC
+Date: Sunday, 19-Oct-25 03:34:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -509,7 +509,6 @@ Date: Saturday, 18-Oct-25 03:14:09 UTC
 | [devel/rubygem-json](https://freshports.org/devel/rubygem-json) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:json_project:json:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-json-gitlab](https://freshports.org/devel/rubygem-json-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` `cpe:2.3:a:json_project:json:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-json1](https://freshports.org/devel/rubygem-json1) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:json_project:json:*:*:*:*:*:*:*:*` |
-| [devel/rubygem-json27](https://freshports.org/devel/rubygem-json27) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joyent:json:*:*:*:*:*:*:*:*` `cpe:2.3:a:json_project:json:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-logger-gitlab](https://freshports.org/devel/rubygem-logger-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:weechat:logger:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-logger15](https://freshports.org/devel/rubygem-logger15) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:weechat:logger:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-metrics](https://freshports.org/devel/rubygem-metrics) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:metrics:*:*:*:*:*:*:*:*` `cpe:2.3:a:kbase:metrics:*:*:*:*:*:*:*:*` |
