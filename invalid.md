@@ -1,4 +1,4 @@
-Date: Sunday, 19-Oct-25 03:34:36 UTC
+Date: Monday, 20-Oct-25 03:34:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -66,7 +66,7 @@ Date: Sunday, 19-Oct-25 03:34:36 UTC
 | [security/webtunnel-tor](https://freshports.org/security/webtunnel-tor) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:torproject:webtunnel:0.0.1:*:*:*:*:freebsd14:x64:19` |
 | [security/wpa_supplicant210](https://freshports.org/security/wpa_supplicant210) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:2.10:*:*:*:*:freebsd14:x64:12` |
 | [security/wpa_supplicant29](https://freshports.org/security/wpa_supplicant29) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:2.9:*:*:*:*:freebsd14:x64:12` |
-| [sysutils/cloud-nuke](https://freshports.org/sysutils/cloud-nuke) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gruntwork-io:cloud-nuke:0.42.0:*:*:*:*:freebsd14:x64:0` |
+| [sysutils/cloud-nuke](https://freshports.org/sysutils/cloud-nuke) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gruntwork-io:cloud-nuke:0.43.0:*:*:*:*:freebsd14:x64:0` |
 | [sysutils/data-prepper](https://freshports.org/sysutils/data-prepper) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:data-prepper:data-prepper:2.12.0:*:*:*:*:freebsd14:x64:0` |
 | [sysutils/kubo-go](https://freshports.org/sysutils/kubo-go) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:protocol:kubo:0.29.0:*:*:*:*:freebsd14:x64:8` |
 | [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.22.0:*:*:*:*:freebsd14:x64:0` |
@@ -98,7 +98,7 @@ Date: Sunday, 19-Oct-25 03:34:36 UTC
 | [www/openemr](https://freshports.org/www/openemr) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openemr:openemr:7.0.3:*:*:*:*:freebsd14:x64:0` |
 | [www/py-aiohttp-jinja2](https://freshports.org/www/py-aiohttp-jinja2) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiohttp-jinja2_project:aiohttp-jinja2:1.5.1:*:*:*:*:freebsd14:x64:1` |
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.6.0:*:*:*:*:freebsd14:x64:0` |
-| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:15.0.a3:*:*:*:*:freebsd14:x64:1` |
+| [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:15.0.a4:*:*:*:*:freebsd14:x64:0` |
 | [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.6.4:*:*:*:*:freebsd14:x64:0` |
 | [x11-toolkits/linux-rl9-tk86](https://freshports.org/x11-toolkits/linux-rl9-tk86) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tk:tk:8.6.10:*:*:*:*:freebsd14:x64:0` |
 | [x11/ptyxis](https://freshports.org/x11/ptyxis) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:ptyxis:ptyxis:47.13:*:*:*:*:freebsd14:x64:0` |

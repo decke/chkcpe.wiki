@@ -1,4 +1,4 @@
-Date: Sunday, 19-Oct-25 03:34:36 UTC
+Date: Monday, 20-Oct-25 03:34:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1590,7 +1590,7 @@ Date: Sunday, 19-Oct-25 03:34:36 UTC
 | [cad/impact](https://freshports.org/cad/impact) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/irsim](https://freshports.org/cad/irsim) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/iverilog](https://freshports.org/cad/iverilog) | kbowling@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/k40-whisperer](https://freshports.org/cad/k40-whisperer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/k40-whisperer](https://freshports.org/cad/k40-whisperer) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/kicad-doc](https://freshports.org/cad/kicad-doc) | cmt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/kicad-library-footprints](https://freshports.org/cad/kicad-library-footprints) | cmt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/kicad-library-footprints-devel](https://freshports.org/cad/kicad-library-footprints-devel) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 19-Oct-25 03:34:36 UTC
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27592 more ports
+ 27597 more ports
