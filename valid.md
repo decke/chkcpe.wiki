@@ -1,4 +1,4 @@
-Date: Wednesday, 22-Oct-25 03:29:08 UTC
+Date: Thursday, 23-Oct-25 03:23:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -443,7 +443,7 @@ Date: Wednesday, 22-Oct-25 03:29:08 UTC
 | [devel/git-cvs](https://freshports.org/devel/git-cvs) | garga@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:git-scm:git:2.51.1:*:*:*:*:freebsd14:x64:0` |
 | [devel/git-delta](https://freshports.org/devel/git-delta) | dtxdf@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:delta_project:delta:0.18.2:*:*:*:*:freebsd14:x64:9` |
 | [devel/git-p4](https://freshports.org/devel/git-p4) | garga@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:git-scm:git:2.51.1:*:*:*:*:freebsd14:x64:0` |
-| [devel/gitaly](https://freshports.org/devel/gitaly) | mfechner@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitlab:gitaly:18.3.4:*:*:*:*:freebsd14:x64:3` |
+| [devel/gitaly](https://freshports.org/devel/gitaly) | mfechner@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitlab:gitaly:18.3.5:*:*:*:*:freebsd14:x64:0` |
 | [devel/gitlist](https://freshports.org/devel/gitlist) | freebsd-ports@misc.ark-ict.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitlist:gitlist:1.1.1:*:*:*:*:freebsd14:x64:0` |
 | [devel/gitolite](https://freshports.org/devel/gitolite) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitolite:gitolite:3.6.14:*:*:*:*:freebsd14:x64:0` |
 | [devel/gitolite2](https://freshports.org/devel/gitolite2) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gitolite:gitolite:2.3.1:*:*:*:*:freebsd14:x64:1` |
@@ -821,11 +821,11 @@ Date: Wednesday, 22-Oct-25 03:29:08 UTC
 | [devel/zookeeper](https://freshports.org/devel/zookeeper) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:zookeeper:3.8.3:*:*:*:*:freebsd14:x64:0` |
 | [devel/zydis](https://freshports.org/devel/zydis) | freebsd@sysctl.cz | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:zyantific:zydis:4.1.1:*:*:*:*:freebsd14:x64:0` |
 | [dns/adns](https://freshports.org/dns/adns) | pi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:adns:1.6.0:*:*:*:*:freebsd14:x64:0` |
-| [dns/bind-tools](https://freshports.org/dns/bind-tools) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.20.13:*:*:*:*:freebsd14:x64:0` |
-| [dns/bind9-devel](https://freshports.org/dns/bind9-devel) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.21.12:*:*:*:*:freebsd14:x64:0` |
-| [dns/bind918](https://freshports.org/dns/bind918) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.18.39:*:*:*:*:freebsd14:x64:0` |
-| [dns/bind920](https://freshports.org/dns/bind920) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.20.13:*:*:*:*:freebsd14:x64:0` |
-| [dns/dnsdist](https://freshports.org/dns/dnsdist) | tremere@cainites.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:powerdns:dnsdist:2.0.1:*:*:*:*:freebsd14:x64:1` |
+| [dns/bind-tools](https://freshports.org/dns/bind-tools) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.20.15:*:*:*:*:freebsd14:x64:0` |
+| [dns/bind9-devel](https://freshports.org/dns/bind9-devel) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.21.14:*:*:*:*:freebsd14:x64:0` |
+| [dns/bind918](https://freshports.org/dns/bind918) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.18.41:*:*:*:*:freebsd14:x64:0` |
+| [dns/bind920](https://freshports.org/dns/bind920) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.20.15:*:*:*:*:freebsd14:x64:0` |
+| [dns/dnsdist](https://freshports.org/dns/dnsdist) | tremere@cainites.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:powerdns:dnsdist:2.0.1:*:*:*:*:freebsd14:x64:2` |
 | [dns/dnsmasq-devel](https://freshports.org/dns/dnsmasq-devel) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:thekelleys:dnsmasq:2.92.t21:*:*:*:*:freebsd14:x64:1` |
 | [dns/dnstracer](https://freshports.org/dns/dnstracer) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:dnstracer_project:dnstracer:1.10:*:*:*:*:freebsd14:x64:0` |
 | [dns/gdnsd2](https://freshports.org/dns/gdnsd2) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gdnsd:gdnsd:2.4.3:*:*:*:*:freebsd14:x64:1` |
