@@ -1,4 +1,4 @@
-Date: Thursday, 23-Oct-25 03:23:29 UTC
+Date: Friday, 24-Oct-25 03:20:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -46,7 +46,7 @@ Date: Thursday, 23-Oct-25 03:23:29 UTC
 | [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd14:x64:3` |
 | [mail/stalwart](https://freshports.org/mail/stalwart) | orville@anislet.dev | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:stalwart:stalwart:0.13.4:*:*:*:*:freebsd14:x64:0` |
 | [math/py-hypernetx](https://freshports.org/math/py-hypernetx) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:hypernetx:hypernetx:2.4.0:*:*:*:*:freebsd14:x64:1` |
-| [multimedia/libudfread](https://freshports.org/multimedia/libudfread) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:videolan:libudfread:1.1.2:*:*:*:*:freebsd14:x64:0` |
+| [multimedia/libudfread](https://freshports.org/multimedia/libudfread) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:videolan:libudfread:1.2.0:*:*:*:*:freebsd14:x64:0` |
 | [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd14:x64:8` |
 | [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd14:x64:8` |
 | [net-p2p/bitmark-daemon](https://freshports.org/net-p2p/bitmark-daemon) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd14:x64:8` |
@@ -73,7 +73,7 @@ Date: Thursday, 23-Oct-25 03:23:29 UTC
 | [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.22.0:*:*:*:*:freebsd14:x64:0` |
 | [sysutils/rubygem-openfact](https://freshports.org/sysutils/rubygem-openfact) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openfact:openfact:5.1.0:*:*:*:*:freebsd14:x64:0` |
 | [textproc/lexilla](https://freshports.org/textproc/lexilla) | cyberbotx@cyberbotx.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lexilla:lexilla:5.4.4:*:*:*:*:freebsd14:x64:0` |
-| [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.14.5:*:*:*:*:freebsd14:x64:0` |
+| [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.14.6:*:*:*:*:freebsd14:x64:0` |
 | [textproc/linux-rl9-libstemmer](https://freshports.org/textproc/linux-rl9-libstemmer) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libstemmer:libstemmer:0:*:*:*:*:freebsd14:x64:0` |
 | [textproc/opensearch13](https://freshports.org/textproc/opensearch13) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:1.3.10:*:*:*:*:freebsd14:x64:0` |
 | [textproc/opensearch210](https://freshports.org/textproc/opensearch210) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.10.0:*:*:*:*:freebsd14:x64:2` |
