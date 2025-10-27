@@ -1,4 +1,4 @@
-Date: Sunday, 26-Oct-25 03:28:24 UTC
+Date: Monday, 27-Oct-25 03:38:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -500,6 +500,7 @@ Date: Sunday, 26-Oct-25 03:28:24 UTC
 | [devel/rubygem-facets](https://freshports.org/devel/rubygem-facets) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:facets_project:facets:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-find](https://freshports.org/devel/rubygem-find) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:find_project:find:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-fugit](https://freshports.org/devel/rubygem-fugit) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-fugit-gitlab](https://freshports.org/devel/rubygem-fugit-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-fugit111](https://freshports.org/devel/rubygem-fugit111) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-gems](https://freshports.org/devel/rubygem-gems) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rubygems:rubygems:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-generator](https://freshports.org/devel/rubygem-generator) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:generator_project:generator:*:*:*:*:*:*:*:*` |
