@@ -1,4 +1,4 @@
-Date: Monday, 27-Oct-25 03:38:28 UTC
+Date: Tuesday, 28-Oct-25 03:26:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -27,9 +27,9 @@ Date: Monday, 27-Oct-25 03:38:28 UTC
 | [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cocoon:cocoon:1.2.15:*:*:*:*:freebsd14:x64:0` |
 | [devel/rubygem-rubocop-rails](https://freshports.org/devel/rubygem-rubocop-rails) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rubocop_project:rubocop-rails:2.33.4:*:*:*:*:freebsd14:x64:0` |
 | [devel/zycore-c](https://freshports.org/devel/zycore-c) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zyantific:zycore-c:1.5.2:*:*:*:*:freebsd14:x64:0` |
-| [dns/cascade](https://freshports.org/dns/cascade) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:cascade:0.1.0.r1:*:*:*:*:freebsd14:x64:0` |
-| [dns/dnst](https://freshports.org/dns/dnst) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:dnst:0.1.0.r2:*:*:*:*:freebsd14:x64:0` |
-| [dns/kadnode](https://freshports.org/dns/kadnode) | moritzwarning@web.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:kadnode:kadnode:2.4.1:*:*:*:*:freebsd14:x64:1` |
+| [dns/cascade](https://freshports.org/dns/cascade) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:cascade:0.1.0.r1:*:*:*:*:freebsd14:x64:1` |
+| [dns/dnst](https://freshports.org/dns/dnst) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:dnst:0.1.0.r2:*:*:*:*:freebsd14:x64:1` |
+| [dns/kadnode](https://freshports.org/dns/kadnode) | moritzwarning@web.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:kadnode:kadnode:2.4.1:*:*:*:*:freebsd14:x64:2` |
 | [filesystems/afuse](https://freshports.org/filesystems/afuse) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:afuse:afuse:0.5.0:*:*:*:*:freebsd14:x64:0` |
 | [games/luanti](https://freshports.org/games/luanti) | amdmi3@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:luanti:luanti:5.14.0:*:*:*:*:freebsd14:x64:0` |
 | [games/openbor7144](https://freshports.org/games/openbor7144) | jbeich@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openbor:openbor:7144:*:*:*:*:freebsd14:x64:2` |

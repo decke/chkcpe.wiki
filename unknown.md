@@ -1,4 +1,4 @@
-Date: Monday, 27-Oct-25 03:38:28 UTC
+Date: Tuesday, 28-Oct-25 03:26:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -218,6 +218,7 @@ Date: Monday, 27-Oct-25 03:38:28 UTC
 | [archivers/rubygem-ruby-xz](https://freshports.org/archivers/rubygem-ruby-xz) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/rvm](https://freshports.org/archivers/rvm) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/sectar](https://freshports.org/archivers/sectar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/smpq](https://freshports.org/archivers/smpq) | agh@riseup.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/snzip](https://freshports.org/archivers/snzip) | mizhka@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/squsq](https://freshports.org/archivers/squsq) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/star](https://freshports.org/archivers/star) | fuz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1629,7 +1630,7 @@ Date: Monday, 27-Oct-25 03:38:28 UTC
 | [cad/p5-Verilog-Perl](https://freshports.org/cad/p5-Verilog-Perl) | otacilio.neto@bsd.com.br | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/padring](https://freshports.org/cad/padring) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pcb](https://freshports.org/cad/pcb) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/pcb-rnd](https://freshports.org/cad/pcb-rnd) | hasdalcodes@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/pcb-rnd](https://freshports.org/cad/pcb-rnd) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pdnmesh](https://freshports.org/cad/pdnmesh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-amaranth](https://freshports.org/cad/py-amaranth) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cocotb](https://freshports.org/cad/py-cocotb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 27-Oct-25 03:38:28 UTC
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27616 more ports
+ 27625 more ports
