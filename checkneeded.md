@@ -1,4 +1,4 @@
-Date: Tuesday, 28-Oct-25 03:26:22 UTC
+Date: Wednesday, 29-Oct-25 03:33:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -558,7 +558,7 @@ Date: Tuesday, 28-Oct-25 03:26:22 UTC
 | [dns/totd](https://freshports.org/dns/totd) | ed@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:totd_project:totd:*:*:*:*:*:*:*:*` |
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
 | [editors/amp](https://freshports.org/editors/amp) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cubecoders:amp:*:*:*:*:*:*:*:*` |
-| [editors/deforaos-editor](https://freshports.org/editors/deforaos-editor) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:numbas:editor:*:*:*:*:*:*:*:*` |
+| [editors/deforaos-editor](https://freshports.org/editors/deforaos-editor) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:numbas:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:editor:*:*:*:*:*:*:*:*` |
 | [editors/gobby](https://freshports.org/editors/gobby) | nxjoseph@protonmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gobby_project:gobby:*:*:*:*:*:*:*:*` `cpe:2.3:a:gobby_project:gobby:*:*:*:*:*:*:*:*` |
 | [editors/helix](https://freshports.org/editors/helix) | ashish@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:helix:*:*:*:*:*:*:*:*` |
 | [editors/joe](https://freshports.org/editors/joe) | juergen.gotteswinter@googlemail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joseph_allen:joe:*:*:*:*:*:*:*:*` |
@@ -569,7 +569,7 @@ Date: Tuesday, 28-Oct-25 03:26:22 UTC
 | [editors/libreoffice-hy](https://freshports.org/editors/libreoffice-hy) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libreoffice:libreoffice:*:*:*:*:*:*:*:*` |
 | [editors/nano](https://freshports.org/editors/nano) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnu:nano:*:*:*:*:*:*:*:*` |
 | [editors/ox](https://freshports.org/editors/ox) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ox_project:ox:*:*:*:*:*:*:*:*` |
-| [editors/py-editor](https://freshports.org/editors/py-editor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hidemaru:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:numbas:editor:*:*:*:*:*:*:*:*` |
+| [editors/py-editor](https://freshports.org/editors/py-editor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hidemaru:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:numbas:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:editor:*:*:*:*:*:*:*:*` |
 | [editors/py-editorconfig](https://freshports.org/editors/py-editorconfig) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:editorconfig:editorconfig:*:*:*:*:*:*:*:*` |
 | [editors/vim](https://freshports.org/editors/vim) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vim_development_group:vim:*:*:*:*:*:*:*:*` |
 | [emulators/dynamips-community](https://freshports.org/emulators/dynamips-community) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:solarwinds:dynamips:*:*:*:*:*:*:*:*` |
