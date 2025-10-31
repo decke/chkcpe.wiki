@@ -1,4 +1,4 @@
-Date: Thursday, 30-Oct-25 03:27:01 UTC
+Date: Friday, 31-Oct-25 03:29:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -72,6 +72,7 @@ Date: Thursday, 30-Oct-25 03:27:01 UTC
 | [sysutils/kubo-go](https://freshports.org/sysutils/kubo-go) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:protocol:kubo:0.29.0:*:*:*:*:freebsd14:x64:8` |
 | [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.22.0:*:*:*:*:freebsd14:x64:0` |
 | [sysutils/rubygem-openfact](https://freshports.org/sysutils/rubygem-openfact) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openfact:openfact:5.1.0:*:*:*:*:freebsd14:x64:0` |
+| [textproc/lacheck](https://freshports.org/textproc/lacheck) | alven@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tug:lacheck:1.30:*:*:*:*:freebsd14:x64:0` |
 | [textproc/lexilla](https://freshports.org/textproc/lexilla) | cyberbotx@cyberbotx.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lexilla:lexilla:5.4.4:*:*:*:*:freebsd14:x64:0` |
 | [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.14.6:*:*:*:*:freebsd14:x64:0` |
 | [textproc/linux-rl9-libstemmer](https://freshports.org/textproc/linux-rl9-libstemmer) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libstemmer:libstemmer:0:*:*:*:*:freebsd14:x64:0` |
