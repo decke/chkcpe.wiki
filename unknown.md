@@ -1,4 +1,4 @@
-Date: Wednesday, 05-Nov-25 03:29:52 UTC
+Date: Thursday, 06-Nov-25 03:32:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1402,7 +1402,7 @@ Date: Wednesday, 05-Nov-25 03:29:52 UTC
 | [biology/migrate](https://freshports.org/biology/migrate) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/minimap2](https://freshports.org/biology/minimap2) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mmseqs2](https://freshports.org/biology/mmseqs2) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/molden](https://freshports.org/biology/molden) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/molden](https://freshports.org/biology/molden) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mothur](https://freshports.org/biology/mothur) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mrbayes](https://freshports.org/biology/mrbayes) | mzaki@e-mail.ne.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/mummer](https://freshports.org/biology/mummer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 05-Nov-25 03:29:52 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27632 more ports
+ 27634 more ports
