@@ -1,4 +1,4 @@
-Date: Thursday, 06-Nov-25 03:32:38 UTC
+Date: Friday, 07-Nov-25 03:28:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -161,7 +161,7 @@ Date: Thursday, 06-Nov-25 03:32:38 UTC
 | [archivers/php-lz4](https://freshports.org/archivers/php-lz4) | pkaipila@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/php-zstd](https://freshports.org/archivers/php-zstd) | pkaipila@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/pixz](https://freshports.org/archivers/pixz) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/plakar](https://freshports.org/archivers/plakar) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/plakar](https://freshports.org/archivers/plakar) | twisla@twis.la | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/plzip](https://freshports.org/archivers/plzip) | delphij@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/ppunpack](https://freshports.org/archivers/ppunpack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-acefile](https://freshports.org/archivers/py-acefile) | antoine@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 06-Nov-25 03:32:38 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27634 more ports
+ 27635 more ports
