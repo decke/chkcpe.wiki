@@ -1,4 +1,4 @@
-Date: Friday, 07-Nov-25 03:28:54 UTC
+Date: Saturday, 08-Nov-25 03:21:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -369,7 +369,7 @@ Date: Friday, 07-Nov-25 03:28:54 UTC
 | [astro/py-sunpy](https://freshports.org/astro/py-sunpy) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/pykep](https://freshports.org/astro/pykep) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/pyweather](https://freshports.org/astro/pyweather) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/qmapshack](https://freshports.org/astro/qmapshack) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/qmapshack](https://freshports.org/astro/qmapshack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/readosm](https://freshports.org/astro/readosm) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/rmap](https://freshports.org/astro/rmap) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/routino](https://freshports.org/astro/routino) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 07-Nov-25 03:28:54 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27635 more ports
+ 27633 more ports
