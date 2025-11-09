@@ -1,4 +1,4 @@
-Date: Saturday, 08-Nov-25 03:21:00 UTC
+Date: Sunday, 09-Nov-25 03:28:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1715,7 +1715,7 @@ Date: Saturday, 08-Nov-25 03:21:00 UTC
 | [chinese/fcitx-cloudpinyin](https://freshports.org/chinese/fcitx-cloudpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-configtool](https://freshports.org/chinese/fcitx-configtool) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-libpinyin](https://freshports.org/chinese/fcitx-libpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fcitx-rime](https://freshports.org/chinese/fcitx-rime) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/fcitx-rime](https://freshports.org/chinese/fcitx-rime) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-table-extra](https://freshports.org/chinese/fcitx-table-extra) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-ui-light](https://freshports.org/chinese/fcitx-ui-light) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-chewing](https://freshports.org/chinese/fcitx5-chewing) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1739,7 +1739,7 @@ Date: Saturday, 08-Nov-25 03:21:00 UTC
 | [chinese/ibus-chewing](https://freshports.org/chinese/ibus-chewing) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-libpinyin](https://freshports.org/chinese/ibus-libpinyin) | henry.hu.sh@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-pinyin](https://freshports.org/chinese/ibus-pinyin) | henry.hu.sh@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/ibus-rime](https://freshports.org/chinese/ibus-rime) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/ibus-rime](https://freshports.org/chinese/ibus-rime) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-table-chinese](https://freshports.org/chinese/ibus-table-chinese) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/jis2gb](https://freshports.org/chinese/jis2gb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libcangjie](https://freshports.org/chinese/libcangjie) | hello@blubee.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1749,7 +1749,7 @@ Date: Saturday, 08-Nov-25 03:21:00 UTC
 | [chinese/libpinyin](https://freshports.org/chinese/libpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libreoffice-zh_CN](https://freshports.org/chinese/libreoffice-zh_CN) | office@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libreoffice-zh_TW](https://freshports.org/chinese/libreoffice-zh_TW) | office@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/librime](https://freshports.org/chinese/librime) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/librime](https://freshports.org/chinese/librime) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libtabe](https://freshports.org/chinese/libtabe) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/linux-wps-office-zh_CN](https://freshports.org/chinese/linux-wps-office-zh_CN) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/lunar](https://freshports.org/chinese/lunar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1781,29 +1781,29 @@ Date: Saturday, 08-Nov-25 03:21:00 UTC
 | [chinese/pycangjie](https://freshports.org/chinese/pycangjie) | hello@blubee.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/pyzy](https://freshports.org/chinese/pyzy) | henry.hu.sh@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/qe](https://freshports.org/chinese/qe) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-array](https://freshports.org/chinese/rime-array) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-bopomofo](https://freshports.org/chinese/rime-bopomofo) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-cangjie](https://freshports.org/chinese/rime-cangjie) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-cantonese](https://freshports.org/chinese/rime-cantonese) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-combo-pinyin](https://freshports.org/chinese/rime-combo-pinyin) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-data-full](https://freshports.org/chinese/rime-data-full) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-double-pinyin](https://freshports.org/chinese/rime-double-pinyin) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-emoji](https://freshports.org/chinese/rime-emoji) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-essay](https://freshports.org/chinese/rime-essay) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-ipa](https://freshports.org/chinese/rime-ipa) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-jyutping](https://freshports.org/chinese/rime-jyutping) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-luna-pinyin](https://freshports.org/chinese/rime-luna-pinyin) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-middle-chinese](https://freshports.org/chinese/rime-middle-chinese) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-pinyin-simp](https://freshports.org/chinese/rime-pinyin-simp) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-prelude](https://freshports.org/chinese/rime-prelude) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-quick](https://freshports.org/chinese/rime-quick) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-scj](https://freshports.org/chinese/rime-scj) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-soutzoe](https://freshports.org/chinese/rime-soutzoe) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-stenotype](https://freshports.org/chinese/rime-stenotype) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-stroke](https://freshports.org/chinese/rime-stroke) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-terra-pinyin](https://freshports.org/chinese/rime-terra-pinyin) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-wubi](https://freshports.org/chinese/rime-wubi) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/rime-wugniu](https://freshports.org/chinese/rime-wugniu) | khng300@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-array](https://freshports.org/chinese/rime-array) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-bopomofo](https://freshports.org/chinese/rime-bopomofo) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-cangjie](https://freshports.org/chinese/rime-cangjie) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-cantonese](https://freshports.org/chinese/rime-cantonese) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-combo-pinyin](https://freshports.org/chinese/rime-combo-pinyin) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-data-full](https://freshports.org/chinese/rime-data-full) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-double-pinyin](https://freshports.org/chinese/rime-double-pinyin) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-emoji](https://freshports.org/chinese/rime-emoji) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-essay](https://freshports.org/chinese/rime-essay) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-ipa](https://freshports.org/chinese/rime-ipa) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-jyutping](https://freshports.org/chinese/rime-jyutping) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-luna-pinyin](https://freshports.org/chinese/rime-luna-pinyin) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-middle-chinese](https://freshports.org/chinese/rime-middle-chinese) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-pinyin-simp](https://freshports.org/chinese/rime-pinyin-simp) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-prelude](https://freshports.org/chinese/rime-prelude) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-quick](https://freshports.org/chinese/rime-quick) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-scj](https://freshports.org/chinese/rime-scj) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-soutzoe](https://freshports.org/chinese/rime-soutzoe) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-stenotype](https://freshports.org/chinese/rime-stenotype) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-stroke](https://freshports.org/chinese/rime-stroke) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-terra-pinyin](https://freshports.org/chinese/rime-terra-pinyin) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-wubi](https://freshports.org/chinese/rime-wubi) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/rime-wugniu](https://freshports.org/chinese/rime-wugniu) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/scim-fcitx](https://freshports.org/chinese/scim-fcitx) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/scim-pinyin](https://freshports.org/chinese/scim-pinyin) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/scim-tables](https://freshports.org/chinese/scim-tables) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 08-Nov-25 03:21:00 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27633 more ports
+ 27634 more ports

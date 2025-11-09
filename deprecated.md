@@ -1,4 +1,4 @@
-Date: Saturday, 08-Nov-25 03:21:00 UTC
+Date: Sunday, 09-Nov-25 03:28:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -6,7 +6,6 @@ Date: Saturday, 08-Nov-25 03:21:00 UTC
 | [archivers/upx](https://freshports.org/archivers/upx) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [audio/miniaudio](https://freshports.org/audio/miniaudio) | yuri@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [audio/mp3gain](https://freshports.org/audio/mp3gain) | dinoex@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [databases/clickhouse](https://freshports.org/databases/clickhouse) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/hub](https://freshports.org/devel/hub) | egypcio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/libunit](https://freshports.org/devel/libunit) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
