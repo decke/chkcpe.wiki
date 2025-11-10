@@ -1,4 +1,4 @@
-Date: Sunday, 09-Nov-25 03:28:38 UTC
+Date: Monday, 10-Nov-25 03:37:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 09-Nov-25 03:28:38 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27634 more ports
+ 27647 more ports
