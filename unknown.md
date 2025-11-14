@@ -1,4 +1,4 @@
-Date: Thursday, 13-Nov-25 03:30:36 UTC
+Date: Friday, 14-Nov-25 03:31:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -752,7 +752,7 @@ Date: Thursday, 13-Nov-25 03:30:36 UTC
 | [audio/lsp-plugins-lv2](https://freshports.org/audio/lsp-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lua-mpd](https://freshports.org/audio/lua-mpd) | demelier.david@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/luppp](https://freshports.org/audio/luppp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/lv2](https://freshports.org/audio/lv2) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/lv2](https://freshports.org/audio/lv2) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lv2file](https://freshports.org/audio/lv2file) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lv2lint](https://freshports.org/audio/lv2lint) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lv2proc](https://freshports.org/audio/lv2proc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1573,7 +1573,7 @@ Date: Thursday, 13-Nov-25 03:30:36 UTC
 | [cad/feappv](https://freshports.org/cad/feappv) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/fidocadj](https://freshports.org/cad/fidocadj) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/freehdl](https://freshports.org/cad/freehdl) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/fritzing](https://freshports.org/cad/fritzing) | lenzi.sergio@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/fritzing](https://freshports.org/cad/fritzing) | kenrap@kennethraplee.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gds3d](https://freshports.org/cad/gds3d) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gdscpp](https://freshports.org/cad/gdscpp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/gdsreader](https://freshports.org/cad/gdsreader) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 13-Nov-25 03:30:36 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27651 more ports
+ 27653 more ports
