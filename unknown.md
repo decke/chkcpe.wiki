@@ -1,4 +1,4 @@
-Date: Sunday, 16-Nov-25 03:36:30 UTC
+Date: Monday, 17-Nov-25 03:34:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 16-Nov-25 03:36:30 UTC
 | [comms/tio](https://freshports.org/comms/tio) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27657 more ports
+ 27659 more ports
