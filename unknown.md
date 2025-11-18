@@ -1,4 +1,4 @@
-Date: Monday, 17-Nov-25 03:34:15 UTC
+Date: Tuesday, 18-Nov-25 03:30:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1852,6 +1852,7 @@ Date: Monday, 17-Nov-25 03:34:15 UTC
 | [comms/ebook2cw](https://freshports.org/comms/ebook2cw) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ebusd](https://freshports.org/comms/ebusd) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/echolinux](https://freshports.org/comms/echolinux) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/emacs-eat](https://freshports.org/comms/emacs-eat) | pat@patmaddox.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ems-flasher](https://freshports.org/comms/ems-flasher) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/fl_moxgen](https://freshports.org/comms/fl_moxgen) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/flamp](https://freshports.org/comms/flamp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 17-Nov-25 03:34:15 UTC
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tilp2](https://freshports.org/comms/tilp2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tio](https://freshports.org/comms/tio) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27659 more ports
+ 27688 more ports

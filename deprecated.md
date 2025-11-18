@@ -1,4 +1,4 @@
-Date: Monday, 17-Nov-25 03:34:15 UTC
+Date: Tuesday, 18-Nov-25 03:30:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -39,6 +39,7 @@ Date: Monday, 17-Nov-25 03:34:15 UTC
 | [www/rubygem-rails71](https://freshports.org/www/rubygem-rails71) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/rubygem-rails72](https://freshports.org/www/rubygem-rails72) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/rubygem-rails80](https://freshports.org/www/rubygem-rails80) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/rubygem-rails81](https://freshports.org/www/rubygem-rails81) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/sogo](https://freshports.org/www/sogo) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/unit](https://freshports.org/www/unit) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/unit-java](https://freshports.org/www/unit-java) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
