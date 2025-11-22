@@ -1,4 +1,4 @@
-Date: Friday, 21-Nov-25 03:29:12 UTC
+Date: Saturday, 22-Nov-25 03:22:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -38,7 +38,7 @@ Date: Friday, 21-Nov-25 03:29:12 UTC
 | [archivers/zchunk](https://freshports.org/archivers/zchunk) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zchunk:zchunk:*:*:*:*:*:*:*:*` |
 | [archivers/zipper](https://freshports.org/archivers/zipper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:zipper:*:*:*:*:*:*:*:*` |
 | [astro/match](https://freshports.org/astro/match) | a.andersson.thn@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anomali:match:*:*:*:*:*:*:*:*` |
-| [astro/p5-Astro](https://freshports.org/astro/p5-Astro) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sentry:astro:*:*:*:*:*:*:*:*` |
+| [astro/p5-Astro](https://freshports.org/astro/p5-Astro) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astro:astro:*:*:*:*:*:*:*:*` `cpe:2.3:a:sentry:astro:*:*:*:*:*:*:*:*` |
 | [astro/traccar](https://freshports.org/astro/traccar) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:traccar:traccar:*:*:*:*:*:*:*:*` |
 | [audio/cadence](https://freshports.org/audio/cadence) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:falktx:cadence:*:*:*:*:*:*:*:*` |
 | [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:csound:csound:*:*:*:*:*:*:*:*` |
