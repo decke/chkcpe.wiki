@@ -1,10 +1,10 @@
-Date: Saturday, 22-Nov-25 03:22:35 UTC
+Date: Monday, 24-Nov-25 03:41:55 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [databases/keydb](https://freshports.org/databases/keydb) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:keydb:keydb:6.3.4:*:*:*:*:freebsd14:x64:2` |
 | [databases/linux-rl9-libtracker-sparql](https://freshports.org/databases/linux-rl9-libtracker-sparql) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libtracker-sparql:libtracker-sparql:3.1.2:*:*:*:*:freebsd14:x64:1` |
-| [databases/mariadb-java-client](https://freshports.org/databases/mariadb-java-client) | dmayoss@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mariadb:mariadb_connector/j:3.5.5:*:*:*:*:freebsd14:x64:0` |
+| [databases/mariadb-java-client](https://freshports.org/databases/mariadb-java-client) | dmayoss@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mariadb:mariadb_connector/j:3.5.6:*:*:*:*:freebsd14:x64:0` |
 | [databases/mysql-connector-c++](https://freshports.org/databases/mysql-connector-c++) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:oracle:mysql-connector-c++:9.4.0:*:*:*:*:freebsd14:x64:1` |
 | [databases/openvoxdb8](https://freshports.org/databases/openvoxdb8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:puppet:openvoxdb:8.11.0:*:*:*:*:freebsd14:x64:0` |
 | [databases/py-aiomcache](https://freshports.org/databases/py-aiomcache) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiomcache_project:aiomcache:0.7.0:*:*:*:*:freebsd14:x64:3` |
@@ -51,7 +51,7 @@ Date: Saturday, 22-Nov-25 03:22:35 UTC
 | [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd14:x64:9` |
 | [net-p2p/bitmark-daemon](https://freshports.org/net-p2p/bitmark-daemon) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd14:x64:9` |
 | [net-p2p/bitmark-recorder](https://freshports.org/net-p2p/bitmark-recorder) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd14:x64:9` |
-| [net/eturnal](https://freshports.org/net/eturnal) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:process-one:eturnal:1.12.2:*:*:*:*:freebsd14:x64:1` |
+| [net/eturnal](https://freshports.org/net/eturnal) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:process-one:eturnal:1.12.2:*:*:*:*:freebsd14:x64:2` |
 | [net/keama](https://freshports.org/net/keama) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:isc:keama:4.5.0:*:*:*:*:freebsd14:x64:0` |
 | [net/mihomo](https://freshports.org/net/mihomo) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:clash_project:mihomo:1.19.5:*:*:*:*:freebsd14:x64:0` |
 | [net/prrte](https://freshports.org/net/prrte) | laurent.chardon@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:prrte:prrte:3.0.12:*:*:*:*:freebsd14:x64:0` |
@@ -92,9 +92,9 @@ Date: Saturday, 22-Nov-25 03:22:35 UTC
 | [www/dolibarr21](https://freshports.org/www/dolibarr21) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr21:dolibarr21:21.0.4:*:*:*:*:freebsd14:x64:0` |
 | [www/freenginx](https://freshports.org/www/freenginx) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.28.0:*:*:*:*:freebsd14:x64:5` |
 | [www/freenginx-acme](https://freshports.org/www/freenginx-acme) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nginx:nginx-acme:0.3.0:*:*:*:*:freebsd14:x64:0` |
-| [www/freenginx-devel](https://freshports.org/www/freenginx-devel) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.29.3:*:*:*:*:freebsd14:x64:0` |
+| [www/freenginx-devel](https://freshports.org/www/freenginx-devel) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.29.3:*:*:*:*:freebsd14:x64:2` |
 | [www/librewolf](https://freshports.org/www/librewolf) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:librewolf:145.0.1:*:*:*:*:freebsd14:x64:1` |
-| [www/linux-chrome](https://freshports.org/www/linux-chrome) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:chrome:chrome:140.0.7339.80:*:*:*:*:freebsd14:x64:0` |
+| [www/linux-chrome](https://freshports.org/www/linux-chrome) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:chrome:chrome:142.0.7444.175:*:*:*:*:freebsd14:x64:0` |
 | [www/mod_authz_unixgroup24](https://freshports.org/www/mod_authz_unixgroup24) | crees@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mod-auth-external_project:mod_authz_unixgroup:1.1.0:*:*:*:*:freebsd14:x64:0` |
 | [www/moin2](https://freshports.org/www/moin2) | ports@bsdserwis.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:moinmo:moin:2.0.0.b3:*:*:*:*:freebsd14:x64:1` |
 | [www/nginx-acme](https://freshports.org/www/nginx-acme) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:nginx-acme:0.1.1:*:*:*:*:freebsd14:x64:5` |

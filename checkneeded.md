@@ -1,4 +1,4 @@
-Date: Saturday, 22-Nov-25 03:22:35 UTC
+Date: Monday, 24-Nov-25 03:41:55 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -82,6 +82,7 @@ Date: Saturday, 22-Nov-25 03:22:35 UTC
 | [cad/gtkwave](https://freshports.org/cad/gtkwave) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tonybybell:gtkwave:*:*:*:*:*:*:*:*` |
 | [cad/kicad](https://freshports.org/cad/kicad) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kicad:eda:*:*:*:*:*:*:*:*` |
 | [cad/kicad-devel](https://freshports.org/cad/kicad-devel) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kicad:eda:*:*:*:*:*:*:*:*` |
+| [cad/lib3mf](https://freshports.org/cad/lib3mf) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:3mf:lib3mf:*:*:*:*:*:*:*:*` |
 | [chinese/bitchx](https://freshports.org/chinese/bitchx) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colten_edwards:bitchx:*:*:*:*:*:*:*:*` |
 | [chinese/tintin++](https://freshports.org/chinese/tintin++) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tintin:tintin\\\+\\\+:*:*:*:*:*:*:*:*` `cpe:2.3:a:tintin\+\+_project:tintin\+\+:*:*:*:*:*:*:*:*` |
 | [comms/deforaos-phone](https://freshports.org/comms/deforaos-phone) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:phone:*:*:*:*:*:*:*:*` |
