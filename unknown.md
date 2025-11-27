@@ -1,4 +1,4 @@
-Date: Wednesday, 26-Nov-25 03:34:55 UTC
+Date: Thursday, 27-Nov-25 03:30:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1873,7 +1873,6 @@ Date: Wednesday, 26-Nov-25 03:34:55 UTC
 | [comms/gqrx](https://freshports.org/comms/gqrx) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/gr-osmosdr](https://freshports.org/comms/gr-osmosdr) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/grig](https://freshports.org/comms/grig) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/gtkmmorse](https://freshports.org/comms/gtkmmorse) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hackrf](https://freshports.org/comms/hackrf) | tomek@cedro.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hamlib](https://freshports.org/comms/hamlib) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/hcidump](https://freshports.org/comms/hcidump) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 26-Nov-25 03:34:55 UTC
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tilp2](https://freshports.org/comms/tilp2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tio](https://freshports.org/comms/tio) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  27694 more ports
