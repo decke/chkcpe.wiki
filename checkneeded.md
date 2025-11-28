@@ -1,4 +1,4 @@
-Date: Thursday, 27-Nov-25 03:30:01 UTC
+Date: Friday, 28-Nov-25 03:29:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1081,7 +1081,7 @@ Date: Thursday, 27-Nov-25 03:30:01 UTC
 | [print/qt6-pdf](https://freshports.org/print/qt6-pdf) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:pdf:*:*:*:*:*:*:*:*` |
 | [print/tex-formats](https://freshports.org/print/tex-formats) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:formats:*:*:*:*:*:*:*:*` |
 | [print/tex-luatex](https://freshports.org/print/tex-luatex) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:luatex_project:luatex:*:*:*:*:*:*:*:*` |
-| [science/R-cran-snow](https://freshports.org/science/R-cran-snow) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mcginty:snow:*:*:*:*:*:*:*:*` |
+| [science/R-cran-snow](https://freshports.org/science/R-cran-snow) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dingflow:snow:*:*:*:*:*:*:*:*` `cpe:2.3:a:mcginty:snow:*:*:*:*:*:*:*:*` |
 | [science/conduit](https://freshports.org/science/conduit) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:conduit:conduit:*:*:*:*:*:*:*:*` |
 | [science/dirac](https://freshports.org/science/dirac) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diracgrid:dirac:*:*:*:*:*:*:*:*` |
 | [science/dssp](https://freshports.org/science/dssp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teradata:dssp:*:*:*:*:*:*:*:*` |
@@ -1254,7 +1254,7 @@ Date: Thursday, 27-Nov-25 03:30:01 UTC
 | [sysutils/sleuthkit](https://freshports.org/sysutils/sleuthkit) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sleuthkit:the_sleuth_kit:*:*:*:*:*:*:*:*` |
 | [sysutils/swtpm](https://freshports.org/sysutils/swtpm) | meka@tilda.center | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swtpm_project:swtpm:*:*:*:*:*:*:*:*` |
 | [sysutils/tempo](https://freshports.org/sysutils/tempo) | daniel@morante.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tempo:tempo:*:*:*:*:*:*:*:*` `cpe:2.3:a:tm_software:tempo:*:*:*:*:*:*:*:*` |
-| [sysutils/tmux](https://freshports.org/sysutils/tmux) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
+| [sysutils/tmux](https://freshports.org/sysutils/tmux) | jrm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/tmux23](https://freshports.org/sysutils/tmux23) | 000.fbsd@quip.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicholas_marriott:tmux:*:*:*:*:*:*:*:*` |
 | [sysutils/toybox](https://freshports.org/sysutils/toybox) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:toybox_project:toybox:*:*:*:*:*:*:*:*` |
 | [sysutils/triton](https://freshports.org/sysutils/triton) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:triton_project:triton:*:*:*:*:*:*:*:*` |
