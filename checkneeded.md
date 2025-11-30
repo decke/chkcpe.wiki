@@ -1,4 +1,4 @@
-Date: Saturday, 29-Nov-25 03:29:43 UTC
+Date: Sunday, 30-Nov-25 03:42:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -162,6 +162,7 @@ Date: Saturday, 29-Nov-25 03:29:43 UTC
 | [databases/py-prisma](https://freshports.org/databases/py-prisma) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prisma:prisma:*:*:*:*:*:*:*:*` |
 | [databases/py-pymongo](https://freshports.org/databases/py-pymongo) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:pymongo:*:*:*:*:*:*:*:*` |
 | [databases/py-redis5](https://freshports.org/databases/py-redis5) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
+| [databases/py-redis6](https://freshports.org/databases/py-redis6) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlite3](https://freshports.org/databases/py-sqlite3) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:python:*:*:*:*:*:*:*:*` `cpe:2.3:a:python_software_foundation:python:*:*:*:*:*:*:*:*` |
 | [databases/py-sqlparse](https://freshports.org/databases/py-sqlparse) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` `cpe:2.3:a:sqlparse_project:sqlparse:*:*:*:*:*:*:*:*` |
 | [databases/py-valkey](https://freshports.org/databases/py-valkey) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:valkey:*:*:*:*:*:*:*:*` |
