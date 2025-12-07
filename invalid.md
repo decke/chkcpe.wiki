@@ -1,4 +1,4 @@
-Date: Saturday, 06-Dec-25 03:27:44 UTC
+Date: Sunday, 07-Dec-25 03:45:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -57,7 +57,7 @@ Date: Saturday, 06-Dec-25 03:27:44 UTC
 | [net/prrte](https://freshports.org/net/prrte) | laurent.chardon@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:prrte:prrte:3.0.12:*:*:*:*:freebsd14:x64:0` |
 | [net/py-zeroconf](https://freshports.org/net/py-zeroconf) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zeroconf:zeroconf:0.132.2:*:*:*:*:freebsd14:x64:0` |
 | [ports-mgmt/packagekit-qt](https://freshports.org/ports-mgmt/packagekit-qt) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:packagekit_project:packagekit-qt:1.1.4:*:*:*:*:freebsd14:x64:0` |
-| [security/certificate_maker](https://freshports.org/security/certificate_maker) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sigstore:certificate_maker:1.8.2:*:*:*:*:freebsd14:x64:1` |
+| [security/certificate_maker](https://freshports.org/security/certificate_maker) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sigstore:certificate_maker:1.8.3:*:*:*:*:freebsd14:x64:0` |
 | [security/linux-c7-openssl-devel](https://freshports.org/security/linux-c7-openssl-devel) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openssl-devel:openssl-devel:1.0.2k:*:*:*:*:freebsd14:x64:2` |
 | [security/linux-rl9-gnupg](https://freshports.org/security/linux-rl9-gnupg) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:gnupg:2.3.3:*:*:*:*:freebsd14:x64:2` |
 | [security/linux-rl9-libassuan](https://freshports.org/security/linux-rl9-libassuan) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnupg:libassuan:2.5.5:*:*:*:*:freebsd14:x64:1` |
