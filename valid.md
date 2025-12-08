@@ -1,4 +1,4 @@
-Date: Sunday, 07-Dec-25 03:45:43 UTC
+Date: Monday, 08-Dec-25 03:39:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -481,10 +481,10 @@ Date: Sunday, 07-Dec-25 03:45:43 UTC
 | [devel/jenkins](https://freshports.org/devel/jenkins) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:jenkins:2.539:*:*:*:*:freebsd14:x64:0` |
 | [devel/jenkins-lts](https://freshports.org/devel/jenkins-lts) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:jenkins:2.528.2:*:lts:*:*:freebsd14:x64:0` |
 | [devel/jetbrains-clion](https://freshports.org/devel/jetbrains-clion) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:clion:2025.2.2:*:*:*:*:freebsd14:x64:0` |
-| [devel/jetbrains-goland](https://freshports.org/devel/jetbrains-goland) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:goland:2025.2.2:*:*:*:*:freebsd14:x64:0` |
-| [devel/jetbrains-phpstorm](https://freshports.org/devel/jetbrains-phpstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:phpstorm:2025.1.4.1:*:*:*:*:freebsd14:x64:0` |
+| [devel/jetbrains-goland](https://freshports.org/devel/jetbrains-goland) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:goland:2025.2.4:*:*:*:*:freebsd14:x64:0` |
+| [devel/jetbrains-phpstorm](https://freshports.org/devel/jetbrains-phpstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:phpstorm:2025.2.4:*:*:*:*:freebsd14:x64:0` |
 | [devel/jetbrains-rustrover](https://freshports.org/devel/jetbrains-rustrover) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:rustrover:2025.2.4:*:*:*:*:freebsd14:x64:0` |
-| [devel/jetbrains-webstorm](https://freshports.org/devel/jetbrains-webstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:webstorm:2025.1.4.1:*:*:*:*:freebsd14:x64:0` |
+| [devel/jetbrains-webstorm](https://freshports.org/devel/jetbrains-webstorm) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:webstorm:2025.2.4:*:*:*:*:freebsd14:x64:0` |
 | [devel/jsoncpp](https://freshports.org/devel/jsoncpp) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jsoncpp_project:jsoncpp:1.9.6:*:*:*:*:freebsd14:x64:1` |
 | [devel/kf5-kauth](https://freshports.org/devel/kf5-kauth) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:kde:kauth:5.116.0:*:*:*:*:freebsd14:x64:1` |
 | [devel/kf5-kconfig](https://freshports.org/devel/kf5-kconfig) | kde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:kde:kconfig:5.116.0:*:*:*:*:freebsd14:x64:0` |
