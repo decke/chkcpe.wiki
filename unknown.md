@@ -1,4 +1,4 @@
-Date: Tuesday, 09-Dec-25 03:37:10 UTC
+Date: Wednesday, 10-Dec-25 03:40:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 09-Dec-25 03:37:10 UTC
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27723 more ports
+ 27737 more ports
