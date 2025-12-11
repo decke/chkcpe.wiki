@@ -1,4 +1,4 @@
-Date: Wednesday, 10-Dec-25 03:40:46 UTC
+Date: Thursday, 11-Dec-25 03:43:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -10,6 +10,7 @@ Date: Wednesday, 10-Dec-25 03:40:46 UTC
 | [devel/json-c](https://freshports.org/devel/json-c) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/libunit](https://freshports.org/devel/libunit) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/mercurial](https://freshports.org/devel/mercurial) | python@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [devel/py-pydantic](https://freshports.org/devel/py-pydantic) | yuri@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/py-twisted](https://freshports.org/devel/py-twisted) | python@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/unit-otel](https://freshports.org/devel/unit-otel) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gifsicle](https://freshports.org/graphics/gifsicle) | tagattie@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
