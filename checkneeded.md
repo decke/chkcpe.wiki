@@ -1,4 +1,4 @@
-Date: Friday, 12-Dec-25 03:41:50 UTC
+Date: Saturday, 13-Dec-25 03:33:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1425,6 +1425,8 @@ Date: Friday, 12-Dec-25 03:41:50 UTC
 | [www/py-hyperkitty](https://freshports.org/www/py-hyperkitty) | einar@isnic.is | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hyperkitty_project:hyperkitty:*:*:*:*:*:*:*:*` |
 | [www/py-litestar](https://freshports.org/www/py-litestar) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litestar:litestar:*:*:*:*:*:*:*:*` |
 | [www/py-mechanicalsoup](https://freshports.org/www/py-mechanicalsoup) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mechanicalsoup_project:mechanicalsoup:*:*:*:*:*:*:*:*` |
+| [www/py-nicegui](https://freshports.org/www/py-nicegui) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zauberzeug:nicegui:*:*:*:*:*:*:*:*` |
+| [www/py-nicegui-nogui](https://freshports.org/www/py-nicegui-nogui) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zauberzeug:nicegui:*:*:*:*:*:*:*:*` |
 | [www/py-paste](https://freshports.org/www/py-paste) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:paste:*:*:*:*:*:*:*:*` |
 | [www/py-pecan](https://freshports.org/www/py-pecan) | wjw@digiware.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pecanproject:pecan:*:*:*:*:*:*:*:*` |
 | [www/py-planet](https://freshports.org/www/py-planet) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:planet:planet:*:*:*:*:*:*:*:*` |

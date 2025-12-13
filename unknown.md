@@ -1,4 +1,4 @@
-Date: Friday, 12-Dec-25 03:41:50 UTC
+Date: Saturday, 13-Dec-25 03:33:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1612,7 +1612,6 @@ Date: Friday, 12-Dec-25 03:41:50 UTC
 | [cad/logisim](https://freshports.org/cad/logisim) | javad.kouhi@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/magic](https://freshports.org/cad/magic) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/meshdev](https://freshports.org/cad/meshdev) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/meshlab](https://freshports.org/cad/meshlab) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/netgen](https://freshports.org/cad/netgen) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/netgen-lvs](https://freshports.org/cad/netgen-lvs) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ngspice_rework](https://freshports.org/cad/ngspice_rework) | kevinz5000@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Friday, 12-Dec-25 03:41:50 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27740 more ports
+ 27764 more ports
