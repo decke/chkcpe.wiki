@@ -1,4 +1,4 @@
-Date: Sunday, 14-Dec-25 03:47:11 UTC
+Date: Monday, 15-Dec-25 03:48:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 14-Dec-25 03:47:11 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27766 more ports
+ 27765 more ports
