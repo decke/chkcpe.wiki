@@ -1,4 +1,4 @@
-Date: Saturday, 20-Dec-25 03:33:47 UTC
+Date: Sunday, 21-Dec-25 03:48:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1393,7 +1393,7 @@ Date: Saturday, 20-Dec-25 03:33:47 UTC
 | [www/nextcloud-notes](https://freshports.org/www/nextcloud-notes) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:notes:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-tasks](https://freshports.org/www/nextcloud-tasks) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tasks:tasks:*:*:*:*:*:*:*:*` |
 | [www/nostromo](https://freshports.org/www/nostromo) | loox@e-shell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nazgul:nostromo:*:*:*:*:*:*:*:*` |
-| [www/oauth2-proxy](https://freshports.org/www/oauth2-proxy) | freebsd@rheinwolf.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*` |
+| [www/oauth2-proxy](https://freshports.org/www/oauth2-proxy) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*` |
 | [www/onlyoffice-documentserver](https://freshports.org/www/onlyoffice-documentserver) | fsbruva@yahoo.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:document_server:*:*:*:*:*:*:*:*` |
 | [www/osticket](https://freshports.org/www/osticket) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osticket:osticket:*:*:*:*:*:*:*:*` |
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:owncloud_server:*:*:*:*:*:*:*:*` |
