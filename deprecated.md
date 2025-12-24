@@ -1,4 +1,4 @@
-Date: Monday, 22-Dec-25 03:47:55 UTC
+Date: Wednesday, 24-Dec-25 03:42:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -13,6 +13,8 @@ Date: Monday, 22-Dec-25 03:47:55 UTC
 | [devel/py-pydantic](https://freshports.org/devel/py-pydantic) | yuri@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/py-twisted](https://freshports.org/devel/py-twisted) | python@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/unit-otel](https://freshports.org/devel/unit-otel) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [games/robocode](https://freshports.org/games/robocode) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [games/robocode-naval](https://freshports.org/games/robocode-naval) | dbaio@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gifsicle](https://freshports.org/graphics/gifsicle) | tagattie@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gimp3-app](https://freshports.org/graphics/gimp3-app) | gnome@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
