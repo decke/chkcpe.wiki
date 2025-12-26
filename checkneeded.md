@@ -1,4 +1,4 @@
-Date: Thursday, 25-Dec-25 03:45:09 UTC
+Date: Friday, 26-Dec-25 03:42:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -579,6 +579,7 @@ Date: Thursday, 25-Dec-25 03:45:09 UTC
 | [editors/ox](https://freshports.org/editors/ox) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ox_project:ox:*:*:*:*:*:*:*:*` |
 | [editors/py-editor](https://freshports.org/editors/py-editor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hidemaru:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:numbas:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:editor:*:*:*:*:*:*:*:*` |
 | [editors/py-editorconfig](https://freshports.org/editors/py-editorconfig) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:editorconfig:editorconfig:*:*:*:*:*:*:*:*` |
+| [editors/remarkable](https://freshports.org/editors/remarkable) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:remarkable_project:remarkable:*:*:*:*:*:*:*:*` |
 | [editors/vim](https://freshports.org/editors/vim) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vim_development_group:vim:*:*:*:*:*:*:*:*` |
 | [emulators/dynamips-community](https://freshports.org/emulators/dynamips-community) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:solarwinds:dynamips:*:*:*:*:*:*:*:*` |
 | [emulators/mednafen](https://freshports.org/emulators/mednafen) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` |
