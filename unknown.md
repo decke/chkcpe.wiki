@@ -1,4 +1,4 @@
-Date: Friday, 26-Dec-25 03:42:02 UTC
+Date: Saturday, 27-Dec-25 03:41:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -269,7 +269,7 @@ Date: Friday, 26-Dec-25 03:42:02 UTC
 | [astro/google-earth-pro](https://freshports.org/astro/google-earth-pro) | jhay@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpsbabel](https://freshports.org/astro/gpsbabel) | dev2@heesakkers.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpsbabel14](https://freshports.org/astro/gpsbabel14) | dev2@heesakkers.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/gpscorrelate](https://freshports.org/astro/gpscorrelate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/gpscorrelate](https://freshports.org/astro/gpscorrelate) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpsman](https://freshports.org/astro/gpsman) | david@catwhisker.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpsprune](https://freshports.org/astro/gpsprune) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/gpstk](https://freshports.org/astro/gpstk) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 26-Dec-25 03:42:02 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27780 more ports
+ 27783 more ports
