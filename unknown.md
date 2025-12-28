@@ -1,4 +1,4 @@
-Date: Saturday, 27-Dec-25 03:41:40 UTC
+Date: Sunday, 28-Dec-25 04:05:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1229,7 +1229,7 @@ Date: Saturday, 27-Dec-25 03:41:40 UTC
 | [benchmarks/mst-bench](https://freshports.org/benchmarks/mst-bench) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/nbench](https://freshports.org/benchmarks/nbench) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/netio](https://freshports.org/benchmarks/netio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/netperfmeter](https://freshports.org/benchmarks/netperfmeter) | thomas.dreibholz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/netperfmeter](https://freshports.org/benchmarks/netperfmeter) | dreibh@simula.no | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/nosqlbench](https://freshports.org/benchmarks/nosqlbench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/nqueens](https://freshports.org/benchmarks/nqueens) | nakaji@jp.freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/nttcp](https://freshports.org/benchmarks/nttcp) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 27-Dec-25 03:41:40 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27783 more ports
+ 27784 more ports
