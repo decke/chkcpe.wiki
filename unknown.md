@@ -1,4 +1,4 @@
-Date: Sunday, 28-Dec-25 04:05:27 UTC
+Date: Monday, 29-Dec-25 04:06:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -741,11 +741,6 @@ Date: Sunday, 28-Dec-25 04:05:27 UTC
 | [audio/liquidsfz](https://freshports.org/audio/liquidsfz) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/listener](https://freshports.org/audio/listener) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/littlefly-lv2](https://freshports.org/audio/littlefly-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/logitechmediaserver](https://freshports.org/audio/logitechmediaserver) | trueos@norwegianrockcat.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/logitechmediaserver-dynamicplaylist](https://freshports.org/audio/logitechmediaserver-dynamicplaylist) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/logitechmediaserver-lazysearch](https://freshports.org/audio/logitechmediaserver-lazysearch) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/logitechmediaserver-sqlplaylist](https://freshports.org/audio/logitechmediaserver-sqlplaylist) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/logitechmediaserver-trackstat](https://freshports.org/audio/logitechmediaserver-trackstat) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lollypop](https://freshports.org/audio/lollypop) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lpcnet](https://freshports.org/audio/lpcnet) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lsp-plugins-lv2](https://freshports.org/audio/lsp-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -756,6 +751,7 @@ Date: Sunday, 28-Dec-25 04:05:27 UTC
 | [audio/lv2lint](https://freshports.org/audio/lv2lint) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lv2proc](https://freshports.org/audio/lv2proc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/lvtk](https://freshports.org/audio/lvtk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/lyrionmusicserver](https://freshports.org/audio/lyrionmusicserver) | trueos@norwegianrockcat.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mac](https://freshports.org/audio/mac) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/madfufw](https://freshports.org/audio/madfufw) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/madplay](https://freshports.org/audio/madplay) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +1999,9 @@ Date: Sunday, 28-Dec-25 04:05:27 UTC
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/uhd](https://freshports.org/comms/uhd) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/uird](https://freshports.org/comms/uird) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27784 more ports
+ 27783 more ports
