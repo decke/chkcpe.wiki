@@ -1,4 +1,4 @@
-Date: Sunday, 04-Jan-26 04:08:22 UTC
+Date: Monday, 05-Jan-26 04:13:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -529,7 +529,7 @@ Date: Sunday, 04-Jan-26 04:08:22 UTC
 | [dns/dnstracer-rs](https://freshports.org/dns/dnstracer-rs) | mat@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnstracer_project:dnstracer:*:*:*:*:*:*:*:*` |
 | [dns/knot-resolver](https://freshports.org/dns/knot-resolver) | freebsd@dns.company | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nic:knot_resolver:*:*:*:*:*:*:*:*` |
 | [dns/libidn2](https://freshports.org/dns/libidn2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:libidn2:*:*:*:*:*:*:*:*` |
-| [dns/maradns](https://freshports.org/dns/maradns) | je3kmz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:maradns_project:maradns:*:*:*:*:*:*:*:*` |
+| [dns/maradns](https://freshports.org/dns/maradns) | takefu@airport.fm | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:maradns_project:maradns:*:*:*:*:*:*:*:*` |
 | [dns/powerdns](https://freshports.org/dns/powerdns) | tremere@cainites.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:powerdns:authoritative:*:*:*:*:*:*:*:*` `cpe:2.3:a:powerdns:pdns:*:*:*:*:*:*:*:*` |
 | [dns/powerdns-recursor](https://freshports.org/dns/powerdns-recursor) | tremere@cainites.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:powerdns:powerdns_recursor:*:*:*:*:*:*:*:*` |
 | [dns/py-cloudflare](https://freshports.org/dns/py-cloudflare) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
