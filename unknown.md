@@ -1,9 +1,10 @@
-Date: Monday, 05-Jan-26 04:13:13 UTC
+Date: Tuesday, 06-Jan-26 03:47:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [.hooks/pre-commit.d](https://freshports.org/.hooks/pre-commit.d) |  | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/accerciser](https://freshports.org/accessibility/accerciser) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [accessibility/accesskit-c](https://freshports.org/accessibility/accesskit-c) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/at-spi2-core](https://freshports.org/accessibility/at-spi2-core) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/atkmm](https://freshports.org/accessibility/atkmm) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/darkman](https://freshports.org/accessibility/darkman) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 05-Jan-26 04:13:13 UTC
 | [comms/ujprog](https://freshports.org/comms/ujprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/unixcw](https://freshports.org/comms/unixcw) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/viewfax](https://freshports.org/comms/viewfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/vrflash](https://freshports.org/comms/vrflash) | dinoex@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27731 more ports
+ 27737 more ports
