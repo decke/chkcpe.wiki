@@ -1,4 +1,4 @@
-Date: Wednesday, 07-Jan-26 03:47:05 UTC
+Date: Thursday, 08-Jan-26 03:48:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -509,7 +509,7 @@ Date: Wednesday, 07-Jan-26 03:47:05 UTC
 | [devel/sdl20](https://freshports.org/devel/sdl20) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsdl:libsdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:sdl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libsdl:simple_directmedia_layer:*:*:*:*:*:*:*:*` |
 | [devel/semver](https://freshports.org/devel/semver) | bsdcode@disroot.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:npmjs:semver:*:*:*:*:*:*:*:*` |
 | [devel/shapelib](https://freshports.org/devel/shapelib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:osgeo:shapelib:*:*:*:*:*:*:*:*` |
-| [devel/spdlog](https://freshports.org/devel/spdlog) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gabime:spdlog:*:*:*:*:*:*:*:*` |
+| [devel/spdlog](https://freshports.org/devel/spdlog) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gabime:spdlog:*:*:*:*:*:*:*:*` |
 | [devel/stb](https://freshports.org/devel/stb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stb_vorbis_project:stb_vorbis:*:*:*:*:*:*:*:*` |
 | [devel/stdgenerator](https://freshports.org/devel/stdgenerator) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:generator_project:generator:*:*:*:*:*:*:*:*` |
 | [devel/styx](https://freshports.org/devel/styx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hotels:styx:*:*:*:*:*:*:*:*` |
@@ -750,7 +750,7 @@ Date: Wednesday, 07-Jan-26 03:47:05 UTC
 | [lang/expect](https://freshports.org/lang/expect) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:don_libes:expect:*:*:*:*:*:*:*:*` |
 | [lang/gawk](https://freshports.org/lang/gawk) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fossies:gawk:*:*:*:*:*:*:*:*` |
 | [lang/gnu-cobol](https://freshports.org/lang/gnu-cobol) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnucobol_project:gnucobol:*:*:*:*:*:*:*:*` |
-| [lang/go](https://freshports.org/lang/go) | go@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ecies:go:*:*:*:*:*:*:*:*` |
+| [lang/go](https://freshports.org/lang/go) | go@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ecies:go:*:*:*:*:*:*:*:*` `cpe:2.3:a:go:go:*:*:*:*:*:*:*:*` |
 | [lang/guile](https://freshports.org/lang/guile) | andrew@tao11.riddles.org.uk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:guile:*:*:*:*:*:*:*:*` |
 | [lang/jython](https://freshports.org/lang/jython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jython_project:jython:*:*:*:*:*:*:*:*` |
 | [lang/kotlin](https://freshports.org/lang/kotlin) | mizhka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pubnub:kotlin:*:*:*:*:*:*:*:*` |
