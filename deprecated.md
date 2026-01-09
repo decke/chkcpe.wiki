@@ -1,4 +1,4 @@
-Date: Thursday, 08-Jan-26 03:48:40 UTC
+Date: Friday, 09-Jan-26 03:48:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -36,6 +36,9 @@ Date: Thursday, 08-Jan-26 03:48:40 UTC
 | [www/py-aiohttp](https://freshports.org/www/py-aiohttp) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-aiohttp-session](https://freshports.org/www/py-aiohttp-session) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-fastapi](https://freshports.org/www/py-fastapi) | wen@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/rubygem-httparty](https://freshports.org/www/rubygem-httparty) | ruby@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/rubygem-httparty-gitlab](https://freshports.org/www/rubygem-httparty-gitlab) | mfechner@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/rubygem-httparty021](https://freshports.org/www/rubygem-httparty021) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/rubygem-rails-gitlab](https://freshports.org/www/rubygem-rails-gitlab) | mfechner@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/rubygem-rails71](https://freshports.org/www/rubygem-rails71) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/rubygem-rails72](https://freshports.org/www/rubygem-rails72) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
