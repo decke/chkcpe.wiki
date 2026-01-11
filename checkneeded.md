@@ -1,4 +1,4 @@
-Date: Saturday, 10-Jan-26 03:42:22 UTC
+Date: Sunday, 11-Jan-26 04:08:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -880,8 +880,8 @@ Date: Saturday, 10-Jan-26 03:42:22 UTC
 | [multimedia/dav1d](https://freshports.org/multimedia/dav1d) | jbeich@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:dav1d:*:*:*:*:*:*:*:*` |
 | [multimedia/deforaos-camera](https://freshports.org/multimedia/deforaos-camera) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:camera:*:*:*:*:*:*:*:*` |
 | [multimedia/flvmeta](https://freshports.org/multimedia/flvmeta) | earl@eeg3.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flvmeta:flvmeta:*:*:*:*:*:*:*:*` |
-| [multimedia/gpac-libgpac](https://freshports.org/multimedia/gpac-libgpac) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
-| [multimedia/gpac-mp4box](https://freshports.org/multimedia/gpac-mp4box) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*` `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
+| [multimedia/gpac-libgpac](https://freshports.org/multimedia/gpac-libgpac) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
+| [multimedia/gpac-mp4box](https://freshports.org/multimedia/gpac-mp4box) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*` `cpe:2.3:a:gpac_project:gpac:*:*:*:*:*:*:*:*` |
 | [multimedia/gstreamer1](https://freshports.org/multimedia/gstreamer1) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gstreamer:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer_project:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer:gstreamer:*:*:*:*:*:*:*:*` `cpe:2.3:a:gstreamer_project:gstreamer:*:*:*:*:*:*:*:*` |
 | [multimedia/jellyfin](https://freshports.org/multimedia/jellyfin) | bapt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jellyfin:jellyfin:*:*:*:*:*:*:*:*` |
 | [multimedia/libde265](https://freshports.org/multimedia/libde265) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libde265:libde265:*:*:*:*:*:*:*:*` |
