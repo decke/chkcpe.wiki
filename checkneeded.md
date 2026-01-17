@@ -1,4 +1,4 @@
-Date: Friday, 16-Jan-26 03:47:55 UTC
+Date: Saturday, 17-Jan-26 03:38:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -732,7 +732,6 @@ Date: Friday, 16-Jan-26 03:47:55 UTC
 | [java/netbeans](https://freshports.org/java/netbeans) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:netbeans:*:*:*:*:*:*:*:*` |
 | [java/openjdk11](https://freshports.org/java/openjdk11) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/openjdk17](https://freshports.org/java/openjdk17) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
-| [java/openjdk18](https://freshports.org/java/openjdk18) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/openjdk8](https://freshports.org/java/openjdk8) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/wildfly](https://freshports.org/java/wildfly) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*` |
 | [lang/cairo](https://freshports.org/lang/cairo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
