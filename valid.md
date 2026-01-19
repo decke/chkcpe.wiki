@@ -1,4 +1,4 @@
-Date: Sunday, 18-Jan-26 04:04:12 UTC
+Date: Monday, 19-Jan-26 04:08:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1533,7 +1533,7 @@ Date: Sunday, 18-Jan-26 04:04:12 UTC
 | [net/jsch](https://freshports.org/net/jsch) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jcraft:jsch:0.1.55:*:*:*:*:freebsd14:x64:2` |
 | [net/kafka](https://freshports.org/net/kafka) | timp87@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:kafka:3.9.1:*:*:*:*:freebsd14:x64:0` |
 | [net/kamailio](https://freshports.org/net/kamailio) | drtr0jan@yandex.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:kamailio:kamailio:6.0.4:*:*:*:*:freebsd14:x64:0` |
-| [net/kea](https://freshports.org/net/kea) | apevnev@me.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:kea:3.0.2:*:*:*:*:freebsd14:x64:0` |
+| [net/kea](https://freshports.org/net/kea) | apevnev@me.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:kea:3.0.2:*:*:*:*:freebsd14:x64:1` |
 | [net/kea-devel](https://freshports.org/net/kea-devel) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:kea:3.1.4:*:*:*:*:freebsd14:x64:0` |
 | [net/krakend-ce](https://freshports.org/net/krakend-ce) | alven@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:krakend:krakend:2.12.1:*:*:*:community:freebsd14:x64:0` |
 | [net/kube-apiserver](https://freshports.org/net/kube-apiserver) | loic.blot@unix-experience.fr | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:kubernetes:1.27.2:*:*:*:*:freebsd14:x64:22` |
@@ -2004,4 +2004,4 @@ Date: Sunday, 18-Jan-26 04:04:12 UTC
 | [textproc/antiword](https://freshports.org/textproc/antiword) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:antiword_project:antiword:0.37:*:*:*:*:freebsd14:x64:5` |
 | [textproc/apache-poi](https://freshports.org/textproc/apache-poi) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:poi:5.4.1:*:*:*:*:freebsd14:x64:0` |
 
- 493 more ports
+ 494 more ports
