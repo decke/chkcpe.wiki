@@ -1,4 +1,4 @@
-Date: Wednesday, 21-Jan-26 03:51:46 UTC
+Date: Thursday, 22-Jan-26 04:05:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1489,7 +1489,6 @@ Date: Wednesday, 21-Jan-26 03:51:46 UTC
 | [x11-toolkits/qt5-uiplugin](https://freshports.org/x11-toolkits/qt5-uiplugin) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/qt5-virtualkeyboard](https://freshports.org/x11-toolkits/qt5-virtualkeyboard) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/qt5-widgets](https://freshports.org/x11-toolkits/qt5-widgets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
-| [x11-toolkits/tk-wrapper](https://freshports.org/x11-toolkits/tk-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/wxgtk30](https://freshports.org/x11-toolkits/wxgtk30) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wxwidgets:wxwidgets:*:*:*:*:*:*:*:*` |
 | [x11-wm/deforaos-panel](https://freshports.org/x11-wm/deforaos-panel) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getkirby:panel:*:*:*:*:*:*:*:*` `cpe:2.3:a:pterodactyl:panel:*:*:*:*:*:*:*:*` |
 | [x11-wm/notion](https://freshports.org/x11-wm/notion) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:notion:notion:*:*:*:*:*:*:*:*` |

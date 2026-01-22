@@ -1,4 +1,4 @@
-Date: Wednesday, 21-Jan-26 03:51:46 UTC
+Date: Thursday, 22-Jan-26 04:05:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 21-Jan-26 03:51:46 UTC
 | [comms/viewfax](https://freshports.org/comms/viewfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/vrflash](https://freshports.org/comms/vrflash) | dinoex@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27777 more ports
+ 27776 more ports
