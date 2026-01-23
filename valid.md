@@ -1,4 +1,4 @@
-Date: Thursday, 22-Jan-26 04:05:53 UTC
+Date: Friday, 23-Jan-26 03:50:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -828,7 +828,7 @@ Date: Thursday, 22-Jan-26 04:05:53 UTC
 | [dns/bind9-devel](https://freshports.org/dns/bind9-devel) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.21.17:*:*:*:*:freebsd14:x64:0` |
 | [dns/bind918](https://freshports.org/dns/bind918) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.18.44:*:*:*:*:freebsd14:x64:0` |
 | [dns/bind920](https://freshports.org/dns/bind920) | mat@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:isc:bind:9.20.18:*:*:*:*:freebsd14:x64:0` |
-| [dns/dnsdist](https://freshports.org/dns/dnsdist) | tremere@cainites.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:powerdns:dnsdist:2.0.1:*:*:*:*:freebsd14:x64:5` |
+| [dns/dnsdist](https://freshports.org/dns/dnsdist) | tremere@cainites.net | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:powerdns:dnsdist:2.0.2:*:*:*:*:freebsd14:x64:0` |
 | [dns/dnsmasq-devel](https://freshports.org/dns/dnsmasq-devel) | mandree@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:thekelleys:dnsmasq:2.92.r3:*:*:*:*:freebsd14:x64:2` |
 | [dns/dnstracer](https://freshports.org/dns/dnstracer) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:dnstracer_project:dnstracer:1.10:*:*:*:*:freebsd14:x64:0` |
 | [dns/gdnsd2](https://freshports.org/dns/gdnsd2) | zi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gdnsd:gdnsd:2.4.3:*:*:*:*:freebsd14:x64:1` |
@@ -859,7 +859,7 @@ Date: Thursday, 22-Jan-26 04:05:53 UTC
 | [editors/libreoffice](https://freshports.org/editors/libreoffice) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:libreoffice:libreoffice:25.8.4.2:*:*:*:*:freebsd14:x64:0` |
 | [editors/neovim](https://freshports.org/editors/neovim) | adamw@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:neovim:neovim:0.11.5:*:*:*:*:freebsd14:x64:0` |
 | [editors/openoffice-4](https://freshports.org/editors/openoffice-4) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:openoffice:4.1.16:*:*:*:*:freebsd14:x64:0` |
-| [editors/openoffice-devel](https://freshports.org/editors/openoffice-devel) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:openoffice:4.2.1758052376:*:*:*:*:freebsd14:x64:1` |
+| [editors/openoffice-devel](https://freshports.org/editors/openoffice-devel) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:openoffice:4.2.1768900765:*:*:*:*:freebsd14:x64:0` |
 | [editors/pico-alpine](https://freshports.org/editors/pico-alpine) | mbeis@xs4all.nl | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:alpine_project:alpine:2.26:*:*:*:*:freebsd14:x64:3` |
 | [editors/texmacs](https://freshports.org/editors/texmacs) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:texmacs:texmacs:1.99.4:*:*:*:*:freebsd14:x64:11` |
 | [emulators/atari800](https://freshports.org/emulators/atari800) | freebsd-ports@dan.me.uk | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:atari800:atari800:3.1.0:*:*:*:*:freebsd14:x64:3` |
