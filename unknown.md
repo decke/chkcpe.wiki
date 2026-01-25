@@ -1,4 +1,4 @@
-Date: Saturday, 24-Jan-26 03:44:54 UTC
+Date: Sunday, 25-Jan-26 04:12:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 24-Jan-26 03:44:54 UTC
 | [comms/unixcw](https://freshports.org/comms/unixcw) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/viewfax](https://freshports.org/comms/viewfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27777 more ports
+ 27775 more ports
