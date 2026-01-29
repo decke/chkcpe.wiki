@@ -1,4 +1,4 @@
-Date: Wednesday, 28-Jan-26 04:28:10 UTC
+Date: Thursday, 29-Jan-26 04:25:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 28-Jan-26 04:28:10 UTC
 | [comms/ujprog](https://freshports.org/comms/ujprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/unixcw](https://freshports.org/comms/unixcw) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27781 more ports
+ 27785 more ports
