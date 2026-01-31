@@ -1,4 +1,4 @@
-Date: Friday, 30-Jan-26 04:26:52 UTC
+Date: Saturday, 31-Jan-26 04:23:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -433,6 +433,7 @@ Date: Friday, 30-Jan-26 04:26:52 UTC
 | [devel/py-virtualenv](https://freshports.org/devel/py-virtualenv) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:virtualenv:*:*:*:*:*:*:*:*` |
 | [devel/py-wheel](https://freshports.org/devel/py-wheel) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wheel_project:wheel:*:*:*:*:*:*:*:*` |
 | [devel/py-wheel044](https://freshports.org/devel/py-wheel044) | vishwin@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wheel_project:wheel:*:*:*:*:*:*:*:*` |
+| [devel/py-wlc](https://freshports.org/devel/py-wlc) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:weblate:wlc:*:*:*:*:*:*:*:*` |
 | [devel/py-xdg](https://freshports.org/devel/py-xdg) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:pyxdg:*:*:*:*:*:*:*:*` |
 | [devel/pycdc](https://freshports.org/devel/pycdc) | tiga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pycdc_project:pycdc:*:*:*:*:*:*:*:*` |
 | [devel/qbs](https://freshports.org/devel/qbs) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qbs_project:qbs:*:*:*:*:*:*:*:*` |
@@ -798,6 +799,7 @@ Date: Friday, 30-Jan-26 04:26:52 UTC
 | [mail/lens](https://freshports.org/mail/lens) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:poly:lens:*:*:*:*:*:*:*:*` |
 | [mail/libmilter](https://freshports.org/mail/libmilter) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eric_allman:sendmail:*:*:*:*:*:*:*:*` `cpe:2.3:a:sendmail:sendmail:*:*:*:*:*:*:*:*` |
 | [mail/libspf2](https://freshports.org/mail/libspf2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libspf2_project:libspf2:*:*:*:*:*:*:*:*` |
+| [mail/mailpit](https://freshports.org/mail/mailpit) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axllent:mailpit:*:*:*:*:*:*:*:*` |
 | [mail/metamail](https://freshports.org/mail/metamail) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:metamail_corporation:metamail:*:*:*:*:*:*:*:*` |
 | [mail/opensmtpd](https://freshports.org/mail/opensmtpd) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensmtpd:opensmtpd:*:*:*:*:*:*:*:*` |
 | [mail/p5-SES](https://freshports.org/mail/p5-SES) | stephon@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:agoric:ses:*:*:*:*:*:*:*:*` |
