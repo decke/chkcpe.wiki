@@ -1,4 +1,4 @@
-Date: Saturday, 31-Jan-26 04:23:15 UTC
+Date: Sunday, 01-Feb-26 04:48:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1277,6 +1277,7 @@ Date: Saturday, 31-Jan-26 04:23:15 UTC
 | [textproc/py-parsec](https://freshports.org/textproc/py-parsec) | awoonyaa@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:parsecgaming:parsec:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:parsec:*:*:*:*:*:*:*:*` |
 | [textproc/py-pyrdfa3](https://freshports.org/textproc/py-pyrdfa3) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pyrdfa3_project:pyrdfa3:*:*:*:*:*:*:*:*` |
 | [textproc/py-regex](https://freshports.org/textproc/py-regex) | fax@nohik.ee | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rust-lang:regex:*:*:*:*:*:*:*:*` |
+| [textproc/py-sentencepiece](https://freshports.org/textproc/py-sentencepiece) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:sentencepiece:*:*:*:*:*:*:*:*` |
 | [textproc/py-spacy](https://freshports.org/textproc/py-spacy) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:explosion:spacy:*:*:*:*:*:*:*:*` |
 | [textproc/py-sphinx](https://freshports.org/textproc/py-sphinx) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/py-typogrify](https://freshports.org/textproc/py-typogrify) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:typogrify_project:typogrify:*:*:*:*:*:*:*:*` |
@@ -1295,6 +1296,7 @@ Date: Saturday, 31-Jan-26 04:23:15 UTC
 | [textproc/rubygem-sassc](https://freshports.org/textproc/rubygem-sassc) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sass-lang:sassc:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-terser](https://freshports.org/textproc/rubygem-terser) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/sassc](https://freshports.org/textproc/sassc) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sass-lang:sassc:*:*:*:*:*:*:*:*` |
+| [textproc/sentencepiece](https://freshports.org/textproc/sentencepiece) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:sentencepiece:*:*:*:*:*:*:*:*` |
 | [textproc/sonic](https://freshports.org/textproc/sonic) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonic_project:sonic:*:*:*:*:*:*:*:*` |
 | [textproc/sphinxsearch](https://freshports.org/textproc/sphinxsearch) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/unrtf](https://freshports.org/textproc/unrtf) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zack_smith:unrtf:*:*:*:*:*:*:*:*` |
