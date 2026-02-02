@@ -1,4 +1,4 @@
-Date: Sunday, 01-Feb-26 04:48:30 UTC
+Date: Monday, 02-Feb-26 04:41:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -171,7 +171,6 @@ Date: Sunday, 01-Feb-26 04:48:30 UTC
 | [archivers/py-blosc2](https://freshports.org/archivers/py-blosc2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-borgbackup](https://freshports.org/archivers/py-borgbackup) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-brotlicffi](https://freshports.org/archivers/py-brotlicffi) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/py-brotlipy](https://freshports.org/archivers/py-brotlipy) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-bup](https://freshports.org/archivers/py-bup) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-bz2file](https://freshports.org/archivers/py-bz2file) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-comicapi](https://freshports.org/archivers/py-comicapi) | matthew@wener.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1509,7 +1508,6 @@ Date: Sunday, 01-Feb-26 04:48:30 UTC
 | [biology/sigviewer](https://freshports.org/biology/sigviewer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/slclust](https://freshports.org/biology/slclust) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/smithwaterman](https://freshports.org/biology/smithwaterman) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/snpeff](https://freshports.org/biology/snpeff) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/spoa](https://freshports.org/biology/spoa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sra-tools](https://freshports.org/biology/sra-tools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/stacks](https://freshports.org/biology/stacks) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Sunday, 01-Feb-26 04:48:30 UTC
 | [comms/uird](https://freshports.org/comms/uird) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ujprog](https://freshports.org/comms/ujprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/unixcw](https://freshports.org/comms/unixcw) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/viewfax](https://freshports.org/comms/viewfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/vrflash](https://freshports.org/comms/vrflash) | dinoex@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27796 more ports
+ 27789 more ports
