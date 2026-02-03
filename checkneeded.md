@@ -1,4 +1,4 @@
-Date: Monday, 02-Feb-26 04:41:48 UTC
+Date: Tuesday, 03-Feb-26 04:32:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -425,6 +425,7 @@ Date: Monday, 02-Feb-26 04:41:48 UTC
 | [devel/py-schema](https://freshports.org/devel/py-schema) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schema_project:schema:*:*:*:*:*:*:*:*` |
 | [devel/py-semver](https://freshports.org/devel/py-semver) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:npmjs:semver:*:*:*:*:*:*:*:*` |
 | [devel/py-shapely](https://freshports.org/devel/py-shapely) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colorlib:shapely:*:*:*:*:*:*:*:*` |
+| [devel/py-spin](https://freshports.org/devel/py-spin) | makc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spinroot:spin:*:*:*:*:*:*:*:*` |
 | [devel/py-sqlfluff](https://freshports.org/devel/py-sqlfluff) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlfluff:sqlfluff:*:*:*:*:*:*:*:*` |
 | [devel/py-subversion](https://freshports.org/devel/py-subversion) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/py-tables](https://freshports.org/devel/py-tables) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:tables:*:*:*:*:*:*:*:*` |
