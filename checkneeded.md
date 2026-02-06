@@ -1,4 +1,4 @@
-Date: Thursday, 05-Feb-26 04:29:29 UTC
+Date: Friday, 06-Feb-26 04:32:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -545,6 +545,7 @@ Date: Thursday, 05-Feb-26 04:29:29 UTC
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
 | [editors/amp](https://freshports.org/editors/amp) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cubecoders:amp:*:*:*:*:*:*:*:*` |
 | [editors/deforaos-editor](https://freshports.org/editors/deforaos-editor) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:numbas:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:editor:*:*:*:*:*:*:*:*` |
+| [editors/fresh](https://freshports.org/editors/fresh) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:devsaran:fresh:*:*:*:*:*:*:*:*` `cpe:2.3:a:fresh_project:fresh:*:*:*:*:*:*:*:*` |
 | [editors/gobby](https://freshports.org/editors/gobby) | nxjoseph@protonmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gobby_project:gobby:*:*:*:*:*:*:*:*` `cpe:2.3:a:gobby_project:gobby:*:*:*:*:*:*:*:*` |
 | [editors/helix](https://freshports.org/editors/helix) | ashish@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:helix:*:*:*:*:*:*:*:*` |
 | [editors/joe](https://freshports.org/editors/joe) | juergen.gotteswinter@googlemail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joseph_allen:joe:*:*:*:*:*:*:*:*` |
@@ -558,6 +559,7 @@ Date: Thursday, 05-Feb-26 04:29:29 UTC
 | [editors/py-editor](https://freshports.org/editors/py-editor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hidemaru:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:numbas:editor:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:editor:*:*:*:*:*:*:*:*` |
 | [editors/py-editorconfig](https://freshports.org/editors/py-editorconfig) | shaun@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:editorconfig:editorconfig:*:*:*:*:*:*:*:*` |
 | [editors/remarkable](https://freshports.org/editors/remarkable) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:remarkable_project:remarkable:*:*:*:*:*:*:*:*` |
+| [editors/turbo](https://freshports.org/editors/turbo) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hotwired:turbo:*:*:*:*:*:*:*:*` |
 | [editors/vim](https://freshports.org/editors/vim) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vim_development_group:vim:*:*:*:*:*:*:*:*` |
 | [emulators/dynamips-community](https://freshports.org/emulators/dynamips-community) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:solarwinds:dynamips:*:*:*:*:*:*:*:*` |
 | [emulators/mednafen](https://freshports.org/emulators/mednafen) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` |
@@ -653,6 +655,7 @@ Date: Thursday, 05-Feb-26 04:29:29 UTC
 | [graphics/linux-c7-gdk-pixbuf2](https://freshports.org/graphics/linux-c7-gdk-pixbuf2) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gdkpixbuf:*:*:*:*:*:*:*:*` |
 | [graphics/linux-rl9-libjxl](https://freshports.org/graphics/linux-rl9-libjxl) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libjxl_project:libjxl:*:*:*:*:*:*:*:*` |
 | [graphics/magnum](https://freshports.org/graphics/magnum) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openstack:magnum:*:*:*:*:*:*:*:*` |
+| [graphics/mapnik](https://freshports.org/graphics/mapnik) | hummeltech@sherpaguru.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mapnik:mapnik:*:*:*:*:*:*:*:*` |
 | [graphics/materialx](https://freshports.org/graphics/materialx) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:materialx:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-dri](https://freshports.org/graphics/mesa-dri) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-libs](https://freshports.org/graphics/mesa-libs) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
