@@ -1,4 +1,4 @@
-Date: Friday, 06-Feb-26 04:32:25 UTC
+Date: Saturday, 07-Feb-26 04:26:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -477,9 +477,10 @@ Date: Friday, 06-Feb-26 04:32:25 UTC
 | [devel/rubygem-actionview70](https://freshports.org/devel/rubygem-actionview70) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rails:action_view:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-async-gitlab](https://freshports.org/devel/rubygem-async-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-async212](https://freshports.org/devel/rubygem-async212) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-azure_event_grid](https://freshports.org/devel/rubygem-azure_event_grid) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:azure_event_grid:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-azure_service_fabric](https://freshports.org/devel/rubygem-azure_service_fabric) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:azure_service_fabric:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-bson](https://freshports.org/devel/rubygem-bson) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mongodb:bson:*:*:*:*:*:*:*:*` |
-| [devel/rubygem-builder](https://freshports.org/devel/rubygem-builder) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:themify:builder:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-builder](https://freshports.org/devel/rubygem-builder) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:themify:builder:*:*:*:*:*:*:*:*` `cpe:2.3:a:todesktop:builder:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-cbor](https://freshports.org/devel/rubygem-cbor) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:peteroupc:cbor:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-console](https://freshports.org/devel/rubygem-console) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:console_project:console:*:*:*:*:*:*:*:*` `cpe:2.3:a:minio:console:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-datadog](https://freshports.org/devel/rubygem-datadog) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:datadog:*:*:*:*:*:*:*:*` |
@@ -737,7 +738,7 @@ Date: Friday, 06-Feb-26 04:32:25 UTC
 | [java/intellij-ultimate](https://freshports.org/java/intellij-ultimate) | andoriyu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:intellij_idea:*:*:*:*:*:*:*:*` |
 | [java/java-subversion](https://freshports.org/java/java-subversion) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [java/jfreechart](https://freshports.org/java/jfreechart) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jfree:jfreechart:*:*:*:*:*:*:*:*` |
-| [java/netbeans](https://freshports.org/java/netbeans) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:netbeans:*:*:*:*:*:*:*:*` |
+| [java/netbeans](https://freshports.org/java/netbeans) | freethread.pe@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:netbeans:*:*:*:*:*:*:*:*` |
 | [java/openjdk11](https://freshports.org/java/openjdk11) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/openjdk17](https://freshports.org/java/openjdk17) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
 | [java/openjdk8](https://freshports.org/java/openjdk8) | java@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:openjdk:*:*:*:*:*:*:*:*` |
