@@ -1,4 +1,4 @@
-Date: Monday, 09-Feb-26 04:43:53 UTC
+Date: Tuesday, 10-Feb-26 04:50:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -630,7 +630,7 @@ Date: Monday, 09-Feb-26 04:43:53 UTC
 | [graphics/dia](https://freshports.org/graphics/dia) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dia:dia:*:*:*:*:*:*:*:*` |
 | [graphics/dify](https://freshports.org/graphics/dify) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dify:dify:*:*:*:*:*:*:*:*` `cpe:2.3:a:langgenius:dify:*:*:*:*:*:*:*:*` |
 | [graphics/diplib](https://freshports.org/graphics/diplib) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diplib:diplib:*:*:*:*:*:*:*:*` |
-| [graphics/drawio](https://freshports.org/graphics/drawio) | x636808@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diagrams:drawio:*:*:*:*:*:*:*:*` |
+| [graphics/drawio](https://freshports.org/graphics/drawio) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diagrams:drawio:*:*:*:*:*:*:*:*` |
 | [graphics/elastix](https://freshports.org/graphics/elastix) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:palosanto:elastix:*:*:*:*:*:*:*:*` |
 | [graphics/elementary-photos](https://freshports.org/graphics/elementary-photos) | miguel@gocobachi.dev | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:photos:*:*:*:*:*:*:*:*` `cpe:2.3:a:synology:photos:*:*:*:*:*:*:*:*` |
 | [graphics/eog](https://freshports.org/graphics/eog) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:eog:*:*:*:*:*:*:*:*` |
