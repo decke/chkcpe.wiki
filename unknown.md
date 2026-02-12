@@ -1,4 +1,4 @@
-Date: Wednesday, 11-Feb-26 04:49:13 UTC
+Date: Thursday, 12-Feb-26 04:43:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -818,6 +818,7 @@ Date: Wednesday, 11-Feb-26 04:49:13 UTC
 | [audio/ncspot](https://freshports.org/audio/ncspot) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/netease-music-tui](https://freshports.org/audio/netease-music-tui) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/neuralrack-lv2](https://freshports.org/audio/neuralrack-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/noctavox](https://freshports.org/audio/noctavox) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/noise-repellent-lv2](https://freshports.org/audio/noise-repellent-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/noise-suppression-for-voice-lv2](https://freshports.org/audio/noise-suppression-for-voice-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/normalize](https://freshports.org/audio/normalize) | alex@fafula.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 11-Feb-26 04:49:13 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27788 more ports
+ 27785 more ports
