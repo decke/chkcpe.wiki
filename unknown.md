@@ -1,4 +1,4 @@
-Date: Thursday, 12-Feb-26 04:43:33 UTC
+Date: Friday, 13-Feb-26 04:39:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -457,6 +457,7 @@ Date: Thursday, 12-Feb-26 04:43:33 UTC
 | [audio/bjumblr-lv2](https://freshports.org/audio/bjumblr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bliss](https://freshports.org/audio/bliss) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/blop](https://freshports.org/audio/blop) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/blucli](https://freshports.org/audio/blucli) | zi@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/boca](https://freshports.org/audio/boca) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/boops-lv2](https://freshports.org/audio/boops-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bschaffl-lv2](https://freshports.org/audio/bschaffl-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1237,7 +1238,6 @@ Date: Thursday, 12-Feb-26 04:43:33 UTC
 | [benchmarks/pathchirp](https://freshports.org/benchmarks/pathchirp) | dikshie@lapi.itb.ac.id | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/pathload](https://freshports.org/benchmarks/pathload) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/pathrate](https://freshports.org/benchmarks/pathrate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/pear-Benchmark](https://freshports.org/benchmarks/pear-Benchmark) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/perftest](https://freshports.org/benchmarks/perftest) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/phoronix-test-suite](https://freshports.org/benchmarks/phoronix-test-suite) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/pipebench](https://freshports.org/benchmarks/pipebench) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1253,7 +1253,6 @@ Date: Thursday, 12-Feb-26 04:43:33 UTC
 | [benchmarks/py-zopkio](https://freshports.org/benchmarks/py-zopkio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/raidtest](https://freshports.org/benchmarks/raidtest) | pjd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/randomio](https://freshports.org/benchmarks/randomio) | pluknet@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/rubygem-benchmark](https://freshports.org/benchmarks/rubygem-benchmark) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/rubygem-benchmark-ips](https://freshports.org/benchmarks/rubygem-benchmark-ips) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/rubygem-benchmark-memory](https://freshports.org/benchmarks/rubygem-benchmark-memory) | mfechner@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/rubygem-derailed_benchmarks](https://freshports.org/benchmarks/rubygem-derailed_benchmarks) | mfechner@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Thursday, 12-Feb-26 04:43:33 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27785 more ports
+ 27790 more ports

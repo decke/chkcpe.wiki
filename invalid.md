@@ -1,4 +1,4 @@
-Date: Thursday, 12-Feb-26 04:43:33 UTC
+Date: Friday, 13-Feb-26 04:39:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -74,14 +74,14 @@ Date: Thursday, 12-Feb-26 04:43:33 UTC
 | [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.24.2:*:*:*:*:freebsd14:x64:0` |
 | [sysutils/rubygem-openfact](https://freshports.org/sysutils/rubygem-openfact) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openfact:openfact:5.2.1:*:*:*:*:freebsd14:x64:0` |
 | [textproc/lacheck](https://freshports.org/textproc/lacheck) | alven@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tug:lacheck:1.30:*:*:*:*:freebsd14:x64:0` |
-| [textproc/lexilla](https://freshports.org/textproc/lexilla) | cyberbotx@cyberbotx.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lexilla:lexilla:5.4.4:*:*:*:*:freebsd14:x64:0` |
+| [textproc/lexilla](https://freshports.org/textproc/lexilla) | cyberbotx@cyberbotx.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lexilla:lexilla:5.4.4:*:*:*:*:freebsd14:x64:1` |
 | [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.15.1:*:*:*:*:freebsd14:x64:1` |
 | [textproc/linux-rl9-libstemmer](https://freshports.org/textproc/linux-rl9-libstemmer) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libstemmer:libstemmer:0:*:*:*:*:freebsd14:x64:0` |
 | [textproc/opensearch13](https://freshports.org/textproc/opensearch13) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:1.3.10:*:*:*:*:freebsd14:x64:0` |
 | [textproc/opensearch210](https://freshports.org/textproc/opensearch210) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.10.0:*:*:*:*:freebsd14:x64:2` |
 | [textproc/opensearch213](https://freshports.org/textproc/opensearch213) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.13.0:*:*:*:*:freebsd14:x64:1` |
 | [textproc/opensearch216](https://freshports.org/textproc/opensearch216) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.16.0:*:*:*:*:freebsd14:x64:0` |
-| [textproc/opensearch219](https://freshports.org/textproc/opensearch219) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.19.4:*:*:*:*:freebsd14:x64:0` |
+| [textproc/opensearch219](https://freshports.org/textproc/opensearch219) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.19.4:*:*:*:*:freebsd14:x64:1` |
 | [textproc/py-mistune0](https://freshports.org/textproc/py-mistune0) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mistune_project:mistune0:0.8.4:*:*:*:*:freebsd14:x64:2` |
 | [www/codeberg-pages-server](https://freshports.org/www/codeberg-pages-server) | orville@anislet.dev | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:codeberg-pages-server:codeberg-pages-server:6.4:*:*:*:*:freebsd14:x64:3` |
 | [www/dolibarr16](https://freshports.org/www/dolibarr16) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr16:dolibarr16:16.0.5:*:*:*:*:freebsd14:x64:0` |
