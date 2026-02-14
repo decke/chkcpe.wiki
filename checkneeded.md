@@ -1,4 +1,4 @@
-Date: Friday, 13-Feb-26 04:39:28 UTC
+Date: Saturday, 14-Feb-26 04:29:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -615,6 +615,7 @@ Date: Friday, 13-Feb-26 04:39:28 UTC
 | [games/nethack34-nox11](https://freshports.org/games/nethack34-nox11) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nethack:nethack:*:*:*:*:*:*:*:*` |
 | [games/nethack36](https://freshports.org/games/nethack36) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nethack:nethack:*:*:*:*:*:*:*:*` |
 | [games/nethack36-nox11](https://freshports.org/games/nethack36-nox11) | glewis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nethack:nethack:*:*:*:*:*:*:*:*` |
+| [games/openclaw](https://freshports.org/games/openclaw) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openclaw:openclaw:*:*:*:*:*:*:*:*` |
 | [games/pioneers](https://freshports.org/games/pioneers) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pioneers:pioneers:*:*:*:*:*:*:*:*` |
 | [games/sgt-puzzles](https://freshports.org/games/sgt-puzzles) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:themerex:puzzles:*:*:*:*:*:*:*:*` |
 | [games/stonesoup](https://freshports.org/games/stonesoup) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dungeon_crawl_stone_soup_project:dungeon_crawl_stone_soup:*:*:*:*:*:*:*:*` |
