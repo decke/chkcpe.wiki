@@ -1,4 +1,4 @@
-Date: Saturday, 14-Feb-26 04:29:14 UTC
+Date: Sunday, 15-Feb-26 04:40:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -837,6 +837,7 @@ Date: Saturday, 14-Feb-26 04:29:14 UTC
 | [audio/osd-lyrics](https://freshports.org/audio/osd-lyrics) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/osdmixer](https://freshports.org/audio/osdmixer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/oss](https://freshports.org/audio/oss) | crees@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/owntone](https://freshports.org/audio/owntone) | dinoex@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Audio-CD](https://freshports.org/audio/p5-Audio-CD) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Audio-Ecasound](https://freshports.org/audio/p5-Audio-Ecasound) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/p5-Audio-FLAC-Header](https://freshports.org/audio/p5-Audio-FLAC-Header) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 14-Feb-26 04:29:14 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27789 more ports
+ 27860 more ports

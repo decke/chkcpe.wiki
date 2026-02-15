@@ -1,4 +1,4 @@
-Date: Saturday, 14-Feb-26 04:29:14 UTC
+Date: Sunday, 15-Feb-26 04:40:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -55,7 +55,6 @@ Date: Saturday, 14-Feb-26 04:29:14 UTC
 | [audio/mpg321](https://freshports.org/audio/mpg321) | naddy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpg321:mpg321:*:*:*:*:*:*:*:*` |
 | [audio/mumble-server](https://freshports.org/audio/mumble-server) | vvd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mumble:mumble:*:*:*:*:*:*:*:*` |
 | [audio/opusfile](https://freshports.org/audio/opusfile) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xiph:opusfile:*:*:*:*:*:*:*:*` |
-| [audio/owntone](https://freshports.org/audio/owntone) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owntone_project:owntone:*:*:*:*:*:*:*:*` |
 | [audio/py-spotipy](https://freshports.org/audio/py-spotipy) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spotipy_project:spotipy:*:*:*:*:*:*:*:*` |
 | [audio/ruby-smf](https://freshports.org/audio/ruby-smf) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:free5gc:smf:*:*:*:*:*:*:*:*` |
 | [audio/shuriken](https://freshports.org/audio/shuriken) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:justsystems:shuriken:*:*:*:*:*:*:*:*` |
@@ -568,6 +567,7 @@ Date: Saturday, 14-Feb-26 04:29:14 UTC
 | [editors/turbo](https://freshports.org/editors/turbo) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hotwired:turbo:*:*:*:*:*:*:*:*` |
 | [editors/vim](https://freshports.org/editors/vim) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vim_development_group:vim:*:*:*:*:*:*:*:*` |
 | [emulators/dynamips-community](https://freshports.org/emulators/dynamips-community) | pavelivolkov@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:solarwinds:dynamips:*:*:*:*:*:*:*:*` |
+| [emulators/firebird](https://freshports.org/emulators/firebird) | nsonack@herrhotzenplotz.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:firebirdsql:firebird:*:*:*:*:*:*:*:*` |
 | [emulators/mednafen](https://freshports.org/emulators/mednafen) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` `cpe:2.3:a:david_shadoff:mednafen:*:*:*:*:*:*:*:*` |
 | [emulators/py-unicorn](https://freshports.org/emulators/py-unicorn) | antoine@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3:unicorn:*:*:*:*:*:*:*:*` |
 | [emulators/qemu](https://freshports.org/emulators/qemu) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabrice_bellard:qemu:*:*:*:*:*:*:*:*` |
