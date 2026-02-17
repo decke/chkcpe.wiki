@@ -1,4 +1,4 @@
-Date: Monday, 16-Feb-26 04:44:54 UTC
+Date: Tuesday, 17-Feb-26 04:37:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1126,6 +1126,7 @@ Date: Monday, 16-Feb-26 04:44:54 UTC
 | [audio/wasabi](https://freshports.org/audio/wasabi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wavbreaker](https://freshports.org/audio/wavbreaker) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wavegain](https://freshports.org/audio/wavegain) | darcsis@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/waves](https://freshports.org/audio/waves) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wavetral](https://freshports.org/audio/wavetral) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/wavplay](https://freshports.org/audio/wavplay) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/webrtc-audio-processing](https://freshports.org/audio/webrtc-audio-processing) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 16-Feb-26 04:44:54 UTC
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27860 more ports
+ 27865 more ports
