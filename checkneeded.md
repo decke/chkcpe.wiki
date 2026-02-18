@@ -1,4 +1,4 @@
-Date: Tuesday, 17-Feb-26 04:37:34 UTC
+Date: Wednesday, 18-Feb-26 04:40:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -304,6 +304,7 @@ Date: Tuesday, 17-Feb-26 04:37:34 UTC
 | [devel/libtextstyle](https://freshports.org/devel/libtextstyle) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gettext:*:*:*:*:*:*:*:*` |
 | [devel/libuv](https://freshports.org/devel/libuv) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libuv_project:libuv:*:*:*:*:*:*:*:*` |
 | [devel/libvirt](https://freshports.org/devel/libvirt) | novel@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libvirt:libvirt:*:*:*:*:*:*:*:*` |
+| [devel/lief](https://freshports.org/devel/lief) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lief-project:lief:*:*:*:*:*:*:*:*` |
 | [devel/linenoise](https://freshports.org/devel/linenoise) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:antirez:linenoise:*:*:*:*:*:*:*:*` |
 | [devel/linux-c7-devtools](https://freshports.org/devel/linux-c7-devtools) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxt:devtools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
 | [devel/linux-c7-nspr](https://freshports.org/devel/linux-c7-nspr) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:netscape_portable_runtime:*:*:*:*:*:*:*:*` |
