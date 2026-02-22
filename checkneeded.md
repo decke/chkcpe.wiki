@@ -1,4 +1,4 @@
-Date: Saturday, 21-Feb-26 04:24:53 UTC
+Date: Sunday, 22-Feb-26 04:31:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -208,6 +208,7 @@ Date: Saturday, 21-Feb-26 04:24:53 UTC
 | [deskutils/gnustep-wrapper](https://freshports.org/deskutils/gnustep-wrapper) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [deskutils/havoc](https://freshports.org/deskutils/havoc) | manu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:havocframework:havoc:*:*:*:*:*:*:*:*` |
 | [deskutils/health](https://freshports.org/deskutils/health) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:health:*:*:*:*:*:*:*:*` |
+| [deskutils/joplin-desktop](https://freshports.org/deskutils/joplin-desktop) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joplin_project:joplin:*:*:*:*:*:*:*:*` `cpe:2.3:a:joplinapp:joplin:*:*:*:*:*:*:*:*` |
 | [deskutils/kdeconnect-kde](https://freshports.org/deskutils/kdeconnect-kde) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kdeconnect:*:*:*:*:*:*:*:*` |
 | [deskutils/kmail](https://freshports.org/deskutils/kmail) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kmail:kmail:*:*:*:*:*:*:*:*` |
 | [deskutils/maliit-framework](https://freshports.org/deskutils/maliit-framework) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:basticom:framework:*:*:*:*:*:*:*:*` `cpe:2.3:a:nuxt:framework:*:*:*:*:*:*:*:*` `cpe:2.3:a:silverstripe:framework:*:*:*:*:*:*:*:*` |
