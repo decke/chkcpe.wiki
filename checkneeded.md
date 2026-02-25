@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Feb-26 04:36:03 UTC
+Date: Wednesday, 25-Feb-26 04:38:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1304,7 +1304,7 @@ Date: Tuesday, 24-Feb-26 04:36:03 UTC
 | [textproc/py-mako](https://freshports.org/textproc/py-mako) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlalchemy:mako:*:*:*:*:*:*:*:*` |
 | [textproc/py-markdown](https://freshports.org/textproc/py-markdown) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gomarkdown:markdown:*:*:*:*:*:*:*:*` |
 | [textproc/py-markdownify](https://freshports.org/textproc/py-markdownify) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:markdownify_project:markdownify:*:*:*:*:*:*:*:*` `cpe:2.3:a:matthewwithanm:markdownify:*:*:*:*:*:*:*:*` |
-| [textproc/py-parsec](https://freshports.org/textproc/py-parsec) | awoonyaa@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:parsecgaming:parsec:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:parsec:*:*:*:*:*:*:*:*` |
+| [textproc/py-parsec](https://freshports.org/textproc/py-parsec) | awoonyaa@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:parsec.cloud:parsec:*:*:*:*:*:*:*:*` `cpe:2.3:a:parsecgaming:parsec:*:*:*:*:*:*:*:*` `cpe:2.3:a:unity:parsec:*:*:*:*:*:*:*:*` |
 | [textproc/py-pyrdfa3](https://freshports.org/textproc/py-pyrdfa3) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pyrdfa3_project:pyrdfa3:*:*:*:*:*:*:*:*` |
 | [textproc/py-regex](https://freshports.org/textproc/py-regex) | fax@nohik.ee | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rust-lang:regex:*:*:*:*:*:*:*:*` |
 | [textproc/py-sentencepiece](https://freshports.org/textproc/py-sentencepiece) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:sentencepiece:*:*:*:*:*:*:*:*` |
