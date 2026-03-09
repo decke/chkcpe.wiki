@@ -1,4 +1,4 @@
-Date: Sunday, 08-Mar-26 04:30:22 UTC
+Date: Monday, 09-Mar-26 04:38:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -595,7 +595,7 @@ Date: Sunday, 08-Mar-26 04:30:22 UTC
 | [filesystems/p5-Fuse](https://freshports.org/filesystems/p5-Fuse) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:debian:fuse:*:*:*:*:*:*:*:*` `cpe:2.3:a:fuse_project:fuse:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:fuse:*:*:*:*:*:*:*:*` |
 | [finance/fabric](https://freshports.org/finance/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
-| [finance/venice](https://freshports.org/finance/venice) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
+| [finance/venice](https://freshports.org/finance/venice) | alven@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
 | [ftp/axel](https://freshports.org/ftp/axel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` |
 | [ftp/bftpd](https://freshports.org/ftp/bftpd) | jsmith@resonatingmedia.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bftpd:bftpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:jesse_smith:bftpd:*:*:*:*:*:*:*:*` |
 | [ftp/curl](https://freshports.org/ftp/curl) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:curl:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:haxx:libcurl:*:*:*:*:*:*:*:*` `cpe:2.3:a:libcurl:libcurl:*:*:*:*:*:*:*:*` |
