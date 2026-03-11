@@ -1,4 +1,4 @@
-Date: Tuesday, 10-Mar-26 04:36:41 UTC
+Date: Wednesday, 11-Mar-26 04:38:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -421,7 +421,7 @@ Date: Tuesday, 10-Mar-26 04:36:41 UTC
 | [devel/electron37](https://freshports.org/devel/electron37) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:37.10.3:*:*:*:*:freebsd14:x64:2` |
 | [devel/electron38](https://freshports.org/devel/electron38) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:38.8.4:*:*:*:*:freebsd14:x64:0` |
 | [devel/electron39](https://freshports.org/devel/electron39) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:39.8.0:*:*:*:*:freebsd14:x64:0` |
-| [devel/electron40](https://freshports.org/devel/electron40) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:40.6.1:*:*:*:*:freebsd14:x64:0` |
+| [devel/electron40](https://freshports.org/devel/electron40) | tagattie@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:electronjs:electron:40.8.0:*:*:*:*:freebsd14:x64:0` |
 | [devel/elfutils](https://freshports.org/devel/elfutils) | cem@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:elfutils_project:elfutils:0.187:*:*:*:*:freebsd14:x64:2` |
 | [devel/etcd35](https://freshports.org/devel/etcd35) | kiwi@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:etcd:etcd:3.5.26:*:*:*:*:freebsd14:x64:4` |
 | [devel/etcd36](https://freshports.org/devel/etcd36) | 0mp@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:etcd:etcd:3.6.5:*:*:*:*:freebsd14:x64:4` |
@@ -469,7 +469,7 @@ Date: Tuesday, 10-Mar-26 04:36:41 UTC
 | [devel/icu-lx](https://freshports.org/devel/icu-lx) | office@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:icu-project:international_components_for_unicode:76.1:*:*:*:*:freebsd14:x64:0` |
 | [devel/ipython](https://freshports.org/devel/ipython) | python@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:ipython:ipython:9.10.0:*:*:*:*:freebsd14:x64:0` |
 | [devel/jansson](https://freshports.org/devel/jansson) | vanilla@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jansson_project:jansson:2.15.0:*:*:*:*:freebsd14:x64:0` |
-| [devel/jenkins](https://freshports.org/devel/jenkins) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:jenkins:2.552:*:*:*:*:freebsd14:x64:1` |
+| [devel/jenkins](https://freshports.org/devel/jenkins) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:jenkins:2.554:*:*:*:*:freebsd14:x64:0` |
 | [devel/jenkins-lts](https://freshports.org/devel/jenkins-lts) | lwhsu@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jenkins:jenkins:2.541.2:*:lts:*:*:freebsd14:x64:1` |
 | [devel/jetbrains-clion](https://freshports.org/devel/jetbrains-clion) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:clion:2025.2.2:*:*:*:*:freebsd14:x64:1` |
 | [devel/jetbrains-goland](https://freshports.org/devel/jetbrains-goland) | dmitry.wagin@ya.ru | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:jetbrains:goland:2025.2.4:*:*:*:*:freebsd14:x64:1` |
@@ -571,7 +571,7 @@ Date: Tuesday, 10-Mar-26 04:36:41 UTC
 | [devel/osc](https://freshports.org/devel/osc) | amdmi3@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:suse:opensuse_osc:1.23.0:*:*:*:*:freebsd14:x64:0` |
 | [devel/p5-PathTools](https://freshports.org/devel/p5-PathTools) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:perl:pathtools:3.7500:*:*:*:*:freebsd14:x64:0` |
 | [devel/p5-Thrift](https://freshports.org/devel/p5-Thrift) | perl@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:apache:thrift:0.22.0:*:*:*:*:freebsd14:x64:0` |
-| [devel/patch](https://freshports.org/devel/patch) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:patch:2.7.6:*:*:*:*:freebsd14:x64:2` |
+| [devel/patch](https://freshports.org/devel/patch) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:patch:2.8:*:*:*:*:freebsd14:x64:0` |
 | [devel/pear](https://freshports.org/devel/pear) | fluffy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:pear:1.10.18:*:*:*:*:freebsd14:x64:0` |
 | [devel/pear-HTML_QuickForm](https://freshports.org/devel/pear-HTML_QuickForm) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:html_quickform_project:html_quickform:3.2.16:*:*:*:*:freebsd14:x64:0` |
 | [devel/pear-Horde_Alarm](https://freshports.org/devel/pear-Horde_Alarm) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:horde_alarm:2.2.10:*:*:*:*:freebsd14:x64:0` |
@@ -954,12 +954,12 @@ Date: Tuesday, 10-Mar-26 04:36:41 UTC
 | [games/torcs](https://freshports.org/games/torcs) | monwarez@mailoo.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bernhard_wymann:torcs:1.3.7:*:*:*:*:freebsd14:x64:5` |
 | [games/tremulous](https://freshports.org/games/tremulous) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tremulous:tremulous:1.1.0:*:*:*:*:freebsd14:x64:14` |
 | [games/vavoom](https://freshports.org/games/vavoom) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:vavoom:vavoom:1.33:*:*:*:*:freebsd14:x64:17` |
-| [games/widelands](https://freshports.org/games/widelands) | amdmi3@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:widelands:widelands:1.2.1:*:*:*:*:freebsd14:x64:0` |
+| [games/widelands](https://freshports.org/games/widelands) | amdmi3@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:widelands:widelands:1.3.1:*:*:*:*:freebsd14:x64:0` |
 | [games/xboing](https://freshports.org/games/xboing) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xboing:xboing:2.4:*:*:*:*:freebsd14:x64:7` |
 | [games/xshisen](https://freshports.org/games/xshisen) | TsurutaniNaoki@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:xshisen:xshisen:1.51:*:*:*:*:freebsd14:x64:5` |
 | [german/wordpress](https://freshports.org/german/wordpress) | delphij@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:wordpress:wordpress:6.9.1:*:*:de_DE:*:freebsd14:x64:0` |
 | [graphics/ImageMagick6](https://freshports.org/graphics/ImageMagick6) | desktop@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:imagemagick:imagemagick:6.9.13.36:*:*:*:*:freebsd14:x64:1` |
-| [graphics/ImageMagick7](https://freshports.org/graphics/ImageMagick7) | desktop@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:imagemagick:imagemagick:7.1.2.15:*:*:*:*:freebsd14:x64:0` |
+| [graphics/ImageMagick7](https://freshports.org/graphics/ImageMagick7) | desktop@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:imagemagick:imagemagick:7.1.2.16:*:*:*:*:freebsd14:x64:0` |
 | [graphics/agg](https://freshports.org/graphics/agg) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:antigrain:agg:2.7.0:*:*:*:*:freebsd14:x64:0` |
 | [graphics/argyllcms](https://freshports.org/graphics/argyllcms) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:argyllcms:argyllcms:1.9.2:*:*:*:*:freebsd14:x64:7` |
 | [graphics/autotrace](https://freshports.org/graphics/autotrace) | portmaster@BSDforge.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:autotrace_project:autotrace:0.31.10:*:*:*:*:freebsd14:x64:1` |
@@ -1707,7 +1707,7 @@ Date: Tuesday, 10-Mar-26 04:36:41 UTC
 | [security/botan3](https://freshports.org/security/botan3) | fluffy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:botan_project:botan:3.10.0:*:*:*:*:freebsd14:x64:0` |
 | [security/bzrtp](https://freshports.org/security/bzrtp) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:bzrtp_project:bzrtp:5.4.72:*:*:*:*:freebsd14:x64:0` |
 | [security/calife](https://freshports.org/security/calife) | roberto@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:calife:calife:3.0.6:*:*:*:*:freebsd14:x64:2` |
-| [security/chkrootkit](https://freshports.org/security/chkrootkit) | lacey.leanne@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:chkrootkit:chkrootkit:0.58b:*:*:*:*:freebsd14:x64:0` |
+| [security/chkrootkit](https://freshports.org/security/chkrootkit) | lacey.leanne@gmail.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:chkrootkit:chkrootkit:0.59:*:*:*:*:freebsd14:x64:0` |
 | [security/cosign](https://freshports.org/security/cosign) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:sigstore:cosign:3.0.2:*:*:*:*:freebsd14:x64:1` |
 | [security/cracklib](https://freshports.org/security/cracklib) | cy@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cracklib_project:cracklib:2.9.7:*:*:*:*:freebsd14:x64:2` |
 | [security/cryptlib](https://freshports.org/security/cryptlib) | ale@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:cryptlib:cryptlib:3.4.7:*:*:*:*:freebsd14:x64:0` |
