@@ -1,4 +1,4 @@
-Date: Thursday, 12-Mar-26 04:33:44 UTC
+Date: Friday, 13-Mar-26 04:37:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -32,7 +32,6 @@ Date: Thursday, 12-Mar-26 04:33:44 UTC
 | [textproc/xstream](https://freshports.org/textproc/xstream) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/darkhttpd](https://freshports.org/www/darkhttpd) | henrichhartzer@tuta.io | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/dolibarr](https://freshports.org/www/dolibarr) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [www/mod_auth_openidc](https://freshports.org/www/mod_auth_openidc) | zi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-aiohttp](https://freshports.org/www/py-aiohttp) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-aiohttp-session](https://freshports.org/www/py-aiohttp-session) | acm@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/py-fastapi](https://freshports.org/www/py-fastapi) | wen@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
