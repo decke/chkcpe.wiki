@@ -1,4 +1,4 @@
-Date: Friday, 13-Mar-26 04:37:20 UTC
+Date: Saturday, 14-Mar-26 04:29:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -359,6 +359,7 @@ Date: Friday, 13-Mar-26 04:37:20 UTC
 | [devel/pcre2](https://freshports.org/devel/pcre2) | krion@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pcre:pcre:*:*:*:*:*:*:*:*` |
 | [devel/pear-I18N](https://freshports.org/devel/pear-I18N) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:go-macaron:i18n:*:*:*:*:*:*:*:*` |
 | [devel/pear-Symfony_Component_Console](https://freshports.org/devel/pear-Symfony_Component_Console) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:console_project:console:*:*:*:*:*:*:*:*` `cpe:2.3:a:minio:console:*:*:*:*:*:*:*:*` |
+| [devel/pear-channel-symfony](https://freshports.org/devel/pear-channel-symfony) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:auth0:symfony:*:*:*:*:*:*:*:*` |
 | [devel/pecl-opentelemetry](https://freshports.org/devel/pecl-opentelemetry) | daniel@morante.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:opentelemetry:*:*:*:*:*:*:*:*` `cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:*:*:*` |
 | [devel/pecl-protobuf](https://freshports.org/devel/pecl-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:protobuf:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/pecl-uuid](https://freshports.org/devel/pecl-uuid) | gasol.wu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:satori:uuid:*:*:*:*:*:*:*:*` |
