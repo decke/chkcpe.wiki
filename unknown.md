@@ -1,4 +1,4 @@
-Date: Sunday, 15-Mar-26 04:52:45 UTC
+Date: Monday, 16-Mar-26 05:00:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -95,7 +95,7 @@ Date: Sunday, 15-Mar-26 04:52:45 UTC
 | [archivers/lzip](https://freshports.org/archivers/lzip) | gerald@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lziprecover](https://freshports.org/archivers/lziprecover) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzlib](https://freshports.org/archivers/lzlib) | delphij@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/lzma](https://freshports.org/archivers/lzma) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/lzma](https://freshports.org/archivers/lzma) | fuz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzop](https://freshports.org/archivers/lzop) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzsa](https://freshports.org/archivers/lzsa) | makc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/makeself](https://freshports.org/archivers/makeself) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1527,7 +1527,7 @@ Date: Sunday, 15-Mar-26 04:52:45 UTC
 | [biology/trimadap](https://freshports.org/biology/trimadap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/trimmomatic](https://freshports.org/biology/trimmomatic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ucsc-userapps](https://freshports.org/biology/ucsc-userapps) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/ugene](https://freshports.org/biology/ugene) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/ugene](https://freshports.org/biology/ugene) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/unikmer](https://freshports.org/biology/unikmer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/vcf-split](https://freshports.org/biology/vcf-split) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/vcf2hap](https://freshports.org/biology/vcf2hap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1616,7 +1616,7 @@ Date: Sunday, 15-Mar-26 04:52:45 UTC
 | [cad/ngspice_rework](https://freshports.org/cad/ngspice_rework) | kevinz5000@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/nvc](https://freshports.org/cad/nvc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/opencascade](https://freshports.org/cad/opencascade) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/opencascade740](https://freshports.org/cad/opencascade740) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/opencascade740](https://freshports.org/cad/opencascade740) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/openctm](https://freshports.org/cad/openctm) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/openfpgaloader](https://freshports.org/cad/openfpgaloader) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/openroad](https://freshports.org/cad/openroad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 15-Mar-26 04:52:45 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27915 more ports
+ 27918 more ports
