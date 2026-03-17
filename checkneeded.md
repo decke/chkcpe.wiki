@@ -1,4 +1,4 @@
-Date: Monday, 16-Mar-26 05:00:04 UTC
+Date: Tuesday, 17-Mar-26 04:41:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -37,6 +37,7 @@ Date: Monday, 16-Mar-26 05:00:04 UTC
 | [astro/p5-Astro](https://freshports.org/astro/p5-Astro) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astro:astro:*:*:*:*:*:*:*:*` `cpe:2.3:a:sentry:astro:*:*:*:*:*:*:*:*` |
 | [astro/traccar](https://freshports.org/astro/traccar) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:traccar:traccar:*:*:*:*:*:*:*:*` |
 | [audio/cadence](https://freshports.org/audio/cadence) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:falktx:cadence:*:*:*:*:*:*:*:*` |
+| [audio/checkmate](https://freshports.org/audio/checkmate) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bluewavelabs:checkmate:*:*:*:*:*:*:*:*` |
 | [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:csound:csound:*:*:*:*:*:*:*:*` |
 | [audio/faad](https://freshports.org/audio/faad) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:audiocoding:faad2:*:*:*:*:*:*:*:*` `cpe:2.3:a:faad2_project:faad2:*:*:*:*:*:*:*:*` |
 | [audio/faust](https://freshports.org/audio/faust) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` `cpe:2.3:a:grame:faust:*:*:*:*:*:*:*:*` |
@@ -219,6 +220,7 @@ Date: Monday, 16-Mar-26 05:00:04 UTC
 | [deskutils/synapse](https://freshports.org/deskutils/synapse) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:element:synapse:*:*:*:*:*:*:*:*` |
 | [deskutils/toolboxkit](https://freshports.org/deskutils/toolboxkit) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:themedy:toolbox:*:*:*:*:*:*:*:*` |
 | [deskutils/vnote](https://freshports.org/deskutils/vnote) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vnote_project:vnote:*:*:*:*:*:*:*:*` |
+| [devel/R-cran-checkmate](https://freshports.org/devel/R-cran-checkmate) | skreuzer@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bluewavelabs:checkmate:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-cli](https://freshports.org/devel/R-cran-cli) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:github:cli:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-devtools](https://freshports.org/devel/R-cran-devtools) | jpbeconne@free.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxt:devtools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
 | [devel/R-cran-evaluate](https://freshports.org/devel/R-cran-evaluate) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evaluate_project:evaluate:*:*:*:*:*:*:*:*` |
@@ -1543,6 +1545,7 @@ Date: Monday, 16-Mar-26 05:00:04 UTC
 | [x11-toolkits/qt5-widgets](https://freshports.org/x11-toolkits/qt5-widgets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/tk-wrapper](https://freshports.org/x11-toolkits/tk-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [x11-toolkits/wxgtk30](https://freshports.org/x11-toolkits/wxgtk30) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wxwidgets:wxwidgets:*:*:*:*:*:*:*:*` |
+| [x11-wm/berry](https://freshports.org/x11-wm/berry) | lcook@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:berry-lang:berry:*:*:*:*:*:*:*:*` |
 | [x11-wm/deforaos-panel](https://freshports.org/x11-wm/deforaos-panel) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getkirby:panel:*:*:*:*:*:*:*:*` `cpe:2.3:a:pterodactyl:panel:*:*:*:*:*:*:*:*` |
 | [x11-wm/mango](https://freshports.org/x11-wm/mango) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:radixiot:mango:*:*:*:*:*:*:*:*` |
 | [x11-wm/notion](https://freshports.org/x11-wm/notion) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:notion:notion:*:*:*:*:*:*:*:*` |

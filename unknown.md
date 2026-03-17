@@ -1,4 +1,4 @@
-Date: Monday, 16-Mar-26 05:00:04 UTC
+Date: Tuesday, 17-Mar-26 04:41:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -473,7 +473,6 @@ Date: Monday, 16-Mar-26 05:00:04 UTC
 | [audio/cd-discid](https://freshports.org/audio/cd-discid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cddb-bundle](https://freshports.org/audio/cddb-bundle) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cdparanoia](https://freshports.org/audio/cdparanoia) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/checkmate](https://freshports.org/audio/checkmate) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cheesecutter](https://freshports.org/audio/cheesecutter) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/chordpack](https://freshports.org/audio/chordpack) | sethk@meowfishies.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/chromaprint](https://freshports.org/audio/chromaprint) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Monday, 16-Mar-26 05:00:04 UTC
 | [comms/tio](https://freshports.org/comms/tio) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27918 more ports
+ 27916 more ports
