@@ -1,4 +1,4 @@
-Date: Tuesday, 17-Mar-26 04:41:24 UTC
+Date: Friday, 20-Mar-26 04:34:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -928,6 +928,7 @@ Date: Tuesday, 17-Mar-26 04:41:24 UTC
 | [audio/py-auditok](https://freshports.org/audio/py-auditok) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-discid](https://freshports.org/audio/py-discid) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-discogs-client](https://freshports.org/audio/py-discogs-client) | stiginge@pvv.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/py-espeakng-loader](https://freshports.org/audio/py-espeakng-loader) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-essentia](https://freshports.org/audio/py-essentia) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-fmoo-audiotools](https://freshports.org/audio/py-fmoo-audiotools) | ryu0@ymail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/py-gtts](https://freshports.org/audio/py-gtts) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Tuesday, 17-Mar-26 04:41:24 UTC
 | [comms/tio](https://freshports.org/comms/tio) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 27916 more ports
+ 27941 more ports
