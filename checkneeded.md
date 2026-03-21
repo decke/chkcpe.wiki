@@ -1,4 +1,4 @@
-Date: Friday, 20-Mar-26 04:34:46 UTC
+Date: Saturday, 21-Mar-26 04:24:06 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -888,6 +888,7 @@ Date: Friday, 20-Mar-26 04:34:46 UTC
 | [misc/air](https://freshports.org/misc/air) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:air:*:*:*:*:*:*:*:*` |
 | [misc/binbloom](https://freshports.org/misc/binbloom) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:quarkslab:binbloom:*:*:*:*:*:*:*:*` |
 | [misc/codex](https://freshports.org/misc/codex) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:codexnotes:codex:*:*:*:*:*:*:*:*` |
+| [misc/comfyui](https://freshports.org/misc/comfyui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comfy:comfyui:*:*:*:*:*:*:*:*` |
 | [misc/dive](https://freshports.org/misc/dive) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openagentplatform:dive:*:*:*:*:*:*:*:*` |
 | [misc/fabric](https://freshports.org/misc/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
 | [misc/lesspipe](https://freshports.org/misc/lesspipe) | slaven@rezic.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lesspipe_project:lesspipe:*:*:*:*:*:*:*:*` |
@@ -1190,6 +1191,7 @@ Date: Friday, 20-Mar-26 04:34:46 UTC
 | [security/subversion-gnome-keyring](https://freshports.org/security/subversion-gnome-keyring) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [security/sudo](https://freshports.org/security/sudo) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sudo:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:sudo_project:sudo:*:*:*:*:*:*:*:*` |
 | [security/suricata](https://freshports.org/security/suricata) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oisf:suricata:*:*:*:*:*:*:*:*` |
+| [security/syft](https://freshports.org/security/syft) | youngbill.empire411@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anchore:syft:*:*:*:*:*:*:*:*` |
 | [security/tailscale](https://freshports.org/security/tailscale) | ashish@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tailscale:tailscale:*:*:*:*:*:*:*:*` |
 | [security/teleport](https://freshports.org/security/teleport) | kraileth@elderlinux.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goteleport:teleport:*:*:*:*:*:*:*:*` |
 | [security/tor](https://freshports.org/security/tor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tor:tor:*:*:*:*:*:*:*:*` `cpe:2.3:a:tor_project:tor:*:*:*:*:*:*:*:*` |
