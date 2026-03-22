@@ -1,4 +1,4 @@
-Date: Saturday, 21-Mar-26 04:24:06 UTC
+Date: Sunday, 22-Mar-26 04:38:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1511,6 +1511,7 @@ Date: Saturday, 21-Mar-26 04:24:06 UTC
 | [www/vaultwarden-web_vault](https://freshports.org/www/vaultwarden-web_vault) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dani-garcia:vaultwarden:*:*:*:*:*:*:*:*` |
 | [www/w3m](https://freshports.org/www/w3m) | nobutaka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3m:w3m:*:*:*:*:*:*:*:*` |
 | [www/wabt](https://freshports.org/www/wabt) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webassembly:wabt:*:*:*:*:*:*:*:*` |
+| [www/wasmtime](https://freshports.org/www/wasmtime) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bytecodealliance:wasmtime:*:*:*:*:*:*:*:*` |
 | [www/webbrowser](https://freshports.org/www/webbrowser) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webbrowser_project:webbrowser:*:*:*:*:*:*:*:*` |
 | [www/youtube](https://freshports.org/www/youtube) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:embedplus:youtube:*:*:*:*:*:*:*:*` |
 | [x11-fm/konqueror](https://freshports.org/x11-fm/konqueror) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:konqueror:*:*:*:*:*:*:*:*` |
