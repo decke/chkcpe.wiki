@@ -1,4 +1,4 @@
-Date: Monday, 23-Mar-26 04:49:39 UTC
+Date: Tuesday, 24-Mar-26 04:41:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -23,6 +23,7 @@ Date: Monday, 23-Mar-26 04:49:39 UTC
 | [accessibility/linux-c7-atk](https://freshports.org/accessibility/linux-c7-atk) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/linux-rl9-at-spi2-core](https://freshports.org/accessibility/linux-rl9-at-spi2-core) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/linux-rl9-atk](https://freshports.org/accessibility/linux-rl9-atk) | emulation@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [accessibility/onboard](https://freshports.org/accessibility/onboard) | duchateau.olivier@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/py-atspi](https://freshports.org/accessibility/py-atspi) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/py-speech-dispatcher](https://freshports.org/accessibility/py-speech-dispatcher) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/qt6-speech](https://freshports.org/accessibility/qt6-speech) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1566,7 +1567,7 @@ Date: Monday, 23-Mar-26 04:49:39 UTC
 | [cad/dinotrace](https://freshports.org/cad/dinotrace) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/ecpprog](https://freshports.org/cad/ecpprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/electric](https://freshports.org/cad/electric) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/electric-ng](https://freshports.org/cad/electric-ng) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/electric-ng](https://freshports.org/cad/electric-ng) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/fasm](https://freshports.org/cad/fasm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/fdm_materials](https://freshports.org/cad/fdm_materials) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/feappv](https://freshports.org/cad/feappv) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 23-Mar-26 04:49:39 UTC
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tilp2](https://freshports.org/comms/tilp2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tio](https://freshports.org/comms/tio) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28004 more ports
+ 28005 more ports
