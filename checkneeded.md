@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Mar-26 04:41:05 UTC
+Date: Wednesday, 25-Mar-26 04:43:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1347,7 +1347,7 @@ Date: Tuesday, 24-Mar-26 04:41:05 UTC
 | [textproc/rubygem-terser](https://freshports.org/textproc/rubygem-terser) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
 | [textproc/sassc](https://freshports.org/textproc/sassc) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sass-lang:sassc:*:*:*:*:*:*:*:*` |
 | [textproc/sentencepiece](https://freshports.org/textproc/sentencepiece) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:sentencepiece:*:*:*:*:*:*:*:*` |
-| [textproc/sonic](https://freshports.org/textproc/sonic) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonic_project:sonic:*:*:*:*:*:*:*:*` |
+| [textproc/sonic](https://freshports.org/textproc/sonic) | wadegimpbc@tuta.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonic_project:sonic:*:*:*:*:*:*:*:*` |
 | [textproc/sphinxsearch](https://freshports.org/textproc/sphinxsearch) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/unrtf](https://freshports.org/textproc/unrtf) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zack_smith:unrtf:*:*:*:*:*:*:*:*` |
 | [textproc/xerces-j](https://freshports.org/textproc/xerces-j) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xerces2_java:*:*:*:*:*:*:*:*` |
