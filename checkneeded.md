@@ -1,4 +1,4 @@
-Date: Friday, 27-Mar-26 04:58:03 UTC
+Date: Saturday, 28-Mar-26 04:37:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -814,7 +814,7 @@ Date: Friday, 27-Mar-26 04:58:03 UTC
 | [mail/balsa](https://freshports.org/mail/balsa) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stuart_parmenter:balsa:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter](https://freshports.org/mail/bogofilter) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
 | [mail/bogofilter-sqlite](https://freshports.org/mail/bogofilter-sqlite) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bogofilter:bogofilter:*:*:*:*:*:*:*:*` |
-| [mail/claws-mail-archive](https://freshports.org/mail/claws-mail-archive) | portmaster@bsdforge.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:archive_project:archive:*:*:*:*:*:*:*:*` |
+| [mail/claws-mail-archive](https://freshports.org/mail/claws-mail-archive) | portmaster@BSDforge.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:archive_project:archive:*:*:*:*:*:*:*:*` |
 | [mail/cyrus-imapd25](https://freshports.org/mail/cyrus-imapd25) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
 | [mail/cyrus-imapd30](https://freshports.org/mail/cyrus-imapd30) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
 | [mail/cyrus-imapd32](https://freshports.org/mail/cyrus-imapd32) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:imap:*:*:*:*:*:*:*:*` `cpe:2.3:a:cyrus:imapd:*:*:*:*:*:*:*:*` |
@@ -1199,6 +1199,7 @@ Date: Friday, 27-Mar-26 04:58:03 UTC
 | [security/teleport](https://freshports.org/security/teleport) | kraileth@elderlinux.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goteleport:teleport:*:*:*:*:*:*:*:*` |
 | [security/tor](https://freshports.org/security/tor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tor:tor:*:*:*:*:*:*:*:*` `cpe:2.3:a:tor_project:tor:*:*:*:*:*:*:*:*` |
 | [security/trillian](https://freshports.org/security/trillian) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cerulean_studios:trillian:*:*:*:*:*:*:*:*` `cpe:2.3:a:trillian:trillian:*:*:*:*:*:*:*:*` |
+| [security/trivy](https://freshports.org/security/trivy) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aquasec:trivy:*:*:*:*:*:*:*:*` |
 | [security/trousers](https://freshports.org/security/trousers) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trustedcomputinggroup:trousers:*:*:*:*:*:*:*:*` |
 | [security/trufflehog](https://freshports.org/security/trufflehog) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trufflesecurity:trufflehog:*:*:*:*:*:*:*:*` |
 | [security/vaultwarden](https://freshports.org/security/vaultwarden) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dani-garcia:vaultwarden:*:*:*:*:*:*:*:*` |
