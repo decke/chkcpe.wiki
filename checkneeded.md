@@ -1,4 +1,4 @@
-Date: Saturday, 28-Mar-26 04:37:42 UTC
+Date: Sunday, 29-Mar-26 04:58:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1112,7 +1112,7 @@ Date: Saturday, 28-Mar-26 04:37:42 UTC
 | [science/py-neo](https://freshports.org/science/py-neo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:desknets:neo:*:*:*:*:*:*:*:*` |
 | [science/py-pymatgen](https://freshports.org/science/py-pymatgen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:materialsvirtuallab:pymatgen:*:*:*:*:*:*:*:*` |
 | [science/py-qiskit](https://freshports.org/science/py-qiskit) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ibm:qiskit:*:*:*:*:*:*:*:*` |
-| [science/py-tensorflow](https://freshports.org/science/py-tensorflow) | amzo1337@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*` |
+| [science/py-tensorflow](https://freshports.org/science/py-tensorflow) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*` |
 | [security/2fa](https://freshports.org/security/2fa) | mauroeldritch@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thememylogin:2fa:*:*:*:*:*:*:*:*` |
 | [security/R-cran-openssl](https://freshports.org/security/R-cran-openssl) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sfackler:openssl:*:*:*:*:*:*:*:*` |
 | [security/agave](https://freshports.org/security/agave) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anomali:agave:*:*:*:*:*:*:*:*` |
