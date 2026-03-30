@@ -1,4 +1,4 @@
-Date: Sunday, 29-Mar-26 04:58:17 UTC
+Date: Monday, 30-Mar-26 05:07:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -982,6 +982,7 @@ Date: Sunday, 29-Mar-26 04:58:17 UTC
 | [audio/qtractor](https://freshports.org/audio/qtractor) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/quimup](https://freshports.org/audio/quimup) | cmanv@duck.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/qxgedit](https://freshports.org/audio/qxgedit) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/radiotrope](https://freshports.org/audio/radiotrope) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ratatouille-lv2](https://freshports.org/audio/ratatouille-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/raul](https://freshports.org/audio/raul) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rawrec](https://freshports.org/audio/rawrec) | antonfb@hesiod.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 29-Mar-26 04:58:17 UTC
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tilp2](https://freshports.org/comms/tilp2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28023 more ports
+ 28036 more ports
