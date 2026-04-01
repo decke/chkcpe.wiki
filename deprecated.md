@@ -1,4 +1,4 @@
-Date: Tuesday, 31-Mar-26 04:56:37 UTC
+Date: Wednesday, 01-Apr-26 05:21:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -90,7 +90,6 @@ Date: Tuesday, 31-Mar-26 04:56:37 UTC
 | [multimedia/gstreamer1-plugins-resindvd](https://freshports.org/multimedia/gstreamer1-plugins-resindvd) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [multimedia/gstreamer1-plugins-smoothstreaming](https://freshports.org/multimedia/gstreamer1-plugins-smoothstreaming) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [multimedia/gstreamer1-plugins-svt-av1](https://freshports.org/multimedia/gstreamer1-plugins-svt-av1) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [multimedia/gstreamer1-plugins-svt-hevc](https://freshports.org/multimedia/gstreamer1-plugins-svt-hevc) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [multimedia/gstreamer1-plugins-theora](https://freshports.org/multimedia/gstreamer1-plugins-theora) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [multimedia/gstreamer1-plugins-ttml](https://freshports.org/multimedia/gstreamer1-plugins-ttml) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [multimedia/gstreamer1-plugins-ugly](https://freshports.org/multimedia/gstreamer1-plugins-ugly) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
