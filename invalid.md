@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Apr-26 05:21:22 UTC
+Date: Thursday, 02-Apr-26 04:49:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -72,11 +72,10 @@ Date: Wednesday, 01-Apr-26 05:21:22 UTC
 | [sysutils/cloud-nuke](https://freshports.org/sysutils/cloud-nuke) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gruntwork-io:cloud-nuke:0.46.0:*:*:*:*:freebsd14:x64:4` |
 | [sysutils/data-prepper](https://freshports.org/sysutils/data-prepper) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:data-prepper:data-prepper:2.12.0:*:*:*:*:freebsd14:x64:1` |
 | [sysutils/incus-client](https://freshports.org/sysutils/incus-client) | danilo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:incus:incus:6.23.0:*:*:*:*:freebsd14:x64:0` |
-| [sysutils/kubo-go](https://freshports.org/sysutils/kubo-go) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:protocol:kubo:0.29.0:*:*:*:*:freebsd14:x64:12` |
+| [sysutils/kubo-go](https://freshports.org/sysutils/kubo-go) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:protocol:kubo:0.40.1:*:*:*:*:freebsd14:x64:0` |
 | [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.25.0:*:*:*:*:freebsd14:x64:0` |
 | [sysutils/rubygem-openfact](https://freshports.org/sysutils/rubygem-openfact) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openfact:openfact:5.5.0:*:*:*:*:freebsd14:x64:0` |
 | [textproc/lacheck](https://freshports.org/textproc/lacheck) | alven@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tug:lacheck:1.30:*:*:*:*:freebsd14:x64:0` |
-| [textproc/lexilla](https://freshports.org/textproc/lexilla) | cyberbotx@cyberbotx.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lexilla:lexilla:5.4.4:*:*:*:*:freebsd14:x64:1` |
 | [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.15.2:*:*:*:*:freebsd14:x64:0` |
 | [textproc/linux-rl9-libstemmer](https://freshports.org/textproc/linux-rl9-libstemmer) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libstemmer:libstemmer:0:*:*:*:*:freebsd14:x64:0` |
 | [textproc/opensearch13](https://freshports.org/textproc/opensearch13) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:1.3.10:*:*:*:*:freebsd14:x64:1` |

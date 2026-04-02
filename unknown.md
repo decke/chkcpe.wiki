@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Apr-26 05:21:22 UTC
+Date: Thursday, 02-Apr-26 04:49:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1531,7 +1531,7 @@ Date: Wednesday, 01-Apr-26 05:21:22 UTC
 | [biology/trimadap](https://freshports.org/biology/trimadap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/trimmomatic](https://freshports.org/biology/trimmomatic) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ucsc-userapps](https://freshports.org/biology/ucsc-userapps) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/ugene](https://freshports.org/biology/ugene) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/ugene](https://freshports.org/biology/ugene) | makc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/unikmer](https://freshports.org/biology/unikmer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/vcf-split](https://freshports.org/biology/vcf-split) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/vcf2hap](https://freshports.org/biology/vcf2hap) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 01-Apr-26 05:21:22 UTC
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28000 more ports
+ 28004 more ports
