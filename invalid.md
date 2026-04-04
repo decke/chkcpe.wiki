@@ -1,4 +1,4 @@
-Date: Friday, 03-Apr-26 04:50:46 UTC
+Date: Saturday, 04-Apr-26 04:33:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -33,7 +33,7 @@ Date: Friday, 03-Apr-26 04:50:46 UTC
 | [filesystems/afuse](https://freshports.org/filesystems/afuse) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:afuse:afuse:0.5.0:*:*:*:*:freebsd14:x64:0` |
 | [games/luanti](https://freshports.org/games/luanti) | amdmi3@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:luanti:luanti:5.15.1:*:*:*:*:freebsd14:x64:0` |
 | [games/openbor7144](https://freshports.org/games/openbor7144) | jbeich@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openbor:openbor:7144:*:*:*:*:freebsd14:x64:3` |
-| [graphics/blender4](https://freshports.org/graphics/blender4) | FreeBSD@Shaneware.biz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:blender4:blender4:4.5.5:*:*:*:*:freebsd14:x64:1` |
+| [graphics/blender4](https://freshports.org/graphics/blender4) | FreeBSD@Shaneware.biz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:blender4:blender4:4.5.5:*:*:*:*:freebsd14:x64:2` |
 | [graphics/gdk-pixbuf-extra](https://freshports.org/graphics/gdk-pixbuf-extra) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-extra:0.1.0:*:*:*:*:freebsd14:x64:0` |
 | [graphics/gdk-pixbuf2-xlib](https://freshports.org/graphics/gdk-pixbuf2-xlib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-xlib:2.40.2:*:*:*:*:freebsd14:x64:1` |
 | [graphics/linux-c7-imageformats-libs](https://freshports.org/graphics/linux-c7-imageformats-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:imageformats:imageformats:1:*:*:*:*:freebsd14:x64:0` |
