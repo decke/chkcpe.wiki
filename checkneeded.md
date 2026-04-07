@@ -1,4 +1,4 @@
-Date: Monday, 06-Apr-26 05:02:18 UTC
+Date: Tuesday, 07-Apr-26 04:54:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -881,6 +881,7 @@ Date: Monday, 06-Apr-26 05:02:18 UTC
 | [math/pari_nftables](https://freshports.org/math/pari_nftables) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:nftables:*:*:*:*:*:*:*:*` |
 | [math/php82-bcmath](https://freshports.org/math/php82-bcmath) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [math/php82-gmp](https://freshports.org/math/php82-gmp) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
+| [math/py-affine](https://freshports.org/math/py-affine) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:affine:affine:*:*:*:*:*:*:*:*` |
 | [math/py-igraph](https://freshports.org/math/py-igraph) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:igraph:igraph:*:*:*:*:*:*:*:*` |
 | [math/py-keras](https://freshports.org/math/py-keras) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keras:keras:*:*:*:*:*:*:*:*` |
 | [math/py-mpmath](https://freshports.org/math/py-mpmath) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mpmath:mpmath:*:*:*:*:*:*:*:*` |
@@ -964,6 +965,7 @@ Date: Monday, 06-Apr-26 05:02:18 UTC
 | [net-im/teams](https://freshports.org/net-im/teams) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:teams:*:*:*:*:*:*:*:*` |
 | [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/alertmanager](https://freshports.org/net-mgmt/alertmanager) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prometheus:alertmanager:*:*:*:*:*:*:*:*` |
+| [net-mgmt/argus](https://freshports.org/net-mgmt/argus) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:iceni:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:litronic:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:saflink:argus:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
 | [net-mgmt/fastnetmon](https://freshports.org/net-mgmt/fastnetmon) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pavel-odintsov:fastnetmon:*:*:*:*:*:*:*:*` |
