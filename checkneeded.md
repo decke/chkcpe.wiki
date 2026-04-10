@@ -1,4 +1,4 @@
-Date: Thursday, 09-Apr-26 04:50:57 UTC
+Date: Friday, 10-Apr-26 05:05:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -441,6 +441,7 @@ Date: Thursday, 09-Apr-26 04:50:57 UTC
 | [devel/py-pydantic2](https://freshports.org/devel/py-pydantic2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pydantic:pydantic:*:*:*:*:*:*:*:*` |
 | [devel/py-pydash](https://freshports.org/devel/py-pydash) | db@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:derrickgilland:pydash:*:*:*:*:*:*:*:*` |
 | [devel/py-pyxdg](https://freshports.org/devel/py-pyxdg) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:pyxdg:*:*:*:*:*:*:*:*` |
+| [devel/py-pyyaml](https://freshports.org/devel/py-pyyaml) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pyyaml:pyyaml:*:*:*:*:*:*:*:*` |
 | [devel/py-riot](https://freshports.org/devel/py-riot) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:riot-os:riot:*:*:*:*:*:*:*:*` `cpe:2.3:a:riot_project:riot:*:*:*:*:*:*:*:*` |
 | [devel/py-schema](https://freshports.org/devel/py-schema) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schema_project:schema:*:*:*:*:*:*:*:*` |
 | [devel/py-semver](https://freshports.org/devel/py-semver) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:npmjs:semver:*:*:*:*:*:*:*:*` |
@@ -483,6 +484,7 @@ Date: Thursday, 09-Apr-26 04:50:57 UTC
 | [devel/qt6-grpc](https://freshports.org/devel/qt6-grpc) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grpc:grpc:*:*:*:*:*:*:*:*` |
 | [devel/qt6-location](https://freshports.org/devel/qt6-location) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:location_module_project:location:*:*:*:*:*:*:*:*` |
 | [devel/qt6-tools](https://freshports.org/devel/qt6-tools) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:tools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vmware:tools:*:*:*:*:*:*:*:*` |
+| [devel/quill](https://freshports.org/devel/quill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anchore:quill:*:*:*:*:*:*:*:*` |
 | [devel/raylib](https://freshports.org/devel/raylib) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:raylib:raylib:*:*:*:*:*:*:*:*` |
 | [devel/reposilite](https://freshports.org/devel/reposilite) | thorsteinn@isnic.is | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dzikoysk:reposilite:*:*:*:*:*:*:*:*` |
 | [devel/root](https://freshports.org/devel/root) | erik@tenku.dk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cern:root:*:*:*:*:*:*:*:*` |
@@ -1257,6 +1259,7 @@ Date: Thursday, 09-Apr-26 04:50:57 UTC
 | [sysutils/libdnf](https://freshports.org/sysutils/libdnf) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm:libdnf:*:*:*:*:*:*:*:*` |
 | [sysutils/libtpms](https://freshports.org/sysutils/libtpms) | meka@tilda.center | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libtpms_project:libtpms:*:*:*:*:*:*:*:*` |
 | [sysutils/libudisks](https://freshports.org/sysutils/libudisks) | pauamma@gundo.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freedesktop:udisks:*:*:*:*:*:*:*:*` `cpe:2.3:a:udisks_project:udisks:*:*:*:*:*:*:*:*` |
+| [sysutils/mise](https://freshports.org/sysutils/mise) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jdx:mise:*:*:*:*:*:*:*:*` |
 | [sysutils/monit](https://freshports.org/sysutils/monit) | martinp@tildeslash.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildeslash:monit:*:*:*:*:*:*:*:*` |
 | [sysutils/p5-OpenTelemetry](https://freshports.org/sysutils/p5-OpenTelemetry) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:opentelemetry:*:*:*:*:*:*:*:*` `cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:*:*:*` |
 | [sysutils/parallel](https://freshports.org/sysutils/parallel) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:parallel:*:*:*:*:*:*:*:*` |
