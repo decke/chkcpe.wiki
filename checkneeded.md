@@ -1,4 +1,4 @@
-Date: Friday, 10-Apr-26 05:05:34 UTC
+Date: Sunday, 12-Apr-26 05:06:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -446,6 +446,7 @@ Date: Friday, 10-Apr-26 05:05:34 UTC
 | [devel/py-schema](https://freshports.org/devel/py-schema) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:schema_project:schema:*:*:*:*:*:*:*:*` |
 | [devel/py-semver](https://freshports.org/devel/py-semver) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:npmjs:semver:*:*:*:*:*:*:*:*` |
 | [devel/py-shapely](https://freshports.org/devel/py-shapely) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colorlib:shapely:*:*:*:*:*:*:*:*` |
+| [devel/py-simpleeval](https://freshports.org/devel/py-simpleeval) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:danthedeckie:simpleeval:*:*:*:*:*:*:*:*` |
 | [devel/py-spin](https://freshports.org/devel/py-spin) | makc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:spinroot:spin:*:*:*:*:*:*:*:*` |
 | [devel/py-sqlfluff](https://freshports.org/devel/py-sqlfluff) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlfluff:sqlfluff:*:*:*:*:*:*:*:*` |
 | [devel/py-subversion](https://freshports.org/devel/py-subversion) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
@@ -731,6 +732,7 @@ Date: Friday, 10-Apr-26 05:05:34 UTC
 | [graphics/qt6-3d](https://freshports.org/graphics/qt6-3d) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:foxitsoftware:3d:*:*:*:*:*:*:*:*` |
 | [graphics/qt6-wayland](https://freshports.org/graphics/qt6-wayland) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wayland:wayland:*:*:*:*:*:*:*:*` |
 | [graphics/rlottie](https://freshports.org/graphics/rlottie) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:rlottie:*:*:*:*:*:*:*:*` |
+| [graphics/rubygem-captcha](https://freshports.org/graphics/rubygem-captcha) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:arnabdotorg:captcha:*:*:*:*:*:*:*:*` |
 | [graphics/rubygem-dragonfly](https://freshports.org/graphics/rubygem-dragonfly) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dragonflydb:dragonfly:*:*:*:*:*:*:*:*` `cpe:2.3:a:hypera:dragonfly:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:dragonfly:*:*:*:*:*:*:*:*` |
 | [graphics/rubygem-emoji](https://freshports.org/graphics/rubygem-emoji) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:denosaurs:emoji:*:*:*:*:*:*:*:*` |
 | [graphics/rubygem-image_processing](https://freshports.org/graphics/rubygem-image_processing) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:image_processing_project:image_processing:*:*:*:*:*:*:*:*` `cpe:2.3:a:image_processing_project:image_processing:*:*:*:*:*:*:*:*` |
