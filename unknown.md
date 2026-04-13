@@ -1,4 +1,4 @@
-Date: Sunday, 12-Apr-26 05:06:03 UTC
+Date: Monday, 13-Apr-26 05:17:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 12-Apr-26 05:06:03 UTC
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28050 more ports
+ 28056 more ports
