@@ -1,4 +1,4 @@
-Date: Thursday, 16-Apr-26 05:22:30 UTC
+Date: Friday, 17-Apr-26 05:19:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -75,6 +75,7 @@ Date: Thursday, 16-Apr-26 05:22:30 UTC
 | [benchmarks/plow](https://freshports.org/benchmarks/plow) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plow_project:plow:*:*:*:*:*:*:*:*` |
 | [benchmarks/postal](https://freshports.org/benchmarks/postal) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:postalserver:postal:*:*:*:*:*:*:*:*` |
 | [benchmarks/rubygem-benchmark](https://freshports.org/benchmarks/rubygem-benchmark) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tanium:benchmark:*:*:*:*:*:*:*:*` |
+| [biology/artemis](https://freshports.org/biology/artemis) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:artemis:*:*:*:*:*:*:*:*` |
 | [biology/bifrost](https://freshports.org/biology/bifrost) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xbifrost:bifrost:*:*:*:*:*:*:*:*` |
 | [cad/admesh](https://freshports.org/cad/admesh) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` `cpe:2.3:a:admesh_project:admesh:*:*:*:*:*:*:*:*` |
 | [cad/freecad](https://freshports.org/cad/freecad) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:freecadweb:freecad:*:*:*:*:*:*:*:*` |
@@ -414,6 +415,7 @@ Date: Thursday, 16-Apr-26 05:22:30 UTC
 | [devel/py-gitpython](https://freshports.org/devel/py-gitpython) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gitpython_project:gitpython:*:*:*:*:*:*:*:*` |
 | [devel/py-grab](https://freshports.org/devel/py-grab) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dell:grab:*:*:*:*:*:*:*:*` |
 | [devel/py-hunter](https://freshports.org/devel/py-hunter) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:experian:hunter:*:*:*:*:*:*:*:*` |
+| [devel/py-icalendar](https://freshports.org/devel/py-icalendar) | jun-g@daemonfreaks.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icalendar_project:icalendar:*:*:*:*:*:*:*:*` |
 | [devel/py-installer](https://freshports.org/devel/py-installer) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:autodesk:installer:*:*:*:*:*:*:*:*` `cpe:2.3:a:modoboa:installer:*:*:*:*:*:*:*:*` |
 | [devel/py-janus](https://freshports.org/devel/py-janus) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:meetecho:janus:*:*:*:*:*:*:*:*` |
 | [devel/py-joblib](https://freshports.org/devel/py-joblib) | skreuzer@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joblib_project:joblib:*:*:*:*:*:*:*:*` |
@@ -516,6 +518,8 @@ Date: Thursday, 16-Apr-26 05:22:30 UTC
 | [devel/rubygem-generator](https://freshports.org/devel/rubygem-generator) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:generator_project:generator:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-google-protobuf](https://freshports.org/devel/rubygem-google-protobuf) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-graphql](https://freshports.org/devel/rubygem-graphql) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:graphql:graphql:*:*:*:*:*:*:*:*` `cpe:2.3:a:silverstripe:graphql:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-icalendar](https://freshports.org/devel/rubygem-icalendar) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icalendar_project:icalendar:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-icalendar-gitlab](https://freshports.org/devel/rubygem-icalendar-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icalendar_project:icalendar:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-imagen](https://freshports.org/devel/rubygem-imagen) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:percipientstudios:imagen:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-interact](https://freshports.org/devel/rubygem-interact) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:interactsoftware:interact:*:*:*:*:*:*:*:*` `cpe:2.3:a:tanium:interact:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-json](https://freshports.org/devel/rubygem-json) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:json_project:json:*:*:*:*:*:*:*:*` `cpe:2.3:a:nlohmann:json:*:*:*:*:*:*:*:*` `cpe:2.3:a:tunnuz:json:*:*:*:*:*:*:*:*` |
@@ -920,6 +924,7 @@ Date: Thursday, 16-Apr-26 05:22:30 UTC
 | [misc/py-fastmcp](https://freshports.org/misc/py-fastmcp) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jlowin:fastmcp:*:*:*:*:*:*:*:*` |
 | [misc/py-halo](https://freshports.org/misc/py-halo) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fit2cloud:halo:*:*:*:*:*:*:*:*` |
 | [misc/py-langchain](https://freshports.org/misc/py-langchain) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:langchain:langchain:*:*:*:*:*:*:*:*` |
+| [misc/py-langgraph](https://freshports.org/misc/py-langgraph) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:langchain:langgraph:*:*:*:*:*:*:*:*` |
 | [misc/py-langsmith](https://freshports.org/misc/py-langsmith) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:langchain:langsmith:*:*:*:*:*:*:*:*` |
 | [misc/py-lightgbm](https://freshports.org/misc/py-lightgbm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:lightgbm:*:*:*:*:*:*:*:*` |
 | [misc/py-litellm](https://freshports.org/misc/py-litellm) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:litellm:litellm:*:*:*:*:*:*:*:*` |
