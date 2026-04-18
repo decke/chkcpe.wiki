@@ -1,4 +1,4 @@
-Date: Friday, 17-Apr-26 05:19:22 UTC
+Date: Saturday, 18-Apr-26 04:52:46 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -766,8 +766,8 @@ Date: Friday, 17-Apr-26 05:19:22 UTC
 | [irc/halloy](https://freshports.org/irc/halloy) | pokeysquirrel@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:halloy:halloy:*:*:*:*:*:*:*:*` |
 | [irc/ngircd](https://freshports.org/irc/ngircd) | siva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ngircd:ngircd:*:*:*:*:*:*:*:*` |
 | [irc/weechat](https://freshports.org/irc/weechat) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flashtux:weechat:*:*:*:*:*:*:*:*` |
-| [japanese/canna-lib](https://freshports.org/japanese/canna-lib) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
-| [japanese/canna-server](https://freshports.org/japanese/canna-server) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
+| [japanese/canna-lib](https://freshports.org/japanese/canna-lib) | mce@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
+| [japanese/canna-server](https://freshports.org/japanese/canna-server) | mce@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:canna:*:*:*:*:*:*:*:*` |
 | [japanese/gawk](https://freshports.org/japanese/gawk) | ota@j.email.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fossies:gawk:*:*:*:*:*:*:*:*` |
 | [japanese/less](https://freshports.org/japanese/less) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:greenwoodsoftware:less:*:*:*:*:*:*:*:*` |
 | [japanese/lynx](https://freshports.org/japanese/lynx) | CQG00620@nifty.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lynx_project:lynx:*:*:*:*:*:*:*:*` `cpe:2.3:a:university_of_kansas:lynx:*:*:*:*:*:*:*:*` |
