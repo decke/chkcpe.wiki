@@ -1,4 +1,4 @@
-Date: Sunday, 19-Apr-26 05:09:40 UTC
+Date: Monday, 20-Apr-26 05:30:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -36,6 +36,7 @@ Date: Sunday, 19-Apr-26 05:09:40 UTC
 | [astro/match](https://freshports.org/astro/match) | a.andersson.thn@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anomali:match:*:*:*:*:*:*:*:*` |
 | [astro/p5-Astro](https://freshports.org/astro/p5-Astro) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astro:astro:*:*:*:*:*:*:*:*` `cpe:2.3:a:sentry:astro:*:*:*:*:*:*:*:*` |
 | [astro/traccar](https://freshports.org/astro/traccar) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:traccar:traccar:*:*:*:*:*:*:*:*` |
+| [audio/amarok](https://freshports.org/audio/amarok) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:amarok:amarok:*:*:*:*:*:*:*:*` |
 | [audio/cadence](https://freshports.org/audio/cadence) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:falktx:cadence:*:*:*:*:*:*:*:*` |
 | [audio/checkmate](https://freshports.org/audio/checkmate) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bluewavelabs:checkmate:*:*:*:*:*:*:*:*` |
 | [audio/csound](https://freshports.org/audio/csound) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:csound:csound:*:*:*:*:*:*:*:*` |
