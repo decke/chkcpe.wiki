@@ -1,4 +1,4 @@
-Date: Monday, 20-Apr-26 05:30:57 UTC
+Date: Tuesday, 21-Apr-26 05:10:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -810,6 +810,7 @@ Date: Monday, 20-Apr-26 05:30:57 UTC
 | [lang/jython](https://freshports.org/lang/jython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jython_project:jython:*:*:*:*:*:*:*:*` |
 | [lang/kotlin](https://freshports.org/lang/kotlin) | mizhka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pubnub:kotlin:*:*:*:*:*:*:*:*` |
 | [lang/kotlin22](https://freshports.org/lang/kotlin22) | mizhka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jetbrains:kotlin:*:*:*:*:*:*:*:*` `cpe:2.3:a:pubnub:kotlin:*:*:*:*:*:*:*:*` |
+| [lang/mawk](https://freshports.org/lang/mawk) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:invisible-island:mawk:*:*:*:*:*:*:*:*` |
 | [lang/micropython](https://freshports.org/lang/micropython) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:micropython:micropython:*:*:*:*:*:*:*:*` |
 | [lang/ocaml](https://freshports.org/lang/ocaml) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*` |
 | [lang/php82](https://freshports.org/lang/php82) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
