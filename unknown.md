@@ -1,4 +1,4 @@
-Date: Wednesday, 22-Apr-26 05:13:06 UTC
+Date: Thursday, 23-Apr-26 05:30:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -546,6 +546,7 @@ Date: Wednesday, 22-Apr-26 05:13:06 UTC
 | [audio/fdmf](https://freshports.org/audio/fdmf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festival](https://freshports.org/audio/festival) | ports@virtual-estates.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festival-freebsoft-utils](https://freshports.org/audio/festival-freebsoft-utils) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/festlex-cmu](https://freshports.org/audio/festlex-cmu) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-czech](https://freshports.org/audio/festlex-czech) | valtri@civ.zcu.cz | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-oald](https://freshports.org/audio/festlex-oald) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festlex-poslex](https://freshports.org/audio/festlex-poslex) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 22-Apr-26 05:13:06 UTC
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tilp2](https://freshports.org/comms/tilp2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28100 more ports
+ 28101 more ports
