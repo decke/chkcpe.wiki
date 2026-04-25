@@ -1,4 +1,4 @@
-Date: Friday, 24-Apr-26 05:15:42 UTC
+Date: Saturday, 25-Apr-26 04:56:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -68,6 +68,7 @@ Date: Friday, 24-Apr-26 05:15:42 UTC
 | [graphics/gstreamer1-plugins-vulkan](https://freshports.org/graphics/gstreamer1-plugins-vulkan) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gstreamer1-plugins-webp](https://freshports.org/graphics/gstreamer1-plugins-webp) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/gstreamer1-plugins-zbar](https://freshports.org/graphics/gstreamer1-plugins-zbar) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [graphics/libsixel](https://freshports.org/graphics/libsixel) | sue@iwmt.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [java/bouncycastle](https://freshports.org/java/bouncycastle) | ports@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [mail/imapsync](https://freshports.org/mail/imapsync) | pi@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
