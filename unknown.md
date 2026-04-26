@@ -1,4 +1,4 @@
-Date: Saturday, 25-Apr-26 04:56:48 UTC
+Date: Sunday, 26-Apr-26 05:19:23 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1008,6 +1008,7 @@ Date: Saturday, 25-Apr-26 04:56:48 UTC
 | [audio/rubygem-ruby-ogginfo](https://freshports.org/audio/rubygem-ruby-ogginfo) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/rubygem-ruby-shout](https://freshports.org/audio/rubygem-ruby-shout) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/s3mod](https://freshports.org/audio/s3mod) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sag](https://freshports.org/audio/sag) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/samplv1-lv2](https://freshports.org/audio/samplv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sayonara](https://freshports.org/audio/sayonara) | adridg@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sbagen](https://freshports.org/audio/sbagen) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 25-Apr-26 04:56:48 UTC
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28105 more ports
+ 28109 more ports
