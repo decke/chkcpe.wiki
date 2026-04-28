@@ -1,4 +1,4 @@
-Date: Monday, 27-Apr-26 05:42:32 UTC
+Date: Tuesday, 28-Apr-26 05:48:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -456,6 +456,7 @@ Date: Monday, 27-Apr-26 05:42:32 UTC
 | [devel/py-sqlfluff](https://freshports.org/devel/py-sqlfluff) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlfluff:sqlfluff:*:*:*:*:*:*:*:*` |
 | [devel/py-subversion](https://freshports.org/devel/py-subversion) | michaelo@apache.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:subversion:subversion:*:*:*:*:*:*:*:*` |
 | [devel/py-tables](https://freshports.org/devel/py-tables) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:tables:*:*:*:*:*:*:*:*` |
+| [devel/py-tatsu](https://freshports.org/devel/py-tatsu) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:brandexponents:tatsu:*:*:*:*:*:*:*:*` |
 | [devel/py-ujson](https://freshports.org/devel/py-ujson) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ultrajson_project:ultrajson:*:*:*:*:*:*:*:*` |
 | [devel/py-unearth](https://freshports.org/devel/py-unearth) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:frostming:unearth:*:*:*:*:*:*:*:*` |
 | [devel/py-uv](https://freshports.org/devel/py-uv) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astral:uv:*:*:*:*:*:*:*:*` |
