@@ -1,4 +1,4 @@
-Date: Friday, 01-May-26 06:07:26 UTC
+Date: Saturday, 02-May-26 05:18:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -49,6 +49,7 @@ Date: Friday, 01-May-26 06:07:26 UTC
 | [archivers/amigadepacker](https://freshports.org/archivers/amigadepacker) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/ancient](https://freshports.org/archivers/ancient) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/appscript](https://freshports.org/archivers/appscript) | dtxdf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/archmerge](https://freshports.org/archivers/archmerge) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/arj](https://freshports.org/archivers/arj) | garga@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/arqiver](https://freshports.org/archivers/arqiver) | mce@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/atool](https://freshports.org/archivers/atool) | mcy@lm7.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 01-May-26 06:07:26 UTC
 | [comms/suwidgets](https://freshports.org/comms/suwidgets) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28125 more ports
+ 28124 more ports
