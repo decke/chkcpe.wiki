@@ -1,4 +1,4 @@
-Date: Monday, 04-May-26 05:53:59 UTC
+Date: Tuesday, 05-May-26 05:19:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -105,7 +105,7 @@ Date: Monday, 04-May-26 05:53:59 UTC
 | [net/netatalk4](https://freshports.org/net/netatalk4) | marcus@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/rabbitmq](https://freshports.org/net/rabbitmq) | erlang@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/gstreamer1-plugins-dtls](https://freshports.org/security/gstreamer1-plugins-dtls) | multimedia@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
-| [security/modsecurity3](https://freshports.org/security/modsecurity3) | marius.halden@modirum.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [security/modsecurity3](https://freshports.org/security/modsecurity3) | wolfgang.gerlach@proton.me | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-cryptography](https://freshports.org/security/py-cryptography) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-cryptography-legacy](https://freshports.org/security/py-cryptography-legacy) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [security/py-pycryptodome](https://freshports.org/security/py-pycryptodome) | john@saltant.com | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
