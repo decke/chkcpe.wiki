@@ -1,4 +1,4 @@
-Date: Thursday, 07-May-26 06:10:42 UTC
+Date: Friday, 08-May-26 05:13:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1467,6 +1467,8 @@ Date: Thursday, 07-May-26 06:10:42 UTC
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:owncloud_server:*:*:*:*:*:*:*:*` |
 | [www/p5-Amon2](https://freshports.org/www/p5-Amon2) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tokuhirom:amon2:*:*:*:*:*:*:*:*` |
 | [www/p5-Maypole](https://freshports.org/www/p5-Maypole) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teejay:maypole:*:*:*:*:*:*:*:*` |
+| [www/p5-Starlet](https://freshports.org/www/p5-Starlet) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kazuho:starlet:*:*:*:*:*:*:*:*` |
+| [www/p5-Starman](https://freshports.org/www/p5-Starman) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miyagawa:starman:*:*:*:*:*:*:*:*` |
 | [www/pacparser](https://freshports.org/www/pacparser) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pacparser_project:pacparser:*:*:*:*:*:*:*:*` |
 | [www/payara](https://freshports.org/www/payara) | dmytro@posteo.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:payara:payara:*:*:*:*:*:*:*:*` |
 | [www/pear-HTTP](https://freshports.org/www/pear-HTTP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ietf:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
