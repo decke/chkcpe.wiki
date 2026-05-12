@@ -1,4 +1,4 @@
-Date: Monday, 11-May-26 06:17:43 UTC
+Date: Tuesday, 12-May-26 05:59:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1352,6 +1352,7 @@ Date: Monday, 11-May-26 06:17:43 UTC
 | [textproc/libinfinity](https://freshports.org/textproc/libinfinity) | nxjoseph@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libinfinity_project:libinfinity:*:*:*:*:*:*:*:*` |
 | [textproc/libsass](https://freshports.org/textproc/libsass) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libsass:libsass:*:*:*:*:*:*:*:*` |
 | [textproc/libsphinxclient](https://freshports.org/textproc/libsphinxclient) | mephius@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
+| [textproc/libucl](https://freshports.org/textproc/libucl) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vstakhov:libucl:*:*:*:*:*:*:*:*` |
 | [textproc/libwpd010](https://freshports.org/textproc/libwpd010) | office@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libwpd:libwpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:libwpd:libwpd_library:*:*:*:*:*:*:*:*` |
 | [textproc/man2html](https://freshports.org/textproc/man2html) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:man2html_project:man2html:*:*:*:*:*:*:*:*` |
 | [textproc/mantra](https://freshports.org/textproc/mantra) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cryoutcreations:mantra:*:*:*:*:*:*:*:*` |
@@ -1469,6 +1470,7 @@ Date: Monday, 11-May-26 06:17:43 UTC
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:owncloud_server:*:*:*:*:*:*:*:*` |
 | [www/p5-Amon2](https://freshports.org/www/p5-Amon2) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tokuhirom:amon2:*:*:*:*:*:*:*:*` |
 | [www/p5-Maypole](https://freshports.org/www/p5-Maypole) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:teejay:maypole:*:*:*:*:*:*:*:*` |
+| [www/p5-Plack](https://freshports.org/www/p5-Plack) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plackperl:plack:*:*:*:*:*:*:*:*` |
 | [www/p5-Starlet](https://freshports.org/www/p5-Starlet) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kazuho:starlet:*:*:*:*:*:*:*:*` |
 | [www/p5-Starman](https://freshports.org/www/p5-Starman) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miyagawa:starman:*:*:*:*:*:*:*:*` |
 | [www/pacparser](https://freshports.org/www/pacparser) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pacparser_project:pacparser:*:*:*:*:*:*:*:*` |
