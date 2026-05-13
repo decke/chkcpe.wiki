@@ -1,4 +1,4 @@
-Date: Tuesday, 12-May-26 05:59:22 UTC
+Date: Wednesday, 13-May-26 09:26:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -25,7 +25,7 @@ Date: Tuesday, 12-May-26 05:59:22 UTC
 | [devel/py-pytest-drop-dup-tests](https://freshports.org/devel/py-pytest-drop-dup-tests) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pytest-drop-dup-tests:pytest-drop-dup-tests:1.0.0:*:*:*:*:freebsd14:x64:0` |
 | [devel/pyenv](https://freshports.org/devel/pyenv) | olgeni@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pyenv_project:pyenv:2.6.31:*:*:*:*:freebsd14:x64:0` |
 | [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cocoon:cocoon:1.2.15:*:*:*:*:freebsd14:x64:0` |
-| [devel/rubygem-rubocop-rails](https://freshports.org/devel/rubygem-rubocop-rails) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rubocop_project:rubocop-rails:2.34.3:*:*:*:*:freebsd14:x64:0` |
+| [devel/rubygem-rubocop-rails](https://freshports.org/devel/rubygem-rubocop-rails) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rubocop_project:rubocop-rails:2.35.0:*:*:*:*:freebsd14:x64:0` |
 | [devel/zycore-c](https://freshports.org/devel/zycore-c) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zyantific:zycore-c:1.5.2:*:*:*:*:freebsd14:x64:0` |
 | [dns/cascade](https://freshports.org/dns/cascade) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:cascade:0.1.0.r1:*:*:*:*:freebsd14:x64:9` |
 | [dns/dnst](https://freshports.org/dns/dnst) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:dnst:0.2.0.a1:*:*:*:*:freebsd14:x64:1` |
