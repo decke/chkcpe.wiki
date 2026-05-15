@@ -1,4 +1,4 @@
-Date: Thursday, 14-May-26 06:07:43 UTC
+Date: Friday, 15-May-26 06:14:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -807,11 +807,6 @@ Date: Thursday, 14-May-26 06:07:43 UTC
 | [lang/erlang](https://freshports.org/lang/erlang) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` |
 | [lang/erlang-doc](https://freshports.org/lang/erlang-doc) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:erlang\/otp:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
 | [lang/erlang-man](https://freshports.org/lang/erlang-man) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:erlang\/otp:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
-| [lang/erlang-runtime21](https://freshports.org/lang/erlang-runtime21) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` |
-| [lang/erlang-runtime22](https://freshports.org/lang/erlang-runtime22) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` |
-| [lang/erlang-runtime23](https://freshports.org/lang/erlang-runtime23) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` |
-| [lang/erlang-runtime24](https://freshports.org/lang/erlang-runtime24) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` |
-| [lang/erlang-runtime25](https://freshports.org/lang/erlang-runtime25) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang:*:*:*:*:*:*:*:*` |
 | [lang/erlang-wx](https://freshports.org/lang/erlang-wx) | erlang@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:erlang:erlang\/otp:*:*:*:*:*:*:*:*` `cpe:2.3:a:erlang:otp:*:*:*:*:*:*:*:*` |
 | [lang/expect](https://freshports.org/lang/expect) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:don_libes:expect:*:*:*:*:*:*:*:*` |
 | [lang/fpc-docs](https://freshports.org/lang/fpc-docs) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lasuite:docs:*:*:*:*:*:*:*:*` |
