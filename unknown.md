@@ -1,4 +1,4 @@
-Date: Friday, 15-May-26 06:14:50 UTC
+Date: Saturday, 16-May-26 05:44:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 15-May-26 06:14:50 UTC
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28141 more ports
+ 28139 more ports
