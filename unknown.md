@@ -1,4 +1,4 @@
-Date: Saturday, 16-May-26 05:44:24 UTC
+Date: Sunday, 17-May-26 06:04:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -471,6 +471,7 @@ Date: Saturday, 16-May-26 05:44:24 UTC
 | [audio/caps-lv2](https://freshports.org/audio/caps-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/caps-plugins](https://freshports.org/audio/caps-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cardinal](https://freshports.org/audio/cardinal) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/carla](https://freshports.org/audio/carla) | vishwin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cava](https://freshports.org/audio/cava) | vendion@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cd-discid](https://freshports.org/audio/cd-discid) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cddb-bundle](https://freshports.org/audio/cddb-bundle) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 16-May-26 05:44:24 UTC
 | [comms/suscan](https://freshports.org/comms/suscan) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/suwidgets](https://freshports.org/comms/suwidgets) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28139 more ports
+ 28142 more ports

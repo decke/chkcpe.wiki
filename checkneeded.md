@@ -1,4 +1,4 @@
-Date: Saturday, 16-May-26 05:44:24 UTC
+Date: Sunday, 17-May-26 06:04:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -666,7 +666,7 @@ Date: Saturday, 16-May-26 05:44:24 UTC
 | [german/phone](https://freshports.org/german/phone) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:phone:*:*:*:*:*:*:*:*` |
 | [graphics/GraphicsMagick](https://freshports.org/graphics/GraphicsMagick) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:imagemagick:graphicsmagick:*:*:*:*:*:*:*:*` |
 | [graphics/R-cran-qpdf](https://freshports.org/graphics/R-cran-qpdf) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qpdf_project:qpdf:*:*:*:*:*:*:*:*` |
-| [graphics/R-cran-s2](https://freshports.org/graphics/R-cran-s2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
+| [graphics/R-cran-s2](https://freshports.org/graphics/R-cran-s2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
 | [graphics/asciinema-agg](https://freshports.org/graphics/asciinema-agg) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:antigrain:agg:*:*:*:*:*:*:*:*` |
 | [graphics/atril](https://freshports.org/graphics/atril) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mate-desktop:atril:*:*:*:*:*:*:*:*` |
 | [graphics/atril-lite](https://freshports.org/graphics/atril-lite) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mate-desktop:atril:*:*:*:*:*:*:*:*` |
@@ -1111,7 +1111,7 @@ Date: Saturday, 16-May-26 05:44:24 UTC
 | [net/unison248](https://freshports.org/net/unison248) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:unison:*:*:*:*:*:*:*:*` |
 | [net/unison251](https://freshports.org/net/unison251) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:unison:*:*:*:*:*:*:*:*` |
 | [net/unison253](https://freshports.org/net/unison253) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:unison:*:*:*:*:*:*:*:*` |
-| [net/vde2](https://freshports.org/net/vde2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vde_project:vde:*:*:*:*:*:*:*:*` |
+| [net/vde2](https://freshports.org/net/vde2) | vbox@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vde_project:vde:*:*:*:*:*:*:*:*` |
 | [net/vinagre](https://freshports.org/net/vinagre) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:vinagre:*:*:*:*:*:*:*:*` |
 | [net/wakeonlan](https://freshports.org/net/wakeonlan) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:emcosoftware:wakeonlan:*:*:*:*:*:*:*:*` |
 | [net/wpa_supplicant_gui](https://freshports.org/net/wpa_supplicant_gui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:*:*:*:*:*:*:*:*` |
