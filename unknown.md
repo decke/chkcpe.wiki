@@ -1,4 +1,4 @@
-Date: Sunday, 17-May-26 06:04:00 UTC
+Date: Monday, 18-May-26 06:31:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1719,7 +1719,6 @@ Date: Sunday, 17-May-26 06:04:00 UTC
 | [chinese/fcitx-cloudpinyin](https://freshports.org/chinese/fcitx-cloudpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-configtool](https://freshports.org/chinese/fcitx-configtool) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-libpinyin](https://freshports.org/chinese/fcitx-libpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fcitx-rime](https://freshports.org/chinese/fcitx-rime) | eric@camachat.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-table-extra](https://freshports.org/chinese/fcitx-table-extra) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-ui-light](https://freshports.org/chinese/fcitx-ui-light) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-chewing](https://freshports.org/chinese/fcitx5-chewing) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Sunday, 17-May-26 06:04:00 UTC
 | [comms/suscan](https://freshports.org/comms/suscan) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/suwidgets](https://freshports.org/comms/suwidgets) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28142 more ports
+ 28140 more ports
