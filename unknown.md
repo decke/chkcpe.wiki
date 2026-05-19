@@ -1,4 +1,4 @@
-Date: Monday, 18-May-26 06:31:41 UTC
+Date: Tuesday, 19-May-26 06:24:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1506,7 +1506,6 @@ Date: Monday, 18-May-26 06:31:41 UTC
 | [biology/rubygem-bio-shell](https://freshports.org/biology/rubygem-bio-shell) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/salmon](https://freshports.org/biology/salmon) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sam2pairwise](https://freshports.org/biology/sam2pairwise) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/samtools](https://freshports.org/biology/samtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/scrm](https://freshports.org/biology/scrm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seaview](https://freshports.org/biology/seaview) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan](https://freshports.org/biology/seqan) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1624,7 +1623,6 @@ Date: Monday, 18-May-26 06:31:41 UTC
 | [cad/opencascade](https://freshports.org/cad/opencascade) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/opencascade740](https://freshports.org/cad/opencascade740) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/openctm](https://freshports.org/cad/openctm) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/openfpgaloader](https://freshports.org/cad/openfpgaloader) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/openroad](https://freshports.org/cad/openroad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/opentimer](https://freshports.org/cad/opentimer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/openvsp](https://freshports.org/cad/openvsp) | fernape@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Monday, 18-May-26 06:31:41 UTC
 | [comms/suwidgets](https://freshports.org/comms/suwidgets) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28140 more ports
+ 28131 more ports
