@@ -1,4 +1,4 @@
-Date: Thursday, 21-May-26 06:32:52 UTC
+Date: Friday, 22-May-26 06:25:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 21-May-26 06:32:52 UTC
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28137 more ports
+ 28155 more ports
