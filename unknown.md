@@ -1,4 +1,4 @@
-Date: Sunday, 24-May-26 06:19:57 UTC
+Date: Monday, 25-May-26 06:44:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1299,6 +1299,7 @@ Date: Sunday, 24-May-26 06:19:57 UTC
 | [biology/R-cran-Biobase](https://freshports.org/biology/R-cran-Biobase) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/R-cran-BiocGenerics](https://freshports.org/biology/R-cran-BiocGenerics) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/R-cran-BiocManager](https://freshports.org/biology/R-cran-BiocManager) | atanubiswas484@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/TrimGalore](https://freshports.org/biology/TrimGalore) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/abyss](https://freshports.org/biology/abyss) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/ad2vcf](https://freshports.org/biology/ad2vcf) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/andi](https://freshports.org/biology/andi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1435,7 +1436,6 @@ Date: Sunday, 24-May-26 06:19:57 UTC
 | [biology/p5-Bio-Variation](https://freshports.org/biology/p5-Bio-Variation) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-BioPerl](https://freshports.org/biology/p5-BioPerl) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-BioPerl-Run](https://freshports.org/biology/p5-BioPerl-Run) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/p5-TrimGalore](https://freshports.org/biology/p5-TrimGalore) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/p5-transdecoder](https://freshports.org/biology/p5-transdecoder) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/paml](https://freshports.org/biology/paml) | jrm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pbbam](https://freshports.org/biology/pbbam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 24-May-26 06:19:57 UTC
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28153 more ports
+ 28154 more ports
