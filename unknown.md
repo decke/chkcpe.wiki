@@ -1,4 +1,4 @@
-Date: Wednesday, 27-May-26 06:38:56 UTC
+Date: Thursday, 28-May-26 06:29:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1308,7 +1308,6 @@ Date: Wednesday, 27-May-26 06:38:56 UTC
 | [biology/atac-seq](https://freshports.org/biology/atac-seq) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/augustus](https://freshports.org/biology/augustus) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/avida](https://freshports.org/biology/avida) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/babel](https://freshports.org/biology/babel) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bamtools](https://freshports.org/biology/bamtools) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/bamutil](https://freshports.org/biology/bamutil) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/barrnap](https://freshports.org/biology/barrnap) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Wednesday, 27-May-26 06:38:56 UTC
 | [comms/suwidgets](https://freshports.org/comms/suwidgets) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/svxlink](https://freshports.org/comms/svxlink) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/syncterm](https://freshports.org/comms/syncterm) | shurd@freebsd.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28171 more ports
+ 28178 more ports
