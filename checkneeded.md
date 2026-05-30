@@ -1,4 +1,4 @@
-Date: Friday, 29-May-26 06:31:39 UTC
+Date: Saturday, 30-May-26 06:06:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1535,7 +1535,7 @@ Date: Friday, 29-May-26 06:31:39 UTC
 | [www/py-rollbar](https://freshports.org/www/py-rollbar) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rollbar:rollbar:*:*:*:*:*:*:*:*` |
 | [www/py-selenium](https://freshports.org/www/py-selenium) | douglas@douglasthrift.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:selenium:selenium:*:*:*:*:*:*:*:*` |
 | [www/py-starlette](https://freshports.org/www/py-starlette) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:encode:starlette:*:*:*:*:*:*:*:*` |
-| [www/py-streamlit](https://freshports.org/www/py-streamlit) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:snowflake:streamlit:*:*:*:*:*:*:*:*` |
+| [www/py-streamlit](https://freshports.org/www/py-streamlit) | atanubiswas484@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:snowflake:streamlit:*:*:*:*:*:*:*:*` |
 | [www/py-twill](https://freshports.org/www/py-twill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:area17:twill:*:*:*:*:*:*:*:*` |
 | [www/py-webob](https://freshports.org/www/py-webob) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pylonsproject:webob:*:*:*:*:*:*:*:*` |
 | [www/py-wsgidav](https://freshports.org/www/py-wsgidav) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wsgidav_project:wsgidav:*:*:*:*:*:*:*:*` |
