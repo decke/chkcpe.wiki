@@ -1,4 +1,4 @@
-Date: Monday, 01-Jun-26 07:11:37 UTC
+Date: Tuesday, 02-Jun-26 06:59:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1645,12 +1645,14 @@ Date: Monday, 01-Jun-26 07:11:37 UTC
 | [cad/py-vunit-hdl](https://freshports.org/cad/py-vunit-hdl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/python-gdsii](https://freshports.org/cad/python-gdsii) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qcad](https://freshports.org/cad/qcad) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/qcadjsapi](https://freshports.org/cad/qcadjsapi) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qcsxcad](https://freshports.org/cad/qcsxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qelectrotech](https://freshports.org/cad/qelectrotech) | arrowd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qflow](https://freshports.org/cad/qflow) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qmls](https://freshports.org/cad/qmls) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qrouter](https://freshports.org/cad/qrouter) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qspeakers](https://freshports.org/cad/qspeakers) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/qtjsapi](https://freshports.org/cad/qtjsapi) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qucs-s](https://freshports.org/cad/qucs-s) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qucsator](https://freshports.org/cad/qucsator) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/repsnapper](https://freshports.org/cad/repsnapper) | martin.dieringer@gmx.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Monday, 01-Jun-26 07:11:37 UTC
 | [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28168 more ports
+ 28170 more ports

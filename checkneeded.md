@@ -1,4 +1,4 @@
-Date: Monday, 01-Jun-26 07:11:37 UTC
+Date: Tuesday, 02-Jun-26 06:59:41 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -968,6 +968,7 @@ Date: Monday, 01-Jun-26 07:11:37 UTC
 | [multimedia/qt5-multimedia](https://freshports.org/multimedia/qt5-multimedia) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:digia:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` `cpe:2.3:a:qt:qtsvg:*:*:*:*:*:*:*:*` |
 | [multimedia/showtime](https://freshports.org/multimedia/showtime) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nero:showtime:*:*:*:*:*:*:*:*` |
 | [multimedia/snapcast](https://freshports.org/multimedia/snapcast) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:badaix:snapcast:*:*:*:*:*:*:*:*` |
+| [multimedia/streamlink](https://freshports.org/multimedia/streamlink) | takefu@airport.fm | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:streamlink:streamlink:*:*:*:*:*:*:*:*` |
 | [multimedia/supersonic](https://freshports.org/multimedia/supersonic) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tencentmusic:supersonic:*:*:*:*:*:*:*:*` |
 | [multimedia/vlc](https://freshports.org/multimedia/vlc) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:vlc_media_player:*:*:*:*:*:*:*:*` |
 | [multimedia/x265](https://freshports.org/multimedia/x265) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multicorewareinc:x265_high_efficiency_video_coding:*:*:*:*:*:*:*:*` |
