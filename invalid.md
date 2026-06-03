@@ -1,4 +1,4 @@
-Date: Wednesday, 03-Jun-26 07:11:17 UTC
+Date: Wednesday, 03-Jun-26 09:45:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -64,7 +64,7 @@ Date: Wednesday, 03-Jun-26 07:11:17 UTC
 | [security/meek](https://freshports.org/security/meek) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:torproject:meek:0.37.0:*:*:*:*:freebsd14:x64:36` |
 | [security/py-openssh-wrapper](https://freshports.org/security/py-openssh-wrapper) | einar@isnic.is | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openssh-wrapper:openssh-wrapper:0.4:*:*:*:*:freebsd14:x64:0` |
 | [security/py-pycryptodome-test-vectors](https://freshports.org/security/py-pycryptodome-test-vectors) | john@saltant.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python:pycryptodome-test-vectors:1.0.22:*:*:*:*:freebsd14:x64:0` |
-| [security/py-pycryptodomex](https://freshports.org/security/py-pycryptodomex) | john@saltant.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python:pycryptodomex:3.23.0:*:*:*:*:freebsd14:x64:0` |
+| [security/py-pycryptodomex](https://freshports.org/security/py-pycryptodomex) | john@saltant.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pycryptodomex:pycryptodomex:3.23.0:*:*:*:*:freebsd14:x64:0` |
 | [security/py-yara](https://freshports.org/security/py-yara) | antoine@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:virustotal:yara-python:4.5.5:*:*:*:*:freebsd14:x64:0` |
 | [security/webtunnel-tor](https://freshports.org/security/webtunnel-tor) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:torproject:webtunnel:0.0.1:*:*:*:*:freebsd14:x64:27` |
 | [security/wpa_supplicant210](https://freshports.org/security/wpa_supplicant210) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:2.10:*:*:*:*:freebsd14:x64:12` |
