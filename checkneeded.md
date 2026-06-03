@@ -1,4 +1,4 @@
-Date: Tuesday, 02-Jun-26 06:59:41 UTC
+Date: Wednesday, 03-Jun-26 07:11:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -650,7 +650,7 @@ Date: Tuesday, 02-Jun-26 06:59:41 UTC
 | [german/phone](https://freshports.org/german/phone) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:phone:*:*:*:*:*:*:*:*` |
 | [graphics/GraphicsMagick](https://freshports.org/graphics/GraphicsMagick) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:imagemagick:graphicsmagick:*:*:*:*:*:*:*:*` |
 | [graphics/R-cran-qpdf](https://freshports.org/graphics/R-cran-qpdf) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qpdf_project:qpdf:*:*:*:*:*:*:*:*` |
-| [graphics/R-cran-s2](https://freshports.org/graphics/R-cran-s2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
+| [graphics/R-cran-s2](https://freshports.org/graphics/R-cran-s2) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
 | [graphics/asciinema-agg](https://freshports.org/graphics/asciinema-agg) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:antigrain:agg:*:*:*:*:*:*:*:*` |
 | [graphics/atril](https://freshports.org/graphics/atril) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mate-desktop:atril:*:*:*:*:*:*:*:*` |
 | [graphics/atril-lite](https://freshports.org/graphics/atril-lite) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mate-desktop:atril:*:*:*:*:*:*:*:*` |
