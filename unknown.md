@@ -1,4 +1,4 @@
-Date: Wednesday, 03-Jun-26 09:45:14 UTC
+Date: Thursday, 04-Jun-26 07:01:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -428,7 +428,7 @@ Date: Wednesday, 03-Jun-26 09:45:14 UTC
 | [audio/alsa-utils](https://freshports.org/audio/alsa-utils) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/alure](https://freshports.org/audio/alure) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/amb-plugins](https://freshports.org/audio/amb-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/amberol](https://freshports.org/audio/amberol) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/amberol](https://freshports.org/audio/amberol) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/amsynth](https://freshports.org/audio/amsynth) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ario](https://freshports.org/audio/ario) | alfix86@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/arss](https://freshports.org/audio/arss) | beyert@cs.ucr.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 03-Jun-26 09:45:14 UTC
 | [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28170 more ports
+ 28172 more ports
