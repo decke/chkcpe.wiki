@@ -1,4 +1,4 @@
-Date: Friday, 05-Jun-26 06:38:47 UTC
+Date: Friday, 05-Jun-26 11:38:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -669,7 +669,7 @@ Date: Friday, 05-Jun-26 06:38:47 UTC
 | [devel/pear-Horde_View](https://freshports.org/devel/pear-Horde_View) | horde@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:horde:horde_view:2.0.6:*:*:*:*:freebsd14:x64:0` |
 | [devel/pear-geshi](https://freshports.org/devel/pear-geshi) | michael.osipov@innomotics.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qbnz:geshi:1.0.9.1:*:*:*:*:freebsd14:x64:0` |
 | [devel/phabricator](https://freshports.org/devel/phabricator) | grembo@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:phacility:phabricator:20231113:*:*:*:*:freebsd14:x64:0` |
-| [devel/php-composer](https://freshports.org/devel/php-composer) | cyberbotx@cyberbotx.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:getcomposer:composer:2.10.0:*:*:*:*:freebsd14:x64:0` |
+| [devel/php-composer](https://freshports.org/devel/php-composer) | cyberbotx@cyberbotx.com | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:getcomposer:composer:2.10.1:*:*:*:*:freebsd14:x64:0` |
 | [devel/php-geshi](https://freshports.org/devel/php-geshi) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:qbnz:geshi:1.0.9.1:*:*:*:*:freebsd14:x64:0` |
 | [devel/php83-ffi](https://freshports.org/devel/php83-ffi) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.31:*:*:*:*:freebsd14:x64:0` |
 | [devel/php83-gettext](https://freshports.org/devel/php83-gettext) | bofh@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:php:php:8.3.31:*:*:*:*:freebsd14:x64:0` |
