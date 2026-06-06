@@ -1,14 +1,7 @@
-Date: Friday, 05-Jun-26 19:54:23 UTC
+Date: Saturday, 06-Jun-26 02:18:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/py-py7zr](https://freshports.org/archivers/py-py7zr) | matthew@wener.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:py7zr_project:py7zr:*:*:*:*:*:*:*:*` |
-| [archivers/rubygem-minitar0](https://freshports.org/archivers/rubygem-minitar0) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:minitar:minitar:*:*:*:*:*:*:*:*` |
-| [archivers/unarj](https://freshports.org/archivers/unarj) | ak@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:arjsoftware:unarj:*:*:*:*:*:*:*:*` |
-| [audio/cadence](https://freshports.org/audio/cadence) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:falktx:cadence:*:*:*:*:*:*:*:*` |
-| [audio/linux-rl9-opus](https://freshports.org/audio/linux-rl9-opus) | emulation@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:opus-codec:opus:*:*:*:*:*:*:*:*` |
-| [audio/mumble-server](https://freshports.org/audio/mumble-server) | vvd@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:mumble:mumble:*:*:*:*:*:*:*:*` |
-| [audio/py-spotipy](https://freshports.org/audio/py-spotipy) | nivit@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:spotipy_project:spotipy:*:*:*:*:*:*:*:*` |
 | [comms/py-esptool](https://freshports.org/comms/py-esptool) | leres@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:espressif:esptool:*:*:*:*:*:*:*:*` |
 | [databases/arrow-glib](https://freshports.org/databases/arrow-glib) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:apache:arrow:*:*:*:*:*:*:*:*` |
 | [databases/diesel](https://freshports.org/databases/diesel) | yuri@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:diesel:diesel:*:*:*:*:*:*:*:*` |
