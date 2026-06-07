@@ -1,4 +1,4 @@
-Date: Saturday, 06-Jun-26 20:08:44 UTC
+Date: Sunday, 07-Jun-26 02:34:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 06-Jun-26 20:08:44 UTC
 | [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/serialoverip](https://freshports.org/comms/serialoverip) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28340 more ports
+ 28339 more ports
