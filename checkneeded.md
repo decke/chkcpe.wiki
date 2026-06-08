@@ -1,4 +1,4 @@
-Date: Monday, 08-Jun-26 02:52:28 UTC
+Date: Monday, 08-Jun-26 16:32:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -40,7 +40,7 @@ Date: Monday, 08-Jun-26 02:52:28 UTC
 | [converters/p5-Convert-ASN1](https://freshports.org/converters/p5-Convert-ASN1) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:convert\:\:asn1_project:convert\:\:asn1:*:*:*:*:*:*:*:*` `cpe:2.3:a:convert\:\:asn1_project:convert\:\:asn1:*:*:*:*:*:*:*:*` |
 | [converters/php82-iconv](https://freshports.org/converters/php82-iconv) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [converters/php82-mbstring](https://freshports.org/converters/php82-mbstring) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
-| [databases/db18](https://freshports.org/databases/db18) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
+| [databases/db18](https://freshports.org/databases/db18) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/db5](https://freshports.org/databases/db5) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` `cpe:2.3:a:oracle:berkeley_db:*:*:*:*:*:*:*:*` |
 | [databases/mantis](https://freshports.org/databases/mantis) | zab@zltech.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*:*` `cpe:2.3:a:mantis:mantis:*:*:*:*:*:*:*:*` `cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*:*` |
 | [databases/mariadb-connector-c](https://freshports.org/databases/mariadb-connector-c) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mariadb:connector\/c:*:*:*:*:*:*:*:*` `cpe:2.3:a:mariadb:connector\/c:*:*:*:*:*:*:*:*` |
@@ -125,16 +125,8 @@ Date: Monday, 08-Jun-26 02:52:28 UTC
 | [devel/php82-sysvsem](https://freshports.org/devel/php82-sysvsem) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [devel/php82-sysvshm](https://freshports.org/devel/php82-sysvshm) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [devel/php82-tokenizer](https://freshports.org/devel/php82-tokenizer) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
-| [devel/py-jsonpointer](https://freshports.org/devel/py-jsonpointer) | harm@weites.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:janl:jsonpointer:*:*:*:*:*:*:*:*` |
-| [devel/py-jupyter](https://freshports.org/devel/py-jupyter) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:jupyter:*:*:*:*:*:*:*:*` |
-| [devel/py-jupyter-server](https://freshports.org/devel/py-jupyter-server) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyter_server:*:*:*:*:*:*:*:*` |
-| [devel/py-jupyterlab](https://freshports.org/devel/py-jupyterlab) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyterlab:*:*:*:*:*:*:*:*` |
-| [devel/py-lief](https://freshports.org/devel/py-lief) | ports@nicandneal.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lief-project:lief:*:*:*:*:*:*:*:*` |
-| [devel/py-lizard](https://freshports.org/devel/py-lizard) | siva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lizard_project:lizard:*:*:*:*:*:*:*:*` |
-| [devel/py-localstack](https://freshports.org/devel/py-localstack) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:localstack:localstack:*:*:*:*:*:*:*:*` |
-| [devel/py-magic](https://freshports.org/devel/py-magic) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` |
-| [devel/py-mock](https://freshports.org/devel/py-mock) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm-software-management:mock:*:*:*:*:*:*:*:*` |
-| [devel/py-monkeytype](https://freshports.org/devel/py-monkeytype) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:monkeytype:monkeytype:*:*:*:*:*:*:*:*` |
+| [devel/py-jupyter-server](https://freshports.org/devel/py-jupyter-server) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:jupyter_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:jupyter:jupyter_server:*:*:*:*:*:*:*:*` |
+| [devel/py-magic](https://freshports.org/devel/py-magic) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` `cpe:2.3:a:file_project:file:*:*:*:*:*:*:*:*` |
 | [devel/py-multipart](https://freshports.org/devel/py-multipart) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:konghq:multipart:*:*:*:*:*:*:*:*` |
 | [devel/py-munge](https://freshports.org/devel/py-munge) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:opensuse:munge:*:*:*:*:*:*:*:*` |
 | [devel/py-nbconvert](https://freshports.org/devel/py-nbconvert) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:*:*:*` |

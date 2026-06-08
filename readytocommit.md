@@ -1,4 +1,4 @@
-Date: Monday, 08-Jun-26 02:52:28 UTC
+Date: Monday, 08-Jun-26 16:32:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -9,3 +9,6 @@ Date: Monday, 08-Jun-26 02:52:28 UTC
 | [devel/kf6-kcoreaddons](https://freshports.org/devel/kf6-kcoreaddons) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:kde:kcoreaddons:*:*:*:*:*:*:*:*` |
 | [devel/kf6-kio](https://freshports.org/devel/kf6-kio) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:kde:kio:*:*:*:*:*:*:*:*` |
 | [devel/kf6-ktexteditor](https://freshports.org/devel/kf6-ktexteditor) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:kde:ktexteditor:*:*:*:*:*:*:*:*` |
+| [devel/py-jupyterlab](https://freshports.org/devel/py-jupyterlab) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:jupyter:jupyterlab:*:*:*:*:*:*:*:*` |
+| [devel/py-lief](https://freshports.org/devel/py-lief) | ports@nicandneal.net | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:lief-project:lief:*:*:*:*:*:*:*:*` |
+| [devel/py-localstack](https://freshports.org/devel/py-localstack) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:localstack:localstack:*:*:*:*:*:*:*:*` |
