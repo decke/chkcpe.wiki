@@ -1,4 +1,4 @@
-Date: Tuesday, 09-Jun-26 02:14:18 UTC
+Date: Tuesday, 09-Jun-26 12:22:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1163,7 +1163,6 @@ Date: Tuesday, 09-Jun-26 02:14:18 UTC
 | [audio/x42-plugins-lv2](https://freshports.org/audio/x42-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xanalyser](https://freshports.org/audio/xanalyser) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xcd](https://freshports.org/audio/xcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/xcdplayer](https://freshports.org/audio/xcdplayer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xfce4-mixer](https://freshports.org/audio/xfce4-mixer) | xfce@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xfce4-mpc-plugin](https://freshports.org/audio/xfce4-mpc-plugin) | xfce@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/xfce4-pulseaudio-plugin](https://freshports.org/audio/xfce4-pulseaudio-plugin) | xfce@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 09-Jun-26 02:14:18 UTC
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/serialoverip](https://freshports.org/comms/serialoverip) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28357 more ports
+ 28355 more ports
