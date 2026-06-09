@@ -1,4 +1,4 @@
-Date: Monday, 08-Jun-26 19:44:52 UTC
+Date: Tuesday, 09-Jun-26 02:14:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -916,6 +916,7 @@ Date: Monday, 08-Jun-26 19:44:52 UTC
 | [security/wazuh-indexer](https://freshports.org/security/wazuh-indexer) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wazuh:wazuh:*:*:*:*:*:*:*:*` |
 | [security/wazuh-server](https://freshports.org/security/wazuh-server) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wazuh:wazuh:*:*:*:*:*:*:*:*` |
 | [security/wolfssh](https://freshports.org/security/wolfssh) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wolfssh:wolfssh:*:*:*:*:*:*:*:*` |
+| [security/wpa_supplicant](https://freshports.org/security/wpa_supplicant) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:*:*:*:*:*:*:*:*` |
 | [security/xmlsec1](https://freshports.org/security/xmlsec1) | hrs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xmlsec_project:xmlsec:*:*:*:*:*:*:*:*` |
 | [shells/ast-ksh](https://freshports.org/shells/ast-ksh) | saper@saper.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/bosh](https://freshports.org/shells/bosh) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloud_foundry:bosh:*:*:*:*:*:*:*:*` |
