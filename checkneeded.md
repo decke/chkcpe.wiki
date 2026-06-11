@@ -1,4 +1,4 @@
-Date: Wednesday, 10-Jun-26 02:27:36 UTC
+Date: Thursday, 11-Jun-26 02:40:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -86,6 +86,7 @@ Date: Wednesday, 10-Jun-26 02:27:36 UTC
 | [devel/php82-sysvsem](https://freshports.org/devel/php82-sysvsem) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [devel/php82-sysvshm](https://freshports.org/devel/php82-sysvshm) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [devel/php82-tokenizer](https://freshports.org/devel/php82-tokenizer) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
+| [devel/py-coverage](https://freshports.org/devel/py-coverage) | lwhsu@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:coverage:*:*:*:*:*:*:*:*` |
 | [devel/py-pyasn1](https://freshports.org/devel/py-pyasn1) | mhjacks@swbell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pyasn1:pyasn1:*:*:*:*:*:*:*:*` |
 | [devel/py-pydantic2](https://freshports.org/devel/py-pydantic2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pydantic:pydantic:*:*:*:*:*:*:*:*` |
 | [devel/py-pydash](https://freshports.org/devel/py-pydash) | db@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:derrickgilland:pydash:*:*:*:*:*:*:*:*` |
@@ -1030,6 +1031,7 @@ Date: Wednesday, 10-Jun-26 02:27:36 UTC
 | [textproc/py-TatSu](https://freshports.org/textproc/py-TatSu) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:brandexponents:tatsu:*:*:*:*:*:*:*:*` |
 | [textproc/py-ansi2html](https://freshports.org/textproc/py-ansi2html) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansi2html_project:ansi2html:*:*:*:*:*:*:*:*` |
 | [textproc/py-chameleon](https://freshports.org/textproc/py-chameleon) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chameleon_project:chameleon:*:*:*:*:*:*:*:*` |
+| [textproc/py-commonmark](https://freshports.org/textproc/py-commonmark) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thephpleague:commonmark:*:*:*:*:*:*:*:*` |
 | [textproc/py-enrich](https://freshports.org/textproc/py-enrich) | matthew@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:snowplow:enrich:*:*:*:*:*:*:*:*` |
 | [textproc/py-jq](https://freshports.org/textproc/py-jq) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jqlang:jq:*:*:*:*:*:*:*:*` |
 | [textproc/py-mako](https://freshports.org/textproc/py-mako) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlalchemy:mako:*:*:*:*:*:*:*:*` |
