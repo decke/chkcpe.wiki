@@ -1,4 +1,4 @@
-Date: Saturday, 13-Jun-26 02:27:43 UTC
+Date: Sunday, 14-Jun-26 02:39:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -100,6 +100,6 @@ Date: Saturday, 13-Jun-26 02:27:43 UTC
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.6.0:*:*:*:*:freebsd15:x64:0` |
 | [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:16.0.a1:*:*:*:*:freebsd15:x64:8` |
 | [www/vinyl09](https://freshports.org/www/vinyl09) | dbaio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:vinyl-cache:vinyl_cache:9.0.1:*:*:*:*:freebsd15:x64:0` |
-| [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.6.13:*:*:*:*:freebsd15:x64:1` |
+| [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.6.14:*:*:*:*:freebsd15:x64:0` |
 | [x11-toolkits/linux-rl9-tk86](https://freshports.org/x11-toolkits/linux-rl9-tk86) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tk:tk:8.6.10:*:*:*:*:freebsd15:x64:0` |
 | [x11/ptyxis](https://freshports.org/x11/ptyxis) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:ptyxis:ptyxis:47.13:*:*:*:*:freebsd15:x64:0` |

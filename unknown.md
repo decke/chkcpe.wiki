@@ -1,4 +1,4 @@
-Date: Saturday, 13-Jun-26 02:27:44 UTC
+Date: Sunday, 14-Jun-26 02:39:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -590,7 +590,6 @@ Date: Saturday, 13-Jun-26 02:27:44 UTC
 | [audio/fossmixer](https://freshports.org/audio/fossmixer) | salojan@goto10.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freac](https://freshports.org/audio/freac) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freealut](https://freshports.org/audio/freealut) | oliver@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/freebsd-13-mixer](https://freshports.org/audio/freebsd-13-mixer) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freedesktop-sound-theme](https://freshports.org/audio/freedesktop-sound-theme) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freepats](https://freshports.org/audio/freepats) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ft2-clone](https://freshports.org/audio/ft2-clone) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Saturday, 13-Jun-26 02:27:44 UTC
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28371 more ports
+ 28370 more ports
