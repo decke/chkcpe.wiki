@@ -1,4 +1,4 @@
-Date: Monday, 15-Jun-26 15:23:53 UTC
+Date: Monday, 15-Jun-26 18:04:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Monday, 15-Jun-26 15:23:53 UTC
 | [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28445 more ports
+ 28443 more ports
