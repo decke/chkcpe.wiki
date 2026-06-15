@@ -1,4 +1,4 @@
-Date: Sunday, 14-Jun-26 20:54:57 UTC
+Date: Monday, 15-Jun-26 02:53:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -640,6 +640,7 @@ Date: Sunday, 14-Jun-26 20:54:57 UTC
 | [net/pear-SOAP](https://freshports.org/net/pear-SOAP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
 | [net/pear-XML_RPC](https://freshports.org/net/pear-XML_RPC) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php:xml_rpc:*:*:*:*:*:*:*:*` |
 | [net/pecl-radius](https://freshports.org/net/pecl-radius) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:systematica:radius:*:*:*:*:*:*:*:*` |
+| [net/php-oauth](https://freshports.org/net/php-oauth) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atlassian:oauth:*:*:*:*:*:*:*:*` |
 | [net/php82-ldap](https://freshports.org/net/php82-ldap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php82-soap](https://freshports.org/net/php82-soap) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
 | [net/php82-sockets](https://freshports.org/net/php82-sockets) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:php_group:php:*:*:*:*:*:*:*:*` |
