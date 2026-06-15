@@ -1,4 +1,4 @@
-Date: Monday, 15-Jun-26 18:45:05 UTC
+Date: Monday, 15-Jun-26 20:02:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -50,7 +50,6 @@ Date: Monday, 15-Jun-26 18:45:05 UTC
 | [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd15:x64:3` |
 | [mail/stalwart](https://freshports.org/mail/stalwart) | orville@anislet.dev | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:stalwart:stalwart:0.15.5:*:*:*:*:freebsd15:x64:4` |
 | [math/py-hypernetx](https://freshports.org/math/py-hypernetx) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:hypernetx:hypernetx:2.4.0:*:*:*:*:freebsd15:x64:1` |
-| [multimedia/libudfread](https://freshports.org/multimedia/libudfread) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:videolan:libudfread:1.2.0:*:*:*:*:freebsd15:x64:0` |
 | [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd15:x64:18` |
 | [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd15:x64:18` |
 | [net-p2p/bitmark-daemon](https://freshports.org/net-p2p/bitmark-daemon) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd15:x64:18` |
