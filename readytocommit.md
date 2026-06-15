@@ -1,4 +1,4 @@
-Date: Monday, 15-Jun-26 20:02:54 UTC
+Date: Monday, 15-Jun-26 20:30:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -17,6 +17,25 @@ Date: Monday, 15-Jun-26 20:02:54 UTC
 | [databases/qt5-sqldrivers-tds](https://freshports.org/databases/qt5-sqldrivers-tds) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` |
 | [devel/boost-libs](https://freshports.org/devel/boost-libs) | office@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
 | [devel/kf6-kconfig](https://freshports.org/devel/kf6-kconfig) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:kde:kconfig:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-azure_event_grid](https://freshports.org/devel/rubygem-azure_event_grid) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:microsoft:azure_event_grid:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-fugit](https://freshports.org/devel/rubygem-fugit) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-fugit-gitlab](https://freshports.org/devel/rubygem-fugit-gitlab) | mfechner@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:floraison:fugit:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-gems](https://freshports.org/devel/rubygem-gems) | ruby@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:rubygems:rubygems:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-google-protobuf](https://freshports.org/devel/rubygem-google-protobuf) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-icalendar](https://freshports.org/devel/rubygem-icalendar) | ruby@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:icalendar_project:icalendar:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-icalendar-gitlab](https://freshports.org/devel/rubygem-icalendar-gitlab) | mfechner@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:icalendar_project:icalendar:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-json](https://freshports.org/devel/rubygem-json) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ruby-lang:json:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-json-gitlab](https://freshports.org/devel/rubygem-json-gitlab) | mfechner@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ruby-lang:json:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-json1](https://freshports.org/devel/rubygem-json1) | ruby@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ruby-lang:json:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-resque](https://freshports.org/devel/rubygem-resque) | dvl@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:resque:resque:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-time](https://freshports.org/devel/rubygem-time) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ruby-lang:time:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-view_component-rails-gitlab](https://freshports.org/devel/rubygem-view_component-rails-gitlab) | mfechner@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:viewcomponent:view_component:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-zlib](https://freshports.org/devel/rubygem-zlib) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:ruby-lang:zlib:*:*:*:*:*:*:*:*` |
+| [devel/sbt](https://freshports.org/devel/sbt) | ale@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:scala.epfl:sbt:*:*:*:*:*:*:*:*` |
+| [devel/shapelib](https://freshports.org/devel/shapelib) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:osgeo:shapelib:*:*:*:*:*:*:*:*` |
+| [devel/spdlog](https://freshports.org/devel/spdlog) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:gabime:spdlog:*:*:*:*:*:*:*:*` |
+| [devel/swig](https://freshports.org/devel/swig) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:swig_project:swig:*:*:*:*:*:*:*:*` |
+| [devel/swig40](https://freshports.org/devel/swig40) | sunpoet@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:swig_project:swig:*:*:*:*:*:*:*:*` |
 | [x11/linux-nvidia-libs](https://freshports.org/x11/linux-nvidia-libs) | x11@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` |
 | [x11/linux-nvidia-libs-304](https://freshports.org/x11/linux-nvidia-libs-304) | x11@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` |
 | [x11/linux-nvidia-libs-340](https://freshports.org/x11/linux-nvidia-libs-340) | x11@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` |
