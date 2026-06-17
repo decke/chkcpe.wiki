@@ -1,4 +1,4 @@
-Date: Tuesday, 16-Jun-26 02:57:05 UTC
+Date: Wednesday, 17-Jun-26 02:55:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1225,7 +1225,7 @@ Date: Tuesday, 16-Jun-26 02:57:05 UTC
 | [benchmarks/hpl](https://freshports.org/benchmarks/hpl) | oliver@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/httperf](https://freshports.org/benchmarks/httperf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/hyperfine](https://freshports.org/benchmarks/hyperfine) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/imb](https://freshports.org/benchmarks/imb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/imb](https://freshports.org/benchmarks/imb) | laurent@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/inferno](https://freshports.org/benchmarks/inferno) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/interbench](https://freshports.org/benchmarks/interbench) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/ior](https://freshports.org/benchmarks/ior) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 16-Jun-26 02:57:05 UTC
 | [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28472 more ports
+ 28469 more ports
