@@ -1,4 +1,4 @@
-Date: Friday, 19-Jun-26 03:08:10 UTC
+Date: Saturday, 20-Jun-26 02:36:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1777,6 +1777,7 @@ Date: Friday, 19-Jun-26 03:08:10 UTC
 | [chinese/lunar](https://freshports.org/chinese/lunar) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/moettf](https://freshports.org/chinese/moettf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/opencc](https://freshports.org/chinese/opencc) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/opencc-cli](https://freshports.org/chinese/opencc-cli) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/opendesktop-fonts](https://freshports.org/chinese/opendesktop-fonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/oto](https://freshports.org/chinese/oto) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/p5-Date-Chinese](https://freshports.org/chinese/p5-Date-Chinese) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1799,6 +1800,8 @@ Date: Friday, 19-Jun-26 03:08:10 UTC
 | [chinese/pcmanx](https://freshports.org/chinese/pcmanx) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/php-opencc](https://freshports.org/chinese/php-opencc) | gasol.wu@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/phpbb3-tw](https://freshports.org/chinese/phpbb3-tw) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/py-OpenCC](https://freshports.org/chinese/py-OpenCC) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/py-chinese-calendar](https://freshports.org/chinese/py-chinese-calendar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/py-rjieba](https://freshports.org/chinese/py-rjieba) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/pycangjie](https://freshports.org/chinese/pycangjie) | hello@blubee.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/pyzy](https://freshports.org/chinese/pyzy) | henry.hu.sh@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Friday, 19-Jun-26 03:08:10 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  28474 more ports

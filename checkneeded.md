@@ -1,4 +1,4 @@
-Date: Friday, 19-Jun-26 03:08:10 UTC
+Date: Saturday, 20-Jun-26 02:36:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -576,6 +576,7 @@ Date: Friday, 19-Jun-26 03:08:10 UTC
 | [security/gauth](https://freshports.org/security/gauth) | nxjoseph@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gbraad:gauth:*:*:*:*:*:*:*:*` |
 | [security/gnome-keyring](https://freshports.org/security/gnome-keyring) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gnome_keyring:*:*:*:*:*:*:*:*` |
 | [security/gnutls](https://freshports.org/security/gnutls) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnutls:gnutls:*:*:*:*:*:*:*:*` |
+| [security/gokey](https://freshports.org/security/gokey) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:gokey:*:*:*:*:*:*:*:*` |
 | [security/gost-engine](https://freshports.org/security/gost-engine) | eugen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gost_engine_project:gost_engine:*:*:*:*:*:*:*:*` |
 | [security/hashcat](https://freshports.org/security/hashcat) | se@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hashcat:hashcat:*:*:*:*:*:*:*:*` |
 | [security/headscale](https://freshports.org/security/headscale) | m.muenz@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:juanfont:headscale:*:*:*:*:*:*:*:*` |
