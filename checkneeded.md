@@ -1,4 +1,4 @@
-Date: Sunday, 21-Jun-26 02:53:55 UTC
+Date: Monday, 22-Jun-26 02:55:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -319,7 +319,6 @@ Date: Sunday, 21-Jun-26 02:53:55 UTC
 | [math/spectra](https://freshports.org/math/spectra) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:brainstormforce:spectra:*:*:*:*:*:*:*:*` |
 | [math/vtk9](https://freshports.org/math/vtk9) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vtk:vtk:*:*:*:*:*:*:*:*` |
 | [math/z3](https://freshports.org/math/z3) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:z3:*:*:*:*:*:*:*:*` |
-| [misc/air](https://freshports.org/misc/air) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:air:*:*:*:*:*:*:*:*` |
 | [misc/binbloom](https://freshports.org/misc/binbloom) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:quarkslab:binbloom:*:*:*:*:*:*:*:*` |
 | [misc/codex](https://freshports.org/misc/codex) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:codexnotes:codex:*:*:*:*:*:*:*:*` |
 | [misc/comfyui](https://freshports.org/misc/comfyui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comfy:comfyui:*:*:*:*:*:*:*:*` |
@@ -350,6 +349,7 @@ Date: Sunday, 21-Jun-26 02:53:55 UTC
 | [misc/py-mixpanel](https://freshports.org/misc/py-mixpanel) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mixpanel_project:mixpanel:*:*:*:*:*:*:*:*` |
 | [misc/py-ollama](https://freshports.org/misc/py-ollama) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ollama:ollama:*:*:*:*:*:*:*:*` |
 | [misc/py-onnx](https://freshports.org/misc/py-onnx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:onnx:*:*:*:*:*:*:*:*` |
+| [misc/py-paddlepaddle](https://freshports.org/misc/py-paddlepaddle) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:paddlepaddle:paddlepaddle:*:*:*:*:*:*:*:*` |
 | [misc/py-posthog](https://freshports.org/misc/py-posthog) | atanubiswas484@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:posthog:posthog:*:*:*:*:*:*:*:*` |
 | [misc/py-pytorch](https://freshports.org/misc/py-pytorch) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:pytorch:*:*:*:*:*:*:*:*` |
 | [misc/py-transformers](https://freshports.org/misc/py-transformers) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:huggingface:transformers:*:*:*:*:*:*:*:*` |
