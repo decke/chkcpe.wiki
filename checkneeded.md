@@ -1,4 +1,4 @@
-Date: Tuesday, 23-Jun-26 02:52:06 UTC
+Date: Wednesday, 24-Jun-26 02:43:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -399,7 +399,6 @@ Date: Tuesday, 23-Jun-26 02:52:06 UTC
 | [net-im/py-matrix-synapse](https://freshports.org/net-im/py-matrix-synapse) | ports@skyforge.at | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matrix:synapse:*:*:*:*:*:*:*:*` |
 | [net-im/teams](https://freshports.org/net-im/teams) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:teams:*:*:*:*:*:*:*:*` |
 | [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
-| [net-mgmt/alertmanager](https://freshports.org/net-mgmt/alertmanager) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:prometheus:alertmanager:*:*:*:*:*:*:*:*` |
 | [net-mgmt/argus](https://freshports.org/net-mgmt/argus) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:iceni:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:litronic:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:saflink:argus:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
