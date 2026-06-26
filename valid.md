@@ -1,4 +1,4 @@
-Date: Thursday, 25-Jun-26 02:53:16 UTC
+Date: Friday, 26-Jun-26 02:53:38 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -238,7 +238,7 @@ Date: Thursday, 25-Jun-26 02:53:16 UTC
 | [cad/libredwg](https://freshports.org/cad/libredwg) | danfe@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:libredwg:0.12.4:*:*:*:*:freebsd15:x64:0` |
 | [cad/openfpgaloader](https://freshports.org/cad/openfpgaloader) | yuri@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:trabucayre:openfpgaloader:1.1.1:*:*:*:*:freebsd15:x64:0` |
 | [cad/openscad](https://freshports.org/cad/openscad) | mr@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openscad:openscad:2025.05.08:*:*:*:*:freebsd15:x64:4` |
-| [cad/openscad-devel](https://freshports.org/cad/openscad-devel) | mr@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openscad:openscad:2026.03.16:*:*:*:*:freebsd15:x64:2` |
+| [cad/openscad-devel](https://freshports.org/cad/openscad-devel) | mr@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:openscad:openscad:2026.06.21:*:*:*:*:freebsd15:x64:0` |
 | [chinese/aterm](https://freshports.org/chinese/aterm) | gugod@gugod.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:aterm:aterm:1.0.1:*:*:*:*:freebsd15:x64:1` |
 | [chinese/enscript](https://freshports.org/chinese/enscript) | ports@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:gnu:enscript:1.6.6:*:*:*:*:freebsd15:x64:4` |
 | [chinese/tintin++](https://freshports.org/chinese/tintin++) | sunpoet@FreeBSD.org | ![valid](https://img.shields.io/badge/valid-brightgreen) | `cpe:2.3:a:tintin++_project:tintin++:2.02.61:*:*:*:*:freebsd15:x64:0` |
