@@ -1,4 +1,4 @@
-Date: Monday, 29-Jun-26 02:31:18 UTC
+Date: Tuesday, 30-Jun-26 03:12:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -258,6 +258,7 @@ Date: Monday, 29-Jun-26 02:31:18 UTC
 | [lang/rizin](https://freshports.org/lang/rizin) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rizin:rizin:*:*:*:*:*:*:*:*` |
 | [lang/scm](https://freshports.org/lang/scm) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:scm_project:scm:*:*:*:*:*:*:*:*` |
 | [lang/squirrel](https://freshports.org/lang/squirrel) | mclay@astate.edu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squirrel-lang:squirrel:*:*:*:*:*:*:*:*` |
+| [lang/swift6](https://freshports.org/lang/swift6) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:swift:*:*:*:*:*:*:*:*` `cpe:2.3:a:isode:swift:*:*:*:*:*:*:*:*` `cpe:2.3:a:openstack:swift:*:*:*:*:*:*:*:*` `cpe:2.3:a:pubnub:swift:*:*:*:*:*:*:*:*` |
 | [lang/tcl-wrapper](https://freshports.org/lang/tcl-wrapper) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:msi:wrapper:*:*:*:*:*:*:*:*` |
 | [mail/antivirus-milter](https://freshports.org/mail/antivirus-milter) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:avg:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:trustport:antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:vipre:antivirus:*:*:*:*:*:*:*:*` |
 | [mail/balsa](https://freshports.org/mail/balsa) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:stuart_parmenter:balsa:*:*:*:*:*:*:*:*` |
