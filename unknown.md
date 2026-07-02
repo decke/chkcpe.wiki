@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Jul-26 02:57:14 UTC
+Date: Thursday, 02-Jul-26 02:32:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 01-Jul-26 02:57:14 UTC
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28491 more ports
+ 28488 more ports

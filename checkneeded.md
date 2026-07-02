@@ -1,4 +1,4 @@
-Date: Wednesday, 01-Jul-26 02:57:14 UTC
+Date: Thursday, 02-Jul-26 02:32:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -724,7 +724,6 @@ Date: Wednesday, 01-Jul-26 02:57:14 UTC
 | [sysutils/py-keep](https://freshports.org/sysutils/py-keep) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:keep_project:keep:*:*:*:*:*:*:*:*` |
 | [sysutils/py-kubernetes](https://freshports.org/sysutils/py-kubernetes) | timp87@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:kubernetes:*:*:*:*:*:*:*:*` `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |
 | [sysutils/rubygem-backup](https://freshports.org/sysutils/rubygem-backup) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:veeam:backup:*:*:*:*:*:*:*:*` |
-| [sysutils/rubygem-bolt](https://freshports.org/sysutils/rubygem-bolt) | puppet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:puppet:bolt:*:*:*:*:*:*:*:*` |
 | [sysutils/rubygem-rubyipmi](https://freshports.org/sysutils/rubygem-rubyipmi) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:logicminds:rubyipmi:*:*:*:*:*:*:*:*` |
 | [sysutils/screen](https://freshports.org/sysutils/screen) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gnu_screen:*:*:*:*:*:*:*:*` |
 | [sysutils/skopeo](https://freshports.org/sysutils/skopeo) | dfr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:skopeo_project:skopeo:*:*:*:*:*:*:*:*` |
@@ -745,6 +744,7 @@ Date: Wednesday, 01-Jul-26 02:57:14 UTC
 | [textproc/comrak](https://freshports.org/textproc/comrak) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comrak_project:comrak:*:*:*:*:*:*:*:*` |
 | [textproc/cy-hunspell](https://freshports.org/textproc/cy-hunspell) | ceri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hunspell_project:hunspell:*:*:*:*:*:*:*:*` |
 | [textproc/dasel](https://freshports.org/textproc/dasel) | lcook@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tomwright:dasel:*:*:*:*:*:*:*:*` |
+| [textproc/fzf](https://freshports.org/textproc/fzf) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:junegunn:fzf:*:*:*:*:*:*:*:*` |
 | [textproc/harper](https://freshports.org/textproc/harper) | ashish@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:harper:*:*:*:*:*:*:*:*` |
 | [textproc/highlight](https://freshports.org/textproc/highlight) | mce@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:highlight:highlight:*:*:*:*:*:*:*:*` |
 | [textproc/hs-yaml](https://freshports.org/textproc/hs-yaml) | haskell@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eemeli:yaml:*:*:*:*:*:*:*:*` `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
