@@ -1,4 +1,4 @@
-Date: Thursday, 02-Jul-26 02:32:58 UTC
+Date: Friday, 03-Jul-26 02:15:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -70,6 +70,7 @@ Date: Thursday, 02-Jul-26 02:32:58 UTC
 | [finance/fabric](https://freshports.org/finance/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
 | [finance/homebox](https://freshports.org/finance/homebox) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sysadminsmedia:homebox:*:*:*:*:*:*:*:*` |
+| [finance/py-openbb](https://freshports.org/finance/py-openbb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openbb:openbb:*:*:*:*:*:*:*:*` |
 | [finance/venice](https://freshports.org/finance/venice) | alven@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:venice_project:venice:*:*:*:*:*:*:*:*` |
 | [ftp/axel](https://freshports.org/ftp/axel) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axel_project:axel:*:*:*:*:*:*:*:*` `cpe:2.3:a:axel:axel:*:*:*:*:*:*:*:*` |
 | [ftp/bftpd](https://freshports.org/ftp/bftpd) | jsmith@resonatingmedia.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bftpd:bftpd:*:*:*:*:*:*:*:*` `cpe:2.3:a:jesse_smith:bftpd:*:*:*:*:*:*:*:*` |
