@@ -1,4 +1,4 @@
-Date: Sunday, 05-Jul-26 02:20:54 UTC
+Date: Monday, 06-Jul-26 02:41:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -631,6 +631,7 @@ Date: Sunday, 05-Jul-26 02:20:54 UTC
 | [security/py-ecdsa](https://freshports.org/security/py-ecdsa) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tlsfuzzer:ecdsa:*:*:*:*:*:*:*:*` |
 | [security/py-joserfc](https://freshports.org/security/py-joserfc) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hsiaoming:joserfc:*:*:*:*:*:*:*:*` |
 | [security/py-jwcrypto](https://freshports.org/security/py-jwcrypto) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:latchset:jwcrypto:*:*:*:*:*:*:*:*` |
+| [security/py-kdcproxy](https://freshports.org/security/py-kdcproxy) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kdcproxy_project:kdcproxy:*:*:*:*:*:*:*:*` |
 | [security/py-oauthlib](https://freshports.org/security/py-oauthlib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oauthlib_project:oauthlib:*:*:*:*:*:*:*:*` |
 | [security/py-pysrp](https://freshports.org/security/py-pysrp) | leres@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pysrp_project:pysrp:*:*:*:*:*:*:*:*` |
 | [security/py-safe](https://freshports.org/security/py-safe) | andrej@ebert.su | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hidglobal:safe:*:*:*:*:*:*:*:*` |
@@ -643,11 +644,10 @@ Date: Sunday, 05-Jul-26 02:20:54 UTC
 | [security/shibboleth-idp](https://freshports.org/security/shibboleth-idp) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shibboleth_project:shibboleth:*:*:*:*:*:*:*:*` |
 | [security/snort](https://freshports.org/security/snort) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
 | [security/snort3](https://freshports.org/security/snort3) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
-| [security/snuffleupagus](https://freshports.org/security/snuffleupagus) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jvoisin:snuffleupagus:*:*:*:*:*:*:*:*` |
+| [security/snuffleupagus](https://freshports.org/security/snuffleupagus) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jvoisin:snuffleupagus:*:*:*:*:*:*:*:*` |
 | [security/sudo](https://freshports.org/security/sudo) | garga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sudo:sudo:*:*:*:*:*:*:*:*` `cpe:2.3:a:sudo_project:sudo:*:*:*:*:*:*:*:*` |
 | [security/suricata](https://freshports.org/security/suricata) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oisf:suricata:*:*:*:*:*:*:*:*` |
 | [security/syft](https://freshports.org/security/syft) | youngbill.empire411@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anchore:syft:*:*:*:*:*:*:*:*` |
-| [security/tailscale](https://freshports.org/security/tailscale) | ashish@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tailscale:tailscale:*:*:*:*:*:*:*:*` |
 | [security/teleport](https://freshports.org/security/teleport) | kraileth@elderlinux.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:goteleport:teleport:*:*:*:*:*:*:*:*` |
 | [security/tor](https://freshports.org/security/tor) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tor:tor:*:*:*:*:*:*:*:*` `cpe:2.3:a:tor_project:tor:*:*:*:*:*:*:*:*` |
 | [security/trillian](https://freshports.org/security/trillian) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cerulean_studios:trillian:*:*:*:*:*:*:*:*` `cpe:2.3:a:trillian:trillian:*:*:*:*:*:*:*:*` |

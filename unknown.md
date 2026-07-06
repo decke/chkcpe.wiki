@@ -1,4 +1,4 @@
-Date: Sunday, 05-Jul-26 02:20:54 UTC
+Date: Monday, 06-Jul-26 02:41:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -172,6 +172,7 @@ Date: Sunday, 05-Jul-26 02:20:54 UTC
 | [archivers/plzip](https://freshports.org/archivers/plzip) | delphij@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/ppunpack](https://freshports.org/archivers/ppunpack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-acefile](https://freshports.org/archivers/py-acefile) | antoine@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-arpy](https://freshports.org/archivers/py-arpy) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-bitshuffle](https://freshports.org/archivers/py-bitshuffle) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-blosc](https://freshports.org/archivers/py-blosc) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-blosc2](https://freshports.org/archivers/py-blosc2) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 05-Jul-26 02:20:54 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28552 more ports
+ 28555 more ports
