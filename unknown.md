@@ -1,4 +1,4 @@
-Date: Monday, 06-Jul-26 02:41:49 UTC
+Date: Tuesday, 07-Jul-26 02:17:34 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -352,6 +352,7 @@ Date: Monday, 06-Jul-26 02:41:49 UTC
 | [astro/py-astropy-helpers](https://freshports.org/astro/py-astropy-helpers) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-astropy-iers-data](https://freshports.org/astro/py-astropy-iers-data) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-astroquery](https://freshports.org/astro/py-astroquery) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-earthkit-utils](https://freshports.org/astro/py-earthkit-utils) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-ephem](https://freshports.org/astro/py-ephem) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-extension-helpers](https://freshports.org/astro/py-extension-helpers) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-fitsio](https://freshports.org/astro/py-fitsio) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 06-Jul-26 02:41:49 UTC
 | [comms/rtlbt-firmware](https://freshports.org/comms/rtlbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28555 more ports
+ 28559 more ports
