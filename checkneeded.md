@@ -1,4 +1,4 @@
-Date: Tuesday, 07-Jul-26 02:17:34 UTC
+Date: Wednesday, 08-Jul-26 01:51:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -402,7 +402,7 @@ Date: Tuesday, 07-Jul-26 02:17:34 UTC
 | [net-im/flare](https://freshports.org/net-im/flare) | nxjoseph@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flintsh:flare:*:*:*:*:*:*:*:*` |
 | [net-im/libpurple](https://freshports.org/net-im/libpurple) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:pidgin:*:*:*:*:*:*:*:*` |
 | [net-im/linux-discord](https://freshports.org/net-im/linux-discord) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:discord:discord:*:*:*:*:*:*:*:*` |
-| [net-im/mastodon](https://freshports.org/net-im/mastodon) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joinmastodon:mastodon:*:*:*:*:*:*:*:*` |
+| [net-im/mastodon](https://freshports.org/net-im/mastodon) | saken@codered.rmta.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joinmastodon:mastodon:*:*:*:*:*:*:*:*` |
 | [net-im/nheko](https://freshports.org/net-im/nheko) | adridg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nheko-reborn:nheko:*:*:*:*:*:*:*:*` |
 | [net-im/pidgin](https://freshports.org/net-im/pidgin) | marcus@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pidgin:libpurple:*:*:*:*:*:*:*:*` |
 | [net-im/py-apprise](https://freshports.org/net-im/py-apprise) | nick@kirby.cx | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxref:apprise:*:*:*:*:*:*:*:*` |
