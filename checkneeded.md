@@ -1,7 +1,8 @@
-Date: Thursday, 09-Jul-26 02:08:08 UTC
+Date: Friday, 10-Jul-26 01:53:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [audio/py-tinytag](https://freshports.org/audio/py-tinytag) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tinytag:tinytag:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-c](https://freshports.org/devel/msgpack-c) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-cxx](https://freshports.org/devel/msgpack-cxx) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
@@ -176,6 +177,7 @@ Date: Thursday, 09-Jul-26 02:08:08 UTC
 | [graphics/py-geopandas](https://freshports.org/graphics/py-geopandas) | lbartoletti@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:geopandas:geopandas:*:*:*:*:*:*:*:*` |
 | [graphics/py-h3](https://freshports.org/graphics/py-h3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:h3:h3:*:*:*:*:*:*:*:*` |
 | [graphics/py-openimageio](https://freshports.org/graphics/py-openimageio) | FreeBSD@Shaneware.biz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openimageio:openimageio:*:*:*:*:*:*:*:*` |
+| [graphics/py-pypdf2](https://freshports.org/graphics/py-pypdf2) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf2_project:pypdf2:*:*:*:*:*:*:*:*` |
 | [graphics/py-qt6-3d](https://freshports.org/graphics/py-qt6-3d) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:foxitsoftware:3d:*:*:*:*:*:*:*:*` |
 | [graphics/py-s2](https://freshports.org/graphics/py-s2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonos:s2:*:*:*:*:*:*:*:*` |
 | [graphics/py-spectra](https://freshports.org/graphics/py-spectra) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:brainstormforce:spectra:*:*:*:*:*:*:*:*` |
@@ -410,7 +412,7 @@ Date: Thursday, 09-Jul-26 02:08:08 UTC
 | [net-im/py-apprise](https://freshports.org/net-im/py-apprise) | nick@kirby.cx | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxref:apprise:*:*:*:*:*:*:*:*` |
 | [net-im/py-matrix-synapse](https://freshports.org/net-im/py-matrix-synapse) | ports@skyforge.at | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matrix:synapse:*:*:*:*:*:*:*:*` |
 | [net-im/teams](https://freshports.org/net-im/teams) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:teams:*:*:*:*:*:*:*:*` |
-| [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | osa@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
+| [net-im/telegram-desktop](https://freshports.org/net-im/telegram-desktop) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:telegram:telegram:*:*:*:*:*:*:*:*` `cpe:2.3:a:telegram:telegram_desktop:*:*:*:*:*:*:*:*` |
 | [net-mgmt/argus](https://freshports.org/net-mgmt/argus) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:iceni:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:litronic:argus:*:*:*:*:*:*:*:*` `cpe:2.3:a:saflink:argus:*:*:*:*:*:*:*:*` |
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
