@@ -1,4 +1,4 @@
-Date: Friday, 10-Jul-26 01:53:32 UTC
+Date: Saturday, 11-Jul-26 01:51:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -13,6 +13,7 @@ Date: Friday, 10-Jul-26 01:53:32 UTC
 | [devel/py-jmespath](https://freshports.org/devel/py-jmespath) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jmespath:jmespath:*:*:*:*:*:*:*:*` |
 | [devel/py-marimo](https://freshports.org/devel/py-marimo) | makc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coreweave:marimo:*:*:*:*:*:*:*:*` |
 | [devel/py-msgpack](https://freshports.org/devel/py-msgpack) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
+| [devel/py-ply](https://freshports.org/devel/py-ply) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dabeaz:ply:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-msgpack](https://freshports.org/devel/rubygem-msgpack) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/tcl-thread](https://freshports.org/devel/tcl-thread) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thread_project:thread:*:*:*:*:*:*:*:*` |
 | [devel/uv](https://freshports.org/devel/uv) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astral:uv:*:*:*:*:*:*:*:*` |
@@ -777,6 +778,7 @@ Date: Friday, 10-Jul-26 01:53:32 UTC
 | [textproc/py-chameleon](https://freshports.org/textproc/py-chameleon) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chameleon_project:chameleon:*:*:*:*:*:*:*:*` |
 | [textproc/py-commonmark](https://freshports.org/textproc/py-commonmark) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thephpleague:commonmark:*:*:*:*:*:*:*:*` |
 | [textproc/py-comrak](https://freshports.org/textproc/py-comrak) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comrak_project:comrak:*:*:*:*:*:*:*:*` |
+| [textproc/py-docling](https://freshports.org/textproc/py-docling) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:docling:docling:*:*:*:*:*:*:*:*` |
 | [textproc/py-enrich](https://freshports.org/textproc/py-enrich) | matthew@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:snowplow:enrich:*:*:*:*:*:*:*:*` |
 | [textproc/py-jq](https://freshports.org/textproc/py-jq) | mandree@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jqlang:jq:*:*:*:*:*:*:*:*` |
 | [textproc/py-mako](https://freshports.org/textproc/py-mako) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sqlalchemy:mako:*:*:*:*:*:*:*:*` |
