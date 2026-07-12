@@ -1,4 +1,4 @@
-Date: Saturday, 11-Jul-26 01:51:30 UTC
+Date: Sunday, 12-Jul-26 01:48:53 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -637,7 +637,7 @@ Date: Saturday, 11-Jul-26 01:51:30 UTC
 | [audio/gvolwheel](https://freshports.org/audio/gvolwheel) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/gxplugins-lv2](https://freshports.org/audio/gxplugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/harp](https://freshports.org/audio/harp) | heckendorfc@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/headsetcontrol](https://freshports.org/audio/headsetcontrol) | Alexander88207@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/headsetcontrol](https://freshports.org/audio/headsetcontrol) | avereeken@fastmail.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hexter](https://freshports.org/audio/hexter) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hpsjam](https://freshports.org/audio/hpsjam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/hts_engine-API](https://freshports.org/audio/hts_engine-API) | tomason510@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 11-Jul-26 01:51:30 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28652 more ports
+ 28656 more ports
