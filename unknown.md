@@ -1,4 +1,4 @@
-Date: Monday, 13-Jul-26 01:50:03 UTC
+Date: Tuesday, 14-Jul-26 01:38:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Monday, 13-Jul-26 01:50:03 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28662 more ports
+ 28679 more ports

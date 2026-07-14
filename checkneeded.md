@@ -1,4 +1,4 @@
-Date: Monday, 13-Jul-26 01:50:03 UTC
+Date: Tuesday, 14-Jul-26 01:38:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -422,6 +422,7 @@ Date: Monday, 13-Jul-26 01:50:03 UTC
 | [net-mgmt/cacti](https://freshports.org/net-mgmt/cacti) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_cacti_group:cacti:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ettercap](https://freshports.org/net-mgmt/ettercap) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ettercap:ettercap:*:*:*:*:*:*:*:*` |
 | [net-mgmt/fastnetmon](https://freshports.org/net-mgmt/fastnetmon) | farrokhi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pavel-odintsov:fastnetmon:*:*:*:*:*:*:*:*` |
+| [net-mgmt/flow](https://freshports.org/net-mgmt/flow) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flow_project:flow:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:flow:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:flow:*:*:*:*:*:*:*:*` `cpe:2.3:a:totaljs:flow:*:*:*:*:*:*:*:*` `cpe:2.3:a:typo3:flow:*:*:*:*:*:*:*:*` `cpe:2.3:a:vaadin:flow:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icinga2](https://freshports.org/net-mgmt/icinga2) | flo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga:*:*:*:*:*:*:*:*` |
 | [net-mgmt/icingaweb2](https://freshports.org/net-mgmt/icingaweb2) | flo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:icinga:icinga_web_2:*:*:*:*:*:*:*:*` |
 | [net-mgmt/kapacitor](https://freshports.org/net-mgmt/kapacitor) | cheffo@freebsd-bg.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:influxdata:kapacitor:*:*:*:*:*:*:*:*` |
