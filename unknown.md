@@ -1,4 +1,4 @@
-Date: Wednesday, 15-Jul-26 01:36:48 UTC
+Date: Thursday, 16-Jul-26 01:44:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -299,7 +299,7 @@ Date: Wednesday, 15-Jul-26 01:36:48 UTC
 | [astro/marble](https://freshports.org/astro/marble) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/match](https://freshports.org/astro/match) | a.andersson.thn@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/mepo](https://freshports.org/astro/mepo) | kenrap@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/merkaartor](https://freshports.org/astro/merkaartor) | dev2@heesakkers.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/merkaartor](https://freshports.org/astro/merkaartor) | makc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/mkgmap](https://freshports.org/astro/mkgmap) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/mkgmap-splitter](https://freshports.org/astro/mkgmap-splitter) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/nightfall](https://freshports.org/astro/nightfall) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 15-Jul-26 01:36:48 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28695 more ports
+ 28708 more ports

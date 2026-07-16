@@ -1,9 +1,10 @@
-Date: Wednesday, 15-Jul-26 01:36:48 UTC
+Date: Thursday, 16-Jul-26 01:44:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [audio/py-tinytag](https://freshports.org/audio/py-tinytag) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tinytag:tinytag:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
+| [databases/py-chromadb](https://freshports.org/databases/py-chromadb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trychroma:chromadb:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-c](https://freshports.org/devel/msgpack-c) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-cxx](https://freshports.org/devel/msgpack-cxx) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-opam](https://freshports.org/devel/ocaml-opam) | hannes@mehnert.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:opam:*:*:*:*:*:*:*:*` |
@@ -342,7 +343,7 @@ Date: Wednesday, 15-Jul-26 01:36:48 UTC
 | [misc/comfyui](https://freshports.org/misc/comfyui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comfy:comfyui:*:*:*:*:*:*:*:*` |
 | [misc/dive](https://freshports.org/misc/dive) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openagentplatform:dive:*:*:*:*:*:*:*:*` |
 | [misc/fabric](https://freshports.org/misc/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
-| [misc/grizzly](https://freshports.org/misc/grizzly) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openstack:grizzly:*:*:*:*:*:*:*:*` |
+| [misc/grizzly](https://freshports.org/misc/grizzly) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:grizzly:*:*:*:*:*:*:*:*` `cpe:2.3:a:openstack:grizzly:*:*:*:*:*:*:*:*` |
 | [misc/lesspipe](https://freshports.org/misc/lesspipe) | slaven@rezic.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lesspipe_project:lesspipe:*:*:*:*:*:*:*:*` |
 | [misc/librepo](https://freshports.org/misc/librepo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm:librepo:*:*:*:*:*:*:*:*` |
 | [misc/lightgbm](https://freshports.org/misc/lightgbm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:lightgbm:*:*:*:*:*:*:*:*` |
@@ -354,6 +355,7 @@ Date: Wednesday, 15-Jul-26 01:36:48 UTC
 | [misc/pastebinit](https://freshports.org/misc/pastebinit) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pastebinit_project:pastebinit:*:*:*:*:*:*:*:*` |
 | [misc/picoclaw](https://freshports.org/misc/picoclaw) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sipeed:picoclaw:*:*:*:*:*:*:*:*` |
 | [misc/pinfo](https://freshports.org/misc/pinfo) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surf:pinfo:*:*:*:*:*:*:*:*` |
+| [misc/py-crewai](https://freshports.org/misc/py-crewai) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:crewai:crewai:*:*:*:*:*:*:*:*` |
 | [misc/py-diffusers](https://freshports.org/misc/py-diffusers) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:huggingface:diffusers:*:*:*:*:*:*:*:*` |
 | [misc/py-emoji](https://freshports.org/misc/py-emoji) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:denosaurs:emoji:*:*:*:*:*:*:*:*` |
 | [misc/py-equinox](https://freshports.org/misc/py-equinox) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:equinox:*:*:*:*:*:*:*:*` |
