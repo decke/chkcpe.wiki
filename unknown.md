@@ -1,4 +1,4 @@
-Date: Thursday, 16-Jul-26 01:44:35 UTC
+Date: Friday, 17-Jul-26 01:46:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -462,7 +462,7 @@ Date: Thursday, 16-Jul-26 01:44:35 UTC
 | [audio/bamp-lv2](https://freshports.org/audio/bamp-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bangr-lv2](https://freshports.org/audio/bangr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/baresip](https://freshports.org/audio/baresip) | zarychtam@plan-b.pwste.edu.pl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/bcg729](https://freshports.org/audio/bcg729) | madpilot@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/bcg729](https://freshports.org/audio/bcg729) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bchoppr-lv2](https://freshports.org/audio/bchoppr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/beep](https://freshports.org/audio/beep) | garga@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/beets](https://freshports.org/audio/beets) | leonhard@wachutka.eu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 16-Jul-26 01:44:35 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28708 more ports
+ 28707 more ports
