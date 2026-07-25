@@ -1,9 +1,10 @@
-Date: Friday, 24-Jul-26 01:50:51 UTC
+Date: Saturday, 25-Jul-26 02:01:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/minizip](https://freshports.org/archivers/minizip) | vvd@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/mercurial](https://freshports.org/devel/mercurial) | python@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [devel/ncurses](https://freshports.org/devel/ncurses) | bofh@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/rubygem-jmespath](https://freshports.org/devel/rubygem-jmespath) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/rabbitmq](https://freshports.org/net/rabbitmq) | erlang@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
