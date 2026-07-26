@@ -1,4 +1,4 @@
-Date: Saturday, 25-Jul-26 02:01:49 UTC
+Date: Sunday, 26-Jul-26 01:52:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -441,7 +441,7 @@ Date: Saturday, 25-Jul-26 02:01:49 UTC
 | [audio/amb-plugins](https://freshports.org/audio/amb-plugins) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/amberol](https://freshports.org/audio/amberol) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/amsynth](https://freshports.org/audio/amsynth) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/ario](https://freshports.org/audio/ario) | alfix86@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/ario](https://freshports.org/audio/ario) | asiciliano@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/arss](https://freshports.org/audio/arss) | beyert@cs.ucr.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/artyfx-lv2](https://freshports.org/audio/artyfx-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/asmix](https://freshports.org/audio/asmix) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -726,7 +726,7 @@ Date: Saturday, 25-Jul-26 02:01:49 UTC
 | [audio/libopenshot-audio](https://freshports.org/audio/libopenshot-audio) | tatsuki_makino@hotmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libopusenc](https://freshports.org/audio/libopusenc) | naddy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libremidi](https://freshports.org/audio/libremidi) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/libresidfp](https://freshports.org/audio/libresidfp) | fluffy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libresidfp](https://freshports.org/audio/libresidfp) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libsidplay](https://freshports.org/audio/libsidplay) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libsidplayfp](https://freshports.org/audio/libsidplayfp) | fluffy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libsmf](https://freshports.org/audio/libsmf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -790,7 +790,7 @@ Date: Saturday, 25-Jul-26 02:01:49 UTC
 | [audio/minimp3](https://freshports.org/audio/minimp3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mio2jack](https://freshports.org/audio/mio2jack) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mixer.app](https://freshports.org/audio/mixer.app) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/mixertui](https://freshports.org/audio/mixertui) | alfix86@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/mixertui](https://freshports.org/audio/mixertui) | asiciliano@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mixxx](https://freshports.org/audio/mixxx) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mkcue](https://freshports.org/audio/mkcue) | tobias.rehbein@web.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mmtc](https://freshports.org/audio/mmtc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Saturday, 25-Jul-26 02:01:49 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28744 more ports
+ 28746 more ports
