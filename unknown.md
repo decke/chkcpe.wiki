@@ -1,4 +1,4 @@
-Date: Sunday, 26-Jul-26 01:52:22 UTC
+Date: Monday, 27-Jul-26 02:06:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1528,7 +1528,7 @@ Date: Sunday, 26-Jul-26 01:52:22 UTC
 | [biology/salmon](https://freshports.org/biology/salmon) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sam2pairwise](https://freshports.org/biology/sam2pairwise) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/scrm](https://freshports.org/biology/scrm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/seaview](https://freshports.org/biology/seaview) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/seaview](https://freshports.org/biology/seaview) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan](https://freshports.org/biology/seqan) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan-apps](https://freshports.org/biology/seqan-apps) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan1](https://freshports.org/biology/seqan1) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 26-Jul-26 01:52:22 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28746 more ports
+ 28754 more ports
