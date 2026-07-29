@@ -1,4 +1,4 @@
-Date: Tuesday, 28-Jul-26 01:46:14 UTC
+Date: Wednesday, 29-Jul-26 01:48:51 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1279,7 +1279,6 @@ Date: Tuesday, 28-Jul-26 01:46:14 UTC
 | [benchmarks/py-naarad](https://freshports.org/benchmarks/py-naarad) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/py-reframe-hpc](https://freshports.org/benchmarks/py-reframe-hpc) | rikka.goering@outlook.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/py-throughpy](https://freshports.org/benchmarks/py-throughpy) | contato@kanazuchi.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/py-zopkio](https://freshports.org/benchmarks/py-zopkio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/raidtest](https://freshports.org/benchmarks/raidtest) | pjd@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/randomio](https://freshports.org/benchmarks/randomio) | pluknet@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/rubygem-benchmark](https://freshports.org/benchmarks/rubygem-benchmark) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 28-Jul-26 01:46:14 UTC
 | [comms/rtlbt-firmware](https://freshports.org/comms/rtlbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28759 more ports
+ 28758 more ports
