@@ -1,4 +1,4 @@
-Date: Wednesday, 29-Jul-26 01:48:51 UTC
+Date: Thursday, 30-Jul-26 01:36:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -541,6 +541,7 @@ Date: Wednesday, 29-Jul-26 01:48:51 UTC
 | [net/vinagre](https://freshports.org/net/vinagre) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:vinagre:*:*:*:*:*:*:*:*` |
 | [net/wakeonlan](https://freshports.org/net/wakeonlan) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:emcosoftware:wakeonlan:*:*:*:*:*:*:*:*` |
 | [net/wpa_supplicant_gui](https://freshports.org/net/wpa_supplicant_gui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpa_supplicant:wpa_supplicant:*:*:*:*:*:*:*:*` |
+| [net/yojimbo](https://freshports.org/net/yojimbo) | glenn@mas-bandwidth.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:barebones:yojimbo:*:*:*:*:*:*:*:*` |
 | [news/inn](https://freshports.org/news/inn) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:inn:inn:*:*:*:*:*:*:*:*` |
 | [news/nzbget](https://freshports.org/news/nzbget) | a13xlevy@pm.me | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nzbget:nzbget:*:*:*:*:*:*:*:*` |
 | [news/sabnzbd](https://freshports.org/news/sabnzbd) | nick@kirby.cx | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sabnzbd:sabnzbd:*:*:*:*:*:*:*:*` |
@@ -683,7 +684,8 @@ Date: Wednesday, 29-Jul-26 01:48:51 UTC
 | [shells/ast-ksh](https://freshports.org/shells/ast-ksh) | saper@saper.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/bosh](https://freshports.org/shells/bosh) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloud_foundry:bosh:*:*:*:*:*:*:*:*` |
 | [shells/ch](https://freshports.org/shells/ch) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:clickhouse:ch:*:*:*:*:*:*:*:*` |
-| [shells/ion](https://freshports.org/shells/ion) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aedart:ion:*:*:*:*:*:*:*:*` `cpe:2.3:a:amazon:ion:*:*:*:*:*:*:*:*` |
+| [shells/ion](https://freshports.org/shells/ion) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:aedart:ion:*:*:*:*:*:*:*:*` `cpe:2.3:a:amazon:ion:*:*:*:*:*:*:*:*` |
+| [shells/iris](https://freshports.org/shells/iris) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dfir-iris:iris:*:*:*:*:*:*:*:*` `cpe:2.3:a:iris-go:iris:*:*:*:*:*:*:*:*` |
 | [shells/ksh](https://freshports.org/shells/ksh) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh-devel](https://freshports.org/shells/ksh-devel) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
 | [shells/ksh93](https://freshports.org/shells/ksh93) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ksh_project:ksh:*:*:*:*:*:*:*:*` |
