@@ -1,4 +1,4 @@
-Date: Friday, 31-Jul-26 01:53:03 UTC
+Date: Saturday, 01-Aug-26 02:01:55 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -740,7 +740,7 @@ Date: Friday, 31-Jul-26 01:53:03 UTC
 | [sysutils/progress](https://freshports.org/sysutils/progress) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:vermontsystems:progress:*:*:*:*:*:*:*:*` |
 | [sysutils/py-ansible-core](https://freshports.org/sysutils/py-ansible-core) | cy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ansible:ansible:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:ansible_engine:*:*:*:*:*:*:*:*` |
 | [sysutils/py-dex](https://freshports.org/sysutils/py-dex) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:dex:*:*:*:*:*:*:*:*` `cpe:2.3:a:samsung:dex:*:*:*:*:*:*:*:*` |
-| [sysutils/py-director](https://freshports.org/sysutils/py-director) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:bluecoat:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:enhydra:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:hp:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:macromedia:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:verodin:director:*:*:*:*:*:*:*:*` |
+| [sysutils/py-director](https://freshports.org/sysutils/py-director) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:adobe:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:automai:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:bluecoat:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:enhydra:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:hp:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:ibm:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:macromedia:director:*:*:*:*:*:*:*:*` `cpe:2.3:a:verodin:director:*:*:*:*:*:*:*:*` |
 | [sysutils/py-filelock](https://freshports.org/sysutils/py-filelock) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tox-dev:filelock:*:*:*:*:*:*:*:*` |
 | [sysutils/py-glances](https://freshports.org/sysutils/py-glances) | gasol.wu@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nicolargo:glances:*:*:*:*:*:*:*:*` `cpe:2.3:a:glances_project:glances:*:*:*:*:*:*:*:*` |
 | [sysutils/py-healthchecks](https://freshports.org/sysutils/py-healthchecks) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:healthchecks:healthchecks:*:*:*:*:*:*:*:*` |
