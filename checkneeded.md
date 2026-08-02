@@ -1,4 +1,4 @@
-Date: Saturday, 01-Aug-26 02:01:55 UTC
+Date: Sunday, 02-Aug-26 01:51:47 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -97,6 +97,7 @@ Date: Saturday, 01-Aug-26 02:01:55 UTC
 | [ftp/vsftpd](https://freshports.org/ftp/vsftpd) | dinoex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:beasts:vsftpd:*:*:*:*:*:*:*:*` |
 | [games/abuse_sdl](https://freshports.org/games/abuse_sdl) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:abuse:abuse:*:*:*:*:*:*:*:*` |
 | [games/anki](https://freshports.org/games/anki) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ankitects:anki:*:*:*:*:*:*:*:*` `cpe:2.3:a:ankiweb:anki:*:*:*:*:*:*:*:*` |
+| [games/doom-hr](https://freshports.org/games/doom-hr) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bradwenqiang:hr:*:*:*:*:*:*:*:*` |
 | [games/doomsday](https://freshports.org/games/doomsday) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:doomsday:doomsday:*:*:*:*:*:*:*:*` |
 | [games/flare-engine](https://freshports.org/games/flare-engine) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flintsh:flare:*:*:*:*:*:*:*:*` |
 | [games/flare-game](https://freshports.org/games/flare-game) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flintsh:flare:*:*:*:*:*:*:*:*` |
