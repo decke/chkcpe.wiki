@@ -1,4 +1,4 @@
-Date: Monday, 03-Aug-26 01:51:48 UTC
+Date: Tuesday, 04-Aug-26 01:46:39 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1054,7 +1054,7 @@ Date: Monday, 03-Aug-26 01:51:48 UTC
 | [audio/sonata](https://freshports.org/audio/sonata) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/songrec](https://freshports.org/audio/songrec) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/songsee](https://freshports.org/audio/songsee) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/sonic-visualiser](https://freshports.org/audio/sonic-visualiser) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sonic-visualiser](https://freshports.org/audio/sonic-visualiser) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonicradio](https://freshports.org/audio/sonicradio) | nivit@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonivox](https://freshports.org/audio/sonivox) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonivox-eas](https://freshports.org/audio/sonivox-eas) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1122,7 +1122,7 @@ Date: Monday, 03-Aug-26 01:51:48 UTC
 | [audio/umodplayer](https://freshports.org/audio/umodplayer) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/umurmur](https://freshports.org/audio/umurmur) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/unflac](https://freshports.org/audio/unflac) | bsd@abinet.ru | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/vamp-plugin-sdk](https://freshports.org/audio/vamp-plugin-sdk) | uddka@student.kit.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/vamp-plugin-sdk](https://freshports.org/audio/vamp-plugin-sdk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vban](https://freshports.org/audio/vban) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vgmplay](https://freshports.org/audio/vgmplay) | tagattie@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/vgmtools](https://freshports.org/audio/vgmtools) | beyert@cs.ucr.edu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Monday, 03-Aug-26 01:51:48 UTC
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28757 more ports
+ 28759 more ports
