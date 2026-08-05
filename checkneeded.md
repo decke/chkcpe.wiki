@@ -1,4 +1,4 @@
-Date: Tuesday, 04-Aug-26 01:46:39 UTC
+Date: Wednesday, 05-Aug-26 01:45:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -584,7 +584,7 @@ Date: Tuesday, 04-Aug-26 01:46:39 UTC
 | [science/py-neo](https://freshports.org/science/py-neo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:desknets:neo:*:*:*:*:*:*:*:*` |
 | [science/py-pydicom](https://freshports.org/science/py-pydicom) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pydicom:pydicom:*:*:*:*:*:*:*:*` |
 | [science/py-pymatgen](https://freshports.org/science/py-pymatgen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:materialsvirtuallab:pymatgen:*:*:*:*:*:*:*:*` |
-| [science/py-qiskit](https://freshports.org/science/py-qiskit) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ibm:qiskit:*:*:*:*:*:*:*:*` |
+| [science/py-qiskit](https://freshports.org/science/py-qiskit) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ibm:qiskit:*:*:*:*:*:*:*:*` |
 | [science/py-tensorflow](https://freshports.org/science/py-tensorflow) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:tensorflow:*:*:*:*:*:*:*:*` `cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*` |
 | [security/2fa](https://freshports.org/security/2fa) | mauroeldritch@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thememylogin:2fa:*:*:*:*:*:*:*:*` |
 | [security/R-cran-openssl](https://freshports.org/security/R-cran-openssl) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sfackler:openssl:*:*:*:*:*:*:*:*` |
