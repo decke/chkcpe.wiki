@@ -1,4 +1,4 @@
-Date: Friday, 07-Aug-26 02:36:35 UTC
+Date: Saturday, 08-Aug-26 01:03:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -449,6 +449,7 @@ Date: Friday, 07-Aug-26 02:36:35 UTC
 | [net-p2p/minder](https://freshports.org/net-p2p/minder) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:minder:*:*:*:*:*:*:*:*` |
 | [net-p2p/monero-cli](https://freshports.org/net-p2p/monero-cli) | alex.perechnev@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getmonero:monero:*:*:*:*:*:*:*:*` |
 | [net-p2p/py-libtorrent-rasterbar](https://freshports.org/net-p2p/py-libtorrent-rasterbar) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rasterbar_software:libtorrent:*:*:*:*:*:*:*:*` |
+| [net-p2p/readarr](https://freshports.org/net-p2p/readarr) | michiel@vanbaak.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:readarr:readarr:*:*:*:*:*:*:*:*` |
 | [net-p2p/sonarr](https://freshports.org/net-p2p/sonarr) | michiel@vanbaak.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonarr:sonarr:*:*:*:*:*:*:*:*` |
 | [net-p2p/warpinator](https://freshports.org/net-p2p/warpinator) | vidar@karlsen.tech | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxmint:warpinator:*:*:*:*:*:*:*:*` |
 | [net/6tunnel](https://freshports.org/net/6tunnel) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:6tunnel_project:6tunnel:*:*:*:*:*:*:*:*` |
