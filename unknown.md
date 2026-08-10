@@ -1,4 +1,4 @@
-Date: Sunday, 09-Aug-26 01:09:47 UTC
+Date: Monday, 10-Aug-26 01:12:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1031,6 +1031,7 @@ Date: Sunday, 09-Aug-26 01:09:47 UTC
 | [audio/screcord-lv2](https://freshports.org/audio/screcord-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sdl2_mixer](https://freshports.org/audio/sdl2_mixer) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sdl2_sound](https://freshports.org/audio/sdl2_sound) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sdl3_mixer](https://freshports.org/audio/sdl3_mixer) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sdl_audiolib](https://freshports.org/audio/sdl_audiolib) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sdl_mixer](https://freshports.org/audio/sdl_mixer) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sdl_sound](https://freshports.org/audio/sdl_sound) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 09-Aug-26 01:09:47 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28779 more ports
+ 28786 more ports
