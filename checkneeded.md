@@ -1,10 +1,11 @@
-Date: Tuesday, 11-Aug-26 01:16:47 UTC
+Date: Wednesday, 12-Aug-26 01:17:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [astro/py-astropy](https://freshports.org/astro/py-astropy) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astropy:astropy:*:*:*:*:*:*:*:*` |
 | [audio/py-tinytag](https://freshports.org/audio/py-tinytag) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tinytag:tinytag:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
+| [databases/proxysql](https://freshports.org/databases/proxysql) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxysql:proxysql:*:*:*:*:*:*:*:*` |
 | [databases/py-chromadb](https://freshports.org/databases/py-chromadb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trychroma:chromadb:*:*:*:*:*:*:*:*` |
 | [databases/surrealdb](https://freshports.org/databases/surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
 | [devel/gson](https://freshports.org/devel/gson) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:gson:*:*:*:*:*:*:*:*` |

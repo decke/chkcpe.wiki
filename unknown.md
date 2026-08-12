@@ -1,4 +1,4 @@
-Date: Tuesday, 11-Aug-26 01:16:47 UTC
+Date: Wednesday, 12-Aug-26 01:17:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1493,7 +1493,6 @@ Date: Tuesday, 11-Aug-26 01:16:47 UTC
 | [biology/py-libnuml](https://freshports.org/biology/py-libnuml) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-libsedml](https://freshports.org/biology/py-libsedml) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-loompy](https://freshports.org/biology/py-loompy) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/py-macs2](https://freshports.org/biology/py-macs2) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-macs3](https://freshports.org/biology/py-macs3) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-mrcfile](https://freshports.org/biology/py-mrcfile) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-multiqc](https://freshports.org/biology/py-multiqc) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 11-Aug-26 01:16:47 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28791 more ports
+ 28790 more ports
