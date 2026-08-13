@@ -1,4 +1,4 @@
-Date: Wednesday, 12-Aug-26 01:17:45 UTC
+Date: Thursday, 13-Aug-26 01:24:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -8,6 +8,7 @@ Date: Wednesday, 12-Aug-26 01:17:45 UTC
 | [databases/proxysql](https://freshports.org/databases/proxysql) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxysql:proxysql:*:*:*:*:*:*:*:*` |
 | [databases/py-chromadb](https://freshports.org/databases/py-chromadb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trychroma:chromadb:*:*:*:*:*:*:*:*` |
 | [databases/surrealdb](https://freshports.org/databases/surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
+| [devel/go-wire](https://freshports.org/devel/go-wire) | jordan@ostreff.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squareup:wire:*:*:*:*:*:*:*:*` |
 | [devel/gson](https://freshports.org/devel/gson) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:gson:*:*:*:*:*:*:*:*` |
 | [devel/javafx-jars](https://freshports.org/devel/javafx-jars) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:javafx:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-c](https://freshports.org/devel/msgpack-c) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |

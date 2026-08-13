@@ -1,4 +1,4 @@
-Date: Wednesday, 12-Aug-26 01:17:45 UTC
+Date: Thursday, 13-Aug-26 01:24:21 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -692,7 +692,6 @@ Date: Wednesday, 12-Aug-26 01:17:45 UTC
 | [audio/libcanberra](https://freshports.org/audio/libcanberra) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gstreamer](https://freshports.org/audio/libcanberra-gstreamer) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gtk2](https://freshports.org/audio/libcanberra-gtk2) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/libcanberra-gtk3](https://freshports.org/audio/libcanberra-gtk3) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-pulse](https://freshports.org/audio/libcanberra-pulse) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcdaudio](https://freshports.org/audio/libcdaudio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libconvolve](https://freshports.org/audio/libconvolve) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1721,6 +1720,7 @@ Date: Wednesday, 12-Aug-26 01:17:45 UTC
 | [chinese/auto-tw-l10n](https://freshports.org/chinese/auto-tw-l10n) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/autoconvert](https://freshports.org/chinese/autoconvert) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/big5width](https://freshports.org/chinese/big5width) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/bpmf-vsime](https://freshports.org/chinese/bpmf-vsime) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/bsdconv-opencc](https://freshports.org/chinese/bsdconv-opencc) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/bug5](https://freshports.org/chinese/bug5) | buganini@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/c2t](https://freshports.org/chinese/c2t) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1739,12 +1739,12 @@ Date: Wednesday, 12-Aug-26 01:17:45 UTC
 | [chinese/fcitx-libpinyin](https://freshports.org/chinese/fcitx-libpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-table-extra](https://freshports.org/chinese/fcitx-table-extra) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-ui-light](https://freshports.org/chinese/fcitx-ui-light) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fcitx5-chewing](https://freshports.org/chinese/fcitx5-chewing) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fcitx5-chinese-addons](https://freshports.org/chinese/fcitx5-chinese-addons) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/fcitx5-chewing](https://freshports.org/chinese/fcitx5-chewing) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/fcitx5-chinese-addons](https://freshports.org/chinese/fcitx5-chinese-addons) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-mcbopomofo](https://freshports.org/chinese/fcitx5-mcbopomofo) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fcitx5-rime](https://freshports.org/chinese/fcitx5-rime) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fcitx5-table-extra](https://freshports.org/chinese/fcitx5-table-extra) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fcitx5-table-other](https://freshports.org/chinese/fcitx5-table-other) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/fcitx5-rime](https://freshports.org/chinese/fcitx5-rime) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/fcitx5-table-extra](https://freshports.org/chinese/fcitx5-table-extra) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/fcitx5-table-other](https://freshports.org/chinese/fcitx5-table-other) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fireflyttf](https://freshports.org/chinese/fireflyttf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/font-std](https://freshports.org/chinese/font-std) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fortunetw](https://freshports.org/chinese/fortunetw) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1765,8 +1765,8 @@ Date: Wednesday, 12-Aug-26 01:17:45 UTC
 | [chinese/jis2gb](https://freshports.org/chinese/jis2gb) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libcangjie](https://freshports.org/chinese/libcangjie) | hello@blubee.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libchewing](https://freshports.org/chinese/libchewing) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/libime](https://freshports.org/chinese/libime) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/libime-jyutping](https://freshports.org/chinese/libime-jyutping) | khng@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/libime](https://freshports.org/chinese/libime) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/libime-jyutping](https://freshports.org/chinese/libime-jyutping) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libpinyin](https://freshports.org/chinese/libpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libreoffice-zh_CN](https://freshports.org/chinese/libreoffice-zh_CN) | office@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/libreoffice-zh_TW](https://freshports.org/chinese/libreoffice-zh_TW) | office@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Wednesday, 12-Aug-26 01:17:45 UTC
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28790 more ports
+ 28801 more ports
