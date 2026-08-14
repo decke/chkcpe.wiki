@@ -1,4 +1,4 @@
-Date: Thursday, 13-Aug-26 01:24:21 UTC
+Date: Friday, 14-Aug-26 01:19:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -692,6 +692,7 @@ Date: Thursday, 13-Aug-26 01:24:21 UTC
 | [audio/libcanberra](https://freshports.org/audio/libcanberra) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gstreamer](https://freshports.org/audio/libcanberra-gstreamer) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gtk2](https://freshports.org/audio/libcanberra-gtk2) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libcanberra-gtk3](https://freshports.org/audio/libcanberra-gtk3) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-pulse](https://freshports.org/audio/libcanberra-pulse) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcdaudio](https://freshports.org/audio/libcdaudio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libconvolve](https://freshports.org/audio/libconvolve) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 13-Aug-26 01:24:21 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28801 more ports
+ 28804 more ports
