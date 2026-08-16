@@ -1,4 +1,4 @@
-Date: Saturday, 15-Aug-26 00:58:17 UTC
+Date: Sunday, 16-Aug-26 00:52:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1668,6 +1668,7 @@ Date: Saturday, 15-Aug-26 00:58:17 UTC
 | [cad/py-verilog-parser](https://freshports.org/cad/py-verilog-parser) | spaciouscoder78@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-vunit-hdl](https://freshports.org/cad/py-vunit-hdl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/python-gdsii](https://freshports.org/cad/python-gdsii) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/pythonocc-core](https://freshports.org/cad/pythonocc-core) | philippehay71@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qcad](https://freshports.org/cad/qcad) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qcadjsapi](https://freshports.org/cad/qcadjsapi) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/qcsxcad](https://freshports.org/cad/qcsxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Saturday, 15-Aug-26 00:58:17 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28805 more ports
+ 28807 more ports
