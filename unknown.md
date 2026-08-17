@@ -1,4 +1,4 @@
-Date: Sunday, 16-Aug-26 00:52:54 UTC
+Date: Monday, 17-Aug-26 00:54:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1705,7 +1705,7 @@ Date: Sunday, 16-Aug-26 00:52:54 UTC
 | [cad/verilog-mode.el](https://freshports.org/cad/verilog-mode.el) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/veroroute](https://freshports.org/cad/veroroute) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/veryl](https://freshports.org/cad/veryl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/xcircuit](https://freshports.org/cad/xcircuit) | danilo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/xcircuit](https://freshports.org/cad/xcircuit) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xschem](https://freshports.org/cad/xschem) | tiga@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/xyce](https://freshports.org/cad/xyce) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys](https://freshports.org/cad/yosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 16-Aug-26 00:52:54 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28807 more ports
+ 28812 more ports

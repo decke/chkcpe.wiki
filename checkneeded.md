@@ -1,4 +1,4 @@
-Date: Sunday, 16-Aug-26 00:52:53 UTC
+Date: Monday, 17-Aug-26 00:54:54 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -870,6 +870,7 @@ Date: Sunday, 16-Aug-26 00:52:53 UTC
 | [www/htdigest](https://freshports.org/www/htdigest) | crees@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:apache_http_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*` |
 | [www/httpclient](https://freshports.org/www/httpclient) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:httpclient:*:*:*:*:*:*:*:*` |
 | [www/httpx](https://freshports.org/www/httpx) | dutra@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:encode:httpx:*:*:*:*:*:*:*:*` |
+| [www/immich](https://freshports.org/www/immich) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:futo:immich:*:*:*:*:*:*:*:*` |
 | [www/jitsi-meet](https://freshports.org/www/jitsi-meet) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:8x8:jitsi_meet:*:*:*:*:*:*:*:*` |
 | [www/lexbor](https://freshports.org/www/lexbor) | alven@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lexbor:lexbor:*:*:*:*:*:*:*:*` |
 | [www/libjwt](https://freshports.org/www/libjwt) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libjwt:libjwt:*:*:*:*:*:*:*:*` |
