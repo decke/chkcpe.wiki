@@ -1,4 +1,4 @@
-Date: Monday, 17-Aug-26 00:54:54 UTC
+Date: Tuesday, 18-Aug-26 01:13:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -906,6 +906,7 @@ Date: Monday, 17-Aug-26 00:54:54 UTC
 | [www/pear-HTTP_Request](https://freshports.org/www/pear-HTTP_Request) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:http_request:*:*:*:*:*:*:*:*` |
 | [www/pear-HTTP_Server](https://freshports.org/www/pear-HTTP_Server) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dart:http_server:*:*:*:*:*:*:*:*` |
 | [www/php-http](https://freshports.org/www/php-http) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dart:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyper:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:ietf:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
+| [www/php-solr](https://freshports.org/www/php-solr) | gaod@hychen.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:solr:*:*:*:*:*:*:*:*` |
 | [www/phpbb3](https://freshports.org/www/phpbb3) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phpbb_group:phpbb:*:*:*:*:*:*:*:*` |
 | [www/pocketbase](https://freshports.org/www/pocketbase) | chris.longros@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pocketbase:pocketbase:*:*:*:*:*:*:*:*` |
 | [www/proxygen](https://freshports.org/www/proxygen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxygen_project:proxygen:*:*:*:*:*:*:*:*` |
