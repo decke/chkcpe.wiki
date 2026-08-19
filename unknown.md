@@ -1,4 +1,4 @@
-Date: Tuesday, 18-Aug-26 01:13:25 UTC
+Date: Wednesday, 19-Aug-26 01:00:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -79,7 +79,6 @@ Date: Tuesday, 18-Aug-26 01:13:25 UTC
 | [archivers/laszip](https://freshports.org/archivers/laszip) | rhurlin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lazperf](https://freshports.org/archivers/lazperf) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lbrate](https://freshports.org/archivers/lbrate) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/lbzip2](https://freshports.org/archivers/lbzip2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lcab](https://freshports.org/archivers/lcab) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lib1541img](https://freshports.org/archivers/lib1541img) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/libarc](https://freshports.org/archivers/libarc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1364,7 +1363,7 @@ Date: Tuesday, 18-Aug-26 01:13:25 UTC
 | [biology/edlib](https://freshports.org/biology/edlib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/emboss](https://freshports.org/biology/emboss) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/erminej](https://freshports.org/biology/erminej) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/exonerate](https://freshports.org/biology/exonerate) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/exonerate](https://freshports.org/biology/exonerate) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasda](https://freshports.org/biology/fasda) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasda-utils](https://freshports.org/biology/fasda-utils) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/fasta](https://freshports.org/biology/fasta) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 18-Aug-26 01:13:25 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28814 more ports
+ 28813 more ports
