@@ -1,4 +1,4 @@
-Date: Wednesday, 19-Aug-26 01:00:07 UTC
+Date: Thursday, 20-Aug-26 00:55:13 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -823,6 +823,7 @@ Date: Wednesday, 19-Aug-26 01:00:07 UTC
 | [textproc/rubygem-commonmarker](https://freshports.org/textproc/rubygem-commonmarker) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gjtorikian:commonmarker:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-commonmarker0](https://freshports.org/textproc/rubygem-commonmarker0) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gjtorikian:commonmarker:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-css_parser](https://freshports.org/textproc/rubygem-css_parser) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:premailer:css_parser:*:*:*:*:*:*:*:*` |
+| [textproc/rubygem-css_parser1](https://freshports.org/textproc/rubygem-css_parser1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:premailer:css_parser:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-diffy](https://freshports.org/textproc/rubygem-diffy) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:diffy_project:diffy:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-elasticsearch-gitlab](https://freshports.org/textproc/rubygem-elasticsearch-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-elasticsearch7](https://freshports.org/textproc/rubygem-elasticsearch7) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
