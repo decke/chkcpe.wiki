@@ -1,4 +1,4 @@
-Date: Thursday, 20-Aug-26 00:55:13 UTC
+Date: Friday, 21-Aug-26 00:54:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -820,6 +820,7 @@ Date: Thursday, 20-Aug-26 00:55:13 UTC
 | [textproc/py-typogrify](https://freshports.org/textproc/py-typogrify) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:typogrify_project:typogrify:*:*:*:*:*:*:*:*` |
 | [textproc/py-untangle](https://freshports.org/textproc/py-untangle) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:untangle_project:untangle:*:*:*:*:*:*:*:*` |
 | [textproc/py-urlscan](https://freshports.org/textproc/py-urlscan) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:urlscan:*:*:*:*:*:*:*:*` |
+| [textproc/rand](https://freshports.org/textproc/rand) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rust-random:rand:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-commonmarker](https://freshports.org/textproc/rubygem-commonmarker) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gjtorikian:commonmarker:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-commonmarker0](https://freshports.org/textproc/rubygem-commonmarker0) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gjtorikian:commonmarker:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-css_parser](https://freshports.org/textproc/rubygem-css_parser) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:premailer:css_parser:*:*:*:*:*:*:*:*` |

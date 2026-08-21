@@ -1,4 +1,4 @@
-Date: Thursday, 20-Aug-26 00:55:13 UTC
+Date: Friday, 21-Aug-26 00:54:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1933,6 +1933,7 @@ Date: Thursday, 20-Aug-26 00:55:13 UTC
 | [comms/locator](https://freshports.org/comms/locator) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/lysdr](https://freshports.org/comms/lysdr) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/mbelib](https://freshports.org/comms/mbelib) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/mbpoll](https://freshports.org/comms/mbpoll) | mm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/meshcore-cli](https://freshports.org/comms/meshcore-cli) | samm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/morse](https://freshports.org/comms/morse) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/nanovna-saver](https://freshports.org/comms/nanovna-saver) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 20-Aug-26 00:55:13 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28823 more ports
+ 28828 more ports
