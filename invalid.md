@@ -1,4 +1,4 @@
-Date: Saturday, 22-Aug-26 00:55:28 UTC
+Date: Sunday, 23-Aug-26 00:58:44 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -37,7 +37,7 @@ Date: Saturday, 22-Aug-26 00:55:28 UTC
 | [filesystems/afuse](https://freshports.org/filesystems/afuse) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:afuse:afuse:0.5.0:*:*:*:*:freebsd15:x64:0` |
 | [finance/taler-exchange](https://freshports.org/finance/taler-exchange) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:taler-exchange:1.5.2:*:*:*:*:freebsd15:x64:0` |
 | [finance/taler-merchant](https://freshports.org/finance/taler-merchant) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:taler-merchant:1.5.9:*:*:*:*:freebsd15:x64:0` |
-| [games/luanti](https://freshports.org/games/luanti) | amdmi3@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:luanti:luanti:5.16.1:*:*:*:*:freebsd15:x64:0` |
+| [games/luanti](https://freshports.org/games/luanti) | amdmi3@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:luanti:luanti:5.17.0:*:*:*:*:freebsd15:x64:0` |
 | [games/openbor7144](https://freshports.org/games/openbor7144) | jbeich@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openbor:openbor:7144:*:*:*:*:freebsd15:x64:3` |
 | [graphics/gdk-pixbuf-extra](https://freshports.org/graphics/gdk-pixbuf-extra) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-extra:0.1.0:*:*:*:*:freebsd15:x64:0` |
 | [graphics/gdk-pixbuf2-xlib](https://freshports.org/graphics/gdk-pixbuf2-xlib) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gdk-pixbuf-xlib:2.40.2:*:*:*:*:freebsd15:x64:1` |
