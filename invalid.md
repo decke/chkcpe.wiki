@@ -1,4 +1,4 @@
-Date: Wednesday, 26-Aug-26 00:52:45 UTC
+Date: Thursday, 27-Aug-26 05:54:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -8,7 +8,7 @@ Date: Wednesday, 26-Aug-26 00:52:45 UTC
 | [databases/mariadb-java-client](https://freshports.org/databases/mariadb-java-client) | dmayoss@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mariadb:mariadb_connector/j:3.5.10:*:*:*:*:freebsd15:x64:0` |
 | [databases/mysql-connector-c++](https://freshports.org/databases/mysql-connector-c++) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:oracle:mysql-connector-c++:26.7.0:*:*:*:*:freebsd15:x64:0` |
 | [databases/openvoxdb8](https://freshports.org/databases/openvoxdb8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:puppet:openvoxdb:8.14.1:*:*:*:*:freebsd15:x64:0` |
-| [databases/py-aiomcache](https://freshports.org/databases/py-aiomcache) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiomcache_project:aiomcache:0.7.0:*:*:*:*:freebsd15:x64:3` |
+| [databases/py-aiomcache](https://freshports.org/databases/py-aiomcache) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiomcache_project:aiomcache:0.8.2:*:*:*:*:freebsd15:x64:0` |
 | [databases/rubygem-activerecord-session_store](https://freshports.org/databases/rubygem-activerecord-session_store) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rubyonrails:active_record_session_store:2.2.0:*:*:*:*:freebsd15:x64:0` |
 | [devel/gconf2](https://freshports.org/devel/gconf2) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gconf:3.2.6:*:*:*:*:freebsd15:x64:11` |
 | [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.3:*:*:*:*:freebsd15:x64:2` |
