@@ -1,4 +1,4 @@
-Date: Sunday, 30-Aug-26 02:27:56 UTC
+Date: Monday, 31-Aug-26 02:23:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1115,7 +1115,7 @@ Date: Sunday, 30-Aug-26 02:27:56 UTC
 | [audio/tosha](https://freshports.org/audio/tosha) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/triceratops-lv2](https://freshports.org/audio/triceratops-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tse3](https://freshports.org/audio/tse3) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/tta](https://freshports.org/audio/tta) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/tta](https://freshports.org/audio/tta) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/tuner](https://freshports.org/audio/tuner) | ashish@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/twolame](https://freshports.org/audio/twolame) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/uade](https://freshports.org/audio/uade) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 30-Aug-26 02:27:56 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28872 more ports
+ 28878 more ports

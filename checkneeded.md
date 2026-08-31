@@ -1,4 +1,4 @@
-Date: Sunday, 30-Aug-26 02:27:56 UTC
+Date: Monday, 31-Aug-26 02:23:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -166,7 +166,7 @@ Date: Sunday, 30-Aug-26 02:27:56 UTC
 | [graphics/materialx](https://freshports.org/graphics/materialx) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:materialx:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-dri](https://freshports.org/graphics/mesa-dri) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-libs](https://freshports.org/graphics/mesa-libs) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
-| [graphics/minder](https://freshports.org/graphics/minder) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:minder:*:*:*:*:*:*:*:*` |
+| [graphics/minder](https://freshports.org/graphics/minder) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:minder:*:*:*:*:*:*:*:*` |
 | [graphics/netpbm](https://freshports.org/graphics/netpbm) | leres@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netpbm:netpbm:*:*:*:*:*:*:*:*` |
 | [graphics/ocaml-cairo](https://freshports.org/graphics/ocaml-cairo) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
 | [graphics/okular](https://freshports.org/graphics/okular) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:okular:*:*:*:*:*:*:*:*` |
@@ -1042,7 +1042,7 @@ Date: Sunday, 30-Aug-26 02:27:56 UTC
 | [x11-wm/notion](https://freshports.org/x11-wm/notion) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:notion:notion:*:*:*:*:*:*:*:*` |
 | [x11/contour](https://freshports.org/x11/contour) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:palantir:contour:*:*:*:*:*:*:*:*` `cpe:2.3:a:projectcontour:contour:*:*:*:*:*:*:*:*` |
 | [x11/deforaos-integration](https://freshports.org/x11/deforaos-integration) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:matomo:integration:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:integration:*:*:*:*:*:*:*:*` |
-| [x11/elementary-terminal](https://freshports.org/x11/elementary-terminal) | nc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:terminal:*:*:*:*:*:*:*:*` |
+| [x11/elementary-terminal](https://freshports.org/x11/elementary-terminal) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:terminal:*:*:*:*:*:*:*:*` |
 | [x11/ghostty](https://freshports.org/x11/ghostty) | slowdive@me.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ghostty:ghostty:*:*:*:*:*:*:*:*` |
 | [x11/guake](https://freshports.org/x11/guake) | daniel@shafer.cc | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:guake-project:guake:*:*:*:*:*:*:*:*` |
 | [x11/libXrender](https://freshports.org/x11/libXrender) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:x:libxrender:*:*:*:*:*:*:*:*` |
