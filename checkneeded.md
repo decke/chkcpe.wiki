@@ -1,4 +1,4 @@
-Date: Monday, 31-Aug-26 02:23:03 UTC
+Date: Tuesday, 01-Sep-26 02:43:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -166,7 +166,7 @@ Date: Monday, 31-Aug-26 02:23:03 UTC
 | [graphics/materialx](https://freshports.org/graphics/materialx) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:materialx:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-dri](https://freshports.org/graphics/mesa-dri) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
 | [graphics/mesa-libs](https://freshports.org/graphics/mesa-libs) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mesa3d:mesa:*:*:*:*:*:*:*:*` |
-| [graphics/minder](https://freshports.org/graphics/minder) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:minder:*:*:*:*:*:*:*:*` |
+| [graphics/minder](https://freshports.org/graphics/minder) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:minder:*:*:*:*:*:*:*:*` |
 | [graphics/netpbm](https://freshports.org/graphics/netpbm) | leres@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netpbm:netpbm:*:*:*:*:*:*:*:*` |
 | [graphics/ocaml-cairo](https://freshports.org/graphics/ocaml-cairo) | madpilot@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
 | [graphics/okular](https://freshports.org/graphics/okular) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:okular:*:*:*:*:*:*:*:*` |
@@ -448,7 +448,6 @@ Date: Monday, 31-Aug-26 02:23:03 UTC
 | [net-mgmt/nagios4](https://freshports.org/net-mgmt/nagios4) | hard.egg0918@fastmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:nagios_core:*:*:*:*:*:*:*:*` |
 | [net-mgmt/ndoutils](https://freshports.org/net-mgmt/ndoutils) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nagios:ndoutils:*:*:*:*:*:*:*:*` |
 | [net-mgmt/realmd](https://freshports.org/net-mgmt/realmd) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:realmd_project:realmd:*:*:*:*:*:*:*:*` |
-| [net-mgmt/seafile-server](https://freshports.org/net-mgmt/seafile-server) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:seafile:seafile_server:*:*:*:*:*:*:*:*` |
 | [net-p2p/bazarr](https://freshports.org/net-p2p/bazarr) | michiel@vanbaak.eu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bazarr:bazarr:*:*:*:*:*:*:*:*` |
 | [net-p2p/bitcoin](https://freshports.org/net-p2p/bitcoin) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bitcoin:bitcoin_core:*:*:*:*:*:*:*:*` |
 | [net-p2p/bitcoin-daemon](https://freshports.org/net-p2p/bitcoin-daemon) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bitcoin:bitcoin_core:*:*:*:*:*:*:*:*` |

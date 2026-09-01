@@ -1,4 +1,4 @@
-Date: Monday, 31-Aug-26 02:23:03 UTC
+Date: Tuesday, 01-Sep-26 02:43:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -511,7 +511,6 @@ Date: Monday, 31-Aug-26 02:23:03 UTC
 | [audio/deadbeef-spectrogram-plugin](https://freshports.org/audio/deadbeef-spectrogram-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef-vu-meter-plugin](https://freshports.org/audio/deadbeef-vu-meter-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef-waveform-seekbar-plugin](https://freshports.org/audio/deadbeef-waveform-seekbar-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/denemo](https://freshports.org/audio/denemo) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dexed](https://freshports.org/audio/dexed) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dgedit](https://freshports.org/audio/dgedit) | meka@tilda.center | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/din](https://freshports.org/audio/din) | fox@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -709,7 +708,6 @@ Date: Monday, 31-Aug-26 02:23:03 UTC
 | [audio/libinstpatch](https://freshports.org/audio/libinstpatch) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkcddb](https://freshports.org/audio/libkcddb) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libkeyfinder](https://freshports.org/audio/libkeyfinder) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/liblastfm](https://freshports.org/audio/liblastfm) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liblo](https://freshports.org/audio/liblo) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/liblscp](https://freshports.org/audio/liblscp) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libltc](https://freshports.org/audio/libltc) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1358,7 +1356,7 @@ Date: Monday, 31-Aug-26 02:23:03 UTC
 | [biology/coverm](https://freshports.org/biology/coverm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/cufflinks](https://freshports.org/biology/cufflinks) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/cytoscape](https://freshports.org/biology/cytoscape) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/ddocent](https://freshports.org/biology/ddocent) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/ddocent](https://freshports.org/biology/ddocent) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/diamond](https://freshports.org/biology/diamond) | jrm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/dsr-pdb](https://freshports.org/biology/dsr-pdb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/edlib](https://freshports.org/biology/edlib) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Monday, 31-Aug-26 02:23:03 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28878 more ports
+ 28860 more ports
