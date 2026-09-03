@@ -1,4 +1,4 @@
-Date: Wednesday, 02-Sep-26 02:18:11 UTC
+Date: Thursday, 03-Sep-26 02:14:35 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -358,6 +358,7 @@ Date: Wednesday, 02-Sep-26 02:18:11 UTC
 | [misc/lesspipe](https://freshports.org/misc/lesspipe) | slaven@rezic.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lesspipe_project:lesspipe:*:*:*:*:*:*:*:*` |
 | [misc/librepo](https://freshports.org/misc/librepo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm:librepo:*:*:*:*:*:*:*:*` |
 | [misc/lightgbm](https://freshports.org/misc/lightgbm) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:lightgbm:*:*:*:*:*:*:*:*` |
+| [misc/netron](https://freshports.org/misc/netron) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lutzroeder:netron:*:*:*:*:*:*:*:*` |
 | [misc/ollama](https://freshports.org/misc/ollama) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ollama:ollama:*:*:*:*:*:*:*:*` |
 | [misc/onnx](https://freshports.org/misc/onnx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:onnx:*:*:*:*:*:*:*:*` |
 | [misc/openclaw](https://freshports.org/misc/openclaw) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openclaw:openclaw:*:*:*:*:*:*:*:*` |
@@ -416,6 +417,8 @@ Date: Wednesday, 02-Sep-26 02:18:11 UTC
 | [multimedia/moonshine](https://freshports.org/multimedia/moonshine) | olivier@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getmoonshine:moonshine:*:*:*:*:*:*:*:*` |
 | [multimedia/mplayer](https://freshports.org/multimedia/mplayer) | riggs@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mplayerhq:mplayer:*:*:*:*:*:*:*:*` `cpe:2.3:a:mplayer:mplayer:*:*:*:*:*:*:*:*` |
 | [multimedia/py-mat2](https://freshports.org/multimedia/py-mat2) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:0xacab:mat2:*:*:*:*:*:*:*:*` |
+| [multimedia/sfml2](https://freshports.org/multimedia/sfml2) | agh@riseup.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sfml_project:sfml:*:*:*:*:*:*:*:*` |
+| [multimedia/sfml3](https://freshports.org/multimedia/sfml3) | agh@riseup.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sfml_project:sfml:*:*:*:*:*:*:*:*` |
 | [multimedia/showtime](https://freshports.org/multimedia/showtime) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nero:showtime:*:*:*:*:*:*:*:*` |
 | [multimedia/snapcast](https://freshports.org/multimedia/snapcast) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:badaix:snapcast:*:*:*:*:*:*:*:*` |
 | [multimedia/streamlink](https://freshports.org/multimedia/streamlink) | takefu@airport.fm | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:streamlink:streamlink:*:*:*:*:*:*:*:*` |
