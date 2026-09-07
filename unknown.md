@@ -1,4 +1,4 @@
-Date: Sunday, 06-Sep-26 02:01:28 UTC
+Date: Monday, 07-Sep-26 01:57:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -99,7 +99,6 @@ Date: Sunday, 06-Sep-26 02:01:28 UTC
 | [archivers/lzip](https://freshports.org/archivers/lzip) | gerald@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lziprecover](https://freshports.org/archivers/lziprecover) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzlib](https://freshports.org/archivers/lzlib) | delphij@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/lzma](https://freshports.org/archivers/lzma) | fuz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzop](https://freshports.org/archivers/lzop) | mandree@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/lzsa](https://freshports.org/archivers/lzsa) | makc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/makeself](https://freshports.org/archivers/makeself) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -518,7 +517,7 @@ Date: Sunday, 06-Sep-26 02:01:28 UTC
 | [audio/dmidiplayer](https://freshports.org/audio/dmidiplayer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dpf-plugins-lv2](https://freshports.org/audio/dpf-plugins-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dragonfly-reverb-lv2](https://freshports.org/audio/dragonfly-reverb-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/drumgizmo](https://freshports.org/audio/drumgizmo) | meka@tilda.center | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/drumgizmo](https://freshports.org/audio/drumgizmo) | meka@sys.it.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/drumkv1-lv2](https://freshports.org/audio/drumkv1-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/drumpiler](https://freshports.org/audio/drumpiler) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/drumstick](https://freshports.org/audio/drumstick) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1456,7 +1455,7 @@ Date: Sunday, 06-Sep-26 02:01:28 UTC
 | [biology/paml](https://freshports.org/biology/paml) | jrm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/pbbam](https://freshports.org/biology/pbbam) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/peak-classifier](https://freshports.org/biology/peak-classifier) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/pear-merger](https://freshports.org/biology/pear-merger) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/pear-merger](https://freshports.org/biology/pear-merger) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/phrap](https://freshports.org/biology/phrap) | mzaki@m.u-tokyo.ac.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/phred](https://freshports.org/biology/phred) | mzaki@m.u-tokyo.ac.jp | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/phyml](https://freshports.org/biology/phyml) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Sunday, 06-Sep-26 02:01:28 UTC
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28869 more ports
+ 28868 more ports
