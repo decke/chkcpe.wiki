@@ -1,4 +1,4 @@
-Date: Thursday, 10-Sep-26 02:06:07 UTC
+Date: Friday, 11-Sep-26 02:12:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -15,25 +15,20 @@ Date: Thursday, 10-Sep-26 02:06:07 UTC
 | [devel/gitqlient](https://freshports.org/devel/gitqlient) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gitqlient:gitqlient:1.6.3:*:*:*:*:freebsd15:x64:2` |
 | [devel/hwloc2](https://freshports.org/devel/hwloc2) | phd_kimberlite@yahoo.co.jp | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:open-mpi:hwloc:2.12.1:*:*:*:*:freebsd15:x64:1` |
 | [devel/libgdata](https://freshports.org/devel/libgdata) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:libgdata:0.18.1:*:*:*:*:freebsd15:x64:2` |
-| [devel/libnjs](https://freshports.org/devel/libnjs) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:libnjs:1.0.1:*:*:*:*:freebsd15:x64:0` |
 | [devel/linux-c7-systemd-libs](https://freshports.org/devel/linux-c7-systemd-libs) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:systemd_project:systemd-libs:219:*:*:*:*:freebsd15:x64:13` |
 | [devel/linux-rl9-lld](https://freshports.org/devel/linux-rl9-lld) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lld:lld:21.1.8:*:*:*:*:freebsd15:x64:0` |
 | [devel/linux-rl9-lldb](https://freshports.org/devel/linux-rl9-lldb) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lldb:lldb:21.1.8:*:*:*:*:freebsd15:x64:0` |
-| [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:26.08.0:*:*:*:*:freebsd15:x64:0` |
+| [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:26.08.1:*:*:*:*:freebsd15:x64:0` |
 | [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.28.0:*:*:*:*:freebsd15:x64:0` |
-| [devel/py-gitlab-webhook-handler](https://freshports.org/devel/py-gitlab-webhook-handler) | michael.osipov@innomotics.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python:gitlab-webhook-handler:1.0.2:*:*:*:*:freebsd15:x64:2` |
 | [devel/py-looseversion](https://freshports.org/devel/py-looseversion) | krion@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:looseversion:looseversion:1.3.0:*:*:*:*:freebsd15:x64:0` |
 | [devel/py-pydantic-settings](https://freshports.org/devel/py-pydantic-settings) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pydantic_project:pydantic-settings:2.14.2:*:*:*:*:freebsd15:x64:0` |
 | [devel/py-pyinstaller-hooks-contrib](https://freshports.org/devel/py-pyinstaller-hooks-contrib) | bsd.hsw@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pyinstaller-hooks-contrib:pyinstaller-hooks-contrib:2026.6:*:*:*:*:freebsd15:x64:0` |
 | [devel/py-pytest-drop-dup-tests](https://freshports.org/devel/py-pytest-drop-dup-tests) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pytest-drop-dup-tests:pytest-drop-dup-tests:1.0.0:*:*:*:*:freebsd15:x64:0` |
-| [devel/pyenv](https://freshports.org/devel/pyenv) | olgeni@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pyenv_project:pyenv:2.8.5:*:*:*:*:freebsd15:x64:0` |
 | [devel/rhg](https://freshports.org/devel/rhg) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rhg:rhg:7.2.4:*:*:*:*:freebsd15:x64:1` |
-| [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cocoon:cocoon:1.2.15:*:*:*:*:freebsd15:x64:0` |
 | [devel/rubygem-rubocop-rails](https://freshports.org/devel/rubygem-rubocop-rails) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rubocop_project:rubocop-rails:2.37.0:*:*:*:*:freebsd15:x64:0` |
 | [devel/zycore-c](https://freshports.org/devel/zycore-c) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zyantific:zycore-c:1.5.2:*:*:*:*:freebsd15:x64:0` |
 | [dns/cascade](https://freshports.org/dns/cascade) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:cascade:0.1.0.r1:*:*:*:*:freebsd15:x64:18` |
 | [dns/dnst](https://freshports.org/dns/dnst) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nlnetlabs:dnst:0.2.0.a3:*:*:*:*:freebsd15:x64:2` |
-| [dns/kadnode](https://freshports.org/dns/kadnode) | moritzwarning@web.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:kadnode:kadnode:2.4.3:*:*:*:*:freebsd15:x64:0` |
 | [editors/vim-classic](https://freshports.org/editors/vim-classic) | kmartens@sonologic.se | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:vim-classic:vim-classic:8.3:*:*:*:*:freebsd15:x64:0` |
 | [filesystems/afuse](https://freshports.org/filesystems/afuse) | portmaster@BSDforge.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:afuse:afuse:0.5.0:*:*:*:*:freebsd15:x64:0` |
 | [finance/taler-exchange](https://freshports.org/finance/taler-exchange) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:taler-exchange:1.5.2:*:*:*:*:freebsd15:x64:0` |
@@ -60,9 +55,8 @@ Date: Thursday, 10-Sep-26 02:06:07 UTC
 | [net/eturnal](https://freshports.org/net/eturnal) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:process-one:eturnal:1.12.2:*:*:*:*:freebsd15:x64:4` |
 | [net/gnunet](https://freshports.org/net/gnunet) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:gnunet:0.29.0:*:*:*:*:freebsd15:x64:0` |
 | [net/keama](https://freshports.org/net/keama) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:isc:keama:4.5.0:*:*:*:*:freebsd15:x64:0` |
-| [net/mihomo](https://freshports.org/net/mihomo) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:clash_project:mihomo:1.19.30:*:*:*:*:freebsd15:x64:0` |
 | [net/prrte](https://freshports.org/net/prrte) | laurent@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:prrte:prrte:3.0.13:*:*:*:*:freebsd15:x64:0` |
-| [net/py-zeroconf](https://freshports.org/net/py-zeroconf) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:zeroconf:zeroconf:0.132.2:*:*:*:*:freebsd15:x64:0` |
+| [net/py-zeroconf](https://freshports.org/net/py-zeroconf) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python-zeroconf:python-zeroconf:0.132.2:*:*:*:*:freebsd15:x64:0` |
 | [security/certificate_maker](https://freshports.org/security/certificate_maker) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sigstore:certificate_maker:1.8.8:*:*:*:*:freebsd15:x64:3` |
 | [security/linux-rl9-libassuan](https://freshports.org/security/linux-rl9-libassuan) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnupg:libassuan:2.5.5:*:*:*:*:freebsd15:x64:1` |
 | [security/meek](https://freshports.org/security/meek) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:torproject:meek:0.37.0:*:*:*:*:freebsd15:x64:41` |
@@ -88,12 +82,9 @@ Date: Thursday, 10-Sep-26 02:06:07 UTC
 | [textproc/opensearch216](https://freshports.org/textproc/opensearch216) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.16.0:*:*:*:*:freebsd15:x64:2` |
 | [textproc/opensearch219](https://freshports.org/textproc/opensearch219) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.19.5:*:*:*:*:freebsd15:x64:0` |
 | [textproc/py-mistune0](https://freshports.org/textproc/py-mistune0) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mistune_project:mistune0:0.8.4:*:*:*:*:freebsd15:x64:2` |
-| [www/dolibarr19](https://freshports.org/www/dolibarr19) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr19:dolibarr19:19.0.4:*:*:*:*:freebsd15:x64:1` |
-| [www/dolibarr20](https://freshports.org/www/dolibarr20) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr20:dolibarr20:20.0.4:*:*:*:*:freebsd15:x64:1` |
-| [www/dolibarr21](https://freshports.org/www/dolibarr21) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:dolibarr21:dolibarr21:21.0.4:*:*:*:*:freebsd15:x64:0` |
 | [www/freenginx](https://freshports.org/www/freenginx) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.30.1:*:*:*:*:freebsd15:x64:13` |
 | [www/freenginx-acme](https://freshports.org/www/freenginx-acme) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nginx:nginx-acme:0.4.1:*:*:*:*:freebsd15:x64:7` |
-| [www/freenginx-acme-module](https://freshports.org/www/freenginx-acme-module) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nginx:nginx-acme:0.4.1:*:*:*:*:freebsd15:x64:1` |
+| [www/freenginx-acme-module](https://freshports.org/www/freenginx-acme-module) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:nginx-acme:0.4.1:*:*:*:*:freebsd15:x64:1` |
 | [www/freenginx-devel](https://freshports.org/www/freenginx-devel) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.31.4:*:*:*:*:freebsd15:x64:3` |
 | [www/librewolf](https://freshports.org/www/librewolf) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:librewolf:154.0.1:*:*:*:*:freebsd15:x64:2` |
 | [www/mod_authz_unixgroup24](https://freshports.org/www/mod_authz_unixgroup24) | crees@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mod-auth-external_project:mod_authz_unixgroup:1.1.0:*:*:*:*:freebsd15:x64:0` |
