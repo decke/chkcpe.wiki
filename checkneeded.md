@@ -1,4 +1,4 @@
-Date: Friday, 11-Sep-26 02:12:32 UTC
+Date: Saturday, 12-Sep-26 02:19:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -579,6 +579,7 @@ Date: Friday, 11-Sep-26 02:12:32 UTC
 | [print/hplip](https://freshports.org/print/hplip) | tijl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hp:linux_imaging_and_printing_project:*:*:*:*:*:*:*:*` |
 | [print/linux-c7-cups-libs](https://freshports.org/print/linux-c7-cups-libs) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apple:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:cups:cups:*:*:*:*:*:*:*:*` `cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*` |
 | [print/publisher](https://freshports.org/print/publisher) | misterd@renderdata.pro | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:publisher:*:*:*:*:*:*:*:*` |
+| [print/publisher-devel](https://freshports.org/print/publisher-devel) | misterd@renderdata.pro | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:publisher:*:*:*:*:*:*:*:*` |
 | [print/py-fonttools](https://freshports.org/print/py-fonttools) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fonttools:fonttools:*:*:*:*:*:*:*:*` |
 | [print/py-fpdf](https://freshports.org/print/py-fpdf) | fabianosidler@swissonline.ch | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fpdf:fpdf:*:*:*:*:*:*:*:*` |
 | [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf_project:pypdf:*:*:*:*:*:*:*:*` |
