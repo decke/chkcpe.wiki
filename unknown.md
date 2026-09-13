@@ -1,4 +1,4 @@
-Date: Saturday, 12-Sep-26 02:19:11 UTC
+Date: Sunday, 13-Sep-26 02:02:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 12-Sep-26 02:19:11 UTC
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28897 more ports
+ 28890 more ports
