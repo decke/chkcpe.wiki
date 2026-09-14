@@ -1,4 +1,4 @@
-Date: Sunday, 13-Sep-26 02:02:08 UTC
+Date: Monday, 14-Sep-26 02:26:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -21,7 +21,7 @@ Date: Sunday, 13-Sep-26 02:02:08 UTC
 | [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:26.08.1:*:*:*:*:freebsd15:x64:0` |
 | [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.28.0:*:*:*:*:freebsd15:x64:0` |
 | [devel/py-looseversion](https://freshports.org/devel/py-looseversion) | krion@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:looseversion:looseversion:1.3.0:*:*:*:*:freebsd15:x64:0` |
-| [devel/py-pydantic-settings](https://freshports.org/devel/py-pydantic-settings) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pydantic_project:pydantic-settings:2.14.2:*:*:*:*:freebsd15:x64:0` |
+| [devel/py-pydantic-settings](https://freshports.org/devel/py-pydantic-settings) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pydantic_project:pydantic-settings:2.15.0:*:*:*:*:freebsd15:x64:0` |
 | [devel/py-pyinstaller-hooks-contrib](https://freshports.org/devel/py-pyinstaller-hooks-contrib) | bsd.hsw@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pyinstaller-hooks-contrib:pyinstaller-hooks-contrib:2026.6:*:*:*:*:freebsd15:x64:0` |
 | [devel/py-pytest-drop-dup-tests](https://freshports.org/devel/py-pytest-drop-dup-tests) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pytest-drop-dup-tests:pytest-drop-dup-tests:1.0.0:*:*:*:*:freebsd15:x64:0` |
 | [devel/rhg](https://freshports.org/devel/rhg) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rhg:rhg:7.2.4:*:*:*:*:freebsd15:x64:1` |
@@ -94,6 +94,6 @@ Date: Sunday, 13-Sep-26 02:02:08 UTC
 | [www/py-baize](https://freshports.org/www/py-baize) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:baize_project:baize:0.23.1:*:*:*:*:freebsd15:x64:0` |
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.6.0:*:*:*:*:freebsd15:x64:0` |
 | [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:16.0.a1:*:*:*:*:freebsd15:x64:12` |
-| [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.7.1.1:*:*:*:*:freebsd15:x64:2` |
+| [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.7.3:*:*:*:*:freebsd15:x64:0` |
 | [x11-toolkits/linux-rl9-tk86](https://freshports.org/x11-toolkits/linux-rl9-tk86) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tk:tk:8.6.10:*:*:*:*:freebsd15:x64:0` |
 | [x11/ptyxis](https://freshports.org/x11/ptyxis) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:ptyxis:ptyxis:47.13:*:*:*:*:freebsd15:x64:0` |

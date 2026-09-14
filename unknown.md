@@ -1,4 +1,4 @@
-Date: Sunday, 13-Sep-26 02:02:08 UTC
+Date: Monday, 14-Sep-26 02:26:48 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -243,6 +243,7 @@ Date: Sunday, 13-Sep-26 02:02:08 UTC
 | [archivers/unarr](https://freshports.org/archivers/unarr) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/undms](https://freshports.org/archivers/undms) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unfoo](https://freshports.org/archivers/unfoo) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/unhare](https://freshports.org/archivers/unhare) | ports@virtual-estates.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unlzx](https://freshports.org/archivers/unlzx) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unmakeself](https://freshports.org/archivers/unmakeself) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/unmass](https://freshports.org/archivers/unmass) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 13-Sep-26 02:02:08 UTC
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28890 more ports
+ 28898 more ports
