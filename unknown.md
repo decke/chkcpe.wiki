@@ -1,4 +1,4 @@
-Date: Tuesday, 15-Sep-26 02:47:37 UTC
+Date: Wednesday, 16-Sep-26 02:25:11 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1579,7 +1579,6 @@ Date: Tuesday, 15-Sep-26 02:47:37 UTC
 | [cad/cascade-compiler](https://freshports.org/cad/cascade-compiler) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/chipvault](https://freshports.org/cad/chipvault) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/csxcad](https://freshports.org/cad/csxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/cura](https://freshports.org/cad/cura) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/cura-engine](https://freshports.org/cad/cura-engine) | db@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/digital](https://freshports.org/cad/digital) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/dinotrace](https://freshports.org/cad/dinotrace) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 15-Sep-26 02:47:37 UTC
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28905 more ports
+ 28894 more ports
