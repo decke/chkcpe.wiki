@@ -1,4 +1,4 @@
-Date: Wednesday, 16-Sep-26 02:25:11 UTC
+Date: Thursday, 17-Sep-26 02:36:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -401,6 +401,7 @@ Date: Wednesday, 16-Sep-26 02:25:11 UTC
 | [misc/silicon](https://freshports.org/misc/silicon) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silicon_project:silicon:*:*:*:*:*:*:*:*` |
 | [misc/team](https://freshports.org/misc/team) | joerg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpwax:team:*:*:*:*:*:*:*:*` |
 | [misc/thefuck](https://freshports.org/misc/thefuck) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_fuck_project:the_fuck:*:*:*:*:*:*:*:*` |
+| [misc/translate](https://freshports.org/misc/translate) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:francisco:translate:*:*:*:*:*:*:*:*` |
 | [misc/warp](https://freshports.org/misc/warp) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:warp:*:*:*:*:*:*:*:*` |
 | [multimedia/Bento4](https://freshports.org/multimedia/Bento4) | rodrigo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bento4:bento4:*:*:*:*:*:*:*:*` |
 | [multimedia/deforaos-camera](https://freshports.org/multimedia/deforaos-camera) | khorben@defora.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:camera:*:*:*:*:*:*:*:*` |
