@@ -1,4 +1,4 @@
-Date: Thursday, 17-Sep-26 02:36:49 UTC
+Date: Friday, 18-Sep-26 02:20:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -27,6 +27,7 @@ Date: Thursday, 17-Sep-26 02:36:49 UTC
 | [devel/py-marimo](https://freshports.org/devel/py-marimo) | makc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coreweave:marimo:*:*:*:*:*:*:*:*` |
 | [devel/py-msgpack](https://freshports.org/devel/py-msgpack) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/py-ply](https://freshports.org/devel/py-ply) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dabeaz:ply:*:*:*:*:*:*:*:*` |
+| [devel/quill](https://freshports.org/devel/quill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:slab:quill:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:cocoon:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-jsonpath](https://freshports.org/devel/rubygem-jsonpath) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dchester:jsonpath:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-msgpack](https://freshports.org/devel/rubygem-msgpack) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |

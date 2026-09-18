@@ -1,4 +1,4 @@
-Date: Thursday, 17-Sep-26 02:36:49 UTC
+Date: Friday, 18-Sep-26 02:20:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -30,7 +30,7 @@ Date: Thursday, 17-Sep-26 02:36:49 UTC
 | [accessibility/redshift](https://freshports.org/accessibility/redshift) | lcook@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/rubygem-atk](https://freshports.org/accessibility/rubygem-atk) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/sct](https://freshports.org/accessibility/sct) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [accessibility/sctd](https://freshports.org/accessibility/sctd) | 0mp@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [accessibility/sctd](https://freshports.org/accessibility/sctd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/speech-dispatcher](https://freshports.org/accessibility/speech-dispatcher) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/wl-gammarelay-rs](https://freshports.org/accessibility/wl-gammarelay-rs) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [accessibility/wlsunset](https://freshports.org/accessibility/wlsunset) | jbeich@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Thursday, 17-Sep-26 02:36:49 UTC
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28896 more ports
+ 28900 more ports
