@@ -1,4 +1,4 @@
-Date: Sunday, 20-Sep-26 02:27:05 UTC
+Date: Monday, 21-Sep-26 02:26:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -377,6 +377,7 @@ Date: Sunday, 20-Sep-26 02:27:05 UTC
 | [misc/pinfo](https://freshports.org/misc/pinfo) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surf:pinfo:*:*:*:*:*:*:*:*` |
 | [misc/py-crewai](https://freshports.org/misc/py-crewai) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:crewai:crewai:*:*:*:*:*:*:*:*` |
 | [misc/py-datasets](https://freshports.org/misc/py-datasets) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:huggingface:datasets:*:*:*:*:*:*:*:*` |
+| [misc/py-deepspeed](https://freshports.org/misc/py-deepspeed) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:deepspeed:*:*:*:*:*:*:*:*` |
 | [misc/py-diffusers](https://freshports.org/misc/py-diffusers) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:huggingface:diffusers:*:*:*:*:*:*:*:*` |
 | [misc/py-emoji](https://freshports.org/misc/py-emoji) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:denosaurs:emoji:*:*:*:*:*:*:*:*` |
 | [misc/py-equinox](https://freshports.org/misc/py-equinox) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:equinox:*:*:*:*:*:*:*:*` |

@@ -1,4 +1,4 @@
-Date: Sunday, 20-Sep-26 02:27:05 UTC
+Date: Monday, 21-Sep-26 02:26:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1625,6 +1625,7 @@ Date: Sunday, 20-Sep-26 02:27:05 UTC
 | [cad/ldview](https://freshports.org/cad/ldview) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/lepton-eda](https://freshports.org/cad/lepton-eda) | graahnul.grom@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/libbgcode](https://freshports.org/cad/libbgcode) | teodorsigaev@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/libfive](https://freshports.org/cad/libfive) | hiroo.ono+freebsd@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/libgdsii](https://freshports.org/cad/libgdsii) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/librepcb](https://freshports.org/cad/librepcb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/librnd](https://freshports.org/cad/librnd) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Sunday, 20-Sep-26 02:27:05 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28906 more ports
+ 28921 more ports
