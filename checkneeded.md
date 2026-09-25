@@ -1,4 +1,4 @@
-Date: Thursday, 24-Sep-26 02:24:09 UTC
+Date: Friday, 25-Sep-26 02:38:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -650,6 +650,7 @@ Date: Thursday, 24-Sep-26 02:24:09 UTC
 | [security/linux-c7-gnutls](https://freshports.org/security/linux-c7-gnutls) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnutls:gnutls:*:*:*:*:*:*:*:*` |
 | [security/linux-c7-nss](https://freshports.org/security/linux-c7-nss) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:network_security_services:*:*:*:*:*:*:*:*` |
 | [security/linux-c7-trousers](https://freshports.org/security/linux-c7-trousers) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trustedcomputinggroup:trousers:*:*:*:*:*:*:*:*` |
+| [security/linux-rl9-libseccomp](https://freshports.org/security/linux-rl9-libseccomp) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libseccomp_project:libseccomp:*:*:*:*:*:*:*:*` |
 | [security/logcheck](https://freshports.org/security/logcheck) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:debian:logcheck:*:*:*:*:*:*:*:*` |
 | [security/lua-argon2](https://freshports.org/security/lua-argon2) | mdw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:argon2_project:argon2:*:*:*:*:*:*:*:*` |
 | [security/medusa](https://freshports.org/security/medusa) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pymedusa:medusa:*:*:*:*:*:*:*:*` |
@@ -895,6 +896,7 @@ Date: Thursday, 24-Sep-26 02:24:09 UTC
 | [www/lexbor](https://freshports.org/www/lexbor) | alven@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lexbor:lexbor:*:*:*:*:*:*:*:*` |
 | [www/libjwt](https://freshports.org/www/libjwt) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libjwt:libjwt:*:*:*:*:*:*:*:*` |
 | [www/libjwt3](https://freshports.org/www/libjwt3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libjwt:libjwt:*:*:*:*:*:*:*:*` |
+| [www/linux-rl9-webkit2gtk3](https://freshports.org/www/linux-rl9-webkit2gtk3) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webkitgtk:webkit2gtk3:*:*:*:*:*:*:*:*` |
 | [www/litmus](https://freshports.org/www/litmus) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:litmus:*:*:*:*:*:*:*:*` |
 | [www/lychee](https://freshports.org/www/lychee) | pizzamig@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lycheeorg:lychee:*:*:*:*:*:*:*:*` |
 | [www/lynx](https://freshports.org/www/lynx) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lynx_project:lynx:*:*:*:*:*:*:*:*` `cpe:2.3:a:university_of_kansas:lynx:*:*:*:*:*:*:*:*` |
