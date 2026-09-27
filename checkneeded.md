@@ -1,4 +1,4 @@
-Date: Saturday, 26-Sep-26 02:43:34 UTC
+Date: Sunday, 27-Sep-26 02:37:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -744,6 +744,7 @@ Date: Saturday, 26-Sep-26 02:43:34 UTC
 | [sysutils/docker-registry](https://freshports.org/sysutils/docker-registry) | freebsd@yapsoft.it | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:docker:docker_registry:*:*:*:*:*:*:*:*` |
 | [sysutils/fluent-bit](https://freshports.org/sysutils/fluent-bit) | girgen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:treasuredata:fluent_bit:*:*:*:*:*:*:*:*` |
 | [sysutils/ganglia-monitor-core](https://freshports.org/sysutils/ganglia-monitor-core) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ganglia:ganglia:*:*:*:*:*:*:*:*` |
+| [sysutils/gtime](https://freshports.org/sysutils/gtime) | bcallaha@monmouth.edu | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ruby-lang:time:*:*:*:*:*:*:*:*` `cpe:2.3:a:time_project:time:*:*:*:*:*:*:*:*` |
 | [sysutils/ipmitool](https://freshports.org/sysutils/ipmitool) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ipmitool_project:ipmitool:*:*:*:*:*:*:*:*` |
 | [sysutils/jest](https://freshports.org/sysutils/jest) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openjsf:jest:*:*:*:*:*:*:*:*` |
 | [sysutils/kcron](https://freshports.org/sysutils/kcron) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kcron:*:*:*:*:*:*:*:*` |

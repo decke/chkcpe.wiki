@@ -1,4 +1,4 @@
-Date: Saturday, 26-Sep-26 02:43:34 UTC
+Date: Sunday, 27-Sep-26 02:37:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -72,7 +72,7 @@ Date: Saturday, 26-Sep-26 02:43:34 UTC
 | [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.28.0:*:*:*:*:freebsd15:x64:0` |
 | [sysutils/rubygem-openfact](https://freshports.org/sysutils/rubygem-openfact) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openfact:openfact:5.6.1:*:*:*:*:freebsd15:x64:0` |
 | [textproc/lacheck](https://freshports.org/textproc/lacheck) | alven@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tug:lacheck:1.30:*:*:*:*:freebsd15:x64:0` |
-| [textproc/languagetool](https://freshports.org/textproc/languagetool) | jrm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:languagetool:languagetool:6.6:*:*:*:*:freebsd15:x64:1` |
+| [textproc/languagetool](https://freshports.org/textproc/languagetool) | jrm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:languagetool:languagetool:20260925:*:*:*:*:freebsd15:x64:0` |
 | [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.15.4:*:*:*:*:freebsd15:x64:0` |
 | [textproc/linux-rl9-libstemmer](https://freshports.org/textproc/linux-rl9-libstemmer) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libstemmer:libstemmer:0:*:*:*:*:freebsd15:x64:0` |
 | [textproc/opensearch13](https://freshports.org/textproc/opensearch13) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:1.3.10:*:*:*:*:freebsd15:x64:2` |
