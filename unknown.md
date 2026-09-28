@@ -1,4 +1,4 @@
-Date: Sunday, 27-Sep-26 02:37:10 UTC
+Date: Monday, 28-Sep-26 02:34:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -503,6 +503,7 @@ Date: Sunday, 27-Sep-26 02:37:10 UTC
 | [audio/darkice](https://freshports.org/audio/darkice) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dcd](https://freshports.org/audio/dcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef](https://freshports.org/audio/deadbeef) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/deadbeef-gui-plugins](https://freshports.org/audio/deadbeef-gui-plugins) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef-jack-plugin](https://freshports.org/audio/deadbeef-jack-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef-mpris2-plugin](https://freshports.org/audio/deadbeef-mpris2-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/deadbeef-musical-spectrum-plugin](https://freshports.org/audio/deadbeef-musical-spectrum-plugin) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1741,6 +1742,7 @@ Date: Sunday, 27-Sep-26 02:37:10 UTC
 | [chinese/fcitx-ui-light](https://freshports.org/chinese/fcitx-ui-light) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-chewing](https://freshports.org/chinese/fcitx5-chewing) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-chinese-addons](https://freshports.org/chinese/fcitx5-chinese-addons) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/fcitx5-keykey](https://freshports.org/chinese/fcitx5-keykey) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-mcbopomofo](https://freshports.org/chinese/fcitx5-mcbopomofo) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-rime](https://freshports.org/chinese/fcitx5-rime) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx5-table-extra](https://freshports.org/chinese/fcitx5-table-extra) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Sunday, 27-Sep-26 02:37:10 UTC
 | [comms/rtlbt-firmware](https://freshports.org/comms/rtlbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28946 more ports
+ 28952 more ports

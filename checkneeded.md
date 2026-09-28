@@ -1,4 +1,4 @@
-Date: Sunday, 27-Sep-26 02:37:10 UTC
+Date: Monday, 28-Sep-26 02:34:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -189,6 +189,7 @@ Date: Sunday, 27-Sep-26 02:37:10 UTC
 | [graphics/p5-Image-ExifTool](https://freshports.org/graphics/p5-Image-ExifTool) | devnull@apt322.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Image-ExifTool-devel](https://freshports.org/graphics/p5-Image-ExifTool-devel) | svysh.fbsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:exiftool_project:exiftool:*:*:*:*:*:*:*:*` |
 | [graphics/p5-Imager](https://freshports.org/graphics/p5-Imager) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tonycoz:imager:*:*:*:*:*:*:*:*` |
+| [graphics/pdfium](https://freshports.org/graphics/pdfium) | matias@pizarro.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:pdfium:*:*:*:*:*:*:*:*` |
 | [graphics/php-qrencode](https://freshports.org/graphics/php-qrencode) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qrencode_project:qrencode:*:*:*:*:*:*:*:*` |
 | [graphics/plantuml](https://freshports.org/graphics/plantuml) | eric@camachat.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:avono:plantuml:*:*:*:*:*:*:*:*` `cpe:2.3:a:plantuml:plantuml:*:*:*:*:*:*:*:*` |
 | [graphics/png](https://freshports.org/graphics/png) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:greg_roelofs:libpng:*:*:*:*:*:*:*:*` |
