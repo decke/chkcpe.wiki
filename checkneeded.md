@@ -1,4 +1,4 @@
-Date: Friday, 02-Oct-26 03:14:35 UTC
+Date: Saturday, 03-Oct-26 03:02:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -93,7 +93,7 @@ Date: Friday, 02-Oct-26 03:14:35 UTC
 | [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | monwarez@mailoo.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
 | [filesystems/davfs2](https://freshports.org/filesystems/davfs2) | ali.abdallah@suse.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:werner_baumann:davfs2:*:*:*:*:*:*:*:*` |
 | [filesystems/p5-Fuse](https://freshports.org/filesystems/p5-Fuse) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:debian:fuse:*:*:*:*:*:*:*:*` `cpe:2.3:a:fuse_project:fuse:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:fuse:*:*:*:*:*:*:*:*` |
-| [finance/fabric](https://freshports.org/finance/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:danielmiessler:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
+| [finance/fabric](https://freshports.org/finance/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:danielmiessler:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:microsoft:fabric:*:*:*:*:*:*:*:*` |
 | [finance/fava](https://freshports.org/finance/fava) | delphij@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fava_project:fava:*:*:*:*:*:*:*:*` |
 | [finance/homebox](https://freshports.org/finance/homebox) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sysadminsmedia:homebox:*:*:*:*:*:*:*:*` |
 | [finance/py-openbb](https://freshports.org/finance/py-openbb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openbb:openbb:*:*:*:*:*:*:*:*` |
@@ -366,7 +366,7 @@ Date: Friday, 02-Oct-26 03:14:35 UTC
 | [misc/colibri](https://freshports.org/misc/colibri) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colibriwp:colibri:*:*:*:*:*:*:*:*` |
 | [misc/comfyui](https://freshports.org/misc/comfyui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comfy:comfyui:*:*:*:*:*:*:*:*` |
 | [misc/dive](https://freshports.org/misc/dive) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openagentplatform:dive:*:*:*:*:*:*:*:*` |
-| [misc/fabric](https://freshports.org/misc/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:danielmiessler:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` |
+| [misc/fabric](https://freshports.org/misc/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:danielmiessler:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:microsoft:fabric:*:*:*:*:*:*:*:*` |
 | [misc/grizzly](https://freshports.org/misc/grizzly) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:grizzly:*:*:*:*:*:*:*:*` `cpe:2.3:a:openstack:grizzly:*:*:*:*:*:*:*:*` |
 | [misc/lesspipe](https://freshports.org/misc/lesspipe) | slaven@rezic.de | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lesspipe_project:lesspipe:*:*:*:*:*:*:*:*` |
 | [misc/librepo](https://freshports.org/misc/librepo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm:librepo:*:*:*:*:*:*:*:*` |

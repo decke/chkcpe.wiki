@@ -1,4 +1,4 @@
-Date: Friday, 02-Oct-26 03:14:35 UTC
+Date: Saturday, 03-Oct-26 03:02:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -125,6 +125,7 @@ Date: Friday, 02-Oct-26 03:14:35 UTC
 | [archivers/p5-Archive-SimpleExtractor](https://freshports.org/archivers/p5-Archive-SimpleExtractor) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Archive-Tar-Wrapper](https://freshports.org/archivers/p5-Archive-Tar-Wrapper) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Archive-Zip](https://freshports.org/archivers/p5-Archive-Zip) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/p5-Archive-Zip-SimpleZip](https://freshports.org/archivers/p5-Archive-Zip-SimpleZip) | dgeo@centrale-med.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-Bzip2](https://freshports.org/archivers/p5-Compress-Bzip2) | demon@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-LZ4](https://freshports.org/archivers/p5-Compress-LZ4) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/p5-Compress-LZF](https://freshports.org/archivers/p5-Compress-LZF) | perl@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1857,7 +1858,6 @@ Date: Friday, 02-Oct-26 03:14:35 UTC
 | [comms/bluez-firmware](https://freshports.org/comms/bluez-firmware) | dirkx@webweaving.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/bpl+](https://freshports.org/comms/bpl+) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/chirp](https://freshports.org/comms/chirp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/chu](https://freshports.org/comms/chu) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/conserver-com](https://freshports.org/comms/conserver-com) | philip@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cqrlog](https://freshports.org/comms/cqrlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cubicsdr](https://freshports.org/comms/cubicsdr) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
