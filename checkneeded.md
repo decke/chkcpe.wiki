@@ -1,4 +1,4 @@
-Date: Saturday, 03-Oct-26 03:02:59 UTC
+Date: Sunday, 04-Oct-26 03:33:42 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -877,7 +877,6 @@ Date: Saturday, 03-Oct-26 03:02:59 UTC
 | [www/drupal7](https://freshports.org/www/drupal7) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*` |
 | [www/e2guardian](https://freshports.org/www/e2guardian) | marcellocoutinho@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:e2bn:e2guardian:*:*:*:*:*:*:*:*` |
 | [www/elog](https://freshports.org/www/elog) | erik@tenku.dk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elog_project:elog:*:*:*:*:*:*:*:*` |
-| [www/envoy](https://freshports.org/www/envoy) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:envoy:*:*:*:*:*:*:*:*` |
 | [www/fabio](https://freshports.org/www/fabio) | stl@ossuary.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabiolb:fabio:*:*:*:*:*:*:*:*` |
 | [www/fgallery](https://freshports.org/www/fgallery) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fgallery_project:fgallery:*:*:*:*:*:*:*:*` |
 | [www/filebrowser](https://freshports.org/www/filebrowser) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:filebrowser:filebrowser:*:*:*:*:*:*:*:*` |
