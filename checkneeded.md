@@ -1,4 +1,4 @@
-Date: Sunday, 04-Oct-26 03:33:42 UTC
+Date: Monday, 05-Oct-26 02:57:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -20,6 +20,7 @@ Date: Sunday, 04-Oct-26 03:33:42 UTC
 | [devel/msgpack-c](https://freshports.org/devel/msgpack-c) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-cxx](https://freshports.org/devel/msgpack-cxx) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/ocaml-opam](https://freshports.org/devel/ocaml-opam) | hannes@mehnert.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ocaml:opam:*:*:*:*:*:*:*:*` |
+| [devel/openvino](https://freshports.org/devel/openvino) | freebsd@sysctl.cz | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:intel:openvino:*:*:*:*:*:*:*:*` |
 | [devel/pecl-msgpack](https://freshports.org/devel/pecl-msgpack) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/perfetto](https://freshports.org/devel/perfetto) | siva@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:perfetto:*:*:*:*:*:*:*:*` |
 | [devel/php-grpc](https://freshports.org/devel/php-grpc) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grpc:grpc:*:*:*:*:*:*:*:*` |
@@ -470,7 +471,6 @@ Date: Sunday, 04-Oct-26 03:33:42 UTC
 | [net-p2p/bitcoin-daemon](https://freshports.org/net-p2p/bitcoin-daemon) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bitcoin:bitcoin_core:*:*:*:*:*:*:*:*` |
 | [net-p2p/bitcoin-utils](https://freshports.org/net-p2p/bitcoin-utils) | kbowling@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bitcoin:bitcoin_core:*:*:*:*:*:*:*:*` |
 | [net-p2p/ktorrent](https://freshports.org/net-p2p/ktorrent) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:joris_guisson:ktorrent:*:*:*:*:*:*:*:*` `cpe:2.3:a:ktorrent:ktorrent:*:*:*:*:*:*:*:*` |
-| [net-p2p/libtorrent-rasterbar](https://freshports.org/net-p2p/libtorrent-rasterbar) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rasterbar_software:libtorrent:*:*:*:*:*:*:*:*` |
 | [net-p2p/minder](https://freshports.org/net-p2p/minder) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lfprojects:minder:*:*:*:*:*:*:*:*` |
 | [net-p2p/monero-cli](https://freshports.org/net-p2p/monero-cli) | alex.perechnev@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:getmonero:monero:*:*:*:*:*:*:*:*` |
 | [net-p2p/py-libtorrent-rasterbar](https://freshports.org/net-p2p/py-libtorrent-rasterbar) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rasterbar_software:libtorrent:*:*:*:*:*:*:*:*` |

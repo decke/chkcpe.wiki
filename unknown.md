@@ -1,4 +1,4 @@
-Date: Sunday, 04-Oct-26 03:33:42 UTC
+Date: Monday, 05-Oct-26 02:57:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 04-Oct-26 03:33:42 UTC
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28920 more ports
+ 28922 more ports
