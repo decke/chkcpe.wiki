@@ -1,4 +1,4 @@
-Date: Tuesday, 06-Oct-26 04:01:42 UTC
+Date: Wednesday, 07-Oct-26 03:31:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1081,7 +1081,6 @@ Date: Tuesday, 06-Oct-26 04:01:42 UTC
 | [audio/squeezelite](https://freshports.org/audio/squeezelite) | jockl@pianojockl.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sratom](https://freshports.org/audio/sratom) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ssr-lv2](https://freshports.org/audio/ssr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/stegosaurus-lv2](https://freshports.org/audio/stegosaurus-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stk](https://freshports.org/audio/stk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stone-phaser-lv2](https://freshports.org/audio/stone-phaser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/strawberry](https://freshports.org/audio/strawberry) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Tuesday, 06-Oct-26 04:01:42 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28927 more ports
+ 28929 more ports
