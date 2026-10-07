@@ -1,4 +1,4 @@
-Date: Wednesday, 07-Oct-26 03:31:32 UTC
+Date: Wednesday, 07-Oct-26 12:50:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1682,6 +1682,7 @@ Date: Wednesday, 07-Oct-26 03:31:32 UTC
 | [cad/rubygem-gdsii](https://freshports.org/cad/rubygem-gdsii) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/sch-rnd](https://freshports.org/cad/sch-rnd) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/scotch](https://freshports.org/cad/scotch) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/scotch-edf](https://freshports.org/cad/scotch-edf) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/silice](https://freshports.org/cad/silice) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/solvespace](https://freshports.org/cad/solvespace) | lbartoletti@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/sp2sp](https://freshports.org/cad/sp2sp) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Wednesday, 07-Oct-26 03:31:32 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28929 more ports
+ 28930 more ports
