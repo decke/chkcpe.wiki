@@ -1,4 +1,4 @@
-Date: Friday, 09-Oct-26 03:47:54 UTC
+Date: Saturday, 10-Oct-26 03:18:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -618,8 +618,8 @@ Date: Friday, 09-Oct-26 03:47:54 UTC
 | [security/authenticator](https://freshports.org/security/authenticator) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:authenticator:authenticator:*:*:*:*:*:*:*:*` `cpe:2.3:a:gematik:authenticator:*:*:*:*:*:*:*:*` `cpe:2.3:a:microsoft:authenticator:*:*:*:*:*:*:*:*` `cpe:2.3:a:qnap:authenticator:*:*:*:*:*:*:*:*` `cpe:2.3:a:sap:authenticator:*:*:*:*:*:*:*:*` |
 | [security/binwalk](https://freshports.org/security/binwalk) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:binwalk:*:*:*:*:*:*:*:*` |
 | [security/caldera](https://freshports.org/security/caldera) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:caldera:caldera:*:*:*:*:*:*:*:*` `cpe:2.3:a:mitre:caldera:*:*:*:*:*:*:*:*` |
-| [security/clamav](https://freshports.org/security/clamav) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:clam_antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:cisco:clamav:*:*:*:*:*:*:*:*` |
-| [security/clamav-lts](https://freshports.org/security/clamav-lts) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:clam_antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:cisco:clamav:*:*:*:*:*:*:*:*` |
+| [security/clamav](https://freshports.org/security/clamav) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:clam_antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:cisco:clamav:*:*:*:*:*:*:*:*` |
+| [security/clamav-lts](https://freshports.org/security/clamav-lts) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cisco:clam_antivirus:*:*:*:*:*:*:*:*` `cpe:2.3:a:cisco:clamav:*:*:*:*:*:*:*:*` |
 | [security/cowrie](https://freshports.org/security/cowrie) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cowrie:cowrie:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2](https://freshports.org/security/cyrus-sasl2) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
 | [security/cyrus-sasl2-gssapi](https://freshports.org/security/cyrus-sasl2-gssapi) | ume@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cyrus:sasl:*:*:*:*:*:*:*:*` |
@@ -939,7 +939,7 @@ Date: Friday, 09-Oct-26 03:47:54 UTC
 | [www/py-beaker](https://freshports.org/www/py-beaker) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:beaker:*:*:*:*:*:*:*:*` |
 | [www/py-bokeh](https://freshports.org/www/py-bokeh) | pkubaj@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bokeh:bokeh:*:*:*:*:*:*:*:*` |
 | [www/py-channels](https://freshports.org/www/py-channels) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |
-| [www/py-crossplane](https://freshports.org/www/py-crossplane) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:crossplane:*:*:*:*:*:*:*:*` |
+| [www/py-crossplane](https://freshports.org/www/py-crossplane) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cncf:crossplane:*:*:*:*:*:*:*:*` |
 | [www/py-daphne](https://freshports.org/www/py-daphne) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:daphne:*:*:*:*:*:*:*:*` |
 | [www/py-dash](https://freshports.org/www/py-dash) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dash_project:dash:*:*:*:*:*:*:*:*` `cpe:2.3:a:plotly:dash:*:*:*:*:*:*:*:*` |
 | [www/py-dj60-channels](https://freshports.org/www/py-dj60-channels) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |

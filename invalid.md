@@ -1,4 +1,4 @@
-Date: Friday, 09-Oct-26 03:47:54 UTC
+Date: Saturday, 10-Oct-26 03:18:33 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -56,7 +56,6 @@ Date: Friday, 09-Oct-26 03:47:54 UTC
 | [net/keama](https://freshports.org/net/keama) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:isc:keama:4.5.0:*:*:*:*:freebsd15:x64:0` |
 | [net/prrte](https://freshports.org/net/prrte) | laurent@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:prrte:prrte:3.0.14:*:*:*:*:freebsd15:x64:0` |
 | [net/py-zeroconf](https://freshports.org/net/py-zeroconf) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python-zeroconf:python-zeroconf:0.132.2:*:*:*:*:freebsd15:x64:0` |
-| [security/certificate_maker](https://freshports.org/security/certificate_maker) | bofh@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sigstore:certificate_maker:1.8.8:*:*:*:*:freebsd15:x64:4` |
 | [security/linux-rl9-libassuan](https://freshports.org/security/linux-rl9-libassuan) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnupg:libassuan:2.5.5:*:*:*:*:freebsd15:x64:1` |
 | [security/meek](https://freshports.org/security/meek) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:torproject:meek:0.37.0:*:*:*:*:freebsd15:x64:42` |
 | [security/py-openssh-wrapper](https://freshports.org/security/py-openssh-wrapper) | einar@isnic.is | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openssh-wrapper:openssh-wrapper:0.4:*:*:*:*:freebsd15:x64:0` |
