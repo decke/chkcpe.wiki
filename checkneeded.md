@@ -1,4 +1,4 @@
-Date: Saturday, 10-Oct-26 03:18:33 UTC
+Date: Sunday, 11-Oct-26 02:51:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -969,7 +969,7 @@ Date: Saturday, 10-Oct-26 03:18:33 UTC
 | [www/py-streamlit](https://freshports.org/www/py-streamlit) | atanubiswas484@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:snowflake:streamlit:*:*:*:*:*:*:*:*` |
 | [www/py-twill](https://freshports.org/www/py-twill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:area17:twill:*:*:*:*:*:*:*:*` |
 | [www/py-webob](https://freshports.org/www/py-webob) | nivit@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pylonsproject:webob:*:*:*:*:*:*:*:*` |
-| [www/py-wsgidav](https://freshports.org/www/py-wsgidav) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wsgidav_project:wsgidav:*:*:*:*:*:*:*:*` |
+| [www/py-wsgidav](https://freshports.org/www/py-wsgidav) | longros@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wsgidav_project:wsgidav:*:*:*:*:*:*:*:*` |
 | [www/qdecoder](https://freshports.org/www/qdecoder) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:qdecoder_project:qdecoder:*:*:*:*:*:*:*:*` |
 | [www/qt6-httpserver](https://freshports.org/www/qt6-httpserver) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:httpserver_project:httpserver:*:*:*:*:*:*:*:*` |
 | [www/qt6-websockets](https://freshports.org/www/qt6-websockets) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:websockets_project:websockets:*:*:*:*:*:*:*:*` |
