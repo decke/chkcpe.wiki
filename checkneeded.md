@@ -1,4 +1,4 @@
-Date: Sunday, 11-Oct-26 02:51:29 UTC
+Date: Monday, 12-Oct-26 03:20:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -933,7 +933,7 @@ Date: Sunday, 11-Oct-26 02:51:29 UTC
 | [www/php-http](https://freshports.org/www/php-http) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dart:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyper:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:ietf:http:*:*:*:*:*:*:*:*` `cpe:2.3:a:reactphp:http:*:*:*:*:*:*:*:*` |
 | [www/php-solr](https://freshports.org/www/php-solr) | gaod@hychen.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:solr:*:*:*:*:*:*:*:*` |
 | [www/phpbb3](https://freshports.org/www/phpbb3) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phpbb_group:phpbb:*:*:*:*:*:*:*:*` |
-| [www/pocketbase](https://freshports.org/www/pocketbase) | chris.longros@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pocketbase:pocketbase:*:*:*:*:*:*:*:*` |
+| [www/pocketbase](https://freshports.org/www/pocketbase) | longros@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pocketbase:pocketbase:*:*:*:*:*:*:*:*` |
 | [www/proxygen](https://freshports.org/www/proxygen) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxygen_project:proxygen:*:*:*:*:*:*:*:*` |
 | [www/punbb](https://freshports.org/www/punbb) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:punbb:punbb:*:*:*:*:*:*:*:*` `cpe:2.3:a:rickard_andersson:punbb:*:*:*:*:*:*:*:*` |
 | [www/py-beaker](https://freshports.org/www/py-beaker) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python:beaker:*:*:*:*:*:*:*:*` |
