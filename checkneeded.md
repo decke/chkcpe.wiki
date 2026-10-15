@@ -1,4 +1,4 @@
-Date: Wednesday, 14-Oct-26 02:46:15 UTC
+Date: Thursday, 15-Oct-26 02:36:05 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -498,6 +498,7 @@ Date: Wednesday, 14-Oct-26 02:46:15 UTC
 | [net/kube-scheduler](https://freshports.org/net/kube-scheduler) | loic.blot@unix-experience.fr | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |
 | [net/lavinmq](https://freshports.org/net/lavinmq) | dch@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:84codes:lavinmq:*:*:*:*:*:*:*:*` |
 | [net/libexosip2](https://freshports.org/net/libexosip2) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:exosip:*:*:*:*:*:*:*:*` |
+| [net/libnbd](https://freshports.org/net/libnbd) | hayzam@alchemilla.io | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:libnbd:*:*:*:*:*:*:*:*` |
 | [net/libngtcp2](https://freshports.org/net/libngtcp2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tatsuhiro-t:ngtcp2:*:*:*:*:*:*:*:*` |
 | [net/libngtcp2-boringssl](https://freshports.org/net/libngtcp2-boringssl) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tatsuhiro-t:ngtcp2:*:*:*:*:*:*:*:*` |
 | [net/libngtcp2-gnutls](https://freshports.org/net/libngtcp2-gnutls) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tatsuhiro-t:ngtcp2:*:*:*:*:*:*:*:*` |
