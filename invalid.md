@@ -1,8 +1,8 @@
-Date: Friday, 16-Oct-26 02:24:30 UTC
+Date: Saturday, 17-Oct-26 02:13:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/lzma](https://freshports.org/archivers/lzma) | fuz@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:7-zip:lzma:26.03:*:*:*:*:freebsd15:x64:0` |
+| [archivers/lzma](https://freshports.org/archivers/lzma) | fuz@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:7-zip:lzma:26.04:*:*:*:*:freebsd15:x64:0` |
 | [chinese/bitchx](https://freshports.org/chinese/bitchx) | danfe@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitchx:bitchx:1.2.1:*:*:*:*:freebsd15:x64:4` |
 | [databases/keydb](https://freshports.org/databases/keydb) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:keydb:keydb:6.3.4:*:*:*:*:freebsd15:x64:2` |
 | [databases/linux-rl9-libtracker-sparql](https://freshports.org/databases/linux-rl9-libtracker-sparql) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libtracker-sparql:libtracker-sparql:3.1.2:*:*:*:*:freebsd15:x64:1` |

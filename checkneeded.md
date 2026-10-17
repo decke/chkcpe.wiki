@@ -1,4 +1,4 @@
-Date: Friday, 16-Oct-26 02:24:30 UTC
+Date: Saturday, 17-Oct-26 02:13:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -676,6 +676,7 @@ Date: Friday, 16-Oct-26 02:24:30 UTC
 | [security/py-acme](https://freshports.org/security/py-acme) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:netgate:acme:*:*:*:*:*:*:*:*` |
 | [security/py-authlib](https://freshports.org/security/py-authlib) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:authlib:authlib:*:*:*:*:*:*:*:*` |
 | [security/py-badkeys](https://freshports.org/security/py-badkeys) | otis@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:badkeys:badkeys:*:*:*:*:*:*:*:*` |
+| [security/py-cart](https://freshports.org/security/py-cart) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phoca:cart:*:*:*:*:*:*:*:*` |
 | [security/py-certifi](https://freshports.org/security/py-certifi) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:certifi:certifi:*:*:*:*:*:*:*:*` |
 | [security/py-ecdsa](https://freshports.org/security/py-ecdsa) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tlsfuzzer:ecdsa:*:*:*:*:*:*:*:*` |
 | [security/py-joserfc](https://freshports.org/security/py-joserfc) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hsiaoming:joserfc:*:*:*:*:*:*:*:*` |
@@ -860,6 +861,7 @@ Date: Friday, 16-Oct-26 02:24:30 UTC
 | [textproc/sonic](https://freshports.org/textproc/sonic) | wadegimpbc@tuta.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sonic_project:sonic:*:*:*:*:*:*:*:*` |
 | [textproc/sphinxsearch](https://freshports.org/textproc/sphinxsearch) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sphinxsearch:sphinx:*:*:*:*:*:*:*:*` |
 | [textproc/unrtf](https://freshports.org/textproc/unrtf) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:zack_smith:unrtf:*:*:*:*:*:*:*:*` |
+| [textproc/up](https://freshports.org/textproc/up) | 0mp@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lomart:up:*:*:*:*:*:*:*:*` |
 | [textproc/xerces-j](https://freshports.org/textproc/xerces-j) | ale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:xerces2_java:*:*:*:*:*:*:*:*` |
 | [textproc/xlnt](https://freshports.org/textproc/xlnt) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xlnt-community:xlnt:*:*:*:*:*:*:*:*` |
 | [textproc/xlsxio](https://freshports.org/textproc/xlsxio) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xlsxio_project:xlsxio:*:*:*:*:*:*:*:*` |
