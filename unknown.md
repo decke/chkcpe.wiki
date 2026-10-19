@@ -1,4 +1,4 @@
-Date: Sunday, 18-Oct-26 02:08:46 UTC
+Date: Monday, 19-Oct-26 02:29:43 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -555,7 +555,7 @@ Date: Sunday, 18-Oct-26 02:08:46 UTC
 | [audio/faust-lv2](https://freshports.org/audio/faust-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/faustlive](https://freshports.org/audio/faustlive) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fcplay](https://freshports.org/audio/fcplay) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/fdk-aac](https://freshports.org/audio/fdk-aac) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/fdk-aac](https://freshports.org/audio/fdk-aac) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fdmf](https://freshports.org/audio/fdmf) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festival](https://freshports.org/audio/festival) | ports@virtual-estates.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/festival-freebsoft-utils](https://freshports.org/audio/festival-freebsoft-utils) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Sunday, 18-Oct-26 02:08:46 UTC
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28993 more ports
+ 28995 more ports
