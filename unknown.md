@@ -1,4 +1,4 @@
-Date: Monday, 19-Oct-26 02:29:43 UTC
+Date: Tuesday, 20-Oct-26 02:51:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1246,7 +1246,6 @@ Date: Monday, 19-Oct-26 02:29:43 UTC
 | [benchmarks/linux-vdbench](https://freshports.org/benchmarks/linux-vdbench) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/lmbench](https://freshports.org/benchmarks/lmbench) | sacchi@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/lzbench](https://freshports.org/benchmarks/lzbench) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [benchmarks/mangohud](https://freshports.org/benchmarks/mangohud) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/mdtest](https://freshports.org/benchmarks/mdtest) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/mst-bench](https://freshports.org/benchmarks/mst-bench) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/nbench](https://freshports.org/benchmarks/nbench) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1708,7 +1707,6 @@ Date: Monday, 19-Oct-26 02:29:43 UTC
 | [cad/xyce](https://freshports.org/cad/xyce) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys](https://freshports.org/cad/yosys) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/yosys-ghdl-plugin](https://freshports.org/cad/yosys-ghdl-plugin) | nsonack@herrhotzenplotz.de | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/yosys-systemverilog](https://freshports.org/cad/yosys-systemverilog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/z88](https://freshports.org/cad/z88) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/zcad](https://freshports.org/cad/zcad) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/CJKUnifonts](https://freshports.org/chinese/CJKUnifonts) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Monday, 19-Oct-26 02:29:43 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28995 more ports
+ 28992 more ports

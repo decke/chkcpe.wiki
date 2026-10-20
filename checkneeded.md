@@ -1,4 +1,4 @@
-Date: Monday, 19-Oct-26 02:29:43 UTC
+Date: Tuesday, 20-Oct-26 02:51:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -376,6 +376,7 @@ Date: Monday, 19-Oct-26 02:29:43 UTC
 | [misc/ollama](https://freshports.org/misc/ollama) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ollama:ollama:*:*:*:*:*:*:*:*` |
 | [misc/onnx](https://freshports.org/misc/onnx) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:onnx:*:*:*:*:*:*:*:*` |
 | [misc/openclaw](https://freshports.org/misc/openclaw) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openclaw:openclaw:*:*:*:*:*:*:*:*` |
+| [misc/opencode](https://freshports.org/misc/opencode) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anoma:opencode:*:*:*:*:*:*:*:*` |
 | [misc/ossp-uuid](https://freshports.org/misc/ossp-uuid) | vd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:satori:uuid:*:*:*:*:*:*:*:*` `cpe:2.3:a:uuidjs:uuid:*:*:*:*:*:*:*:*` |
 | [misc/p5-OSSP-uuid](https://freshports.org/misc/p5-OSSP-uuid) | vd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:satori:uuid:*:*:*:*:*:*:*:*` `cpe:2.3:a:uuidjs:uuid:*:*:*:*:*:*:*:*` |
 | [misc/pastebinit](https://freshports.org/misc/pastebinit) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pastebinit_project:pastebinit:*:*:*:*:*:*:*:*` |
