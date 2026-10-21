@@ -1,4 +1,4 @@
-Date: Tuesday, 20-Oct-26 02:51:50 UTC
+Date: Wednesday, 21-Oct-26 03:31:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -125,7 +125,7 @@ Date: Tuesday, 20-Oct-26 02:51:50 UTC
 | [games/multimc](https://freshports.org/games/multimc) | me@tsundoku.ne.jp | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multimc:multimc:*:*:*:*:*:*:*:*` |
 | [games/openclaw](https://freshports.org/games/openclaw) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openclaw:openclaw:*:*:*:*:*:*:*:*` |
 | [games/pioneers](https://freshports.org/games/pioneers) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pioneers:pioneers:*:*:*:*:*:*:*:*` |
-| [games/quake-maps](https://freshports.org/games/quake-maps) | vvd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phoca:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:robosoft:maps:*:*:*:*:*:*:*:*` |
+| [games/quake-maps](https://freshports.org/games/quake-maps) | vvd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evisions:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:phoca:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:robosoft:maps:*:*:*:*:*:*:*:*` |
 | [games/sgt-puzzles](https://freshports.org/games/sgt-puzzles) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:themerex:puzzles:*:*:*:*:*:*:*:*` |
 | [games/stonesoup](https://freshports.org/games/stonesoup) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dungeon_crawl_stone_soup_project:dungeon_crawl_stone_soup:*:*:*:*:*:*:*:*` |
 | [games/tornado](https://freshports.org/games/tornado) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:docmosis:tornado:*:*:*:*:*:*:*:*` |
@@ -335,7 +335,7 @@ Date: Tuesday, 20-Oct-26 02:51:50 UTC
 | [math/R-cran-Formula](https://freshports.org/math/R-cran-Formula) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:awplife:formula:*:*:*:*:*:*:*:*` `cpe:2.3:a:hapi:formula:*:*:*:*:*:*:*:*` |
 | [math/R-cran-ash](https://freshports.org/math/R-cran-ash) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ash-rs:ash:*:*:*:*:*:*:*:*` `cpe:2.3:a:ash_project:ash:*:*:*:*:*:*:*:*` |
 | [math/R-cran-haven](https://freshports.org/math/R-cran-haven) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:havenweb:haven:*:*:*:*:*:*:*:*` |
-| [math/R-cran-maps](https://freshports.org/math/R-cran-maps) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phoca:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:robosoft:maps:*:*:*:*:*:*:*:*` |
+| [math/R-cran-maps](https://freshports.org/math/R-cran-maps) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evisions:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:phoca:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:robosoft:maps:*:*:*:*:*:*:*:*` |
 | [math/R-cran-proxy](https://freshports.org/math/R-cran-proxy) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxy_project:proxy:*:*:*:*:*:*:*:*` |
 | [math/R-cran-recipes](https://freshports.org/math/R-cran-recipes) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tandoor:recipes:*:*:*:*:*:*:*:*` |
 | [math/atlas](https://freshports.org/math/atlas) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:creativeitem:atlas:*:*:*:*:*:*:*:*` |
@@ -439,6 +439,7 @@ Date: Tuesday, 20-Oct-26 02:51:50 UTC
 | [multimedia/snapcast](https://freshports.org/multimedia/snapcast) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:badaix:snapcast:*:*:*:*:*:*:*:*` |
 | [multimedia/streamlink](https://freshports.org/multimedia/streamlink) | takefu@airport.fm | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:streamlink:streamlink:*:*:*:*:*:*:*:*` |
 | [multimedia/supersonic](https://freshports.org/multimedia/supersonic) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tencentmusic:supersonic:*:*:*:*:*:*:*:*` |
+| [multimedia/uxplay](https://freshports.org/multimedia/uxplay) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:antimof:uxplay:*:*:*:*:*:*:*:*` |
 | [multimedia/vlc](https://freshports.org/multimedia/vlc) | multimedia@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:videolan:vlc_media_player:*:*:*:*:*:*:*:*` |
 | [multimedia/x265](https://freshports.org/multimedia/x265) | ports@virtual-estates.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:multicorewareinc:x265_high_efficiency_video_coding:*:*:*:*:*:*:*:*` |
 | [net-im/concord](https://freshports.org/net-im/concord) | mail@souji-thenria.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:walmart:concord:*:*:*:*:*:*:*:*` |

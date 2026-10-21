@@ -1,4 +1,4 @@
-Date: Tuesday, 20-Oct-26 02:51:50 UTC
+Date: Wednesday, 21-Oct-26 03:31:37 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -491,6 +491,7 @@ Date: Tuesday, 20-Oct-26 02:51:50 UTC
 | [audio/chordpack](https://freshports.org/audio/chordpack) | sethk@meowfishies.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/chromaprint](https://freshports.org/audio/chromaprint) | jhale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cli-visualizer](https://freshports.org/audio/cli-visualizer) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/cliamp](https://freshports.org/audio/cliamp) | jkh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/clunk](https://freshports.org/audio/clunk) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cmt](https://freshports.org/audio/cmt) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/codec2](https://freshports.org/audio/codec2) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1246,6 +1247,7 @@ Date: Tuesday, 20-Oct-26 02:51:50 UTC
 | [benchmarks/linux-vdbench](https://freshports.org/benchmarks/linux-vdbench) | loader@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/lmbench](https://freshports.org/benchmarks/lmbench) | sacchi@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/lzbench](https://freshports.org/benchmarks/lzbench) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [benchmarks/mangohud](https://freshports.org/benchmarks/mangohud) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/mdtest](https://freshports.org/benchmarks/mdtest) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/mst-bench](https://freshports.org/benchmarks/mst-bench) | jwb@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [benchmarks/nbench](https://freshports.org/benchmarks/nbench) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Tuesday, 20-Oct-26 02:51:50 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/sdr++](https://freshports.org/comms/sdr++) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28992 more ports
+ 29014 more ports
