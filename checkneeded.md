@@ -1,4 +1,4 @@
-Date: Thursday, 22-Oct-26 03:20:19 UTC
+Date: Friday, 23-Oct-26 03:42:49 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -27,6 +27,7 @@ Date: Thursday, 22-Oct-26 03:20:19 UTC
 | [devel/php-grpc](https://freshports.org/devel/php-grpc) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:grpc:grpc:*:*:*:*:*:*:*:*` |
 | [devel/php-mustache](https://freshports.org/devel/php-mustache) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mustache_project:mustache:*:*:*:*:*:*:*:*` |
 | [devel/php-swoole](https://freshports.org/devel/php-swoole) | vanilla@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:swoole:swoole:*:*:*:*:*:*:*:*` |
+| [devel/php80-arcanist](https://freshports.org/devel/php80-arcanist) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hujiang:arcanist:*:*:*:*:*:*:*:*` |
 | [devel/plan9port](https://freshports.org/devel/plan9port) | tiga@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:9fans:plan9port:*:*:*:*:*:*:*:*` |
 | [devel/py-jmespath](https://freshports.org/devel/py-jmespath) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jmespath:jmespath:*:*:*:*:*:*:*:*` |
 | [devel/py-marimo](https://freshports.org/devel/py-marimo) | makc@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:coreweave:marimo:*:*:*:*:*:*:*:*` |
