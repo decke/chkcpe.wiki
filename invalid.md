@@ -1,4 +1,4 @@
-Date: Sunday, 25-Oct-26 02:36:27 UTC
+Date: Monday, 26-Oct-26 02:20:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -64,7 +64,7 @@ Date: Sunday, 25-Oct-26 02:36:27 UTC
 | [security/py-pycryptodomex](https://freshports.org/security/py-pycryptodomex) | john@saltant.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pycryptodomex:pycryptodomex:3.24.1:*:*:*:*:freebsd15:x64:0` |
 | [security/py-yara](https://freshports.org/security/py-yara) | antoine@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:virustotal:yara-python:4.5.5:*:*:*:*:freebsd15:x64:0` |
 | [security/webtunnel-tor](https://freshports.org/security/webtunnel-tor) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:torproject:webtunnel:0.0.1:*:*:*:*:freebsd15:x64:34` |
-| [sysutils/cloud-nuke](https://freshports.org/sysutils/cloud-nuke) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gruntwork-io:cloud-nuke:0.52.0:*:*:*:*:freebsd15:x64:6` |
+| [sysutils/cloud-nuke](https://freshports.org/sysutils/cloud-nuke) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gruntwork-io:cloud-nuke:0.53.0:*:*:*:*:freebsd15:x64:0` |
 | [sysutils/data-prepper](https://freshports.org/sysutils/data-prepper) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:data-prepper:data-prepper:2.12.0:*:*:*:*:freebsd15:x64:2` |
 | [sysutils/docker-cli](https://freshports.org/sysutils/docker-cli) | leafoliage@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:docker-cli:docker-cli:29.7.2:*:*:*:*:freebsd15:x64:2` |
 | [sysutils/incus-client](https://freshports.org/sysutils/incus-client) | danilo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:incus:incus:7.5.1:*:*:*:*:freebsd15:x64:2` |

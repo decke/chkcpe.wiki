@@ -1,4 +1,4 @@
-Date: Sunday, 25-Oct-26 02:36:27 UTC
+Date: Monday, 26-Oct-26 02:20:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -166,6 +166,7 @@ Date: Sunday, 25-Oct-26 02:36:27 UTC
 | [graphics/gtk-update-icon-cache](https://freshports.org/graphics/gtk-update-icon-cache) | desktop@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnome:gtk:*:*:*:*:*:*:*:*` `cpe:2.3:a:gtk:gtk\+:*:*:*:*:*:*:*:*` |
 | [graphics/h3](https://freshports.org/graphics/h3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:h3:h3:*:*:*:*:*:*:*:*` |
 | [graphics/hugin](https://freshports.org/graphics/hugin) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hugin_project:hugin:*:*:*:*:*:*:*:*` |
+| [graphics/jbig2enc](https://freshports.org/graphics/jbig2enc) | cmt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jbig2enc_project:jbig2enc:*:*:*:*:*:*:*:*` |
 | [graphics/kf5-kimageformats](https://freshports.org/graphics/kf5-kimageformats) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kimageformats:*:*:*:*:*:*:*:*` |
 | [graphics/lcms](https://freshports.org/graphics/lcms) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:littlecms:lcms:*:*:*:*:*:*:*:*` `cpe:2.3:a:littlecms:little_cms:*:*:*:*:*:*:*:*` |
 | [graphics/lcms2](https://freshports.org/graphics/lcms2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:littlecms:lcms:*:*:*:*:*:*:*:*` `cpe:2.3:a:littlecms:little_cms:*:*:*:*:*:*:*:*` |
