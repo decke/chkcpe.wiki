@@ -1,4 +1,4 @@
-Date: Monday, 26-Oct-26 02:20:58 UTC
+Date: Tuesday, 27-Oct-26 03:06:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -529,6 +529,7 @@ Date: Monday, 26-Oct-26 02:20:58 UTC
 | [audio/dtmfdial](https://freshports.org/audio/dtmfdial) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dumb](https://freshports.org/audio/dumb) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dumb-allegro](https://freshports.org/audio/dumb-allegro) | amdmi3@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/easyeffects](https://freshports.org/audio/easyeffects) | iwtcex@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/easytag](https://freshports.org/audio/easytag) | novel@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/eawpats](https://freshports.org/audio/eawpats) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/eawplus](https://freshports.org/audio/eawplus) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 26-Oct-26 02:20:58 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29039 more ports
+ 29045 more ports
