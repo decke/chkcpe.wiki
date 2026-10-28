@@ -1,4 +1,4 @@
-Date: Tuesday, 27-Oct-26 03:06:01 UTC
+Date: Wednesday, 28-Oct-26 03:15:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1090,7 +1090,7 @@ Date: Tuesday, 27-Oct-26 03:06:01 UTC
 | [audio/string-machine-lv2](https://freshports.org/audio/string-machine-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/stymulator](https://freshports.org/audio/stymulator) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/subtui](https://freshports.org/audio/subtui) | jbo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/suil](https://freshports.org/audio/suil) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/suil](https://freshports.org/audio/suil) | vishwin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/supercollider](https://freshports.org/audio/supercollider) | ports@nicandneal.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/surge-synthesizer-xt-lv2](https://freshports.org/audio/surge-synthesizer-xt-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/swh-lv2](https://freshports.org/audio/swh-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 27-Oct-26 03:06:01 UTC
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29045 more ports
+ 29049 more ports
