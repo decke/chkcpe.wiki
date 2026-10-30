@@ -1,7 +1,10 @@
-Date: Thursday, 29-Oct-26 03:55:32 UTC
+Date: Friday, 30-Oct-26 03:54:31 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
+| [archivers/R-cran-brotli](https://freshports.org/archivers/R-cran-brotli) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
+| [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
+| [archivers/py-brotlicffi](https://freshports.org/archivers/py-brotlicffi) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python-hyper:brotlicffi:*:*:*:*:*:*:*:*` |
 | [astro/py-astropy](https://freshports.org/astro/py-astropy) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astropy:astropy:*:*:*:*:*:*:*:*` |
 | [audio/py-tinytag](https://freshports.org/audio/py-tinytag) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tinytag:tinytag:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
@@ -261,6 +264,7 @@ Date: Thursday, 29-Oct-26 03:55:32 UTC
 | [java/jfreechart](https://freshports.org/java/jfreechart) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jfree:jfreechart:*:*:*:*:*:*:*:*` |
 | [java/netbeans](https://freshports.org/java/netbeans) | freethread.pe@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oracle:netbeans:*:*:*:*:*:*:*:*` |
 | [java/wildfly](https://freshports.org/java/wildfly) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*` |
+| [lang/bun](https://freshports.org/lang/bun) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anthropic:bun:*:*:*:*:*:*:*:*` |
 | [lang/cairo](https://freshports.org/lang/cairo) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cairographics:cairo:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:cairo:*:*:*:*:*:*:*:*` |
 | [lang/chaiscript](https://freshports.org/lang/chaiscript) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chaiscript:chaiscript:*:*:*:*:*:*:*:*` |
 | [lang/cling](https://freshports.org/lang/cling) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cling_project:cling:*:*:*:*:*:*:*:*` |
