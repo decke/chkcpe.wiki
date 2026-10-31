@@ -1,4 +1,4 @@
-Date: Friday, 30-Oct-26 03:54:31 UTC
+Date: Saturday, 31-Oct-26 03:26:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1483,7 +1483,7 @@ Date: Friday, 30-Oct-26 03:54:31 UTC
 | [biology/py-dnaio](https://freshports.org/biology/py-dnaio) | wen@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-ete3](https://freshports.org/biology/py-ete3) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-gffutils](https://freshports.org/biology/py-gffutils) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/py-goatools](https://freshports.org/biology/py-goatools) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/py-goatools](https://freshports.org/biology/py-goatools) | patrick@crandol.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-gtfparse](https://freshports.org/biology/py-gtfparse) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-hits](https://freshports.org/biology/py-hits) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/py-htseq](https://freshports.org/biology/py-htseq) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Friday, 30-Oct-26 03:54:31 UTC
 | [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29056 more ports
+ 29058 more ports
