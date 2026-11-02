@@ -1,4 +1,4 @@
-Date: Sunday, 01-Nov-26 03:21:15 UTC
+Date: Monday, 02-Nov-26 03:35:40 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -60,7 +60,6 @@ Date: Sunday, 01-Nov-26 03:21:15 UTC
 | [dns/powerdns-recursor](https://freshports.org/dns/powerdns-recursor) | tremere@cainites.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:powerdns:powerdns_recursor:*:*:*:*:*:*:*:*` |
 | [dns/py-cloudflare](https://freshports.org/dns/py-cloudflare) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cloudflare:cloudflare:*:*:*:*:*:*:*:*` |
 | [dns/py-dnspython](https://freshports.org/dns/py-dnspython) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnspython:dnspython:*:*:*:*:*:*:*:*` |
-| [dns/py-dnspython1](https://freshports.org/dns/py-dnspython1) | rm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dnspython:dnspython:*:*:*:*:*:*:*:*` |
 | [dns/py-idna](https://freshports.org/dns/py-idna) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:servo:idna:*:*:*:*:*:*:*:*` |
 | [dns/totd](https://freshports.org/dns/totd) | ed@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:totd_project:totd:*:*:*:*:*:*:*:*` |
 | [dns/unbound](https://freshports.org/dns/unbound) | jaap@NLnetLabs.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:unbound:unbound:*:*:*:*:*:*:*:*` |
@@ -930,6 +929,10 @@ Date: Sunday, 01-Nov-26 03:21:15 UTC
 | [www/nextcloud-deck](https://freshports.org/www/nextcloud-deck) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nextcloud:deck:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-forms](https://freshports.org/www/nextcloud-forms) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:balbooa:forms:*:*:*:*:*:*:*:*` `cpe:2.3:a:nextcloud:forms:*:*:*:*:*:*:*:*` |
 | [www/nextcloud-tasks](https://freshports.org/www/nextcloud-tasks) | brnrd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:humhub:tasks:*:*:*:*:*:*:*:*` `cpe:2.3:a:tasks:tasks:*:*:*:*:*:*:*:*` |
+| [www/nginx](https://freshports.org/www/nginx) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*` |
+| [www/nginx-devel](https://freshports.org/www/nginx-devel) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*` |
+| [www/nginx-full](https://freshports.org/www/nginx-full) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*` |
+| [www/nginx-lite](https://freshports.org/www/nginx-lite) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*` |
 | [www/nostromo](https://freshports.org/www/nostromo) | loox@e-shell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nazgul:nostromo:*:*:*:*:*:*:*:*` |
 | [www/oauth2-proxy](https://freshports.org/www/oauth2-proxy) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*` |
 | [www/onlyoffice-documentserver](https://freshports.org/www/onlyoffice-documentserver) | fsbruva@yahoo.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:document_server:*:*:*:*:*:*:*:*` |
