@@ -1,4 +1,4 @@
-Date: Monday, 02-Nov-26 03:35:40 UTC
+Date: Tuesday, 03-Nov-26 05:11:01 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -692,6 +692,7 @@ Date: Monday, 02-Nov-26 03:35:40 UTC
 | [audio/libbpm](https://freshports.org/audio/libbpm) | i@levsha.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libbs2b](https://freshports.org/audio/libbs2b) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra](https://freshports.org/audio/libcanberra) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/libcanberra-gstreamer](https://freshports.org/audio/libcanberra-gstreamer) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gtk2](https://freshports.org/audio/libcanberra-gtk2) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-gtk3](https://freshports.org/audio/libcanberra-gtk3) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/libcanberra-pulse](https://freshports.org/audio/libcanberra-pulse) | desktop@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -776,6 +777,7 @@ Date: Monday, 02-Nov-26 03:35:40 UTC
 | [audio/malint](https://freshports.org/audio/malint) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mamba](https://freshports.org/audio/mamba) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/maolan](https://freshports.org/audio/maolan) | meka@sys.it.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/maolan-plugins](https://freshports.org/audio/maolan-plugins) | meka@sys.it.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mate-media](https://freshports.org/audio/mate-media) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mclk-lv2](https://freshports.org/audio/mclk-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/mda-lv2](https://freshports.org/audio/mda-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Monday, 02-Nov-26 03:35:40 UTC
 | [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rxtx](https://freshports.org/comms/rxtx) | james@elstone.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/scmxx](https://freshports.org/comms/scmxx) | jmohacsi@bsd.hu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29065 more ports
+ 29081 more ports
