@@ -1,4 +1,4 @@
-Date: Tuesday, 03-Nov-26 05:11:01 UTC
+Date: Wednesday, 04-Nov-26 04:06:58 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -602,7 +602,7 @@ Date: Tuesday, 03-Nov-26 05:11:01 UTC
 | [print/publisher-devel](https://freshports.org/print/publisher-devel) | misterd@renderdata.pro | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:publisher:*:*:*:*:*:*:*:*` |
 | [print/py-fonttools](https://freshports.org/print/py-fonttools) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fonttools:fonttools:*:*:*:*:*:*:*:*` |
 | [print/py-fpdf](https://freshports.org/print/py-fpdf) | fabianosidler@swissonline.ch | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fpdf:fpdf:*:*:*:*:*:*:*:*` |
-| [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pypdf_project:pypdf:*:*:*:*:*:*:*:*` |
+| [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:py-pdf:pypdf:*:*:*:*:*:*:*:*` |
 | [print/py-weasyprint](https://freshports.org/print/py-weasyprint) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kozea:weasyprint:*:*:*:*:*:*:*:*` |
 | [print/qt6-pdf](https://freshports.org/print/qt6-pdf) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:pdf:*:*:*:*:*:*:*:*` |
 | [print/tex-formats](https://freshports.org/print/tex-formats) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:formats:*:*:*:*:*:*:*:*` |
