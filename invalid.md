@@ -1,4 +1,4 @@
-Date: Wednesday, 04-Nov-26 04:06:58 UTC
+Date: Thursday, 05-Nov-26 04:16:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -100,7 +100,7 @@ Date: Wednesday, 04-Nov-26 04:06:58 UTC
 | [www/sabredav](https://freshports.org/www/sabredav) | meyser@xenet.de | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:sabre-io:sabredav:4.6.0:*:*:*:*:freebsd15:x64:0` |
 | [www/tor-browser](https://freshports.org/www/tor-browser) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:tor-browser:16.0:*:*:*:*:freebsd15:x64:0` |
 | [www/waterfox](https://freshports.org/www/waterfox) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:waterfox:6.7.7:*:*:*:*:freebsd15:x64:0` |
-| [www/worldmonitor](https://freshports.org/www/worldmonitor) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:koala73:worldmonitor:2.11.6:*:*:*:*:freebsd15:x64:0` |
+| [www/worldmonitor](https://freshports.org/www/worldmonitor) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:koala73:worldmonitor:2.11.7:*:*:*:*:freebsd15:x64:0` |
 | [www/worldmonitor-cli](https://freshports.org/www/worldmonitor-cli) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:koala73:worldmonitor_cli:0.2.1:*:*:*:*:freebsd15:x64:0` |
 | [x11-toolkits/linux-rl9-tk86](https://freshports.org/x11-toolkits/linux-rl9-tk86) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tk:tk:8.6.10:*:*:*:*:freebsd15:x64:0` |
 | [x11/ptyxis](https://freshports.org/x11/ptyxis) | gnome@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:ptyxis:ptyxis:47.13:*:*:*:*:freebsd15:x64:0` |
