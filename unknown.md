@@ -1,4 +1,4 @@
-Date: Thursday, 05-Nov-26 04:16:07 UTC
+Date: Friday, 06-Nov-26 04:11:50 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -920,6 +920,9 @@ Date: Thursday, 05-Nov-26 04:16:07 UTC
 | [audio/plasma6-ocean-sound-theme](https://freshports.org/audio/plasma6-ocean-sound-theme) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma6-oxygen-sounds](https://freshports.org/audio/plasma6-oxygen-sounds) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/plasma6-plasma-pa](https://freshports.org/audio/plasma6-plasma-pa) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/plasma6lts-kpipewire](https://freshports.org/audio/plasma6lts-kpipewire) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/plasma6lts-ocean-sound-theme](https://freshports.org/audio/plasma6lts-ocean-sound-theme) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/plasma6lts-plasma-pa](https://freshports.org/audio/plasma6lts-plasma-pa) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/playgsf](https://freshports.org/audio/playgsf) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/playumidi](https://freshports.org/audio/playumidi) | koinec@users.osdn.me | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/pms](https://freshports.org/audio/pms) | riggs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1524,7 +1527,7 @@ Date: Thursday, 05-Nov-26 04:16:07 UTC
 | [biology/salmon](https://freshports.org/biology/salmon) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/sam2pairwise](https://freshports.org/biology/sam2pairwise) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/scrm](https://freshports.org/biology/scrm) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [biology/seaview](https://freshports.org/biology/seaview) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [biology/seaview](https://freshports.org/biology/seaview) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan](https://freshports.org/biology/seqan) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan-apps](https://freshports.org/biology/seqan-apps) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [biology/seqan1](https://freshports.org/biology/seqan1) | h2+fbsdports@fsfe.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2000,8 +2003,5 @@ Date: Thursday, 05-Nov-26 04:16:07 UTC
 | [comms/remserial](https://freshports.org/comms/remserial) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rtl-sdr](https://freshports.org/comms/rtl-sdr) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rtlbt-firmware](https://freshports.org/comms/rtlbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rubygem-serialport](https://freshports.org/comms/rubygem-serialport) | tj+freebsd_ports@a13.fr | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29094 more ports
+ 29148 more ports
