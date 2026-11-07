@@ -1,4 +1,4 @@
-Date: Friday, 06-Nov-26 04:11:50 UTC
+Date: Saturday, 07-Nov-26 03:46:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1572,8 +1572,6 @@ Date: Friday, 06-Nov-26 04:11:50 UTC
 | [cad/apio](https://freshports.org/cad/apio) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/appcsxcad](https://freshports.org/cad/appcsxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/archimedes](https://freshports.org/cad/archimedes) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/astk-client](https://freshports.org/cad/astk-client) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [cad/astk-serveur](https://freshports.org/cad/astk-serveur) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/atlc](https://freshports.org/cad/atlc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/calculix](https://freshports.org/cad/calculix) | rsmith@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/calculix-ccx](https://freshports.org/cad/calculix-ccx) | rsmith@xs4all.nl | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2001,7 @@ Date: Friday, 06-Nov-26 04:11:50 UTC
 | [comms/remserial](https://freshports.org/comms/remserial) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rtl-sdr](https://freshports.org/comms/rtl-sdr) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/rtlbt-firmware](https://freshports.org/comms/rtlbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29148 more ports
+ 29165 more ports

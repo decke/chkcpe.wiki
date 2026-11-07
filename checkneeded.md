@@ -1,4 +1,4 @@
-Date: Friday, 06-Nov-26 04:11:50 UTC
+Date: Saturday, 07-Nov-26 03:46:56 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -14,6 +14,7 @@ Date: Friday, 06-Nov-26 04:11:50 UTC
 | [databases/py-chromadb](https://freshports.org/databases/py-chromadb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trychroma:chromadb:*:*:*:*:*:*:*:*` |
 | [databases/surrealdb](https://freshports.org/databases/surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
 | [devel/blitz](https://freshports.org/devel/blitz) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:returnfi:blitz:*:*:*:*:*:*:*:*` |
+| [devel/codeaster_devtools](https://freshports.org/devel/codeaster_devtools) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxt:devtools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
 | [devel/foundry](https://freshports.org/devel/foundry) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:foundry:*:*:*:*:*:*:*:*` |
 | [devel/go-wire](https://freshports.org/devel/go-wire) | jordan@ostreff.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squareup:wire:*:*:*:*:*:*:*:*` |
 | [devel/gopls](https://freshports.org/devel/gopls) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:golang:gopls:*:*:*:*:*:*:*:*` |
