@@ -1,4 +1,4 @@
-Date: Sunday, 08-Nov-26 03:21:50 UTC
+Date: Monday, 09-Nov-26 03:48:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -896,7 +896,6 @@ Date: Sunday, 08-Nov-26 03:21:50 UTC
 | [www/elog](https://freshports.org/www/elog) | erik@tenku.dk | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:elog_project:elog:*:*:*:*:*:*:*:*` |
 | [www/fabio](https://freshports.org/www/fabio) | stl@ossuary.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fabiolb:fabio:*:*:*:*:*:*:*:*` |
 | [www/fgallery](https://freshports.org/www/fgallery) | ehaupt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fgallery_project:fgallery:*:*:*:*:*:*:*:*` |
-| [www/filebrowser](https://freshports.org/www/filebrowser) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:filebrowser:filebrowser:*:*:*:*:*:*:*:*` |
 | [www/firefox-esr](https://freshports.org/www/firefox-esr) | gecko@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:firefox:*:*:*:*:*:*:*:*` |
 | [www/glance](https://freshports.org/www/glance) | adamw@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:glance_project:glance:*:*:*:*:*:*:*:*` `cpe:2.3:a:mirametrix:glance:*:*:*:*:*:*:*:*` `cpe:2.3:a:openstack:glance:*:*:*:*:*:*:*:*` |
 | [www/glassfish](https://freshports.org/www/glassfish) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:glassfish:*:*:*:*:*:*:*:*` |
@@ -1082,6 +1081,7 @@ Date: Sunday, 08-Nov-26 03:21:50 UTC
 | [x11/nvidia-driver](https://freshports.org/x11/nvidia-driver) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nvidia:binary_graphics_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:display_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:gpu_display_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:unix_driver:*:*:*:*:*:*:*:*` `cpe:2.3:a:nvidia:unix_graphic_driver:*:*:*:*:*:*:*:*` |
 | [x11/rio](https://freshports.org/x11/rio) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rio_project:rio:*:*:*:*:*:*:*:*` |
 | [x11/runner](https://freshports.org/x11/runner) | danfe@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:github:runner:*:*:*:*:*:*:*:*` |
+| [x11/tabby](https://freshports.org/x11/tabby) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tabby:tabby:*:*:*:*:*:*:*:*` |
 | [x11/vdesk](https://freshports.org/x11/vdesk) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:liveboxcloud:vdesk:*:*:*:*:*:*:*:*` |
 | [x11/xdm](https://freshports.org/x11/xdm) | x11@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xfree86_project:xdm:*:*:*:*:*:*:*:*` |
 | [x11/xfce4-dashboard](https://freshports.org/x11/xfce4-dashboard) | xfce@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:open-falcon:dashboard:*:*:*:*:*:*:*:*` `cpe:2.3:a:zenoss:dashboard:*:*:*:*:*:*:*:*` |
