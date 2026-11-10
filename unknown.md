@@ -1,4 +1,4 @@
-Date: Monday, 09-Nov-26 03:48:03 UTC
+Date: Tuesday, 10-Nov-26 05:24:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1754,8 +1754,15 @@ Date: Monday, 09-Nov-26 03:48:03 UTC
 | [chinese/gb2jis](https://freshports.org/chinese/gb2jis) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/gb2ps](https://freshports.org/chinese/gb2ps) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/gcin](https://freshports.org/chinese/gcin) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/gcin-anthy](https://freshports.org/chinese/gcin-anthy) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/gcin-chewing](https://freshports.org/chinese/gcin-chewing) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/gcin-gtk2](https://freshports.org/chinese/gcin-gtk2) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/gcin-gtk3](https://freshports.org/chinese/gcin-gtk3) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/gcin-gtk4](https://freshports.org/chinese/gcin-gtk4) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/gcin-guanyinma](https://freshports.org/chinese/gcin-guanyinma) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/gcin-mcbopomofo](https://freshports.org/chinese/gcin-mcbopomofo) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/gcin-qt5](https://freshports.org/chinese/gcin-qt5) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [chinese/gcin-qt6](https://freshports.org/chinese/gcin-qt6) | vanilla@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/gydict](https://freshports.org/chinese/gydict) | chihhsin@cs.nctu.edu.tw | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/hc](https://freshports.org/chinese/hc) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/ibus-array](https://freshports.org/chinese/ibus-array) | jiashiun@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1996,12 +2003,5 @@ Date: Monday, 09-Nov-26 03:48:03 UTC
 | [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qtel](https://freshports.org/comms/qtel) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/quisk](https://freshports.org/comms/quisk) | fbsd@thesoo.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/redsea](https://freshports.org/comms/redsea) | morrand276@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/remserial](https://freshports.org/comms/remserial) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rtl-sdr](https://freshports.org/comms/rtl-sdr) | martymac@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rtlbt-firmware](https://freshports.org/comms/rtlbt-firmware) | wulf@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rubygem-callsign](https://freshports.org/comms/rubygem-callsign) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/rubygem-ruby-termios](https://freshports.org/comms/rubygem-ruby-termios) | ruby@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29184 more ports
+ 29224 more ports

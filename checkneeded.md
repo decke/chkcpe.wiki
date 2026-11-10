@@ -1,4 +1,4 @@
-Date: Monday, 09-Nov-26 03:48:03 UTC
+Date: Tuesday, 10-Nov-26 05:24:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -12,6 +12,7 @@ Date: Monday, 09-Nov-26 03:48:03 UTC
 | [databases/php-redis](https://freshports.org/databases/php-redis) | wiacek.m@witia.com.pl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/proxysql](https://freshports.org/databases/proxysql) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxysql:proxysql:*:*:*:*:*:*:*:*` |
 | [databases/py-chromadb](https://freshports.org/databases/py-chromadb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trychroma:chromadb:*:*:*:*:*:*:*:*` |
+| [databases/py-surrealdb](https://freshports.org/databases/py-surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
 | [databases/surrealdb](https://freshports.org/databases/surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
 | [devel/blitz](https://freshports.org/devel/blitz) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:returnfi:blitz:*:*:*:*:*:*:*:*` |
 | [devel/codeaster_devtools](https://freshports.org/devel/codeaster_devtools) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxt:devtools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
@@ -864,6 +865,7 @@ Date: Monday, 09-Nov-26 03:48:03 UTC
 | [textproc/rubygem-elasticsearch8](https://freshports.org/textproc/rubygem-elasticsearch8) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*` `cpe:2.3:a:elasticsearch:elasticsearch:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-phone](https://freshports.org/textproc/rubygem-phone) | douglas@douglasthrift.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samsung:phone:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-prism](https://freshports.org/textproc/rubygem-prism) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nutanix:prism:*:*:*:*:*:*:*:*` `cpe:2.3:a:prismjs:prism:*:*:*:*:*:*:*:*` |
+| [textproc/rubygem-prism1](https://freshports.org/textproc/rubygem-prism1) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nutanix:prism:*:*:*:*:*:*:*:*` `cpe:2.3:a:prismjs:prism:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-rdiscount](https://freshports.org/textproc/rubygem-rdiscount) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dafoster:rdiscount:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-sassc](https://freshports.org/textproc/rubygem-sassc) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sass-lang:sassc:*:*:*:*:*:*:*:*` |
 | [textproc/rubygem-terser](https://freshports.org/textproc/rubygem-terser) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:terser:terser:*:*:*:*:*:*:*:*` |
