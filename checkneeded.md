@@ -1,4 +1,4 @@
-Date: Wednesday, 11-Nov-26 03:45:26 UTC
+Date: Thursday, 12-Nov-26 04:58:30 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -347,6 +347,7 @@ Date: Wednesday, 11-Nov-26 03:45:26 UTC
 | [math/R-cran-haven](https://freshports.org/math/R-cran-haven) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:havenweb:haven:*:*:*:*:*:*:*:*` |
 | [math/R-cran-maps](https://freshports.org/math/R-cran-maps) | eduardo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evisions:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:phoca:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:robosoft:maps:*:*:*:*:*:*:*:*` |
 | [math/R-cran-proxy](https://freshports.org/math/R-cran-proxy) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:proxy_project:proxy:*:*:*:*:*:*:*:*` |
+| [math/R-cran-ranger](https://freshports.org/math/R-cran-ranger) | longros@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:ranger:*:*:*:*:*:*:*:*` |
 | [math/R-cran-recipes](https://freshports.org/math/R-cran-recipes) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tandoor:recipes:*:*:*:*:*:*:*:*` |
 | [math/atlas](https://freshports.org/math/atlas) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:creativeitem:atlas:*:*:*:*:*:*:*:*` |
 | [math/cgal](https://freshports.org/math/cgal) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cgal:computational_geometry_algorithms_library:*:*:*:*:*:*:*:*` |
@@ -965,6 +966,7 @@ Date: Wednesday, 11-Nov-26 03:45:26 UTC
 | [www/py-daphne](https://freshports.org/www/py-daphne) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:daphne:*:*:*:*:*:*:*:*` |
 | [www/py-dash](https://freshports.org/www/py-dash) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dash_project:dash:*:*:*:*:*:*:*:*` `cpe:2.3:a:plotly:dash:*:*:*:*:*:*:*:*` |
 | [www/py-dj60-channels](https://freshports.org/www/py-dj60-channels) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |
+| [www/py-dj61-channels](https://freshports.org/www/py-dj61-channels) | kai@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:djangoproject:channels:*:*:*:*:*:*:*:*` |
 | [www/py-dropbox](https://freshports.org/www/py-dropbox) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dropbox:dropbox:*:*:*:*:*:*:*:*` |
 | [www/py-falcon](https://freshports.org/www/py-falcon) | lichray@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:crowdstrike:falcon:*:*:*:*:*:*:*:*` |
 | [www/py-feedgen](https://freshports.org/www/py-feedgen) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:feedgen_project:feedgen:*:*:*:*:*:*:*:*` |
