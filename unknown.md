@@ -1,4 +1,4 @@
-Date: Thursday, 12-Nov-26 04:58:30 UTC
+Date: Friday, 13-Nov-26 04:12:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -497,7 +497,7 @@ Date: Thursday, 12-Nov-26 04:58:30 UTC
 | [audio/ctronome](https://freshports.org/audio/ctronome) | pizzamig@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cuetools](https://freshports.org/audio/cuetools) | novel@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/cutmp3](https://freshports.org/audio/cutmp3) | matthew@matthewphillips.info | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/cyanrip](https://freshports.org/audio/cyanrip) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/cyanrip](https://freshports.org/audio/cyanrip) | daniel.engberg.lists@pyret.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/d11amp](https://freshports.org/audio/d11amp) | dettus@dettus.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/darkice](https://freshports.org/audio/darkice) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/dcd](https://freshports.org/audio/dcd) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -532,7 +532,7 @@ Date: Thursday, 12-Nov-26 04:58:30 UTC
 | [audio/eawpats](https://freshports.org/audio/eawpats) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/eawplus](https://freshports.org/audio/eawplus) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ebumeter](https://freshports.org/audio/ebumeter) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/ebur128](https://freshports.org/audio/ebur128) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/ebur128](https://freshports.org/audio/ebur128) | vishwin@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/ecasound](https://freshports.org/audio/ecasound) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/elevenlabs-cli](https://freshports.org/audio/elevenlabs-cli) | olgeni@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/elisa](https://freshports.org/audio/elisa) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -546,7 +546,7 @@ Date: Thursday, 12-Nov-26 04:58:30 UTC
 | [audio/eteroj-lv2](https://freshports.org/audio/eteroj-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/etktab](https://freshports.org/audio/etktab) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/exaile](https://freshports.org/audio/exaile) | rm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/exhale](https://freshports.org/audio/exhale) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/exhale](https://freshports.org/audio/exhale) | daniel.engberg.lists@pyret.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/faac](https://freshports.org/audio/faac) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fabla2-lv2](https://freshports.org/audio/fabla2-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fapg](https://freshports.org/audio/fapg) | m.muenz@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -588,7 +588,7 @@ Date: Thursday, 12-Nov-26 04:58:30 UTC
 | [audio/fogpad-lv2](https://freshports.org/audio/fogpad-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fomp-lv2](https://freshports.org/audio/fomp-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/foo-yc20](https://freshports.org/audio/foo-yc20) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [audio/fooyin](https://freshports.org/audio/fooyin) | diizzy@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/fooyin](https://freshports.org/audio/fooyin) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/fossmixer](https://freshports.org/audio/fossmixer) | salojan@goto10.co | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freac](https://freshports.org/audio/freac) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/freealut](https://freshports.org/audio/freealut) | oliver@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1868,6 +1868,7 @@ Date: Thursday, 12-Nov-26 04:58:30 UTC
 | [comms/bpl+](https://freshports.org/comms/bpl+) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/chirp](https://freshports.org/comms/chirp) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/conserver-com](https://freshports.org/comms/conserver-com) | philip@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/cp210x-cfg](https://freshports.org/comms/cp210x-cfg) | bugs-freebsd-org916@ketas.si.pri.ee | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cqrlog](https://freshports.org/comms/cqrlog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cubicsdr](https://freshports.org/comms/cubicsdr) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/cutecom](https://freshports.org/comms/cutecom) | makc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 12-Nov-26 04:58:30 UTC
 | [comms/qt6-sensors](https://freshports.org/comms/qt6-sensors) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/qtel](https://freshports.org/comms/qtel) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29257 more ports
+ 29269 more ports
