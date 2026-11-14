@@ -1,4 +1,4 @@
-Date: Friday, 13-Nov-26 04:12:19 UTC
+Date: Saturday, 14-Nov-26 04:16:12 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -940,7 +940,6 @@ Date: Friday, 13-Nov-26 04:12:19 UTC
 | [www/nginx-lite](https://freshports.org/www/nginx-lite) | joneum@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*` |
 | [www/nostromo](https://freshports.org/www/nostromo) | loox@e-shell.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nazgul:nostromo:*:*:*:*:*:*:*:*` |
 | [www/oauth2-proxy](https://freshports.org/www/oauth2-proxy) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*` |
-| [www/onlyoffice-documentserver](https://freshports.org/www/onlyoffice-documentserver) | fsbruva@yahoo.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:onlyoffice:document_server:*:*:*:*:*:*:*:*` |
 | [www/owncloud](https://freshports.org/www/owncloud) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:owncloud:owncloud_server:*:*:*:*:*:*:*:*` |
 | [www/p5-Amon2](https://freshports.org/www/p5-Amon2) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tokuhirom:amon2:*:*:*:*:*:*:*:*` |
 | [www/p5-Gazelle](https://freshports.org/www/p5-Gazelle) | bokutin@bokut.in | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kazeburo:gazelle:*:*:*:*:*:*:*:*` |
