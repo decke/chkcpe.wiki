@@ -1,4 +1,4 @@
-Date: Sunday, 15-Nov-26 03:54:01 UTC
+Date: Monday, 16-Nov-26 03:46:45 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -834,6 +834,7 @@ Date: Sunday, 15-Nov-26 03:54:01 UTC
 | [textproc/markdown](https://freshports.org/textproc/markdown) | miguel@gocobachi.dev | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gomarkdown:markdown:*:*:*:*:*:*:*:*` |
 | [textproc/md2roff](https://freshports.org/textproc/md2roff) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:md2roff_project:md2roff:*:*:*:*:*:*:*:*` |
 | [textproc/obsidian](https://freshports.org/textproc/obsidian) | arrowd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:obsidian:obsidian:*:*:*:*:*:*:*:*` `cpe:2.3:a:plesk:obsidian:*:*:*:*:*:*:*:*` |
+| [textproc/p5-Jq](https://freshports.org/textproc/p5-Jq) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jq_project:jq:*:*:*:*:*:*:*:*` `cpe:2.3:a:jqlang:jq:*:*:*:*:*:*:*:*` |
 | [textproc/p5-YAML](https://freshports.org/textproc/p5-YAML) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eemeli:yaml:*:*:*:*:*:*:*:*` `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
 | [textproc/p5-libxml](https://freshports.org/textproc/p5-libxml) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:xmlsoft:libxml:*:*:*:*:*:*:*:*` |
 | [textproc/pear-Symfony_Component_Yaml](https://freshports.org/textproc/pear-Symfony_Component_Yaml) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eemeli:yaml:*:*:*:*:*:*:*:*` `cpe:2.3:a:yaml_project:yaml:*:*:*:*:*:*:*:*` |
