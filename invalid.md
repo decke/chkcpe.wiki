@@ -1,4 +1,4 @@
-Date: Monday, 16-Nov-26 03:46:45 UTC
+Date: Tuesday, 17-Nov-26 05:57:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -85,7 +85,7 @@ Date: Monday, 16-Nov-26 03:46:45 UTC
 | [textproc/opensearch216](https://freshports.org/textproc/opensearch216) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.16.0:*:*:*:*:freebsd15:x64:3` |
 | [textproc/opensearch219](https://freshports.org/textproc/opensearch219) | opensearch@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:opensearch:opensearch:2.19.6:*:*:*:*:freebsd15:x64:0` |
 | [textproc/py-mistune0](https://freshports.org/textproc/py-mistune0) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mistune_project:mistune0:0.8.4:*:*:*:*:freebsd15:x64:2` |
-| [www/freenginx](https://freshports.org/www/freenginx) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.30.2:*:*:*:*:freebsd15:x64:9` |
+| [www/freenginx](https://freshports.org/www/freenginx) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.30.2:*:*:*:*:freebsd15:x64:10` |
 | [www/freenginx-acme](https://freshports.org/www/freenginx-acme) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nginx:nginx-acme:0.4.1:*:*:*:*:freebsd15:x64:9` |
 | [www/freenginx-acme-module](https://freshports.org/www/freenginx-acme-module) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:nginx_acme:0.4.2:*:*:*:*:freebsd15:x64:0` |
 | [www/freenginx-devel](https://freshports.org/www/freenginx-devel) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.31.5:*:*:*:*:freebsd15:x64:3` |

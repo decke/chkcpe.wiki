@@ -1,8 +1,9 @@
-Date: Monday, 16-Nov-26 03:46:45 UTC
+Date: Tuesday, 17-Nov-26 05:57:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/R-cran-brotli](https://freshports.org/archivers/R-cran-brotli) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
+| [archivers/deco](https://freshports.org/archivers/deco) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tp-link:deco:*:*:*:*:*:*:*:*` |
 | [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
 | [archivers/py-brotlicffi](https://freshports.org/archivers/py-brotlicffi) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:python-hyper:brotlicffi:*:*:*:*:*:*:*:*` |
 | [astro/py-astropy](https://freshports.org/astro/py-astropy) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astropy:astropy:*:*:*:*:*:*:*:*` |
@@ -46,6 +47,7 @@ Date: Monday, 16-Nov-26 03:46:45 UTC
 | [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:cocoon:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-jsonpath](https://freshports.org/devel/rubygem-jsonpath) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dchester:jsonpath:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-msgpack](https://freshports.org/devel/rubygem-msgpack) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-paint](https://freshports.org/devel/rubygem-paint) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:paint:*:*:*:*:*:*:*:*` |
 | [devel/tabulate](https://freshports.org/devel/tabulate) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samwilson:tabulate:*:*:*:*:*:*:*:*` |
 | [devel/tcl-thread](https://freshports.org/devel/tcl-thread) | tcltk@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:thread_project:thread:*:*:*:*:*:*:*:*` |
 | [devel/uv](https://freshports.org/devel/uv) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astral:uv:*:*:*:*:*:*:*:*` |
@@ -380,6 +382,7 @@ Date: Monday, 16-Nov-26 03:46:45 UTC
 | [misc/codex](https://freshports.org/misc/codex) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:codexnotes:codex:*:*:*:*:*:*:*:*` |
 | [misc/colibri](https://freshports.org/misc/colibri) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:colibriwp:colibri:*:*:*:*:*:*:*:*` |
 | [misc/comfyui](https://freshports.org/misc/comfyui) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:comfy:comfyui:*:*:*:*:*:*:*:*` |
+| [misc/deco](https://freshports.org/misc/deco) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tp-link:deco:*:*:*:*:*:*:*:*` |
 | [misc/dive](https://freshports.org/misc/dive) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openagentplatform:dive:*:*:*:*:*:*:*:*` |
 | [misc/fabric](https://freshports.org/misc/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:danielmiessler:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:microsoft:fabric:*:*:*:*:*:*:*:*` |
 | [misc/grizzly](https://freshports.org/misc/grizzly) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:eclipse:grizzly:*:*:*:*:*:*:*:*` `cpe:2.3:a:openstack:grizzly:*:*:*:*:*:*:*:*` |

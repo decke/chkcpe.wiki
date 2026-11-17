@@ -1,4 +1,4 @@
-Date: Monday, 16-Nov-26 03:46:45 UTC
+Date: Tuesday, 17-Nov-26 05:57:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -60,7 +60,6 @@ Date: Monday, 16-Nov-26 03:46:45 UTC
 | [archivers/cmdpack](https://freshports.org/archivers/cmdpack) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/dact](https://freshports.org/archivers/dact) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/deb2targz](https://freshports.org/archivers/deb2targz) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [archivers/deco](https://freshports.org/archivers/deco) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/deutex](https://freshports.org/archivers/deutex) | kai@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/draco](https://freshports.org/archivers/draco) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/extract-xiso](https://freshports.org/archivers/extract-xiso) | fuz@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2003,5 +2002,6 @@ Date: Monday, 16-Nov-26 03:46:45 UTC
 | [comms/qt6-sensors](https://freshports.org/comms/qt6-sensors) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/qtel](https://freshports.org/comms/qtel) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29286 more ports
+ 29292 more ports
