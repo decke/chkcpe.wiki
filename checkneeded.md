@@ -1,4 +1,4 @@
-Date: Tuesday, 17-Nov-26 05:57:00 UTC
+Date: Wednesday, 18-Nov-26 05:13:14 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -53,6 +53,8 @@ Date: Tuesday, 17-Nov-26 05:57:00 UTC
 | [devel/uv](https://freshports.org/devel/uv) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:astral:uv:*:*:*:*:*:*:*:*` |
 | [devel/wasmer](https://freshports.org/devel/wasmer) | kjozic@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wasmer:wasmer:*:*:*:*:*:*:*:*` |
 | [devel/woff2](https://freshports.org/devel/woff2) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:google:woff2:*:*:*:*:*:*:*:*` |
+| [devel/woodpecker](https://freshports.org/devel/woodpecker) | ahze@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:woodpecker-ci:woodpecker:*:*:*:*:*:*:*:*` |
+| [devel/woodpecker-agent](https://freshports.org/devel/woodpecker-agent) | ahze@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:woodpecker-ci:woodpecker:*:*:*:*:*:*:*:*` |
 | [devel/yajl](https://freshports.org/devel/yajl) | gregf@hugops.pw | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:yajl_project:yajl:*:*:*:*:*:*:*:*` |
 | [devel/yasm](https://freshports.org/devel/yasm) | johnson.peter@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tortall:yasm:*:*:*:*:*:*:*:*` `cpe:2.3:a:yasm_project:yasm:*:*:*:*:*:*:*:*` |
 | [devel/yyjson](https://freshports.org/devel/yyjson) | pkubaj@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ibireme:yyjson:*:*:*:*:*:*:*:*` |
@@ -928,7 +930,7 @@ Date: Tuesday, 17-Nov-26 05:57:00 UTC
 | [www/libjwt3](https://freshports.org/www/libjwt3) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:libjwt:libjwt:*:*:*:*:*:*:*:*` |
 | [www/linux-rl9-webkit2gtk3](https://freshports.org/www/linux-rl9-webkit2gtk3) | emulation@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webkitgtk:webkit2gtk3:*:*:*:*:*:*:*:*` |
 | [www/litmus](https://freshports.org/www/litmus) | pi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:linuxfoundation:litmus:*:*:*:*:*:*:*:*` |
-| [www/lychee](https://freshports.org/www/lychee) | pizzamig@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lycheeorg:lychee:*:*:*:*:*:*:*:*` |
+| [www/lychee](https://freshports.org/www/lychee) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lycheeorg:lychee:*:*:*:*:*:*:*:*` |
 | [www/lynx](https://freshports.org/www/lynx) | jharris@widomaker.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lynx_project:lynx:*:*:*:*:*:*:*:*` `cpe:2.3:a:university_of_kansas:lynx:*:*:*:*:*:*:*:*` |
 | [www/mattermost-server](https://freshports.org/www/mattermost-server) | decke@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:mattermost:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:mattermost:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:mattermost_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:server:*:*:*:*:*:*:*:*` |
 | [www/mattermost-webapp](https://freshports.org/www/mattermost-webapp) | decke@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:mattermost:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:mattermost:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:mattermost_server:*:*:*:*:*:*:*:*` `cpe:2.3:a:mattermost:server:*:*:*:*:*:*:*:*` |
