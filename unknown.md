@@ -1,4 +1,4 @@
-Date: Thursday, 19-Nov-26 05:09:48 UTC
+Date: Friday, 20-Nov-26 04:56:00 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Thursday, 19-Nov-26 05:09:48 UTC
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qtel](https://freshports.org/comms/qtel) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29316 more ports
+ 29311 more ports
