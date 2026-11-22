@@ -1,4 +1,4 @@
-Date: Saturday, 21-Nov-26 05:05:51 UTC
+Date: Sunday, 22-Nov-26 04:15:22 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -8,8 +8,8 @@ Date: Saturday, 21-Nov-26 05:05:51 UTC
 | [databases/kividb](https://freshports.org/databases/kividb) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:kividb:kividb:1.2.2:*:*:*:*:freebsd15:x64:0` |
 | [databases/linux-rl9-libtracker-sparql](https://freshports.org/databases/linux-rl9-libtracker-sparql) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:libtracker-sparql:libtracker-sparql:3.1.2:*:*:*:*:freebsd15:x64:1` |
 | [databases/mariadb-java-client](https://freshports.org/databases/mariadb-java-client) | dmayoss@gmail.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mariadb:mariadb_connector/j:3.5.11:*:*:*:*:freebsd15:x64:0` |
-| [databases/openvoxdb8](https://freshports.org/databases/openvoxdb8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:puppet:openvoxdb:8.18.0:*:*:*:*:freebsd15:x64:0` |
-| [databases/openvoxdb9](https://freshports.org/databases/openvoxdb9) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:puppet:openvoxdb:9.2.0:*:*:*:*:freebsd15:x64:0` |
+| [databases/openvoxdb8](https://freshports.org/databases/openvoxdb8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:puppet:openvoxdb:8.18.1:*:*:*:*:freebsd15:x64:0` |
+| [databases/openvoxdb9](https://freshports.org/databases/openvoxdb9) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:puppet:openvoxdb:9.2.1:*:*:*:*:freebsd15:x64:0` |
 | [databases/py-aiomcache](https://freshports.org/databases/py-aiomcache) | acm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aiomcache_project:aiomcache:0.8.2:*:*:*:*:freebsd15:x64:0` |
 | [databases/rubygem-activerecord-session_store](https://freshports.org/databases/rubygem-activerecord-session_store) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:rubyonrails:active_record_session_store:2.3.0:*:*:*:*:freebsd15:x64:0` |
 | [devel/gconf2](https://freshports.org/devel/gconf2) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnome:gconf:3.2.6:*:*:*:*:freebsd15:x64:11` |
@@ -72,9 +72,9 @@ Date: Saturday, 21-Nov-26 05:05:51 UTC
 | [sysutils/docker-cli](https://freshports.org/sysutils/docker-cli) | leafoliage@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:docker-cli:docker-cli:29.7.2:*:*:*:*:freebsd15:x64:3` |
 | [sysutils/incus-client](https://freshports.org/sysutils/incus-client) | danilo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:incus:incus:7.5.1:*:*:*:*:freebsd15:x64:3` |
 | [sysutils/kubo-go](https://freshports.org/sysutils/kubo-go) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:protocol:kubo:0.40.1:*:*:*:*:freebsd15:x64:11` |
-| [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.32.0:*:*:*:*:freebsd15:x64:0` |
-| [sysutils/openvox-agent9](https://freshports.org/sysutils/openvox-agent9) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:9.3.0:*:*:*:*:freebsd15:x64:0` |
-| [sysutils/rubygem-openfact](https://freshports.org/sysutils/rubygem-openfact) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openfact:openfact:6.2.1:*:*:*:*:freebsd15:x64:0` |
+| [sysutils/openvox-agent8](https://freshports.org/sysutils/openvox-agent8) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:8.34.0:*:*:*:*:freebsd15:x64:0` |
+| [sysutils/openvox-agent9](https://freshports.org/sysutils/openvox-agent9) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openvox-agent:openvox-agent:9.5.0:*:*:*:*:freebsd15:x64:0` |
+| [sysutils/rubygem-openfact](https://freshports.org/sysutils/rubygem-openfact) | puppet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openfact:openfact:6.2.3:*:*:*:*:freebsd15:x64:0` |
 | [textproc/lacheck](https://freshports.org/textproc/lacheck) | alven@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:tug:lacheck:1.30:*:*:*:*:freebsd15:x64:1` |
 | [textproc/languagetool](https://freshports.org/textproc/languagetool) | jrm@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:languagetool:languagetool:20261106:*:*:*:*:freebsd15:x64:0` |
 | [textproc/libxml2-python](https://freshports.org/textproc/libxml2-python) | desktop@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:xmlsoft:libxml2-python:2.15.4:*:*:*:*:freebsd15:x64:0` |
@@ -95,7 +95,7 @@ Date: Saturday, 21-Nov-26 05:05:51 UTC
 | [www/mod_subversion](https://freshports.org/www/mod_subversion) | michaelo@apache.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:apache:mod_subversion:1.15.0:*:*:*:*:freebsd15:x64:0` |
 | [www/mod_wsgi4](https://freshports.org/www/mod_wsgi4) | adrian@freebsd.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:modwsgi:mod_wsgi4:4.9.4:*:*:*:*:freebsd15:x64:0` |
 | [www/nginx-acme](https://freshports.org/www/nginx-acme) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:nginx_acme:0.4.2:*:*:*:*:freebsd15:x64:1` |
-| [www/onionshare-cli](https://freshports.org/www/onionshare-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:onionshare-cli:onionshare-cli:2.6:*:*:*:*:freebsd15:x64:4` |
+| [www/onionshare-cli](https://freshports.org/www/onionshare-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:onionshare-cli:onionshare-cli:2.7:*:*:*:*:freebsd15:x64:0` |
 | [www/openemr](https://freshports.org/www/openemr) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openemr:openemr:8.5.0:*:*:*:*:freebsd15:x64:0` |
 | [www/py-a2wsgi](https://freshports.org/www/py-a2wsgi) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:a2wsgi_project:a2wsgi:1.10.10:*:*:*:*:freebsd15:x64:0` |
 | [www/py-baize](https://freshports.org/www/py-baize) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:baize_project:baize:0.23.1:*:*:*:*:freebsd15:x64:0` |
