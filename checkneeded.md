@@ -1,4 +1,4 @@
-Date: Sunday, 22-Nov-26 04:15:22 UTC
+Date: Monday, 23-Nov-26 04:45:32 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -107,6 +107,7 @@ Date: Sunday, 22-Nov-26 04:15:22 UTC
 | [emulators/virtualbox-ose-kmod](https://freshports.org/emulators/virtualbox-ose-kmod) | vbox@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sun:virtualbox:*:*:*:*:*:*:*:*` |
 | [emulators/wine](https://freshports.org/emulators/wine) | gerald@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
 | [emulators/wine-devel](https://freshports.org/emulators/wine-devel) | monwarez@mailoo.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wine:wine:*:*:*:*:*:*:*:*` |
+| [filesystems/R-cran-watcher](https://freshports.org/filesystems/R-cran-watcher) | tota@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:watcher_project:watcher:*:*:*:*:*:*:*:*` |
 | [filesystems/davfs2](https://freshports.org/filesystems/davfs2) | ali.abdallah@suse.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:werner_baumann:davfs2:*:*:*:*:*:*:*:*` |
 | [filesystems/p5-Fuse](https://freshports.org/filesystems/p5-Fuse) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:debian:fuse:*:*:*:*:*:*:*:*` `cpe:2.3:a:fuse_project:fuse:*:*:*:*:*:*:*:*` `cpe:2.3:a:redhat:fuse:*:*:*:*:*:*:*:*` |
 | [finance/fabric](https://freshports.org/finance/fabric) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:axiomthemes:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:danielmiessler:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:fabfile:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperledger:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:linuxfoundation:fabric:*:*:*:*:*:*:*:*` `cpe:2.3:a:microsoft:fabric:*:*:*:*:*:*:*:*` |
