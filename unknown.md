@@ -1,4 +1,4 @@
-Date: Monday, 23-Nov-26 04:45:33 UTC
+Date: Tuesday, 24-Nov-26 07:38:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1065,6 +1065,7 @@ Date: Monday, 23-Nov-26 04:45:33 UTC
 | [audio/sonivox](https://freshports.org/audio/sonivox) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sonivox-eas](https://freshports.org/audio/sonivox-eas) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sorcer-lv2](https://freshports.org/audio/sorcer-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/sound-firmware-cirrus](https://freshports.org/audio/sound-firmware-cirrus) | olivier@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/sound-juicer](https://freshports.org/audio/sound-juicer) | gnome@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/soundgrab](https://freshports.org/audio/soundgrab) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/soundtracker](https://freshports.org/audio/soundtracker) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1651,6 +1652,7 @@ Date: Monday, 23-Nov-26 04:45:33 UTC
 | [cad/pcb-rnd](https://freshports.org/cad/pcb-rnd) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pdnmesh](https://freshports.org/cad/pdnmesh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-amaranth](https://freshports.org/cad/py-amaranth) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-cascadio](https://freshports.org/cad/py-cascadio) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cocotb](https://freshports.org/cad/py-cocotb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-csxcad](https://freshports.org/cad/py-csxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-edalize](https://freshports.org/cad/py-edalize) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1732,7 +1734,6 @@ Date: Monday, 23-Nov-26 04:45:33 UTC
 | [chinese/cnprint](https://freshports.org/chinese/cnprint) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/dictd-database](https://freshports.org/chinese/dictd-database) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/elffont](https://freshports.org/chinese/elffont) | lwhsu@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [chinese/fandol](https://freshports.org/chinese/fandol) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx](https://freshports.org/chinese/fcitx) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-chewing](https://freshports.org/chinese/fcitx-chewing) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [chinese/fcitx-cloudpinyin](https://freshports.org/chinese/fcitx-cloudpinyin) | lichray@gmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Monday, 23-Nov-26 04:45:33 UTC
 | [comms/qt6-sensors](https://freshports.org/comms/qt6-sensors) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/qtel](https://freshports.org/comms/qtel) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29340 more ports
+ 29341 more ports

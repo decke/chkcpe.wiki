@@ -1,4 +1,4 @@
-Date: Monday, 23-Nov-26 04:45:32 UTC
+Date: Tuesday, 24-Nov-26 07:38:57 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -44,6 +44,7 @@ Date: Monday, 23-Nov-26 04:45:32 UTC
 | [devel/py-ply](https://freshports.org/devel/py-ply) | dbaio@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dabeaz:ply:*:*:*:*:*:*:*:*` |
 | [devel/py-tabulate](https://freshports.org/devel/py-tabulate) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:samwilson:tabulate:*:*:*:*:*:*:*:*` |
 | [devel/quill](https://freshports.org/devel/quill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:slab:quill:*:*:*:*:*:*:*:*` |
+| [devel/rubygem-azure_key_vault](https://freshports.org/devel/rubygem-azure_key_vault) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:azure_key_vault:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-cocoon](https://freshports.org/devel/rubygem-cocoon) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:cocoon:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-commander](https://freshports.org/devel/rubygem-commander) | ruby@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tj:commander:*:*:*:*:*:*:*:*` |
 | [devel/rubygem-git-gitlab](https://freshports.org/devel/rubygem-git-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cygwin:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:git_project:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:gitforwindows:git:*:*:*:*:*:*:*:*` `cpe:2.3:a:jenkins:git:*:*:*:*:*:*:*:*` |
