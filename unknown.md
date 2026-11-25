@@ -1,4 +1,4 @@
-Date: Tuesday, 24-Nov-26 07:38:57 UTC
+Date: Wednesday, 25-Nov-26 06:21:59 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Tuesday, 24-Nov-26 07:38:57 UTC
 | [comms/qt6-serialbus](https://freshports.org/comms/qt6-serialbus) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/qt6-serialport](https://freshports.org/comms/qt6-serialport) | kde@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29341 more ports
+ 29342 more ports
