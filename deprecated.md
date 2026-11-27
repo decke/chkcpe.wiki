@@ -1,4 +1,4 @@
-Date: Thursday, 26-Nov-26 06:06:12 UTC
+Date: Friday, 27-Nov-26 05:59:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -6,6 +6,7 @@ Date: Thursday, 26-Nov-26 06:06:12 UTC
 | [devel/mercurial](https://freshports.org/devel/mercurial) | python@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/ncurses](https://freshports.org/devel/ncurses) | bofh@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [devel/rubygem-jmespath](https://freshports.org/devel/rubygem-jmespath) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [dns/libidn2](https://freshports.org/dns/libidn2) | sunpoet@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [graphics/tesseract](https://freshports.org/graphics/tesseract) | pkubaj@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/rabbitmq](https://freshports.org/net/rabbitmq) | erlang@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |

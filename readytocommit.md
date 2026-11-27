@@ -1,4 +1,4 @@
-Date: Thursday, 26-Nov-26 06:06:12 UTC
+Date: Friday, 27-Nov-26 05:59:26 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -14,7 +14,6 @@ Date: Thursday, 26-Nov-26 06:06:12 UTC
 | [databases/qt5-sqldrivers-sqlite2](https://freshports.org/databases/qt5-sqldrivers-sqlite2) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-sqlite3](https://freshports.org/databases/qt5-sqldrivers-sqlite3) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` |
 | [databases/qt5-sqldrivers-tds](https://freshports.org/databases/qt5-sqldrivers-tds) | kde@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*` |
-| [devel/boost-libs](https://freshports.org/devel/boost-libs) | office@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:boost:boost:*:*:*:*:*:*:*:*` |
 | [x11/linux-nvidia-libs](https://freshports.org/x11/linux-nvidia-libs) | x11@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` |
 | [x11/linux-nvidia-libs-304](https://freshports.org/x11/linux-nvidia-libs-304) | x11@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` |
 | [x11/linux-nvidia-libs-340](https://freshports.org/x11/linux-nvidia-libs-340) | x11@FreeBSD.org | ![readytocommit](https://img.shields.io/badge/readytocommit-orange) | `cpe:2.3:a:nvidia:gpu_driver:*:*:*:*:*:*:*:*` |
