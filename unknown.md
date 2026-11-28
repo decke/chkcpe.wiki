@@ -1,4 +1,4 @@
-Date: Friday, 27-Nov-26 14:20:24 UTC
+Date: Saturday, 28-Nov-26 05:32:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Friday, 27-Nov-26 14:20:24 UTC
 | [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/serialoverip](https://freshports.org/comms/serialoverip) | portmaster@BSDforge.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29052 more ports
+ 29055 more ports

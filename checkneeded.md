@@ -1,4 +1,4 @@
-Date: Friday, 27-Nov-26 14:20:24 UTC
+Date: Saturday, 28-Nov-26 05:32:10 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -518,6 +518,7 @@ Date: Friday, 27-Nov-26 14:20:24 UTC
 | [security/py-utls](https://freshports.org/security/py-utls) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:refraction-networking:utls:*:*:*:*:*:*:*:*` |
 | [security/rubygem-brakeman](https://freshports.org/security/rubygem-brakeman) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:brakeman:*:*:*:*:*:*:*:*` |
 | [security/rubygem-gpgme](https://freshports.org/security/rubygem-gpgme) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gpgme_project:gpgme:*:*:*:*:*:*:*:*` |
+| [security/rubygem-gpgme-gitlab](https://freshports.org/security/rubygem-gpgme-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gnu:gpgme:*:*:*:*:*:*:*:*` `cpe:2.3:a:gnupg:gpgme:*:*:*:*:*:*:*:*` `cpe:2.3:a:gpgme_project:gpgme:*:*:*:*:*:*:*:*` |
 | [security/rubygem-vault](https://freshports.org/security/rubygem-vault) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:autodesk:vault:*:*:*:*:*:*:*:*` `cpe:2.3:a:hyperspheretech:vault:*:*:*:*:*:*:*:*` |
 | [security/shibboleth-idp](https://freshports.org/security/shibboleth-idp) | zi@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shibboleth_project:shibboleth:*:*:*:*:*:*:*:*` |
 | [security/snort](https://freshports.org/security/snort) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:martin_roesch:snort:*:*:*:*:*:*:*:*` `cpe:2.3:a:sourcefire:snort:*:*:*:*:*:*:*:*` |
