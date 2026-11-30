@@ -1,4 +1,4 @@
-Date: Sunday, 29-Nov-26 04:58:03 UTC
+Date: Monday, 30-Nov-26 05:10:24 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Sunday, 29-Nov-26 04:58:03 UTC
 | [comms/sdrangel](https://freshports.org/comms/sdrangel) | res2500@ukr.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/ser2net](https://freshports.org/comms/ser2net) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29060 more ports
+ 29061 more ports
