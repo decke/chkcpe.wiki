@@ -1,9 +1,10 @@
-Date: Monday, 30-Nov-26 05:10:24 UTC
+Date: Tuesday, 01-Dec-26 13:01:16 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/R-cran-brotli](https://freshports.org/archivers/R-cran-brotli) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
 | [archivers/deco](https://freshports.org/archivers/deco) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tp-link:deco:*:*:*:*:*:*:*:*` |
+| [archivers/miniz](https://freshports.org/archivers/miniz) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniz_project:miniz:*:*:*:*:*:*:*:*` |
 | [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
 | [databases/php-redis](https://freshports.org/databases/php-redis) | wiacek.m@witia.com.pl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
@@ -106,7 +107,6 @@ Date: Monday, 30-Nov-26 05:10:24 UTC
 | [games/lbreakout2](https://freshports.org/games/lbreakout2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lgames:lbreakout2:*:*:*:*:*:*:*:*` |
 | [games/libretro-play](https://freshports.org/games/libretro-play) | rozhuk.im@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pimax:play:*:*:*:*:*:*:*:*` |
 | [games/moonlight-qt](https://freshports.org/games/moonlight-qt) | lisp_25689@163.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:moonlight-stream:moonlight:*:*:*:*:*:*:*:*` |
-| [games/openclaw](https://freshports.org/games/openclaw) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:openclaw:openclaw:*:*:*:*:*:*:*:*` |
 | [games/pioneers](https://freshports.org/games/pioneers) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pioneers:pioneers:*:*:*:*:*:*:*:*` |
 | [games/quake-maps](https://freshports.org/games/quake-maps) | vvd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evisions:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:phoca:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:robosoft:maps:*:*:*:*:*:*:*:*` |
 | [games/sgt-puzzles](https://freshports.org/games/sgt-puzzles) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:themerex:puzzles:*:*:*:*:*:*:*:*` |
