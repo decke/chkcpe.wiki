@@ -1,4 +1,4 @@
-Date: Tuesday, 01-Dec-26 13:01:16 UTC
+Date: Wednesday, 02-Dec-26 19:15:29 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -712,7 +712,6 @@ Date: Tuesday, 01-Dec-26 13:01:16 UTC
 | [www/py-pecan](https://freshports.org/www/py-pecan) | wjw@digiware.nl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pecanproject:pecan:*:*:*:*:*:*:*:*` |
 | [www/py-playwright](https://freshports.org/www/py-playwright) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:playwright:*:*:*:*:*:*:*:*` |
 | [www/py-pyramid](https://freshports.org/www/py-pyramid) | jun-g@daemonfreaks.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:agendaless:pyramid:*:*:*:*:*:*:*:*` |
-| [www/py-recaptcha](https://freshports.org/www/py-recaptcha) | philip@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:recaptcha_project:recaptcha:*:*:*:*:*:*:*:*` |
 | [www/py-rollbar](https://freshports.org/www/py-rollbar) | python@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rollbar:rollbar:*:*:*:*:*:*:*:*` |
 | [www/py-selenium](https://freshports.org/www/py-selenium) | douglas@douglasthrift.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:selenium:selenium:*:*:*:*:*:*:*:*` |
 | [www/py-twill](https://freshports.org/www/py-twill) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:area17:twill:*:*:*:*:*:*:*:*` |
