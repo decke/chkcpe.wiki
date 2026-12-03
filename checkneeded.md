@@ -1,4 +1,4 @@
-Date: Wednesday, 02-Dec-26 19:15:29 UTC
+Date: Thursday, 03-Dec-26 23:01:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -452,6 +452,7 @@ Date: Wednesday, 02-Dec-26 19:15:29 UTC
 | [print/publisher-devel](https://freshports.org/print/publisher-devel) | misterd@renderdata.pro | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:publisher:*:*:*:*:*:*:*:*` |
 | [print/py-fpdf](https://freshports.org/print/py-fpdf) | fabianosidler@swissonline.ch | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:fpdf:fpdf:*:*:*:*:*:*:*:*` |
 | [print/py-pypdf](https://freshports.org/print/py-pypdf) | wen@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:py-pdf:pypdf:*:*:*:*:*:*:*:*` |
+| [print/py-qt6-pdf](https://freshports.org/print/py-qt6-pdf) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:pdf:*:*:*:*:*:*:*:*` |
 | [print/qt6-pdf](https://freshports.org/print/qt6-pdf) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:pdf:*:*:*:*:*:*:*:*` |
 | [print/tex-formats](https://freshports.org/print/tex-formats) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:irfanview:formats:*:*:*:*:*:*:*:*` |
 | [print/tex-luatex](https://freshports.org/print/tex-luatex) | tex@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:luatex_project:luatex:*:*:*:*:*:*:*:*` |

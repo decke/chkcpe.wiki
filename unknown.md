@@ -1,4 +1,4 @@
-Date: Wednesday, 02-Dec-26 19:15:29 UTC
+Date: Thursday, 03-Dec-26 23:01:09 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Wednesday, 02-Dec-26 19:15:29 UTC
 | [comms/soapyplutosdr](https://freshports.org/comms/soapyplutosdr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/soapyredpitaya](https://freshports.org/comms/soapyredpitaya) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28990 more ports
+ 28992 more ports
