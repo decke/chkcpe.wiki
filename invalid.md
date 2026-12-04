@@ -1,4 +1,4 @@
-Date: Thursday, 03-Dec-26 23:01:09 UTC
+Date: Friday, 04-Dec-26 12:08:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -85,7 +85,7 @@ Date: Thursday, 03-Dec-26 23:01:09 UTC
 | [textproc/py-mistune0](https://freshports.org/textproc/py-mistune0) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mistune_project:mistune0:0.8.4:*:*:*:*:freebsd15:*:3` |
 | [www/freenginx](https://freshports.org/www/freenginx) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.30.3:*:*:*:*:freebsd15:x64:5` |
 | [www/freenginx-acme](https://freshports.org/www/freenginx-acme) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:nginx:nginx-acme:0.4.2:*:*:*:*:freebsd15:x64:*` |
-| [www/freenginx-acme-module](https://freshports.org/www/freenginx-acme-module) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:nginx_acme:0.4.2:*:*:*:*:freebsd15:x64:1` |
+| [www/freenginx-acme-module](https://freshports.org/www/freenginx-acme-module) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:nginx_acme:0.4.2:*:*:*:*:freebsd15:x64:2` |
 | [www/freenginx-devel](https://freshports.org/www/freenginx-devel) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:freenginx:freenginx:1.31.6:*:*:*:*:freebsd15:x64:*` |
 | [www/librewolf](https://freshports.org/www/librewolf) | freebsd@sysctl.cz | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mozilla:librewolf:161.0:*:*:*:*:freebsd15:x64:*` |
 | [www/linkwarden](https://freshports.org/www/linkwarden) | feld@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:linkwarden:linkwarden:2.17.0:*:*:*:*:freebsd15:x64:1` |

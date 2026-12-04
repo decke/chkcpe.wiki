@@ -1,4 +1,4 @@
-Date: Thursday, 03-Dec-26 23:01:09 UTC
+Date: Friday, 04-Dec-26 12:08:19 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -322,6 +322,9 @@ Date: Thursday, 03-Dec-26 23:01:09 UTC
 | [misc/py-mixpanel](https://freshports.org/misc/py-mixpanel) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mixpanel_project:mixpanel:*:*:*:*:*:*:*:*` |
 | [misc/py-ollama](https://freshports.org/misc/py-ollama) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ollama:ollama:*:*:*:*:*:*:*:*` |
 | [misc/py-posthog](https://freshports.org/misc/py-posthog) | atanubiswas484@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:posthog:posthog:*:*:*:*:*:*:*:*` |
+| [misc/rubygem-dotenv](https://freshports.org/misc/rubygem-dotenv) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dotenvx:dotenv:*:*:*:*:*:*:*:*` |
+| [misc/rubygem-dotenv-gitlab](https://freshports.org/misc/rubygem-dotenv-gitlab) | mfechner@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dotenvx:dotenv:*:*:*:*:*:*:*:*` |
+| [misc/rubygem-dotenv2](https://freshports.org/misc/rubygem-dotenv2) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dotenvx:dotenv:*:*:*:*:*:*:*:*` |
 | [misc/silicon](https://freshports.org/misc/silicon) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:silicon_project:silicon:*:*:*:*:*:*:*:*` |
 | [misc/team](https://freshports.org/misc/team) | joerg@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:wpwax:team:*:*:*:*:*:*:*:*` |
 | [misc/thefuck](https://freshports.org/misc/thefuck) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:the_fuck_project:the_fuck:*:*:*:*:*:*:*:*` |
