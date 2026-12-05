@@ -1,4 +1,4 @@
-Date: Friday, 04-Dec-26 12:08:19 UTC
+Date: Saturday, 05-Dec-26 05:19:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1064,6 +1064,7 @@ Date: Friday, 04-Dec-26 12:08:19 UTC
 | [audio/spectmorph](https://freshports.org/audio/spectmorph) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spectrogram](https://freshports.org/audio/spectrogram) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/speech-denoiser-lv2](https://freshports.org/audio/speech-denoiser-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/speech_tools](https://freshports.org/audio/speech_tools) | ports@virtual-estates.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/speexdsp](https://freshports.org/audio/speexdsp) | multimedia@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spek](https://freshports.org/audio/spek) | alexander@kojevnikov.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/spiralloops](https://freshports.org/audio/spiralloops) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 04-Dec-26 12:08:19 UTC
 | [comms/soapyairspy](https://freshports.org/comms/soapyairspy) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/soapybladerf](https://freshports.org/comms/soapybladerf) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/soapyplutosdr](https://freshports.org/comms/soapyplutosdr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/soapyredpitaya](https://freshports.org/comms/soapyredpitaya) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  29011 more ports
