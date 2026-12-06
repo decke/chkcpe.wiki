@@ -1,4 +1,4 @@
-Date: Saturday, 05-Dec-26 05:19:15 UTC
+Date: Sunday, 06-Dec-26 04:52:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 05-Dec-26 05:19:15 UTC
 | [comms/soapybladerf](https://freshports.org/comms/soapybladerf) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/soapyplutosdr](https://freshports.org/comms/soapyplutosdr) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 29011 more ports
+ 29013 more ports

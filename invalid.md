@@ -1,8 +1,8 @@
-Date: Saturday, 05-Dec-26 05:19:15 UTC
+Date: Sunday, 06-Dec-26 04:52:17 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
-| [archivers/lzma](https://freshports.org/archivers/lzma) | fuz@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:7-zip:lzma:26.05:*:*:*:*:freebsd15:x64:1` |
+| [archivers/lzma](https://freshports.org/archivers/lzma) | fuz@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:7-zip:lzma:26.06:*:*:*:*:freebsd15:x64:*` |
 | [chinese/bitchx](https://freshports.org/chinese/bitchx) | danfe@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitchx:bitchx:1.2.1:*:*:*:*:freebsd15:x64:5` |
 | [databases/keydb](https://freshports.org/databases/keydb) | zi@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:keydb:keydb:6.3.4:*:*:*:*:freebsd15:x64:3` |
 | [databases/kividb](https://freshports.org/databases/kividb) | osa@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:kividb:kividb:1.2.2:*:*:*:*:freebsd15:x64:1` |
