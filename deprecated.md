@@ -1,4 +1,4 @@
-Date: Tuesday, 08-Dec-26 09:08:39 UTC
+Date: Wednesday, 09-Dec-26 08:44:25 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -11,4 +11,5 @@ Date: Tuesday, 08-Dec-26 09:08:39 UTC
 | [japanese/w3m-img](https://freshports.org/japanese/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [net/rabbitmq](https://freshports.org/net/rabbitmq) | erlang@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [textproc/xstream](https://freshports.org/textproc/xstream) | ale@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
+| [www/angie-module-njs](https://freshports.org/www/angie-module-njs) | sko@rostwald.de | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
 | [www/w3m-img](https://freshports.org/www/w3m-img) | nobutaka@FreeBSD.org | ![deprecated](https://img.shields.io/badge/deprecated-red) |  |
