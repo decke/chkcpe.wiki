@@ -1,4 +1,4 @@
-Date: Wednesday, 09-Dec-26 08:44:25 UTC
+Date: Thursday, 10-Dec-26 12:17:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -7,6 +7,7 @@ Date: Wednesday, 09-Dec-26 08:44:25 UTC
 | [archivers/miniz](https://freshports.org/archivers/miniz) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniz_project:miniz:*:*:*:*:*:*:*:*` |
 | [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
+| [databases/php-memcache](https://freshports.org/databases/php-memcache) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcache_project:memcache:*:*:*:*:*:*:*:*` |
 | [databases/php-redis](https://freshports.org/databases/php-redis) | wiacek.m@witia.com.pl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-surrealdb](https://freshports.org/databases/py-surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
 | [devel/blitz](https://freshports.org/devel/blitz) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:returnfi:blitz:*:*:*:*:*:*:*:*` |
