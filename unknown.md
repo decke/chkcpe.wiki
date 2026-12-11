@@ -1,4 +1,4 @@
-Date: Thursday, 10-Dec-26 12:17:07 UTC
+Date: Friday, 11-Dec-26 12:54:36 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -65,6 +65,7 @@ Date: Thursday, 10-Dec-26 12:17:07 UTC
 | [archivers/grzip](https://freshports.org/archivers/grzip) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/gzip-hpp](https://freshports.org/archivers/gzip-hpp) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/gzrecover](https://freshports.org/archivers/gzrecover) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/ha](https://freshports.org/archivers/ha) | ak@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/hlextract](https://freshports.org/archivers/hlextract) | kpedersen@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/innoextract](https://freshports.org/archivers/innoextract) | eduardo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/javatar](https://freshports.org/archivers/javatar) | ale@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1880,7 +1881,7 @@ Date: Thursday, 10-Dec-26 12:17:07 UTC
 | [comms/java-simple-serial-connector](https://freshports.org/comms/java-simple-serial-connector) | kevans@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/kermit](https://freshports.org/comms/kermit) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/klog](https://freshports.org/comms/klog) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/libdc](https://freshports.org/comms/libdc) | romain@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/libdc](https://freshports.org/comms/libdc) | ehaupt@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfap](https://freshports.org/comms/libfap) | akh@nobugware.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfec](https://freshports.org/comms/libfec) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/libfobos](https://freshports.org/comms/libfobos) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Thursday, 10-Dec-26 12:17:07 UTC
 | [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uhd](https://freshports.org/comms/uhd) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uird](https://freshports.org/comms/uird) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/ujprog](https://freshports.org/comms/ujprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28322 more ports
+ 28326 more ports
