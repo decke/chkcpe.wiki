@@ -1,4 +1,4 @@
-Date: Saturday, 12-Dec-26 13:12:01 UTC
+Date: Sunday, 13-Dec-26 10:50:20 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -2004,4 +2004,4 @@ Date: Saturday, 12-Dec-26 13:12:01 UTC
 | [comms/uhd](https://freshports.org/comms/uhd) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uird](https://freshports.org/comms/uird) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28330 more ports
+ 28336 more ports
