@@ -1,4 +1,4 @@
-Date: Sunday, 13-Dec-26 10:50:20 UTC
+Date: Monday, 14-Dec-26 11:45:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -454,6 +454,7 @@ Date: Sunday, 13-Dec-26 10:50:20 UTC
 | [audio/beets](https://freshports.org/audio/beets) | leonhard@wachutka.eu | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bespokesynth](https://freshports.org/audio/bespokesynth) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bharvestr-lv2](https://freshports.org/audio/bharvestr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [audio/birdnet-go](https://freshports.org/audio/birdnet-go) | ahze@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bjumblr-lv2](https://freshports.org/audio/bjumblr-lv2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/bliss](https://freshports.org/audio/bliss) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [audio/blop](https://freshports.org/audio/blop) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1839,6 +1840,7 @@ Date: Sunday, 13-Dec-26 10:50:20 UTC
 | [comms/cwstudio](https://freshports.org/comms/cwstudio) | luqqe@users.sourceforge.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/dcf77pi](https://freshports.org/comms/dcf77pi) | rene@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/deforaos-phone](https://freshports.org/comms/deforaos-phone) | khorben@defora.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [comms/dfu-buddy](https://freshports.org/comms/dfu-buddy) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/dfu-programmer](https://freshports.org/comms/dfu-programmer) | raphael.ob@protonmail.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/dfu-util](https://freshports.org/comms/dfu-util) | bofh@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/digiham](https://freshports.org/comms/digiham) | vvelox@vvelox.net | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2001,7 +2003,5 @@ Date: Sunday, 13-Dec-26 10:50:20 UTC
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uhd](https://freshports.org/comms/uhd) | mr@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uird](https://freshports.org/comms/uird) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28336 more ports
+ 28343 more ports

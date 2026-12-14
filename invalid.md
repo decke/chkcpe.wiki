@@ -1,4 +1,4 @@
-Date: Sunday, 13-Dec-26 10:50:20 UTC
+Date: Monday, 14-Dec-26 11:45:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -21,7 +21,7 @@ Date: Sunday, 13-Dec-26 10:50:20 UTC
 | [devel/linux-rl9-lld](https://freshports.org/devel/linux-rl9-lld) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lld:lld:22.1.8:*:*:*:*:freebsd15:x64:1` |
 | [devel/linux-rl9-lldb](https://freshports.org/devel/linux-rl9-lldb) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:lldb:lldb:22.1.8:*:*:*:*:freebsd15:x64:1` |
 | [devel/llvm-apple](https://freshports.org/devel/llvm-apple) | rpaulo@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:llvm-apple:llvm-apple:6.4.3:*:*:*:*:freebsd15:x64:*` |
-| [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:26.08.3:*:*:*:*:freebsd15:x64:1` |
+| [devel/massif-visualizer](https://freshports.org/devel/massif-visualizer) | kde@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:massif-visualizer:massif-visualizer:26.12.0:*:*:*:*:freebsd15:x64:*` |
 | [devel/opentelemetry-cpp](https://freshports.org/devel/opentelemetry-cpp) | sunpoet@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:cncf:opentelemetry-cpp:1.30.0:*:*:*:*:freebsd15:x64:2` |
 | [devel/py-looseversion](https://freshports.org/devel/py-looseversion) | krion@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:looseversion:looseversion:1.3.0:*:*:*:*:freebsd15:*:1` |
 | [devel/py-pydantic-settings](https://freshports.org/devel/py-pydantic-settings) | yuri@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:pydantic_project:pydantic-settings:2.16.3:*:*:*:*:freebsd15:*:1` |
@@ -50,8 +50,8 @@ Date: Sunday, 13-Dec-26 10:50:20 UTC
 | [lang/elixir-devel](https://freshports.org/lang/elixir-devel) | erlang@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:elixir-lang:elixir:1.20.5:*:*:*:*:freebsd15:*:1` |
 | [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd15:*:4` |
 | [math/py-hypernetx](https://freshports.org/math/py-hypernetx) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:hypernetx:hypernetx:2.4.3:*:*:*:*:freebsd15:*:1` |
-| [misc/goose-cli](https://freshports.org/misc/goose-cli) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aaif-goose:goose:1.62.0:*:*:*:*:freebsd15:x64:*` |
-| [misc/pi-coding-agent](https://freshports.org/misc/pi-coding-agent) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:earendil-works:pi:1.8.0:*:*:*:*:freebsd15:*:*` |
+| [misc/goose-cli](https://freshports.org/misc/goose-cli) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aaif-goose:goose:1.63.0:*:*:*:*:freebsd15:x64:*` |
+| [misc/pi-coding-agent](https://freshports.org/misc/pi-coding-agent) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:earendil-works:pi:1.10.0:*:*:*:*:freebsd15:*:*` |
 | [net-mgmt/alertmanager](https://freshports.org/net-mgmt/alertmanager) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:alertmanager:alertmanager:0.34.1:*:*:*:*:freebsd15:x64:4` |
 | [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd15:x64:27` |
 | [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd15:x64:27` |

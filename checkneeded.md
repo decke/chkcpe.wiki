@@ -1,4 +1,4 @@
-Date: Sunday, 13-Dec-26 10:50:20 UTC
+Date: Monday, 14-Dec-26 11:45:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -474,7 +474,7 @@ Date: Sunday, 13-Dec-26 10:50:20 UTC
 | [sysutils/kcron](https://freshports.org/sysutils/kcron) | kde@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kde:kcron:*:*:*:*:*:*:*:*` |
 | [sysutils/kubectl](https://freshports.org/sysutils/kubectl) | danilo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*` |
 | [sysutils/libdnf](https://freshports.org/sysutils/libdnf) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rpm:libdnf:*:*:*:*:*:*:*:*` |
-| [sysutils/libudisks](https://freshports.org/sysutils/libudisks) | pauamma@gundo.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:udisks_project:udisks:*:*:*:*:*:*:*:*` |
+| [sysutils/libudisks](https://freshports.org/sysutils/libudisks) | pauamma@chezdork.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:udisks_project:udisks:*:*:*:*:*:*:*:*` |
 | [sysutils/monit](https://freshports.org/sysutils/monit) | martinp@tildeslash.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tildeslash:monit:*:*:*:*:*:*:*:*` |
 | [sysutils/nitro](https://freshports.org/sysutils/nitro) | jsmith@resonatingmedia.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nitro:nitro:*:*:*:*:*:*:*:*` |
 | [sysutils/p5-OpenTelemetry](https://freshports.org/sysutils/p5-OpenTelemetry) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:jenkins:opentelemetry:*:*:*:*:*:*:*:*` `cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:*:*:*` |
