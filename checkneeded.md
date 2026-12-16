@@ -1,4 +1,4 @@
-Date: Tuesday, 15-Dec-26 17:41:16 UTC
+Date: Wednesday, 16-Dec-26 10:47:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -459,6 +459,7 @@ Date: Tuesday, 15-Dec-26 17:41:16 UTC
 | [sysutils/async](https://freshports.org/sysutils/async) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:async_project:async:*:*:*:*:*:*:*:*` |
 | [sysutils/bacula13-docs](https://freshports.org/sysutils/bacula13-docs) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bacula:bacula:*:*:*:*:*:*:*:*` |
 | [sysutils/bacula15-docs](https://freshports.org/sysutils/bacula15-docs) | dvl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:bacula:bacula:*:*:*:*:*:*:*:*` |
+| [sysutils/beszel](https://freshports.org/sysutils/beszel) | freebsd@hackacad.net | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:beszel:beszel:*:*:*:*:*:*:*:*` |
 | [sysutils/busybox](https://freshports.org/sysutils/busybox) | samm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:rob_landley:busybox:*:*:*:*:*:*:*:*` |
 | [sysutils/cdrdao](https://freshports.org/sysutils/cdrdao) | jhale@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andreas_mueller:cdrdao:*:*:*:*:*:*:*:*` |
 | [sysutils/cdrtools](https://freshports.org/sysutils/cdrtools) | fuz@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:cdrtools:cdrtools:*:*:*:*:*:*:*:*` |

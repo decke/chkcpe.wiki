@@ -1,4 +1,4 @@
-Date: Tuesday, 15-Dec-26 17:41:16 UTC
+Date: Wednesday, 16-Dec-26 10:47:07 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -353,7 +353,7 @@ Date: Tuesday, 15-Dec-26 17:41:16 UTC
 | [astro/py-pykep](https://freshports.org/astro/py-pykep) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pymeeus](https://freshports.org/astro/py-pymeeus) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pymetar](https://freshports.org/astro/py-pymetar) | sunpoet@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [astro/py-pysofa](https://freshports.org/astro/py-pysofa) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [astro/py-pysofa2](https://freshports.org/astro/py-pysofa2) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pysolar](https://freshports.org/astro/py-pysolar) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pytest-astropy](https://freshports.org/astro/py-pytest-astropy) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [astro/py-pytest-astropy-header](https://freshports.org/astro/py-pytest-astropy-header) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2004,4 +2004,4 @@ Date: Tuesday, 15-Dec-26 17:41:16 UTC
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28349 more ports
+ 28353 more ports
