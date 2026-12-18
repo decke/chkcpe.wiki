@@ -1,4 +1,4 @@
-Date: Thursday, 17-Dec-26 04:01:35 UTC
+Date: Friday, 18-Dec-26 03:25:28 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -11,6 +11,7 @@ Date: Thursday, 17-Dec-26 04:01:35 UTC
 | [databases/php-redis](https://freshports.org/databases/php-redis) | wiacek.m@witia.com.pl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-surrealdb](https://freshports.org/databases/py-surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
 | [devel/blitz](https://freshports.org/devel/blitz) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:returnfi:blitz:*:*:*:*:*:*:*:*` |
+| [devel/bunyan](https://freshports.org/devel/bunyan) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trentm:bunyan:*:*:*:*:*:*:*:*` |
 | [devel/chai](https://freshports.org/devel/chai) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chaijs:chai:*:*:*:*:*:*:*:*` |
 | [devel/codeaster_devtools](https://freshports.org/devel/codeaster_devtools) | thierry@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:nuxt:devtools:*:*:*:*:*:*:*:*` `cpe:2.3:a:vuejs:devtools:*:*:*:*:*:*:*:*` |
 | [devel/dlib](https://freshports.org/devel/dlib) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dlib:dlib:*:*:*:*:*:*:*:*` |
