@@ -1,4 +1,4 @@
-Date: Friday, 18-Dec-26 03:25:28 UTC
+Date: Saturday, 19-Dec-26 03:22:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -189,6 +189,7 @@ Date: Friday, 18-Dec-26 03:25:28 UTC
 | [archivers/py-pyppmd](https://freshports.org/archivers/py-pyppmd) | matthew@wener.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-python-lhafile](https://freshports.org/archivers/py-python-lhafile) | cs@innolan.dk | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-python-lzo](https://freshports.org/archivers/py-python-lzo) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [archivers/py-python-neo-lzf](https://freshports.org/archivers/py-python-neo-lzf) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-python-rpm-packaging](https://freshports.org/archivers/py-python-rpm-packaging) | rodrigo@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-pyunpack](https://freshports.org/archivers/py-pyunpack) | acm@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [archivers/py-pyzstd](https://freshports.org/archivers/py-pyzstd) | matthew@wener.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -2002,6 +2003,5 @@ Date: Friday, 18-Dec-26 03:25:28 UTC
 | [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/uarduno](https://freshports.org/comms/uarduno) | bobf@mrp3.com | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
  28362 more ports

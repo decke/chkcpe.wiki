@@ -1,4 +1,4 @@
-Date: Friday, 18-Dec-26 03:25:28 UTC
+Date: Saturday, 19-Dec-26 03:22:08 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -7,9 +7,11 @@ Date: Friday, 18-Dec-26 03:25:28 UTC
 | [archivers/miniz](https://freshports.org/archivers/miniz) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniz_project:miniz:*:*:*:*:*:*:*:*` |
 | [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
+| [databases/heidisql](https://freshports.org/databases/heidisql) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heidisql:heidisql:*:*:*:*:*:*:*:*` |
 | [databases/php-memcache](https://freshports.org/databases/php-memcache) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcache_project:memcache:*:*:*:*:*:*:*:*` |
 | [databases/php-redis](https://freshports.org/databases/php-redis) | wiacek.m@witia.com.pl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
 | [databases/py-surrealdb](https://freshports.org/databases/py-surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
+| [databases/sq](https://freshports.org/databases/sq) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:neilotoole:sq:*:*:*:*:*:*:*:*` |
 | [devel/blitz](https://freshports.org/devel/blitz) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:returnfi:blitz:*:*:*:*:*:*:*:*` |
 | [devel/bunyan](https://freshports.org/devel/bunyan) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:trentm:bunyan:*:*:*:*:*:*:*:*` |
 | [devel/chai](https://freshports.org/devel/chai) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:chaijs:chai:*:*:*:*:*:*:*:*` |
@@ -331,9 +333,9 @@ Date: Friday, 18-Dec-26 03:25:28 UTC
 | [net/minidlna](https://freshports.org/net/minidlna) | glebius@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:readymedia_project:readymedia:*:*:*:*:*:*:*:*` |
 | [net/nats-nsc](https://freshports.org/net/nats-nsc) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:saleswizard:nsc:*:*:*:*:*:*:*:*` |
 | [net/nbd-server](https://freshports.org/net/nbd-server) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:network_block_device_project:network_block_device:*:*:*:*:*:*:*:*` |
-| [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
+| [net/p5-SOAP](https://freshports.org/net/p5-SOAP) | bofh@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` `cpe:2.3:a:vpulim:soap:*:*:*:*:*:*:*:*` |
 | [net/p5-URI](https://freshports.org/net/p5-URI) | perl@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:gaiwan:uri:*:*:*:*:*:*:*:*` `cpe:2.3:a:ruby-lang:uri:*:*:*:*:*:*:*:*` |
-| [net/pear-SOAP](https://freshports.org/net/pear-SOAP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` |
+| [net/pear-SOAP](https://freshports.org/net/pear-SOAP) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:apache:soap:*:*:*:*:*:*:*:*` `cpe:2.3:a:vpulim:soap:*:*:*:*:*:*:*:*` |
 | [net/php-oauth](https://freshports.org/net/php-oauth) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:atlassian:oauth:*:*:*:*:*:*:*:*` |
 | [net/phpldapadmin](https://freshports.org/net/phpldapadmin) | ports@bsdserwis.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:phpldapadmin:phpldapadmin:*:*:*:*:*:*:*:*` |
 | [net/py-bonsai](https://freshports.org/net/py-bonsai) | meka@sys.it.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:mozilla:bonsai:*:*:*:*:*:*:*:*` |
@@ -627,6 +629,7 @@ Date: Friday, 18-Dec-26 03:25:28 UTC
 | [www/trunk](https://freshports.org/www/trunk) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:ruby-lang:trunk:*:*:*:*:*:*:*:*` |
 | [www/vaultwarden-web_vault](https://freshports.org/www/vaultwarden-web_vault) | mr@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dani-garcia:vaultwarden:*:*:*:*:*:*:*:*` |
 | [www/w3m](https://freshports.org/www/w3m) | nobutaka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:w3m:w3m:*:*:*:*:*:*:*:*` |
+| [www/wabt1041](https://freshports.org/www/wabt1041) | tagattie@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webassembly:wabt:*:*:*:*:*:*:*:*` |
 | [www/webbrowser](https://freshports.org/www/webbrowser) | jwb@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:webbrowser_project:webbrowser:*:*:*:*:*:*:*:*` |
 | [www/youtube](https://freshports.org/www/youtube) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:embedplus:youtube:*:*:*:*:*:*:*:*` |
 | [www/zen](https://freshports.org/www/zen) | dtxdf@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:actian:zen:*:*:*:*:*:*:*:*` `cpe:2.3:a:john_albin:zen:*:*:*:*:*:*:*:*` `cpe:2.3:a:zen_project:zen:*:*:*:*:*:*:*:*` |
