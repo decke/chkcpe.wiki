@@ -1,4 +1,4 @@
-Date: Saturday, 19-Dec-26 03:22:08 UTC
+Date: Sunday, 20-Dec-26 03:09:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -1622,6 +1622,8 @@ Date: Saturday, 19-Dec-26 03:22:08 UTC
 | [cad/pcb-rnd](https://freshports.org/cad/pcb-rnd) | alven@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/pdnmesh](https://freshports.org/cad/pdnmesh) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-amaranth](https://freshports.org/cad/py-amaranth) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-apollo-fpga](https://freshports.org/cad/py-apollo-fpga) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-blackiceprog](https://freshports.org/cad/py-blackiceprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cascadio](https://freshports.org/cad/py-cascadio) | thierry@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-cocotb](https://freshports.org/cad/py-cocotb) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-csxcad](https://freshports.org/cad/py-csxcad) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1630,12 +1632,16 @@ Date: Saturday, 19-Dec-26 03:22:08 UTC
 | [cad/py-gdspy](https://freshports.org/cad/py-gdspy) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-gdstk](https://freshports.org/cad/py-gdstk) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-gmsh](https://freshports.org/cad/py-gmsh) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-icefunprog](https://freshports.org/cad/py-icefunprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-lcapy](https://freshports.org/cad/py-lcapy) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-phidl](https://freshports.org/cad/py-phidl) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-pyfda](https://freshports.org/cad/py-pyfda) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-pygmsh](https://freshports.org/cad/py-pygmsh) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-pymtl](https://freshports.org/cad/py-pymtl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-pyvcd](https://freshports.org/cad/py-pyvcd) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-tinyfpgab](https://freshports.org/cad/py-tinyfpgab) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-tinyprog](https://freshports.org/cad/py-tinyprog) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
+| [cad/py-vcdvcd](https://freshports.org/cad/py-vcdvcd) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-verilog-parser](https://freshports.org/cad/py-verilog-parser) | spaciouscoder78@disroot.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/py-vunit-hdl](https://freshports.org/cad/py-vunit-hdl) | yuri@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [cad/python-gdsii](https://freshports.org/cad/python-gdsii) | hrs@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
@@ -1997,11 +2003,5 @@ Date: Saturday, 19-Dec-26 03:22:08 UTC
 | [comms/tcpser](https://freshports.org/comms/tcpser) | nc@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/thebridge](https://freshports.org/comms/thebridge) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 | [comms/tilp2](https://freshports.org/comms/tilp2) | danfe@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tio](https://freshports.org/comms/tio) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tits](https://freshports.org/comms/tits) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tkscanfax](https://freshports.org/comms/tkscanfax) | ports@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/tlf](https://freshports.org/comms/tlf) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/trustedqsl](https://freshports.org/comms/trustedqsl) | hamradio@FreeBSD.org | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
-| [comms/twpsk](https://freshports.org/comms/twpsk) | takefu@airport.fm | ![unknown](https://img.shields.io/badge/unknown-grey) |  |
 
- 28362 more ports
+ 28370 more ports

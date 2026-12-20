@@ -1,4 +1,4 @@
-Date: Saturday, 19-Dec-26 03:22:08 UTC
+Date: Sunday, 20-Dec-26 03:09:02 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -92,7 +92,6 @@ Date: Saturday, 19-Dec-26 03:22:08 UTC
 | [www/linkwarden](https://freshports.org/www/linkwarden) | feld@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:linkwarden:linkwarden:2.17.0:*:*:*:*:freebsd15:x64:1` |
 | [www/mod_authz_unixgroup24](https://freshports.org/www/mod_authz_unixgroup24) | ports@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:mod-auth-external_project:mod_authz_unixgroup:1.1.0:*:*:*:*:freebsd15:x64:1` |
 | [www/mod_subversion](https://freshports.org/www/mod_subversion) | michaelo@apache.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:apache:mod_subversion:1.15.0:*:*:*:*:freebsd15:x64:*` |
-| [www/mod_wsgi4](https://freshports.org/www/mod_wsgi4) | adrian@freebsd.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:modwsgi:mod_wsgi4:4.9.4:*:*:*:*:freebsd15:x64:1` |
 | [www/nginx-acme](https://freshports.org/www/nginx-acme) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:f5:nginx_acme:0.4.2:*:*:*:*:freebsd15:x64:5` |
 | [www/onionshare-cli](https://freshports.org/www/onionshare-cli) | egypcio@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:onionshare-cli:onionshare-cli:2.7:*:*:*:*:freebsd15:*:1` |
 | [www/openemr](https://freshports.org/www/openemr) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:openemr:openemr:8.5.0:*:*:*:*:freebsd15:x64:1` |
