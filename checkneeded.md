@@ -1,10 +1,10 @@
-Date: Monday, 21-Dec-26 03:15:58 UTC
+Date: Tuesday, 22-Dec-26 04:56:15 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
 | [archivers/R-cran-brotli](https://freshports.org/archivers/R-cran-brotli) | uzsolt@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
 | [archivers/deco](https://freshports.org/archivers/deco) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:tp-link:deco:*:*:*:*:*:*:*:*` |
-| [archivers/miniz](https://freshports.org/archivers/miniz) | hiroo.ono+freebsd@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniz_project:miniz:*:*:*:*:*:*:*:*` |
+| [archivers/miniz](https://freshports.org/archivers/miniz) | hiroo@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:miniz_project:miniz:*:*:*:*:*:*:*:*` |
 | [archivers/php-brotli](https://freshports.org/archivers/php-brotli) | pkaipila@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:andybalholm:brotli:*:*:*:*:*:*:*:*` |
 | [converters/ocaml-hex](https://freshports.org/converters/ocaml-hex) | freebsd@dev.thsi.be | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:hex:hex:*:*:*:*:*:*:*:*` |
 | [databases/heidisql](https://freshports.org/databases/heidisql) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heidisql:heidisql:*:*:*:*:*:*:*:*` |
