@@ -1,4 +1,4 @@
-Date: Tuesday, 22-Dec-26 04:56:15 UTC
+Date: Wednesday, 23-Dec-26 04:13:03 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -50,8 +50,8 @@ Date: Tuesday, 22-Dec-26 04:56:15 UTC
 | [lang/elixir-devel](https://freshports.org/lang/elixir-devel) | erlang@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:elixir-lang:elixir:1.20.5:*:*:*:*:freebsd15:*:1` |
 | [mail/exmh-devel](https://freshports.org/mail/exmh-devel) | cy@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:exmh:exmh:2022.09.28:*:*:*:*:freebsd15:*:4` |
 | [math/py-hypernetx](https://freshports.org/math/py-hypernetx) | wen@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:hypernetx:hypernetx:2.4.3:*:*:*:*:freebsd15:*:1` |
-| [misc/goose-cli](https://freshports.org/misc/goose-cli) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aaif-goose:goose:1.63.0:*:*:*:*:freebsd15:x64:1` |
-| [misc/pi-coding-agent](https://freshports.org/misc/pi-coding-agent) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:earendil-works:pi:1.10.0:*:*:*:*:freebsd15:*:*` |
+| [misc/goose-cli](https://freshports.org/misc/goose-cli) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:aaif-goose:goose:1.64.0:*:*:*:*:freebsd15:x64:*` |
+| [misc/pi-coding-agent](https://freshports.org/misc/pi-coding-agent) | joneum@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:earendil-works:pi:1.11.0:*:*:*:*:freebsd15:*:*` |
 | [net-mgmt/alertmanager](https://freshports.org/net-mgmt/alertmanager) | dutra@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:alertmanager:alertmanager:0.34.1:*:*:*:*:freebsd15:x64:4` |
 | [net-p2p/bitmark](https://freshports.org/net-p2p/bitmark) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd15:x64:27` |
 | [net-p2p/bitmark-cli](https://freshports.org/net-p2p/bitmark-cli) | hsw@bitmark.com | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:bitmark-inc:bitmarkd:0.16.0:*:*:*:*:freebsd15:x64:27` |
