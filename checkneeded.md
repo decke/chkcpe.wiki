@@ -1,4 +1,4 @@
-Date: Wednesday, 23-Dec-26 04:13:03 UTC
+Date: Thursday, 24-Dec-26 04:14:04 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -10,6 +10,7 @@ Date: Wednesday, 23-Dec-26 04:13:03 UTC
 | [databases/heidisql](https://freshports.org/databases/heidisql) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:heidisql:heidisql:*:*:*:*:*:*:*:*` |
 | [databases/php-memcache](https://freshports.org/databases/php-memcache) | sunpoet@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:memcache_project:memcache:*:*:*:*:*:*:*:*` |
 | [databases/php-redis](https://freshports.org/databases/php-redis) | wiacek.m@witia.com.pl | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:anynines:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redis.js:redis:*:*:*:*:*:*:*:*` `cpe:2.3:a:redislabs:redis:*:*:*:*:*:*:*:*` |
+| [databases/postgresql-plv8js](https://freshports.org/databases/postgresql-plv8js) | mizhka@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:plv8:plv8:*:*:*:*:*:*:*:*` |
 | [databases/py-surrealdb](https://freshports.org/databases/py-surrealdb) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:surrealdb:surrealdb:*:*:*:*:*:*:*:*` |
 | [databases/sq](https://freshports.org/databases/sq) | olgeni@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:neilotoole:sq:*:*:*:*:*:*:*:*` |
 | [devel/blitz](https://freshports.org/devel/blitz) | yuri@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:returnfi:blitz:*:*:*:*:*:*:*:*` |
@@ -19,6 +20,7 @@ Date: Wednesday, 23-Dec-26 04:13:03 UTC
 | [devel/dlib](https://freshports.org/devel/dlib) | acm@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:dlib:dlib:*:*:*:*:*:*:*:*` |
 | [devel/foundry](https://freshports.org/devel/foundry) | gnome@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:microsoft:foundry:*:*:*:*:*:*:*:*` |
 | [devel/go-wire](https://freshports.org/devel/go-wire) | jordan@ostreff.info | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:squareup:wire:*:*:*:*:*:*:*:*` |
+| [devel/got](https://freshports.org/devel/got) | naddy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:sindresorhus:got:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-c](https://freshports.org/devel/msgpack-c) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/msgpack-cxx](https://freshports.org/devel/msgpack-cxx) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
 | [devel/pecl-msgpack](https://freshports.org/devel/pecl-msgpack) | fluffy@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:shamaton:msgpack:*:*:*:*:*:*:*:*` |
