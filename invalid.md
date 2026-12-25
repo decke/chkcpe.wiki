@@ -1,4 +1,4 @@
-Date: Thursday, 24-Dec-26 04:14:04 UTC
+Date: Friday, 25-Dec-26 04:08:27 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -62,6 +62,7 @@ Date: Thursday, 24-Dec-26 04:14:04 UTC
 | [net/eturnal](https://freshports.org/net/eturnal) | yzrh@noema.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:process-one:eturnal:1.12.3:*:*:*:*:freebsd15:x64:1` |
 | [net/gnunet](https://freshports.org/net/gnunet) | adridg@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnu:gnunet:0.29.0:*:*:*:*:freebsd15:x64:1` |
 | [net/keama](https://freshports.org/net/keama) | dinoex@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:isc:keama:4.5.0:*:*:*:*:freebsd15:x64:1` |
+| [net/netavark](https://freshports.org/net/netavark) | ahze@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:containers:netavark:2.0.0.221:*:*:*:*:freebsd15:x64:*` |
 | [net/prrte](https://freshports.org/net/prrte) | laurent@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:prrte:prrte:3.0.14:*:*:*:*:freebsd15:x64:1` |
 | [net/py-zeroconf](https://freshports.org/net/py-zeroconf) | jhixson@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:python-zeroconf:python-zeroconf:0.132.2:*:*:*:*:freebsd15:*:1` |
 | [security/linux-rl9-libassuan](https://freshports.org/security/linux-rl9-libassuan) | emulation@FreeBSD.org | ![invalid](https://img.shields.io/badge/invalid-red) | `cpe:2.3:a:gnupg:libassuan:2.5.5:*:*:*:*:freebsd15:x64:2` |
