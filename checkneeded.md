@@ -1,4 +1,4 @@
-Date: Friday, 25-Dec-26 04:08:27 UTC
+Date: Saturday, 26-Dec-26 04:01:18 UTC
 
 | Port | Maintainer | Status | Comment |
 |--|--|--|--|
@@ -95,7 +95,6 @@ Date: Friday, 25-Dec-26 04:08:27 UTC
 | [games/flare-game](https://freshports.org/games/flare-game) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:flintsh:flare:*:*:*:*:*:*:*:*` |
 | [games/lbreakout2](https://freshports.org/games/lbreakout2) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:lgames:lbreakout2:*:*:*:*:*:*:*:*` |
 | [games/libretro-play](https://freshports.org/games/libretro-play) | rozhuk.im@gmail.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pimax:play:*:*:*:*:*:*:*:*` |
-| [games/moonlight-qt](https://freshports.org/games/moonlight-qt) | lisp_25689@163.com | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:moonlight-stream:moonlight:*:*:*:*:*:*:*:*` |
 | [games/pioneers](https://freshports.org/games/pioneers) | ports@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:pioneers:pioneers:*:*:*:*:*:*:*:*` |
 | [games/quake-maps](https://freshports.org/games/quake-maps) | vvd@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:evisions:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:phoca:maps:*:*:*:*:*:*:*:*` `cpe:2.3:a:robosoft:maps:*:*:*:*:*:*:*:*` |
 | [games/sgt-puzzles](https://freshports.org/games/sgt-puzzles) | amdmi3@FreeBSD.org | ![checkneeded](https://img.shields.io/badge/checkneeded-orange) | `cpe:2.3:a:themerex:puzzles:*:*:*:*:*:*:*:*` |
